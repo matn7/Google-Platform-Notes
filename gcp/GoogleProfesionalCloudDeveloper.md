@@ -61,6 +61,38 @@ Pub/Sub integration, observability, and failure recovery before migrating the re
 
 ***
 
+## TOP 001–025
+
+| Nr  | Niemiecki  | Angielski               | Polski               |
+|-----|------------|-------------------------|----------------------|
+| 1   | ich        | I                       | ja                   |
+| 2   | du         | you                     | ty                   |
+| 3   | sein       | to be                   | być                  |
+| 4   | haben      | to have                 | mieć                 |
+| 5   | ja         | yes                     | tak                  |
+| 6   | nein       | no                      | nie                  |
+| 7   | nicht      | not                     | nie                  |
+| 8   | danke      | thank you               | dziękuję             |
+| 9   | bitte      | please / you're welcome | proszę               |
+| 10  | hallo      | hello                   | cześć                |
+| 11  | und        | and                     | i                    |
+| 12  | oder       | or                      | lub / albo           |
+| 13  | aber       | but                     | ale                  |
+| 14  | wir        | we                      | my                   |
+| 15  | Sie        | you (formal)            | Pan / Pani / Państwo |
+| 16  | er         | he                      | on                   |
+| 17  | sie        | she / they              | ona / oni / one      |
+| 18  | es         | it                      | ono / to             |
+| 19  | ihr        | you (plural)            | wy                   |
+| 20  | was        | what                    | co                   |
+| 21  | wer        | who                     | kto                  |
+| 22  | wo         | where                   | gdzie                |
+| 23  | wann       | when                    | kiedy                |
+| 24  | warum      | why                     | dlaczego             |
+| 25  | wie        | how                     | jak                  |
+
+***
+
 **2. You are designing a Java Spring Boot REST API that receives unpredictable traffic, ranging from zero to several thousand requests per second.
 Which Google Cloud compute service would you choose, and why?**
 
@@ -98,6 +130,38 @@ runtime environment.
 
 ***
 
+## TOP 026–050
+
+| Nr  | Niemiecki  | Angielski           | Polski             |
+|-----|------------|---------------------|--------------------|
+| 26  | welcher    | which               | który              |
+| 27  | machen     | to do / to make     | robić              |
+| 28  | gehen      | to go               | iść                |
+| 29  | kommen     | to come             | przychodzić        |
+| 30  | können     | can / to be able to | móc / potrafić     |
+| 31  | müssen     | must / to have to   | musieć             |
+| 32  | wollen     | to want             | chcieć             |
+| 33  | wissen     | to know             | wiedzieć           |
+| 34  | sagen      | to say              | mówić / powiedzieć |
+| 35  | sprechen   | to speak            | mówić / rozmawiać  |
+| 36  | verstehen  | to understand       | rozumieć           |
+| 37  | sehen      | to see              | widzieć            |
+| 38  | hören      | to hear / to listen | słyszeć / słuchać  |
+| 39  | brauchen   | to need             | potrzebować        |
+| 40  | geben      | to give             | dawać              |
+| 41  | nehmen     | to take             | brać               |
+| 42  | finden     | to find             | znajdować          |
+| 43  | denken     | to think            | myśleć             |
+| 44  | fragen     | to ask              | pytać              |
+| 45  | antworten  | to answer           | odpowiadać         |
+| 46  | helfen     | to help             | pomagać            |
+| 47  | lernen     | to learn            | uczyć się          |
+| 48  | arbeiten   | to work             | pracować           |
+| 49  | essen      | to eat              | jeść               |
+| 50  | trinken    | to drink            | pić                |
+
+***
+
 **3. How does concurrency work in Cloud Run, and how does it affect application performance, resource utilization, and scaling?**
 
 Cloud Run concurrency defines how many HTTP requests a single container instance can process simultaneously.
@@ -122,6 +186,38 @@ The goal is to find a balance between throughput, latency, cost, and downstream 
 > "Concurrency = requests per instance. Scaling = number of instances."
 
 > "Higher concurrency improves utilization until resource contention increases latency."
+
+***
+
+## TOP 051–075
+
+| Nr  | Niemiecki  | Angielski            | Polski         |
+|-----|------------|----------------------|----------------|
+| 51  | schlafen   | to sleep             | spać           |
+| 52  | kaufen     | to buy               | kupować        |
+| 53  | bezahlen   | to pay               | płacić         |
+| 54  | fahren     | to drive / to travel | jechać         |
+| 55  | wohnen     | to live / to reside  | mieszkać       |
+| 56  | gut        | good / well          | dobry / dobrze |
+| 57  | schlecht   | bad / badly          | zły / źle      |
+| 58  | groß       | big / tall           | duży / wysoki  |
+| 59  | klein      | small                | mały           |
+| 60  | viel       | much / a lot         | dużo           |
+| 61  | wenig      | little / not much    | mało           |
+| 62  | mehr       | more                 | więcej         |
+| 63  | sehr       | very                 | bardzo         |
+| 64  | auch       | also / too           | również / też  |
+| 65  | nur        | only                 | tylko          |
+| 66  | schon      | already              | już            |
+| 67  | noch       | still / yet          | jeszcze        |
+| 68  | immer      | always               | zawsze         |
+| 69  | nie        | never                | nigdy          |
+| 70  | heute      | today                | dzisiaj        |
+| 71  | morgen     | tomorrow             | jutro          |
+| 72  | gestern    | yesterday            | wczoraj        |
+| 73  | jetzt      | now                  | teraz          |
+| 74  | später     | later                | później        |
+| 75  | hier       | here                 | tutaj          |
 
 ***
 
@@ -164,6 +260,38 @@ or more advanced workload control justify the added complexity.
 
 ***
 
+## TOP 076–100
+
+| Nr  | Niemiecki          | Angielski           | Polski                    |
+|-----|--------------------|---------------------|---------------------------|
+| 76  | dort               | there               | tam                       |
+| 77  | mit                | with                | z                         |
+| 78  | ohne               | without             | bez                       |
+| 79  | für                | for                 | dla / za                  |
+| 80  | in                 | in / into           | w / do                    |
+| 81  | auf                | on / onto           | na                        |
+| 82  | zu                 | to                  | do                        |
+| 83  | von                | from / of           | od / z                    |
+| 84  | weil               | because             | ponieważ                  |
+| 85  | wenn               | if / when           | jeśli / kiedy             |
+| 86  | das Wasser         | water               | woda                      |
+| 87  | das Essen          | food / meal         | jedzenie / posiłek        |
+| 88  | das Geld           | money               | pieniądze                 |
+| 89  | die Zeit           | time                | czas                      |
+| 90  | der Tag            | day                 | dzień                     |
+| 91  | die Nacht          | night               | noc                       |
+| 92  | das Haus           | house               | dom                       |
+| 93  | die Arbeit         | work / job          | praca                     |
+| 94  | die Familie        | family              | rodzina                   |
+| 95  | der Freund         | friend / boyfriend  | przyjaciel / chłopak      |
+| 96  | die Frage          | question            | pytanie                   |
+| 97  | das Problem        | problem             | problem                   |
+| 98  | die Hilfe          | help                | pomoc                     |
+| 99  | der Mensch         | person / human      | człowiek                  |
+| 100 | die Entschuldigung | apology / excuse me | przeprosiny / przepraszam |
+
+***
+
 **5. Your team needs to migrate a monolithic Java application to Google Cloud. What factors would you consider when deciding
 between Cloud Run and GKE?**
 
@@ -201,6 +329,38 @@ Finally, I would validate the chosen approach with a proof of concept before com
 > "Workload requirements -> State management -> Scaling -> Operational control -> Cost -> Proof of concept."
 
 > "Choose Cloud Run by default when the workload fits; choose GKE when specific requirements justify Kubernetes."
+
+***
+
+## TOP 101–125
+
+| Nr  | Niemiecki  | Angielski                     | Polski                 |
+|-----|------------|-------------------------------|------------------------|
+| 101 | werden     | to become                     | stawać się             |
+| 102 | sollen     | should / to be supposed to    | mieć powinność         |
+| 103 | dürfen     | may / to be allowed to        | móc / mieć pozwolenie  |
+| 104 | mögen      | to like                       | lubić                  |
+| 105 | bleiben    | to stay                       | zostawać               |
+| 106 | lassen     | to let / to leave             | pozwalać / zostawiać   |
+| 107 | bringen    | to bring                      | przynosić              |
+| 108 | holen      | to fetch / to get             | przynosić / odbierać   |
+| 109 | suchen     | to search / to look for       | szukać                 |
+| 110 | zeigen     | to show                       | pokazywać              |
+| 111 | kennen     | to know / to be familiar with | znać                   |
+| 112 | glauben    | to believe                    | wierzyć / sądzić       |
+| 113 | meinen     | to mean / to think            | mieć na myśli / uważać |
+| 114 | heißen     | to be called                  | nazywać się            |
+| 115 | leben      | to live                       | żyć                    |
+| 116 | lieben     | to love                       | kochać                 |
+| 117 | warten     | to wait                       | czekać                 |
+| 118 | beginnen   | to begin                      | zaczynać               |
+| 119 | aufhören   | to stop                       | przestawać             |
+| 120 | lesen      | to read                       | czytać                 |
+| 121 | schreiben  | to write                      | pisać                  |
+| 122 | spielen    | to play                       | grać / bawić się       |
+| 123 | laufen     | to run / to walk              | biegać / chodzić       |
+| 124 | stehen     | to stand                      | stać                   |
+| 125 | sitzen     | to sit                        | siedzieć               |
 
 ***
 
@@ -385,6 +545,38 @@ The goal is to recover from temporary failures without creating additional load 
 > "Timeout -> Classify -> Retry with backoff and jitter -> Circuit break -> Monitor."
 
 > "Retries recover from transient failures. Circuit breakers prevent cascading failures. Idempotency protects correctness."
+
+***
+
+## TOP 126–150
+
+| Nr  | Niemiecki     | Angielski              | Polski                       |
+|-----|---------------|------------------------|------------------------------|
+| 126 | liegen        | to lie / to be located | leżeć / znajdować się        |
+| 127 | öffnen        | to open                | otwierać                     |
+| 128 | schließen     | to close               | zamykać                      |
+| 129 | vergessen     | to forget              | zapominać                    |
+| 130 | sich erinnern | to remember            | pamiętać / przypominać sobie |
+| 131 | erklären      | to explain             | wyjaśniać                    |
+| 132 | erzählen      | to tell / to narrate   | opowiadać                    |
+| 133 | versuchen     | to try                 | próbować                     |
+| 134 | benutzen      | to use                 | używać                       |
+| 135 | bekommen      | to get / to receive    | dostawać / otrzymywać        |
+| 136 | treffen       | to meet                | spotykać                     |
+| 137 | besuchen      | to visit               | odwiedzać                    |
+| 138 | anrufen       | to call                | dzwonić                      |
+| 139 | schicken      | to send                | wysyłać                      |
+| 140 | kosten        | to cost                | kosztować                    |
+| 141 | bestellen     | to order               | zamawiać                     |
+| 142 | verkaufen     | to sell                | sprzedawać                   |
+| 143 | tragen        | to carry / to wear     | nosić                        |
+| 144 | kochen        | to cook                | gotować                      |
+| 145 | waschen       | to wash                | myć / prać                   |
+| 146 | aufstehen     | to get up              | wstawać                      |
+| 147 | ankommen      | to arrive              | przybywać / docierać         |
+| 148 | reisen        | to travel              | podróżować                   |
+| 149 | passieren     | to happen              | wydarzać się                 |
+| 150 | sich fühlen   | to feel                | czuć się                     |
 
 ***
 
@@ -573,6 +765,38 @@ I would choose based on whether I'm distributing business events, executing comm
 
 ***
 
+## TOP 151–175
+
+| Nr  | Niemiecki  | Angielski         | Polski               |
+|-----|------------|-------------------|----------------------|
+| 151 | richtig    | correct / right   | poprawny / właściwy  |
+| 152 | falsch     | wrong / incorrect | błędny / niepoprawny |
+| 153 | wichtig    | important         | ważny                |
+| 154 | einfach    | easy / simple     | łatwy / prosty       |
+| 155 | schwierig  | difficult         | trudny               |
+| 156 | schnell    | fast / quickly    | szybki / szybko      |
+| 157 | langsam    | slow / slowly     | powolny / powoli     |
+| 158 | neu        | new               | nowy                 |
+| 159 | alt        | old               | stary                |
+| 160 | jung       | young             | młody                |
+| 161 | schön      | beautiful / nice  | piękny / ładny       |
+| 162 | teuer      | expensive         | drogi                |
+| 163 | billig     | cheap             | tani                 |
+| 164 | warm       | warm              | ciepły               |
+| 165 | kalt       | cold              | zimny                |
+| 166 | heiß       | hot               | gorący               |
+| 167 | müde       | tired             | zmęczony             |
+| 168 | krank      | sick / ill        | chory                |
+| 169 | gesund     | healthy           | zdrowy               |
+| 170 | glücklich  | happy             | szczęśliwy           |
+| 171 | traurig    | sad               | smutny               |
+| 172 | fertig     | ready / finished  | gotowy / skończony   |
+| 173 | frei       | free / available  | wolny / dostępny     |
+| 174 | möglich    | possible          | możliwy              |
+| 175 | zusammen   | together          | razem                |
+
+***
+
 ## Field 1.4 — Application Design & Best Practices.
 
 **16. What are the principles of a twelve-factor application? Which principles are particularly relevant when deploying
@@ -751,6 +975,38 @@ Finally, I would use distributed tracing, metrics, and alerts to monitor the ent
 > "Consistency -> Local transactions + Outbox + Saga."
 
 > "Quorum protects replicated data consistency. Saga protects distributed business workflow consistency."
+
+***
+
+## TOP 176–200
+
+| Nr  | Niemiecki  | Angielski                   | Polski                  |
+|-----|------------|-----------------------------|-------------------------|
+| 176 | vielleicht | maybe / perhaps             | może / być może         |
+| 177 | natürlich  | naturally / of course       | naturalnie / oczywiście |
+| 178 | wirklich   | really                      | naprawdę                |
+| 179 | genau      | exactly                     | dokładnie               |
+| 180 | genug      | enough                      | wystarczająco           |
+| 181 | fast       | almost                      | prawie                  |
+| 182 | oft        | often                       | często                  |
+| 183 | manchmal   | sometimes                   | czasami                 |
+| 184 | selten     | rarely                      | rzadko                  |
+| 185 | wieder     | again                       | znowu / ponownie        |
+| 186 | sofort     | immediately                 | natychmiast             |
+| 187 | bald       | soon                        | wkrótce                 |
+| 188 | früh       | early                       | wcześnie                |
+| 189 | spät       | late                        | późno                   |
+| 190 | zuerst     | first / at first            | najpierw                |
+| 191 | dann       | then                        | potem / wtedy           |
+| 192 | danach     | afterwards                  | później / następnie     |
+| 193 | deshalb    | therefore / that's why      | dlatego                 |
+| 194 | trotzdem   | nevertheless / despite that | mimo to                 |
+| 195 | also       | so / therefore              | więc / zatem            |
+| 196 | vor        | before / in front of        | przed                   |
+| 197 | nach       | after / to                  | po / do                 |
+| 198 | über       | over / above / about        | nad / ponad / o         |
+| 199 | unter      | under / below               | pod / poniżej           |
+| 200 | zwischen   | between                     | między / pomiędzy       |
 
 ***
 
@@ -942,6 +1198,38 @@ I would recommend migration suitable workloads incrementally rather than enforci
 
 ***
 
+## TOP 201–225
+
+| Nr  | Niemiecki       | Angielski            | Polski              |
+|-----|-----------------|----------------------|---------------------|
+| 201 | die Stadt       | city / town          | miasto              |
+| 202 | das Land        | country              | kraj                |
+| 203 | die Straße      | street               | ulica               |
+| 204 | der Weg         | way / path           | droga / ścieżka     |
+| 205 | der Platz       | place / square       | miejsce / plac      |
+| 206 | die Adresse     | address              | adres               |
+| 207 | der Bahnhof     | train station        | dworzec kolejowy    |
+| 208 | der Flughafen   | airport              | lotnisko            |
+| 209 | die Haltestelle | stop                 | przystanek          |
+| 210 | der Zug         | train                | pociąg              |
+| 211 | der Bus         | bus                  | autobus             |
+| 212 | das Auto        | car                  | samochód            |
+| 213 | das Fahrrad     | bicycle              | rower               |
+| 214 | das Flugzeug    | airplane             | samolot             |
+| 215 | das Taxi        | taxi                 | taksówka            |
+| 216 | die U-Bahn      | subway / underground | metro               |
+| 217 | die Fahrkarte   | ticket               | bilet komunikacyjny |
+| 218 | die Reise       | journey / trip       | podróż              |
+| 219 | der Urlaub      | vacation / holiday   | urlop / wakacje     |
+| 220 | das Hotel       | hotel                | hotel               |
+| 221 | das Zimmer      | room                 | pokój               |
+| 222 | der Schlüssel   | key                  | klucz               |
+| 223 | der Koffer      | suitcase             | walizka             |
+| 224 | die Tasche      | bag                  | torba               |
+| 225 | der Rucksack    | backpack             | plecak              |
+
+***
+
 # Week 2 — Security, IAM & Application Authentication
 
 Focus: Identity and Access Management, service accounts, secrets, authentication, authorization, and secure application architecture.
@@ -1070,6 +1358,38 @@ IAM roles assigned to the active identity determine which Google Cloud resources
 
 ***
 
+## TOP 226–250
+
+| Nr  | Niemiecki   | Angielski               | Polski              |
+|-----|-------------|-------------------------|---------------------|
+| 226 | links       | left                    | w lewo / po lewej   |
+| 227 | rechts      | right                   | w prawo / po prawej |
+| 228 | geradeaus   | straight ahead          | prosto              |
+| 229 | zurück      | back                    | z powrotem          |
+| 230 | weit        | far                     | daleko              |
+| 231 | nah         | near / close            | blisko              |
+| 232 | oben        | above / upstairs        | na górze            |
+| 233 | unten       | below / downstairs      | na dole             |
+| 234 | draußen     | outside                 | na zewnątrz         |
+| 235 | drinnen     | inside                  | wewnątrz            |
+| 236 | neben       | next to / beside        | obok                |
+| 237 | gegenüber   | opposite / across from  | naprzeciwko         |
+| 238 | durch       | through                 | przez               |
+| 239 | bis         | until / up to           | do / aż do          |
+| 240 | entlang     | along                   | wzdłuż              |
+| 241 | abfahren    | to depart               | odjeżdżać           |
+| 242 | einsteigen  | to get on / to get in   | wsiadać             |
+| 243 | aussteigen  | to get off / to get out | wysiadać            |
+| 244 | umsteigen   | to change / to transfer | przesiadać się      |
+| 245 | abbiegen    | to turn                 | skręcać             |
+| 246 | parken      | to park                 | parkować            |
+| 247 | fliegen     | to fly                  | latać / lecieć      |
+| 248 | buchen      | to book                 | rezerwować          |
+| 249 | reservieren | to reserve              | rezerwować          |
+| 250 | abholen     | to pick up              | odbierać            |
+
+***
+
 ## Field 2.2 — Workload Identity & Service Authentication.
 
 **31. How can a Spring Boot application deployed on Cloud Run authenticate to Pub/Sub without storing service account keys?**
@@ -1180,6 +1500,40 @@ to impersonate a dedicated Google Cloud IAM service account.
 This approach avoids long-lived credentials, isolates permissions between workloads, and follows the principle of least privilege.
 
 ***
+
+## TOP 251–275
+
+| Nr  | Niemiecki      | Angielski                | Polski               |
+|-----|----------------|--------------------------|----------------------|
+| 251 | das Geschäft   | shop / store             | sklep                |
+| 252 | der Supermarkt | supermarket              | supermarket          |
+| 253 | der Markt      | market                   | rynek / targ         |
+| 254 | der Preis      | price                    | cena                 |
+| 255 | die Rechnung   | bill / invoice           | rachunek / faktura   |
+| 256 | die Kasse      | checkout / cash register | kasa                 |
+| 257 | das Bargeld    | cash                     | gotówka              |
+| 258 | die Karte      | card / map               | karta / mapa         |
+| 259 | der Rabatt     | discount                 | rabat / zniżka       |
+| 260 | das Angebot    | offer / special offer    | oferta / promocja    |
+| 261 | die Größe      | size                     | rozmiar / wielkość   |
+| 262 | die Farbe      | color                    | kolor                |
+| 263 | die Kleidung   | clothing                 | odzież / ubrania     |
+| 264 | die Hose       | trousers / pants         | spodnie              |
+| 265 | das Hemd       | shirt                    | koszula              |
+| 266 | das T-Shirt    | T-shirt                  | koszulka             |
+| 267 | die Jacke      | jacket                   | kurtka               |
+| 268 | der Schuh      | shoe                     | but                  |
+| 269 | das Kleid      | dress                    | sukienka             |
+| 270 | passen         | to fit / to suit         | pasować              |
+| 271 | anprobieren    | to try on                | przymierzać          |
+| 272 | wählen         | to choose                | wybierać             |
+| 273 | wechseln       | to change / to exchange  | zmieniać / wymieniać |
+| 274 | sparen         | to save                  | oszczędzać           |
+| 275 | einkaufen      | to shop                  | robić zakupy         |
+
+***
+
+## Field 2.3 — Secrets & Sensitive Configuration
 
 **36. What is Secret Manager, and why is it preferable to storing credentials in environment variables or source code?**
 
@@ -1306,6 +1660,38 @@ credential exposure.
 | Q38 - Secret injection        | Environment variables ar startup; mounted volumes at read time |
 | Q39 - Secret rotation         | Overlapping credentials, dynamic refresh, revision rollout     |
 | Q40 - Credential leakage      | Revoke first, contain, investigate, remediate, prevent         |
+
+***
+
+## TOP 276–300
+
+| Nr  | Niemiecki       | Angielski  | Polski           |
+|-----|-----------------|------------|------------------|
+| 276 | das Restaurant  | restaurant | restauracja      |
+| 277 | das Café        | café       | kawiarnia        |
+| 278 | die Speisekarte | menu       | menu / karta dań |
+| 279 | das Frühstück   | breakfast  | śniadanie        |
+| 280 | das Mittagessen | lunch      | obiad            |
+| 281 | das Abendessen  | dinner     | kolacja          |
+| 282 | das Brot        | bread      | chleb            |
+| 283 | das Brötchen    | bread roll | bułka            |
+| 284 | die Butter      | butter     | masło            |
+| 285 | der Käse        | cheese     | ser              |
+| 286 | das Fleisch     | meat       | mięso            |
+| 287 | der Fisch       | fish       | ryba             |
+| 288 | das Ei          | egg        | jajko            |
+| 289 | das Gemüse      | vegetables | warzywa          |
+| 290 | das Obst        | fruit      | owoce            |
+| 291 | der Apfel       | apple      | jabłko           |
+| 292 | die Kartoffel   | potato     | ziemniak         |
+| 293 | der Reis        | rice       | ryż              |
+| 294 | die Milch       | milk       | mleko            |
+| 295 | der Kaffee      | coffee     | kawa             |
+| 296 | der Tee         | tea        | herbata          |
+| 297 | der Saft        | juice      | sok              |
+| 298 | das Bier        | beer       | piwo             |
+| 299 | der Hunger      | hunger     | głód             |
+| 300 | der Durst       | thirst     | pragnienie       |
 
 ***
 
@@ -1632,6 +2018,1608 @@ Cloud Storage without introducing excessive permissions.
 | IAM troubleshooting                          | Actual principal + permission + resource + audit logs           |
 
 ***
+
+# Week 3 — Databases, Storage & Data Consistency.
+
+Focus: Cloud SQL, Firestore, Spanner, Bigtable, Cloud Storage, transactions, and database connectivity.
+
+## Field 3.1 — Database Selection.
+
+**51. What are the main differences between Cloud SQL, Firestore, Spanner, Bigtable, and BigQuery?**
+
+Cloud SQL is a fully managed relational database service supporting MySQL, PostrgreSQL, and SQL Server.
+It is suitable for traditional transactional applications requiring SQL queries and ACID transactions.
+
+Firestore is a serverless NoSQL document database that provides automatic scaling, strong consistency, and real-time
+synchronization. It is commonly used for mobile and web applications.
+
+Spanner is a horizontally scalable, distributed database that provides ACID transactions and external consistency across 
+distributed infrastructure. It is suitable for large-scale, mission-critical transactional systems.
+
+Bigtable is a distributed NoSQL wide-column database optimized for high-throughput, low-latency access to massive datasets,
+such as IoT telemetry and time-series data.
+
+BugQuery is a serverless analytical data warehouse designed for large-scale SQL analytics, reporting, and business intelligence.
+
+The database selection should depend on the application's data model, access patterns, scalability requirements, consistency
+guarantees, and cost.
+
+**Key exam cheat sheet.**
+
+| Keyword in exam question                                      | Think of  |
+|---------------------------------------------------------------|-----------|
+| PostgreSQL, MySQL, transactional RDBMS                        | Cloud SQL |
+| Documents, collections, real-time synchronization             | Firestore |
+| Global transactions, horizontal scaling, external consistency | Spanner   |
+| Row keys, column families, telemetry, high throughput         | Bigtable  |
+| Data warehouse, analytics, petabytes, OLAP                    | BigQuery  |
+
+> Key exam takeaway: Database selection is driven by access patterns and application requirements, not simply by the
+distinction between SQL and NoSQL.
+
+***
+
+**52. You are building a transactional order-management system in Java. Which Google Cloud database would you choose, and why?**
+
+I would choose Cloud SQL, preferably PostrgreSQL, because it is a fully managed relational database service that supports
+ACID transactions, relational constraints, and complex SQL queries.
+
+These capabilities are important for an order-management system, where operations such as order creation and inventory 
+updates must be performed consistently and atomically.
+
+Cloud SQL also integrates well with Java technologies such as JDBC, Spring Data JPA, and Hibernate.
+
+Based on the given requirements, there is no indication that the application requires global transactional consistency or massive
+horizontal write scalability. Therefore, Spanner could introduce unnecessary cost and architectural complexity.
+
+If these requirements changed in future, I would reconsider Spanner as an alternative.
+
+> Key exam takeaway: Do not choose Spanner simply because an application requires ACID transactions. Both Cloud SQL and
+Spanner support ACID. The primary differentiators are distributed architecture, horizontal scalability, availability
+requirements, compatibility and cost.
+
+***
+
+**53. When would you choose Firestore instead of Cloud SQL?**
+
+I would choose Firestore instead of Cloud SQL, when the application requires a flexible, document-oriented data model rather
+than a traditional relational schema.
+
+Firestore is particularly suitable for mobile and web applications that require real-time synchronization, offline support,
+and automatic horizontal scaling.
+
+Typical use case include user profiles, messaging applications, and product catalogs with varying attributes.
+
+Unlike Cloud SQL, Firestore does not require managing database instances or connection pools, but it does not provide
+native relational joins or foreign key constraints.
+
+Firestore also supports ACID transactions and strong consistency, so the decision should be based on the data model, access
+pattern, scalability requirements, and application features rather than the absence of transactional requirements.
+
+> Key exam takeaway: NoSQL does not mean no ACID, no transactions, or eventual consistency. Firestore is a strongly consistent,
+transactional NoSQL document database.
+
+***
+
+**54. What architectural requirements would justify choosing Spanner over Cloud SQL?**
+
+I would choose Spanner over Cloud SQL when the application requires massive horizontal read and write scalability, distributed
+ACID transactions, and strong consistency across geographically distributed infrastructure.
+
+Spanner provides automatic data partitioning, synchronous replication, and external consistency, making it suitable for
+large-scale, mission-critical transactional systems.
+
+It is particularly beneficial when a traditional primary-based relational database becomes a scalability bottleneck or
+when multi-region high availability is required.
+
+However, if the application has conventional transactional requirements and moderate traffic, I would prefer Cloud SQL
+because of its lower complexity, database engine compatibility, and potentially lower cost.
+
+| Exam keyword                           | Think of  |
+|----------------------------------------|-----------|
+| Traditional relational transactions    | Cloud SQL |
+| Horizontal write scalability           | Spanner   |
+| External consistency                   | Spanner   |
+| TrueTime                               | Spanner   |
+| Distributed ACID transactions          | Spanner   |
+| Automatic data partitioning            | Spanner   |
+| Existing PostgreSQL compatibility      | Cloud SQL |
+| Read replicas for read-heavy workloads | Cloud SQL |
+
+> Key exam takeaways: Global distribution is sufficient but not necessary to justify Spanner. Massive horizontal transactional
+scalability can justify choosing Spanner even for a single-region application.
+
+***
+
+**55. Why is BigQuery generally not a replacement for a transactional relational database?**
+
+BigQuery is a serverless data warehouse optimized for OLAP workloads rather than OLTP workloads.
+
+It uses columnar storage and distributed query execution, making it efficient for scanning, aggregation, and analyzing
+massive datasets.
+
+Traditional relational databases such as Cloud SQL are optimized for frequent, low-latency reads and writes, individual 
+record updates, and highly concurrent transactional operations.
+
+Although BigQuery supports DML operations and ACID transactions, its architecture is not optimized for typical transactional
+application access patterns.
+
+Therefore, I would use Cloud SQL or Spanner for transactional workloads and BigQuery for analytics, reporting, and data
+warehousing.
+
+> Key exam takeaway: Supporting SQL and ACID transactions does not automatically make a database suitable for OLTP.
+Database selection must consider storage architecture, access pattern, latency, throughput, consistency and cost.
+
+***
+
+**56. How would you securely connect a Spring Boot application running on Cloud Run to Cloud SQL?**
+
+I would securely connect a Spring Boot application running on Cloud Run to Cloud SQL using Cloud SQL Java Connector or
+Cloud SQL Auth Proxy.
+
+I would assign a dedicated service account to the Cloud Run application and grant it the `roles/cloudsql.client` IAM role.
+The application would authenticate using Application Default Credentials without storing service account keys.
+
+If private network connectivity is required, I would configure Cloud SQL with a private IP address and use Direct VPC egress 
+or Serverless VPC Access to establish connectivity.
+
+For database authentication, I would prefer automatic IAM database authentication where appropriate, or securely store
+database credentials in Secret Manager.
+
+Finally, I would configure HikariCP connection pooling and control Cloud Run scaling to prevent database connection exhaustion.
+
+**Key exam cheat sheet.**
+
+| Exam requirement                        | Think of                     |
+|-----------------------------------------|------------------------------|
+| Secure Java-to-Cloud SQL connection     | Cloud SQL Java Connector     |
+| Language-independent secure connection  | Cloud SQL Auth Proxy         |
+| Cloud Run accessing private IP          | Direct VPC egress            |
+| Alternative serverless VPC connectivity | Serverless VPC Access        |
+| Keyless Google Cloud authentication     | Service account + ADC        |
+| Cloud SQL connection authorization      | `roles/cloudsql.client`      |
+| Passwordless database login             | IAM database authentication  |
+| Database password storage               | Secret Manager               |
+| Connection reuse                        | HikariCP                     |
+| Connection exhaustion prevention        | Pool sizing + scaling limits |
+
+> Key exam takeaway: The Cloud SQL Auth Proxy and Java Connector provide secure connectivity but do not establish a missing
+network path to a private IP address. IAM authorization and network reachability must both be configured correctly.
+
+***
+
+**57. How does HikariCP connection pooling work, and what challenges can it introduce in serverless applications?**
+
+HikariCP maintains a bounded pool of reusable physical database connections. Instead of establishing a new connection
+for every request, the application borrows an existing connection and returns it to the pool after completing the
+database operation.
+
+In serverless applications such as Cloud Run, each application instance maintains its own connection pool. As the application
+scales horizontally, the total number of database connections can increase significantly and exceed the database's connection
+capacity.
+
+Rapid autoscaling can also introduce connection storms, cold-start latency, and database resource exhaustion.
+
+To mitigate these problems, I would configure appropriate connection pool sizes, limit the maximum number of application
+instances, keep transactions short, and monitor connection utilization.
+
+If necessary, I would introduce an external connection pooler to manage database connection more efficiently.
+
+> Key exam takeaway: Serverless compute scalability does not automatically translate into database scalability. Connection
+pooling, application autoscaling and database capacity must be designed together.
+
+***
+
+**58. A Cloud Run service scales from 5 to 100 instances, causing database connection exhaustion. How would you resolve 
+the problem?**
+
+I would first investigate whether the connection exhaustion is caused by excessive connection pools, connection leaks, 
+long-running transactions, or insufficient database capacity.
+
+Since each Cloud Run, instance maintains its own HikariCP connection pool, horizontal application scaling can significantly 
+increase the total number of database connections.
+
+I would calculate the available database connection budget reduce the maximum connection pool size per instance, and
+configure appropriate Cloud Run scaling and concurrency limit.
+
+I would also optimize database queries, keep transactions short, and monitor connection utilization.
+
+If necessary, I would introduce an external connection pooler such as PgBouncer to reduce the number of physical database 
+connections.
+
+If these measures were insufficient because of actual database resource limitations, I would vertically scale Cloud SQL
+or evaluate Spanner for long-term horizontal transactional scaling.
+
+> Key exam takeaway: Optimize connection management before scaling the database. In Google Cloud certificate questions,
+prefer the least complex solution that satisfies the requirements without introducing unnecessary cost or architectural
+changes.
+
+***
+
+**59. What are the differences between high availability, read replicas, and backups in Cloud SQL?**
+
+High availability, read replicas, and backups address different architectural requirements in Cloud SQL.
+
+High availability provides atomic fail-over between a primary and a standby instances located in different zones within the
+same region. It uses synchronous storage replication to minimize downtime and prevent data loss during supported infrastructure
+failures.
+
+Read replicas use asynchronous replication to offload read operations from the primary database. They improve read scalability
+but may introduce replication lag and do not increase write throughput.
+
+Backups provide historical copies of database data that can be restored in case of accidental deletion, corruption, or other
+data-loss scenarios. Point-in-time recovery allows the database to be recovered to a specific point in time.
+
+These mechanisms complement each other rather than replace each other. A production system may require all three to achieve
+its availability, scalability, and disaster recovery objectives.
+
+**Key exam cheat sheet.**
+
+| Exam requirement             | Think of                   |
+|------------------------------|----------------------------|
+| Automatic failover           | High availability          |
+| Zonal failure                | Regional HA                |
+| Read-heavy workload          | Read replicas              |
+| Replication lag              | Asynchronous read replicas |
+| Read-after-write consistency | Read from primary          |
+| Accidental data deletion     | Backups and PITR           |
+| Regional disaster recovery   | Cross-region DB strategy   |
+| Maximum acceptable data loss | RPO                        |
+| Maximum acceptable downtime  | RTO                        |
+
+> Key exam takeaway: High availability protects service availability, read replicas improve read scalability, and backups
+protect data recoverability. These are three complementary mechanisms addressing three different problems.
+
+***
+
+**60. How would you handle database schema migrations during a zero-downtime deployment?**
+
+I would use the Expand and Contract pattern to ensure backward compatibility between database schema versions during a
+zero-downtime deployment.
+
+First, I would introduce non-blocking schema changes, such as adding new columns ot tables, without removing existing
+schema elements.
+
+Next, I would deploy a transactional application version, synchronize and migrate existing data, and gradually shift traffic 
+to the new Cloud Run revision.
+
+Once all application instances use the new schema, data consistency has been validated, and the rollback window has passed, 
+I would remove obsolete schema elements.
+
+I would manage schema migrations using Flyway or Liquibase and execute them through a dedicated migration job or CI/CD
+pipeline.
+
+Additionally, I would minimize database locking, perform large data migrations in batches, and monitor application and
+database performance throughout the deployment.
+
+> Key exam takeaway: During a zero-downtime deployment, maintain backward-compatible schemas rather than duplicate databases.
+Expand first, migrate appropriate traffic and data second, and contract last.
+ 
+***
+
+## Field 3.3 — Firestore, Spanner & Data Modeling.
+
+**61. What is the difference between document-oriented and relational data modeling?**
+
+Relational data modeling organizes data into tables with predefined schemas, primary keys, foreign keys, and relationships.
+It typically uses normalization to minimize data duplication and SQL joins to retrieve related information.
+
+Document-oriented data modeling organizes data into self-contained documents with flexible schemas. Documents can contain 
+nested objects and arrays, and different documents within the same collection may have different fields.
+
+Document-oriented databases often use denormalization to optimize common application access patterns and reduce the need
+for joins. However, this can introduce data duplication and additional consistency-management challenges.
+
+Google Cloud SQL and Spanner are examples of relational databases, while Firestore is an example of a document-oriented
+database. Bigtable belongs to a different NoSQL category called wide-column databases.
+
+> Key exam takeaway: Relational data modeling is primarily organized around entities and relationships, while document-oriented
+data modeling is primarily organized around application access patterns. Choose the database based on how the application
+reads, writes and maintains data - not simply whether its schema is flexible.
+
+***
+
+**62. How do Firestore transactions and batched writes work, and when would you use each?**
+
+Firestore transactions and batched writes both provide atomicity across multiple document write operations.
+
+Transactions support read-modify-write operations and are used when write operations depend on the current database state.
+Firestore provides serializable transaction isolation and can automatically retry transactions when concurrency conflicts occur.
+
+Batched writes group multiple create, update, and delete operations into a single atomic commit without requiring 
+transactional reads.
+
+I would use transactions for inventory management, balance transfer, or operations requiring validation of existing data.
+
+I would use batched writes when all required modifications are already known and must succeed or fail together.
+
+For large-scale data imports where atomicity across all documents is unnecessary, I would consider BulkWrite.
+
+**Key exam cheat sheet.**
+
+| Exam keyword                         | Think of                       |
+|--------------------------------------|--------------------------------|
+| Read-modify-write                    | Transaction                    |
+| Validate current database state      | Transaction                    |
+| Serializable isolation               | Transaction                    |
+| Automatic conflict retries           | Transaction                    |
+| Multiple predetermined atomic writes | Batched write                  |
+| All-or-nothing writes                | Both                           |
+| Atomic counter increment             | `FieldValue.increment()`       |
+| High-throughput data import          | BulkWrite                      |
+| External side effects                | Idempotency and outbox pattern |
+
+> Key exam takeaway: Do not distinguish Firestore transactions and batched writes by the number of documents. Distinguish
+them by whether the write operations depend on the current database state. Both provide atomicity.
+
+***
+
+**63. How would you design a Firestore data model for an application with millions of users?**
+
+I would design the Firestore data model around the application's access patterns rather than traditional relational normalization.
+
+Each user would have independent document, with sub-collections for potentially unbounded related data such as orders,
+messages, or notifications.
+
+I would use de-normalization where appropriate to reduce unnecessary document reads, while considering data consistency
+and write amplification.
+
+To ensure scalability, I would use distributed document IDs, avoid frequently updates shared documents, and implement 
+distributed counters where necessary.
+
+I would optimize indexes, minimize index fanout, use cursor-based pagination, and gradually increase traffic according to 
+the 500/50/5 rule.
+
+Finally, I would use transactions and batched writes when atomicity is required, configure appropriate access controls,
+and monitor latency, contention, and operational cost.
+
+**Key exam cheat sheet.**
+
+| Exam keyword                     | Think of                |
+|----------------------------------|-------------------------|
+| Growing document                 | 1 MiB limit             |
+| Unbounded related data           | Sub-collections         |
+| Frequently accessed related data | De-normalization        |
+| Sequential document IDs          | Hotspot risk            |
+| High-frequency shared counter    | Distributed counters    |
+| Excessive index maintenance      | Index fanout            |
+| Large result sets                | Cursor-based pagination |
+| New collection traffic           | 500/50/5 rule           |
+| Large-scale independent writes   | BulkWrite               |
+| Atomic related writes            | Batched writes          |
+
+> Key exam takeaway: Firestore automatically scales its infrastructure, but it cannot compensate for poor data modeling.
+Scalability requires distributing reads and writes, minimizing contention, and designing documents and indexes around
+application access patterns.
+
+***
+
+**64. What consistency and transaction guarantees does Spanner provide?**
+
+Spanner provides strong consistency and globally distributed ACID transactions with serializable isolation by default.
+
+Its key feature is external consistency, which guarantees that transactions are ordered consistently with their real-world
+execution order, even across geographically distributed regions.
+
+Spanner achieves these guarantees using TrueTime, synchronous replication based on Paxos consensus, and distributed
+transaction coordination.
+
+It also supports strongly consistent reads and configurable stale reads, allowing applications to trade data freshness for
+lower read latency when appropriate.
+
+These capabilities make Spanner suitable for globally distributed transactional systems that require horizontal scalability 
+without sacrificing strong consistency.
+
+**Key exam cheat sheet.**
+
+| Exam keyword                                  | Think of              |
+|-----------------------------------------------|-----------------------|
+| Globally distributed relational database      | Spanner               |
+| Distributed ACID transactions                 | Spanner               |
+| Real-world transaction ordering               | External consistency  |
+| Bounded clock uncertainty                     | TrueTime              |
+| Distributed consensus                         | Paxos                 |
+| Atomic transaction across partitions          | Two-phase commit      |
+| Consistent historical snapshot                | Timestamp-bound reads |
+| Lower read latency with older data            | Stale reads           |
+| Horizontal scaling with relational guarantees | Spanner               |
+
+> Key exam takeaway: Spanner = distributed ACID + external consistency + horizontal scalability. Remember that external
+consistency is stronger than ordinary serializability because it also preserves real-world transaction ordering.
+
+***
+
+**65. How would you identify and avoid hotspots in Firestore, Bigtable, or Spanner?**
+
+I would use Key Visualizer and Cloud Monitoring to identify hotspots by analyzing access patterns, latency, throughput,
+resource utilization, and transaction contention.
+
+Hotspots occur when a disproportionate number of operations target a single document, row, or narrow key ranges.
+
+In Firestore, I would use automatically generated document IDs, distributed counters, and optimized indexes to avoid
+concentrated writes.
+
+In Bigtable, I would design row keys using distributed prefixes and avoid timestamp-first keys that concentrate sequential 
+writes.
+
+In Spanner, I would avoid monotonically increasing primary keys by using random UUIDs, bit-reversed sequences, or hash-based
+prefixes. I would also consider secondary index design.
+
+The objective is to distribute the workload evenly across database partitions while maintaining efficient application
+access patterns.
+
+> Key exam takeaway: Horizontal scalability requires evenly distributed workloads. Adding database capacity does not necessarily
+> resolve hotspots caused by poor key design or contention on a single record.
+
+***
+
+## Field 3.4 — Cloud Storage & BigQuery.
+
+**66. What are the main Google Cloud Storage classes, and how would you choose between them?**
+
+Google Cloud Storage provides four main storage classes: Standard, Nearline, Coldline and Archive.
+
+Standard Storage is designed for frequently accessed data. Nearline is suitable for data accessed approximately once a
+month, Coldline for data accessed approximately once a quarter, and Archive for long-term data retention with very
+infrequent access.
+
+I would choose a storage class based on access frequency, storage costs, retrieval costs, availability requirements, and
+minimum storage duration.
+
+All four storage classes provide low-latency access to objects.
+
+I would also consider Object Lifecycle Management to automatically transition objects between storage classes or Autoclass
+when access patterns are unpredictable.
+
+**Key exam cheat sheet.**
+
+| Exam keyword                    | Think of                    |
+|---------------------------------|-----------------------------|
+| Frequently accessed objects     | Standard                    |
+| Monthly access                  | Nearline                    |
+| Quarterly access                | Coldline                    |
+| Yearly access                   | Coldline                    |
+| 30-day minimum                  | Nearline                    |
+| 90-day minimum                  | Coldline                    |
+| 365-day minimum                 | Archive                     |
+| Automatic age-based transitions | Object Lifecycle Management |
+| Unpredictable access frequency  | Autoclass                   |
+| Premature object deletion       | Early deletion charges      |
+
+> Key exam takeaway: Memorize the sequence Standard -> Nearline -> Coldline -> Archive and the corresponding minimum 
+storage durations: 0 -> 30 -> 90 -> 365 days. All four provide online, low-latency object access.
+
+***
+
+**67. What are signed URLs in Cloud Storage, and how would you use them in a Java application?**
+
+Signed URLs are cryptographically signed, time-limited URLs that grant temporary access to specific Cloud Storage objects
+without requiring clients to possess Google Cloud credentials.
+
+They can authorize specific operations, such as downloading an object using HTTP GET or uploading an object using HTTP PUT.
+
+In a Java application, I would generate V4 signed URLs using the Google Cloud Storage client library and the `Storage.signUrl()`
+method.
+
+Before generating a signed URL, I would authenticate and authorize the requesting user. I would configure a short expiration
+time and apply least-privilege permissions to the signing service account.
+
+For applications running on Cloud Run, I would prefer keyless signing through the IAM Service Account Credentials API.
+
+This approach allows clients to transfer files directly to and from Cloud Storage without routing the file contents through
+the application backend.
+
+| Requirement                                   | IAM role or permission                          |
+|-----------------------------------------------|-------------------------------------------------|
+| Sign download URLs                            | Signing identity needs `storage.objects.get`    |
+| Sign URLs for new object uploads              | Signing identity needs `storage.objects.create` |
+| Download objects                              | `roles/stoirage.objectViewer`                   |
+| Create new objects                            | `roles/storage.objectCreator`                   |
+| Manage object contents                        | `roles/storage.objectUser`                      |
+| Sign using IAM Credentials API                | `iam.serviceAccount.signBlob`                   |
+| Predefined role containing signing permission | `roles/iam.serviceAccountTokenCreator`          |
+
+**Key exam cheat sheet.**
+
+| Exam keyword                            | Think of                       |
+|-----------------------------------------|--------------------------------|
+| Temporary object access                 | Signed URL                     |
+| External client without GCP credentials | Signed URL                     |
+| Direct file download                    | Signed GET                     |
+| Direct file upload                      | Signed PUT                     |
+| Cryptographic signing                   | V4 signature                   |
+| Maximum V4 validity                     | 7 days                         |
+| Keyless signing                         | IAM Credentials API            |
+| Signing permission                      | `iam.serviceAccounts.signBlob` |
+| Reduce backend bandwidth                | Direct object transfer         |
+| Private bucket                          | Signed URLs supported          |
+
+> Key exam takeaway: Signed URLs delegate temporary, operation-specific access to Cloud Storage objects without distributing
+Google Cloud credentials ot making the bucket public.
+
+***
+
+**68. How would you securely implement direct file uploads from a web client to Cloud Storage?**
+
+I would implement direct file uploads using short-lived V4 signed URLs with the HTTP PUT method.
+
+The Spring Boot backend would authenticate and authorize the user, generate a unique object name, and create a signed URL
+using a service account with least-privilege permissions.
+
+The web client would then upload the file directly to a private Cloud Storage bucket without transferring the file through
+the backend or requiring Google Cloud credentials.
+
+I would configure appropriate CORS rules, restrict the URL expiration time, and use keyless signing through the IAM 
+Credentials API.
+
+After the upload, I would trigger an event-driven validation process to verify the file before making it available to 
+other users.
+
+For large files, I would consider resumable uploads to improve reliability.
+
+> Key exam takeaway: Signed PUT URLs solve temporary upload authorization, but they do not solve file validation. A secure
+direct upload architecture combines signed URLs, least-privilege IAM, private buckets, CORS and event-driven.
+
+***
+
+**69. How would you design a pipeline that ingests application events into BigQuery for analytics?**
+
+I would design an asynchronous, event-driven pipeline using Pub/Sub and BigQuery.
+
+The Java application would publish structured events to a Pub/Sub topic, allowing event producers and consumers to scale
+independently.
+
+If not complex transformations were required, I would use a direct BigQuery subscription to minimize operational overhead. 
+Otherwise, I would use Dataflow to validate, transform, enrich and aggregate events before writing them into BigQuery.
+
+I would partition BigQuery tables by event timestamp and cluster them by frequently queried fields to optimize query
+performance and costs.
+
+To ensure reliability, I would implement event deduplication, idempotent processing, retry mechanisms and dead-letter handling.
+
+For critical transactional business events, I would consider the Transactional Outbox Pattern to prevent event loss.
+
+Finally, I would configure least-privilege IAM permissions and monitor the pipeline using Cloud Monitoring.
+
+**Key exam cheat sheet.**
+
+| Exam keyword                              | Think of                           |
+|-------------------------------------------|------------------------------------|
+| Asynchronous event ingestion              | Pub/Sub                            |
+| Direct ingestion without transformations  | BigQuery subscription              |
+| Complex stream processing                 | Dataflow                           |
+| Apache Beam pipelines                     | Dataflow                           |
+| High-throughput streaming writes          | BigQuery Storage Write API         |
+| Periodic batch ingestion                  | Cloud Storage + BigQuery load jobs |
+| Reduce analytical query costs             | Partitioning and clustering        |
+| Duplicate messages                        | Idempotency and deduplication      |
+| Database and messaging dual-write problem | Transactional Outbox               |
+| Failed message processing                 | Dead-letter topic                  |
+| Pipeline backlog and latency              | Cloud Monitoring                   |
+
+> Key exam takeaway: Start with the simplest managed architecture that satisfies the requirements. Use Pub/Sub -> BigQuery
+for straightforward ingestion, and Pub/Sub -> Dataflow -> BigQuery when stream processing is required.
+
+***
+
+**70. What is the difference between streaming data into BigQuery and batch-loading data?**
+
+Streaming ingestion involves continuously ingesting an unbounded sequence of records into BigQuery, making data available 
+for near-real-time analytics.
+
+It can be implemented using the BigQuery Storage Write API, Pub/Sub BigQuery subscriptions, or Dataflow pipelines.
+
+Batch loading involves accumulating records into bounded datasets and loading them periodically or on demand, typically
+from Cloud Storage using BigQuery load jobs.
+
+Streaming is suitable for applications requiring low data integrity latency, such as real-time monitoring and live dashboards.
+
+Batch loading is generally more cost-effective when immediate data availability is not required, such as daily reporting
+or historical data imports.
+
+I would choose between these approaches based on data freshness requirements, ingestion costs, reliability and operational
+complexity.
+
+> Key exam takeaway: Use streaming when the business requires fresh data within seconds. Use batch loading when delayed 
+availability is acceptable and cost optimization is important. Do not introduce Dataflow or continuous processing unless
+the requirements justify it.
+
+***
+
+## Field 3.5 — Follow-up Challenges.
+
+**71. Your application must process payments and publish events to Pub/Sub. How would you prevent inconsistencies when
+the database transaction succeeds but event publishing fails?**
+
+I would use the Transactional Outbox Pattern to prevent inconsistencies between database transactions and Pub/Sub event
+publishing.
+
+Instead of publishing events directly within the business operation, I would persist the payment record and the corresponding
+outbox event within the same database transaction.
+
+A separate asynchronous publisher would retrieve pending events, publish them to Pub/Sub, and mark them as published after
+receiving confirmation.
+
+If publishing fails, the event remains in the outbox and can be retried.
+
+Since duplicate publications are still possible, I would assign a unique identifier to each event and implement idempotent 
+consumers.
+
+This approach ensures reliable event publication and eventual consistency without requiring distributed transactions between
+Cloud SQL and Pub/Sub.
+
+**Key exam cheat sheet.**
+
+| Exam keyword                               | Think of                   |
+|--------------------------------------------|----------------------------|
+| Database succeeds but publication fails    | Transactional Outbox       |
+| Atomic business data and event persistence | Local database transaction |
+| Reliable asynchronous publication          | Outbox publisher           |
+| Duplicate business events                  | Idempotent Consumer        |
+| Event deduplication                        | Stable event ID            |
+| Database transaction log                   | CDC                        |
+| Distributed business transactions          | Saga                       |
+| External payment retries                   | Idempotency keys           |
+| Cross-system consistency                   | Eventual consistency       |
+
+> Key exam takeaway: Transactional Outbox prevents event loss caused by the dual-write problem, while idempotent consumers
+prevent duplicate business effects. Together, they enable reliable event-driven architectures without distributed ACID
+transactions across independent services.
+
+***
+
+**72. A Java application performs frequent queries against a large Firestore collection and experiences increasing latency
+and cost. How would you investigate and optimize it?**
+
+I would first investigate query latency, document read counts, index usage and billing metrics using Cloud Monitoring
+and Firestore Query Explain.
+
+I would identify inefficient queries that scan excessive numbers of documents or index entries and optimize then using
+selective filters, appropriate composite indexes and result limits.
+
+For pagination, I would use document cursors instead of offsets to avoid unnecessary billable reads.
+
+I would also evaluate caching, de-normalization and precomputed aggregations to reduce repetitive database operations.
+
+If uneven workload distribution were suspected, I would use Key Visualizer to identify hotspots and redesign document keys
+or access patterns where necessary.
+
+Since Firestore is a fully managed database, I would focus on application-level optimization rather than manually managing
+databases or replicas.
+
+Finally, I would measure latency and billing metrics before and after the changes to verify their effectiveness.
+
+**Key exam cheat sheet.**
+
+| Exam keyword                 | Think of                 |
+|------------------------------|--------------------------|
+| Firestore query performance  | Query Explain            |
+| Uneven key distribution      | Key Visualizer           |
+| Excessive read costs         | Filters, limits, caching |
+| Multiple query fields        | Composite indexes        |
+| Expensive pagination         | `offset()`               |
+| Effective pagination         | `startAfter()`           |
+| Frequently calculated totals | Aggregation queries      |
+| Repeated queries             | Memorystore              |
+| Complex analytics            | BigQuery                 |
+| Infrastructure management    | Fully managed by Google  |
+
+> Key exam takeaway: In Firestore, optimize the amount of work performed by each query rather than trying to scale individual
+database instances. Focus on document reads, index selectivity, pagination and access patterns.
+
+***
+
+**73. A company needs a globally distributed transactional database with strong consistency. How would you evaluate
+Spanner against alternative solutions?**
+
+I would consider Spanner the preferred solution because it natively supports globally distributed ACID transactions,
+strong consistency and horizontal read and write scalability.
+
+Unlike Cloud SQL, which primarily relies on vertical scaling and read replicas, Spanner automatically distributed data
+across multiple partitions while maintaining external consistency.
+
+Cloud SQL could be more cost-effective alternative for regional workloads that do not require global transactions or
+horizontal write scaling.
+
+Firestore could also be considered if a document-oriented data model where acceptable.
+
+Before making the final decision, I would evaluate transaction throughput, geographical distribution, latency requirements,
+availability, migration complexity and total cost of ownership.
+
+If globally distributed relational transactions and strong consistency were mandatory requirements, I would choose Spanner.
+
+| Scenario                                                    | Recommended database  |
+|-------------------------------------------------------------|-----------------------|
+| Regional Spring Boot order management                       | Cloud SQL             |
+| Globally distributed banking platform                       | Spanner               |
+| Mobile application with real-time synchronization           | Firestore             |
+| High-throughput IoT telemetry                               | Bigtable              |
+| Historical financial analysis                               | BigQuery              |
+| Relational database exceeding single-primary write capacity | Spanner               |
+
+> Important exam distinction: High data volume alone does not justify Spanner. The combination of horizontal write scalability,
+distributed transactions and strong consistency is much stronger justification.
+
+**Key exam cheat sheet.**
+
+| Exam keyword                             | Think of                          |
+|------------------------------------------|-----------------------------------|
+| Globally distributed relational database | Spanner                           |
+| Horizontal write scalability             | Spanner                           |
+| External consistency                     | Spanner                           |
+| Bounded clock uncertainty                | TrueTime                          |
+| Distributed consensus                    | Paxos                             |
+| Regional relational workload             | Cloud SQL                         |
+| Read-heavy relational workload           | Cloud SQL read replicas           |
+| Cross-region write latency               | Synchronous replication trade-off |
+| Lower-latency historical reads           | Spanner stale reads               |
+
+> Key exam takeaway: Choose Spanner when you need relational database semantics, horizontal scalability and globally distributed
+strong consistency simultaneously.
+
+***
+
+**74. Your Cloud Run application reads large files from Cloud Storage. How would you optimize memory usage, latency,
+and network traffic?**
+
+I would avoid loading entire files into memory and instead stream them from Cloud Storage using the Java ReadChannel API
+or an InputStream with bounded buffers.
+
+I would process the data incrementally using streaming parsers to minimize memory consumption and reduce garbage collection
+overhead.
+
+To optimize latency and network traffic, I would colocate Cloud Run and Cloud Storage geographically, use range requests
+when only specific portions of files are required, and consider compression and caching.
+
+I would also configure Cloud Run concurrency and memory limits according to the memory requirements of each request.
+
+If the application only needed to provide files to clients without processing their contents, I would use signed URLs to
+enable direct downloads from Cloud Storage.
+
+For large asynchronous processing workloads, I would consider Cloud Run jobs or Dataflow.
+
+**Key exam cheat sheet.**
+
+| Exam keyword                  | Think of                      |
+|-------------------------------|-------------------------------|
+| Large file memory consumption | Streaming                     |
+| Java incremental file reading | ReadChannel                   |
+| Partial object download       | Range requests                |
+| Memory exhaustion under load  | Cloud Run concurrency         |
+| Large temporary files         | Memory-backed filesystem risk |
+| Cross-region network latency  | Regional colocation           |
+| Direct client downloads       | Signed GET URLs               |
+| Long-running processing       | Cloud Run jobs                |
+| Distributed data processing   | Dataflow                      |
+
+> Key exam takeaway: Streaming optimizes memory usage, range requests optimize transferred data, regional colocation 
+optimizes network latency, and concurrency configuration protects Cloud Run instances from memory exhaustion.
+
+***
+
+**75. An application writes operational data to Cloud SQL and analytical events to BigQuery. How would you design the
+integration to avoid affecting transactional performance?**
+
+I would decouple transactional operations from analytical processing using an asynchronous, event-driven architecture.
+
+The application would persist operational data in Cloud SQL and publish business events to Pub/Sub. A BigQuery subscription
+or a Dataflow pipeline would asynchronously ingest these events into BigQuery.
+
+For critical business events, I would implement the Transactional Outbox Pattern to ensure consistency between database
+transactions and event publication.
+
+If the requirement were to replicate operational database records into BigQuery, I would consider Change Data Capture using
+Datastream.
+
+For observability data, I could use OpenTelemetry, Cloud Logging and a BigQuery log sink.
+
+This architecture would allow transactional and analytical workloads to scale independently, minimize transactional latency
+and isolate analytical processing failures from the operational application.
+
+***
+
+# Week 4 — Event-Driven Systems & Distributed Processing.
+
+Focus: Pub/Sub, Cloud Tasks, Eventarc, Workflows, delivery guarantees, retries, and distributed consistency.
+
+## Field 4.1 — Pub/Sub Fundamentals.
+
+**76. Explain the architecture of Pub/Sub, including topics, subscriptions, publishers, and subscribers.**
+
+Google Cloud Pub/Sub is a fully managed asynchronous messaging service designed to decouple producers and consumers.
+
+Publishers send messages to topics, while subscribers receive messages through subscriptions associated with those topics.
+
+Multiple subscriptions can be associated with a single topic, allowing independent consumers to receive the same messages.
+Multiple subscriber instances can also share a subscription to distribute processing workloads.
+
+Subscribers acknowledge messages after successful processing. If a message is not acknowledged within the acknowledgement
+deadline, it can be redelivered.
+
+Pub/Sub provides at-least-once delivery by default and supports independent scaling, asynchronous communication, message
+buffering and failure isolation.
+
+Since duplicate deliveries are possible, consumers should implement idempotent message processing.
+
+**Key exam cheat sheet.**
+
+| Exam keyword                  | Think of                |
+|-------------------------------|-------------------------|
+| Asynchronous communication    | Pub/Sub                 |
+| Producer-consumer decoupling  | Topic and subscriptions |
+| One event, multiple services  | Fan-out                 |
+| Horizontal consumer scaling   | Shared subscriptions    |
+| Successful message processing | ACK                     |
+| Failed message processing     | NACK/redelivery         |
+| Duplicate messages            | Idempotency             |
+| Default delivery guarantee    | At-least-once           |
+| Cloud Run event consumption   | Push subscription       |
+| Direct analytical ingestion   | BigQuery subscription   |
+
+> Key exam takeaway: A topic defines where messages are published, a subscription defines an independent delivery stream,
+and a subscriber processes and acknowledges messages.
+
+***
+
+**77. What are the differences between push and pull subscriptions? When would you choose each?**
+
+Push and pull subscriptions differ in how Pub/Sub delivers messages to subscribers.
+
+In a pull subscription, the subscriber initiates communication with Pub/Sub and controls message consumption, concurrency, 
+flow control and acknowledgements.
+
+In a push subscription, Pub/Sub indicates delivery by sending HTTPS requests to a configured endpoint. The subscriber
+acknowledges messages by returning a successful HTTP response.
+
+I would choose pull subscriptions for continuously running workers that require fine-grained flow control, long-running
+processing or exactly-once delivery.
+
+I would choose push subscriptions for event-driven serverless applications running on Cloud Run because incoming requests
+automatically trigger scaling, including scaling from zero.
+
+Both subscription types provide at-least-once delivery by default, so consumers should support idempotent processing.
+
+**Key exam cheat sheet.**
+
+| Exam keyword                  | Think of             |
+|-------------------------------|----------------------|
+| Subscriber initiates delivery | Pull                 |
+| Pub/Sub initiates delivery    | Push                 |
+| Persistent gRPC connection    | StreamingPull        |
+| Explicit flow control         | Pull                 |
+| HTTPS POST                    | Push                 |
+| HTTP 200                      | Push acknowledgement |
+| Exactly-once delivery         | Pull                 |
+| Cloud Run scale to zero       | Push                 |
+| Authenticated push            | OIDC ID token + IAM  |
+| Duplicate business operations | Idempotency          |
+
+> Key exam takeaway: Publishers are independent of subscription delivery mechanisms. Pull is subscriber-driven, whereas
+push us Pub/Sub-driven. Choose push for serverless simplicity and pull for greater control over message processing. 
+
+***
+
+**78. What are the delivery guarantees of Pub/Sub, and how should they influence consumer design?**
+
+Google Cloud Pub/Sub provides at-least-once delivery by default, which means that messages can be delivered multiple times.
+
+Pub/Sub also supports exactly-once delivery for pull subscriptions, but not for push subscriptions. At-most-once delivery
+is a general messaging semantic rather than a native Pub/Sub subscription mode.
+
+Because duplicate deliveries are possible, I would design consumers to be idempotent and acknowledge messages only after
+successful business processing.
+
+For non-idempotent operations, such as payment processing or advertisement click counting, I would implement deduplication
+using unique business IDs and database transactions.
+
+Event when exactly-once delivery is enabled, I would maintain consumer-side idempotency because messaging guarantees do not
+necessarily guarantee exactly-once business processing.
+
+**Key exam cheat sheet.**
+
+| Exam keyword                            | Think of                                  |
+|-----------------------------------------|-------------------------------------------|
+| Default Pub/Sub guarantee               | At-least-once                             |
+| Exactly-once delivery                   | Pull subscriptions                        |
+| At-most-once                            | Potential message loss                    |
+| Duplicate delivery                      | Idempotency                               |
+| Non-idempotent operation                | Deduplication                             |
+| Successful database commit              | ACK afterward                             |
+| Duplicate publications                  | Stable business event ID                  |
+| Database succeeds but publication fails | Transactional Outbox                      |
+| Exactly-once business outcome           | Atomic deduplication and business changes |
+
+> Key exam takeaway: Design for at-least-once delivery and effectively-once business processing. Exactly-once delivery is
+useful messaging feature, but it is not a replacement for application-level idempotency.
+
+***
+
+**79. How do acknowledgment deadlines and message redelivery work in Pub/Sub?**
+
+The acknowledgement deadline defines how long Pub/Sub waits for a subscriber to acknowledge a delivered message.
+
+If the subscriber successfully processes the message, it sends an acknowledgment. If the acknowledgment deadline expires
+or the subscriber negatively acknowledges the message, Pub/Sub can redeliver it.
+
+Since Pub/Sub cannot determine whether the business operation succeeded or the acknowledgment was lost, consumers should 
+implement idempotent processing.
+
+For long-running operations, pull subscribers can extend acknowledgment deadlines using lease management. The high-level 
+Java client provides automatic deadline extensions.
+
+I would acknowledge messages only after successful business processing and configure exponential backoff and a dead-letter
+topic to handle repeated processing failures.
+
+**Key exam cheat sheet.**
+
+| Exam keyword                    | Think of             |
+|---------------------------------|----------------------|
+| Default ACK deadline            | 10 seconds           |
+| Maximum configured ACK deadline | 600 seconds          |
+| Long-running processing         | Leas management      |
+| Deadline extension              | ModifyAckDeadline    |
+| Negative acknowledgment         | NACK                 |
+| Missing acknowledgment          | Redelivery           |
+| Repeated transient failure      | Exponential backoff  |
+| Poison messages                 | Dead-letter topic    |
+| Concurrent duplicate processing | Atomic deduplication |
+| Successful business transaction | ACK afterward        |
+
+> Key exam takeaway: An acknowledgment deadline is a delivery lease, not a business transaction timeout. Extending the
+lease reduces unnecessary redeliveries, but only idempotent consumer design protects against duplicate business operations.
+
+***
+
+**80. What is the difference between message retention and subscription retention?**
+
+Message retention determines how long Pub/Sub retains published messages. By default, a subscription retains unacknowledged 
+messages for seven days,with a configurable retention period of up to 31 days.
+
+Pub/Sub also supports topic-level message retention and retention of acknowledged messages, allowing historical messages
+to be replayed using the Seek API.
+
+Subscription expiration, on the other hand, determines how long a subscription can remain inactive before Pub/Sub automatically
+deletes the subscription resources. The default expiration period is 31 days.
+
+For critical production workloads, I would configure message retention according to the expected outage recovery requirements
+and consider disabling subscription expiration.
+
+| Exam keyword                    | Think of               |
+|---------------------------------|------------------------|
+| Producer-consumer decoupling    | Pub/Sub                |
+| Multiple idempotent consumers   | Separate subscriptions |
+| Competing consumers             | Shared subscriptions   |
+| Cloud Run event processing      | Push                   |
+| Fine-grained flow control       | Pull                   |
+| Default delivery guarantee      | At-least-once          |
+| Exactly-once delivery           | Pull only              |
+| Duplicate business operations   | Idempotency            |
+| Default ACK deadline            | 10 seconds             |
+| Long-running processing         | Lease management       |
+| Default message retention       | 7 days                 |
+| Maximum message retention       | 31 days                |
+| Default subscription expiration | 31 days of inactivity  |
+| Historical event replay         | Seek                   |
+| Poison messages                 | Dead-letter topic      |
+
+***
+
+## Field 4.2 — Reliability & Failure Handling.
+
+**81. How would you implement retries with exponential backoff for a Pub/Sub consumer?**
+
+I would configure the Pub/Sub subscription with an exponential backoff retry policy and appropriate minimum and maximum 
+retry delays.
+
+For application-level retries, I would introduce jitter to prevent synchronized retry attempts.
+
+I would acknowledge messages only after successful processing, ensure consumer idempotency, and configure a dead-letter
+topic to handle repeatedly failing messages.
+
+> Key exam takeaway: Prefer Pub/Sub's managed retry policy over custom retry implementations when it satisfies your
+requirements.
+
+| Exam keyword                 | Think of                     |
+|------------------------------|------------------------------|
+| Transient failure            | Retry                        |
+| Increasing retry intervals   | Exponential backoff          |
+| Synchronized retries         | Jitter                       |
+| Thundering herd problem      | Exponential backoff + jitter |
+| Pub/Sub managed retries      | Subscription retry policy    |
+| Permanent processing failure | Dead-letter topic            |
+| Duplicate processing         | Idempotency                  |
+| Excessive retry attempts     | Retry amplification          |
+
+***
+
+**82. What is a dead-letter topic, and when should it be used?**
+
+A dead-letter topic is a Pub/Sub topic used to isolate messages that repeatedly fail processing after a configured number
+of delivery attempts.
+
+It prevents continuous retries of problematic messages and enables troubleshooting, auditing and subsequent reprocessing
+after the underlying issue has been resolved.
+
+| Exam keyword                         | Think of                     |
+|--------------------------------------|------------------------------|
+| Repeated processing failures         | Dead-letter topic            |
+| Poison message                       | Permanent processing failure |
+| Maximum delivery attempts            | 5-100, approximate           |
+| Temporary failure                    | Exponential backoff          |
+| Failed message investigation         | Dead-letter subscription     |
+| Recovery after bug fix               | Republishing                 |
+| Dead-letter forwarding               | Pub/Sub service agent IAM    |
+| Duplicate processing during recovery | Idempotency                  |
+
+***
+
+**83. How would you implement an idempotent Pub/Sub consumer using Spring Boot and Cloud SQL?**
+
+I would implement an idempotent consumer using a unique business event ID and a Cloud SQL table storing processed events.
+
+Using Spring's `@Transactional`, I would atomically register the event ID and execute the business operation within the
+same transaction.
+
+Duplicate events would be skipped, and messages would be acknowledged only after a successful transaction commit.
+
+| Exam keyword                    | Think of                                   |
+|---------------------------------|--------------------------------------------|
+| Duplicate messages              | Idempotent Consumer Pattern                |
+| Idempotency key                 | Stable business event ID                   |
+| Persistent deduplication        | Inbox Pattern                              |
+| Concurrent duplicate processing | Unique database constraint                 |
+| Atomic processing               | `@Transactional`                           |
+| Race condition                  | Atomic insert instead of check-then-insert |
+| Successful database commit      | ACK afterward                              |
+| Reliable event publishing       | Transactional Outbox Pattern               |
+| Exactly-once business effect    | Atomic deduplication + business operation  |
+
+> Key exam takeaway: An idempotency key identifies duplicates; an atomic database transition prevents their effects.
+
+***
+
+**84. What happens when a Pub/Sub subscriber processes a message successfully but crashes before acknowledging it?**
+
+If a subscriber crashes after successful processing but before acknowledging the message, Pub/Sub can redeliver it after
+the acknowledgment deadline expires.
+
+To prevent duplicate business operations, I would implement an idempotent consumer using a stable event ID and a processed
+event table.
+
+The event registration and business operation should be committed atomically. Upon redelivery, the consumer detects the 
+duplicate, skips processing and acknowledges the message.
+
+| Exam keyword               | Think of                    |
+|----------------------------|-----------------------------|
+| Crash before ACK           | Message redelivery          |
+| Missing acknowledgment     | ACK deadline expiration     |
+| Redelivery responsibility  | Pub/Sub, not publisher      |
+| Duplicate payment          | Idempotency                 |
+| Processed events table     | Inbox Pattern               |
+| Atomic deduplication       | `@Transactional`            |
+| Previously processed event | Skip processing and ACK     |
+| External payment API       | Provider idempotency key    |
+| Exactly-once delivery      | Not exactly-once processing |
+
+***
+
+**85. How would you detect and handle poison messages without blocking normal processing?**
+
+I would detect poison messages through schema validation, exception handling and monitoring repeated processing failures.
+
+I would configure a Pub/Sub dead-letter topic to isolate messages after a limited number of delivery attempts, allowing
+normal messages to continue processing.
+
+Failed messages could then be investigated and reprocessed after the underlying issue is resolved.
+
+| Exam keyword               | Think of                      |
+|----------------------------|-------------------------------|
+| Poison message             | Persistent processing failure |
+| Invalid payload            | Schema validation             |
+| Transient failure          | Exponential backoff           |
+| Permanent failure          | Dead-letter topic             |
+| Repeated delivery failures | Maximum delivery attempts     |
+| Blocked consumer threads   | Bounded retries               |
+| Failed message monitoring  | Cloud Monitoring              |
+| Recovery after bug fix     | Republishing                  |
+| Safe reprocessing          | Idempotency                   |
+
+***
+
+## Field 4.3 — Ordering, Throughput & Scaling.
+
+**86. How does message ordering work in Pub/Sub, and what limitations does it introduce?**
+
+Pub/Sub supports message ordering through ordering keys. Messages published with the same ordering key in the same region
+are delivered in the order Pub/Sub receives them when message is enabled on the subscription.
+
+Ordering is not guaranteed across different keys. It introduces throughput limitations, potential head-of-line blocking
+and reduced parallelism. Therefore, I would enable ordering only when required by business logic. 
+
+| Exam keyword                              | Think of                       |
+|-------------------------------------------|--------------------------------|
+| Pub/Sub default ordering                  | Not guaranteed                 |
+| Sequential event processing               | Ordering key                   |
+| Ordering across different keys            | Not guaranteed                 |
+| Kafka ordering                            | Partition + offset             |
+| Pub/Sub ordering                          | Ordering key                   |
+| Publishing throughput per key             | 1 MB/s                         |
+| Slow message blocking subsequent messages | Head-of-line blocking          |
+| Overloaded ordering key                   | Hot key                        |
+| Ordering and scalability                  | High-cardinality ordering keys |
+| Ordered message redelivery                | Idempotent consumer            |
+
+> Key exam takeaway: Enable ordering at the business entity level, not globally, to preserve parallelism and scalability.
+
+***
+
+**87. How would you scale a Java Pub/Sub consumer to process millions of messages per day?**
+
+I would horizontally scale multiple Java consumer instances sharing the same Pub/Sub subscription.
+
+For pull subscriptions, I would use StreamingPull and configure flow control and processing concurrency.
+
+I would monitor subscription backlog and message age to drive autoscaling while ensuring that downstream systems have
+sufficient capacity. Consumers should also support idempotent processing.
+
+| Kafka                                             | Pub/Sub                                   |
+|---------------------------------------------------|-------------------------------------------|
+| Consumer group                                    | Shared subscription                       |
+| Explicit partitions                               | Managed infrastructure                    |
+| Partition-based parallelism                       | Concurrent message delivery               |
+| Offset management                                 | Message acknowledgment                    |
+| Partition count limits active consumers per group | No equivalent partition-count restriction |
+
+| Exam keyword                      | Think of            |
+|-----------------------------------|---------------------|
+| Horizontal consumer scaling       | Shared subscription |
+| High-throughput pull consumer     | StreamingPull       |
+| Growing message backlog           | Autoscaling         |
+| Oldest unacknowledged message age | Processing delay    |
+| Consumer overload                 | Flow control        |
+| Processing parallelism            | Thread pool         |
+| Downstream bottleneck             | Backpressure        |
+| Serverless autoscaling            | Cloud Run + push    |
+| Duplicate processing              | Idempotency         |
+| Partition and offset management   | Kafka, not Pub/Sub  |
+
+***
+
+**88. What is backpressure, and how can it be managed in an event-driven application?**
+
+Backpressure is a mechanism that regulates message consumption when incoming traffic exceeds consumer processing capacity.
+
+In Pub/Sub, I would implement backpressure using subscriber flow control, bounded processing concurrency and backlog-based
+autoscaling.
+
+Unprocessed messages remain buffered in Pub/Sub within the retention period. I would also use circuit breakers and 
+exponential backoff to protect unhealthy downstream dependency. 
+
+| Exam keyword                     | Think of                          |
+|----------------------------------|-----------------------------------|
+| Producer faster than consumer    | Backpressure                      |
+| Outstanding message limit        | Flow control                      |
+| Memory exhaustion                | Outstanding bytes limit           |
+| Unhealthy downstream service     | Circuit breaker                   |
+| Temporary dependency failure     | Exponential backoff               |
+| Growing backlog                  | Capacity mismatch                 |
+| Processing delay                 | Oldest unacknowledged message age |
+| Insufficient processing capacity | Horizontal scaling                |
+| Buffering duration               | Message retention                 |
+
+> Key exam takeaway: Backpressure protects consumers from overload, but it does not solve a sustained throughput mismatch.
+
+***
+
+**89. How would you monitor subscription backlog and processing latency?**
+
+I would use Cloud Monitoring to track subscription backlog size, the oldest unacknowledged message age, acknowledgment 
+throughput and expired acknowledgment deadlines.
+
+I would configure alerts based on processing latency requirements and use backlog metrics to drive consumer autoscaling.
+
+Additionally, I would instrument the Java application to measure actual message processing latency and downstream performance.
+
+**Key concept**
+
+| Pub/Sub metric                | What it measures                             |
+|-------------------------------|----------------------------------------------|
+| `num_undelivered_messages`    | Number of unacknowledged messages            |
+| `oldest_unacked_message_age`  | Age of the oldest unacknowledged message     |
+| `ack_message_count`           | Acknowledged message count                   |
+| `expired_ack_deadlines_count` | Expired acknowledged deadlines               |
+| `push_request_count`          | Push delivery requests and response outcomes |
+
+**How to interpret metrics**
+
+| Observation                      | Potential cause                                 |
+|----------------------------------|-------------------------------------------------|
+| Backlog continuously increasing  | Insufficient processing capacity                |
+| Oldest message age increasing    | Processing delays or stuck messages             |
+| Frequent ACK deadline expiration | Slow processing or insufficient lease extension |
+| Low CPU but growing backlog      | Downstream bottleneck                           |
+| High push error rate             | Unhealthy subscriber endpoint                   |
+
+**Key exam cheat sheet**
+
+| Exam keyword                   | Think of                     |
+|--------------------------------|------------------------------|
+| Subscription backlog           | `num_undelivered_messages`   |
+| Delayed messages               | `oldest_unacked_message_age` |
+| Processing throughput          | ACK rate                     |
+| Frequent redelivery            | Expired ACK deadlines        |
+| Backlog-based autoscaling      | Cloud Monitoring metrics     |
+| Application processing latency | Micrometer / OpenTelemetry   |
+| Tail latency                   | p95 / p99                    |
+| Growing backlog with low CPU   | Downstream bottleneck        |
+| Proactive failure detection    | Alerting policy              |
+
+> Key exam takeaway: Monitor both backlog size and message age. Backlog size indicates workload accumulation, while message
+age indicates how long messages have remained unprocessed.
+
+***
+
+**90. What is the difference between at-least-once delivery and exactly-once delivery, and what are the practical limitations 
+of exactly-once processing?**
+
+Pub/Sub provides at-least-once delivery by default, meaning messages may be delivered multiple times.
+
+Exactly-once delivery is available for pull subscriptions and prevents redelivery after successful acknowledgment within 
+a region.
+
+However, exactly-once delivery does not guarantee exactly-once business processing. I would implement consumer idempotency, 
+persistent deduplication and atomic database transactions to prevent duplicate business operations.  
+
+**Key exam cheat sheet**
+
+| Exam keyword                  | Think of                              |
+|-------------------------------|---------------------------------------|
+| Default Pub/Sub guarantee     | At-least-once                         |
+| Exactly-once delivery         | Pull subscriptions only               |
+| Exactly-once guarantee scope  | Same region                           |
+| Crash before ACK              | Possible redelivery                   |
+| Duplicate publications        | Stable business event ID              |
+| Persistent deduplication      | Inbox Pattern                         |
+| Atomic business processing    | `@Transactional`                      |
+| External side effects         | Provider idempotency key              |
+| Exactly-once overhead         | Higher latency and quota requirements |
+| Exactly-once business outcome | Application responsibility            |
+
+> Key exam takeaway: Exactly-once delivery != exactly-once processing.
+
+***
+
+**91. When would you choose Cloud Tasks instead of Pub/Sub?**
+
+I would choose Cloud Tasks when I need asynchronous execution of a specific task with explicit control over scheduling,
+dispatch rate, concurrency and retries.
+
+I would choose Pub/Sub for event-driven architectures where publishers and subscribers should remain decoupled and
+multiple independent services may consume the same event.
+
+Both services are fully managed and require idempotent processing.
+
+**Key exam cheat sheet**
+
+| Exam keyword                     | Think of    |
+|----------------------------------|-------------|
+| Scheduled task execution         | Cloud Tasks |
+| Explicit endpoint invocation     | Cloud Tasks |
+| Dispatch rate limiting           | Cloud Tasks |
+| Maximum concurrent dispatches    | Cloud Tasks |
+| Dispatch rate limiting           | Cloud Tasks |
+| Maximum concurrent dispatches    | Cloud Tasks |
+| Background HTTP task             | Cloud Tasks |
+| Event distribution               | Pub/Sub     |
+| Multiple independent subscribers | Pub/Sub     |
+| Fan-out architecture             | Pub/Sub     |
+| Publisher-consumer decoupling    | Pub/Sub     |
+| Duplicate execution              | Idempotency |
+
+> Key exam takeaway: Cloud Tasks is for executing commands; Pub/Sub is for distributing events. Choose based on communication
+semantics, not infrastructure complexity.
+
+***
+
+**92. What is Eventarc, and how does it simplify event routing?**
+
+Eventarc is a fully managed event routing service that connects event producers to destinations such as Cloud Run and 
+Workflows.
+
+It simplifies event-driven architectures by providing managed event delivery, filtering, authentication and standardized 
+CloudEvents without requiring custom integration infrastructure.
+
+**Key exam cheat sheet**
+
+| Exam keyword                           | Think of         |
+|----------------------------------------|------------------|
+| Automatic reaction to cloud events     | Eventarc         |
+| Cloud Storage file uploaded            | Eventarc trigger |
+| Event type filtering                   | Eventarc         |
+| Standardized event format              | CloudEvents      |
+| Audit log-based triggers               | Eventarc         |
+| Underlying Eventarc Standard transport | Pub/Sub          |
+| Duplicate event delivery               | Idempotency      |
+| Multi-step orchestration               | Workflows        |
+| Scheduled HTTP execution               | Cloud Tasks      |
+
+> Key exam takeaway: Pub/Sub distributes messages; Eventarc connects event sources to destinations through managed triggers
+and routing.
+
+***
+
+**93. What is the purpose of Google Cloud Workflows, and how does it differ from application-level orchestration?**
+
+Google Cloud Workflows is a fully managed serverless orchestration service that coordinates multiple services and APIs.
+
+Unlike application-level orchestration, Workflows manages execution state, retries, branching and error handling without
+requiring a dedicated orchestration application.
+
+Business logic remains within individual services, while Workflows coordinates their execution.
+
+| Exam keyword                         | Think of     |
+|--------------------------------------|--------------|
+| Multi-step service orchestration     | Workflows    |
+| Sequential or parallel API calls     | Workflows    |
+| Managed execution state              | Workflows    |
+| Distributed transaction compensation | Saga Pattern |
+| Event-based triggering               | Eventarc     |
+| Scheduled HTTP task                  | Cloud Tasks  |
+| Continuous integration               | Cloud Build  |
+| Continuous delivery                  | Cloud Deploy |
+
+> Key exam takeaway: Workflows coordinates services, Pub/Sub distributes events, and Eventarc routes events. 
+
+***
+
+**94. How would you implement delayed processing or scheduled retries using Cloud Tasks?**
+
+I would use Cloud Tasks and configure the task's scheduleTime for delayed execution.
+
+For automatic retries, I would configure the queue's retry policy, including maximum attempts and exponential backoff
+parameters.
+
+The target Cloud Run endpoint should implement idempotent processing because Cloud Tasks provides at-lest-once delivery.
+
+**Key exam cheat sheet**
+
+| Exam keyword               | Think of                     |
+|----------------------------|------------------------------|
+| Execute task in 1- minutes | scheduleTime                 |
+| Automatic retry            | Queue retry policy           |
+| Exponential backoff        | minBackoff, maxBackoff       |
+| Bounded retries            | maxAttempts                  |
+| Successful execution       | HTTP 2xx                     |
+| Duplicate execution        | Idempotency                  |
+| Private Cloud Run endpoint | OIDC token + IAM             |
+| Rate limiting              | Queue dispatch configuration |
+
+> Key exam takeaway: Scheduling is configured per task, whereas retry behavior is configured per queue.
+
+***
+
+**95. What are the differences between orchestration and choreography in distributed systems?**
+
+Orchestration uses a central coordinator to manage the execution sequence, service invocation and failure handling.
+
+Choreography is a decentralized approach where independent services communicate through events and react according to
+their own business logic.
+
+In Google Cloud, I would use Workflows for orchestration and Pub/Sub or Eventarc for choreography.
+
+**Key exam cheat sheet**
+
+| Exam keyword                      | Think of                 |
+|-----------------------------------|--------------------------|
+| Central coordinator               | Orchestration            |
+| Decentralized coordination        | Choreography             |
+| Explicit execution sequence       | Workflows                |
+| Independent event consumers       | Pub/Sub                  |
+| Event routing                     | Eventarc                 |
+| Distributed business transaction  | Saga Pattern             |
+| Undo completed business operation | Compensating transaction |
+
+***
+
+## Field 4.5 — Follow-up Challenges.
+
+**96. An order-processing system receives duplicate Pub/Sub messages. How would you prevent duplicate payments?**
+
+I would  implement an idempotent consumer using the Inbox Pattern, stable business events identifiers and database-level
+unique constraints.
+
+For local operations, recording the processed event and updating business data should happen within the same atomic
+transaction. The Pub/Sub message should be acknowledged only after successful processing.
+
+For external payment operations, I would additionally use payment provider idempotency keys and persistent payment states
+to prevent duplicate charges during retries and application failures.
+
+**Key exam cheat sheet**
+
+| Exam keyword                     | Think of                             |
+|----------------------------------|--------------------------------------|
+| Duplicate Pub/Sub messages       | Idempotent consumer                  |
+| Duplicate business event         | Stable business event ID             |
+| Persistent deduplication         | Inbox Pattern                        |
+| Concurrent duplicate processing  | Unique constraint                    |
+| Check-then-insert race condition | Atomic insert                        |
+| Database consistency             | `@Transactional`                     |
+| Successful database commit       | ACK message                          |
+| External payment operation       | Provider idempotency key             |
+| Unknown payment outcome          | Reconciliation                       |
+| Exactly-once delivery            | Not exactly-once business processing |
+
+> Key exam takeaway: Database-level deduplication protects local transactional operations. External side effects require
+additional idempotency guarantees ar the external system level.
+
+***
+
+**97. A subscriber receives messages out of order, causing inconsistent customer account balances. 
+How would you redesign the processing logic?**
+
+I would enable Pub/Sub message ordering and use the customer account ID as the ordering key to preserve per-account
+ordering while allowing parallel processing across accounts.
+
+Additionally, I would introduce event sequence numbers, persistent deduplication and atomic database updates to detect
+duplicates, missing events and out-of-order processing.
+
+I would acknowledge messages only after successful processing or durable storage for deferred processing.
+
+**Key exam cheat sheet**
+
+| Exam keyword                     | Think of                       |
+|----------------------------------|--------------------------------|
+| Out-of-order Pub/Sub messages    | Ordering keys                  |
+| Per-customer ordering            | Customer account ID            |
+| Incorrect business event order   | Event sequence numbers         |
+| Missing preceding event          | Event sequence numbers         |
+| Concurrent balance updates       | Optimistic/pessimistic locking |
+| Atomic balance modification      | Database transaction           |
+| Duplicate events                 | Inbox Pattern                  |
+| Global ordering bottleneck       | Reduced parallelism            |
+| Distributed business transaction | Saga Pattern                   |
+| Distributed atomic commit        | Two-Phase Commit               |
+
+> Key exam takeaway: Message ordering, transactional consistency and distributed transaction management are three different
+problems requiring different mechanisms.
+
+*** 
+
+**98. A Pub/Sub subscription accumulates millions of unacknowledged messages after a downstream database outage. 
+How would you recover safely?**
+
+I would first verify that the downstream database has recovered and determine its sustainable processing capacity.
+
+I would implement controlled backlog recovery using Pub/Sub subscriber flow control, bounded concurrency, connection
+pool limits and gradual consumer scaling.
+
+Additionally, I would ensure idempotent processing, configure exponential backoff and dead-letter handling, and verify
+message retention limits.
+
+I would monitor both subscription backlog and database health to adjust processing throughput without causing another outage.
+
+**Key exam cheat sheet**
+
+| Exam keyword                    | Think of                        |
+|---------------------------------|---------------------------------|
+| Recover after downstream outage | Gradular processing             |
+| Consumer overload               | Flow control                    |
+| Database overload               | Bounded concurrency             |
+| Connection exhaustion           | HikariCP pool limits            |
+| Repeated downstream failure     | Circuit breaker                 |
+| Retry storm                     | Exponential backoff with jitter |
+| Backlog recovery time           | Backlog / net throughput        |
+| Risk of message expiration      | Message retention               |
+| Duplicate processing            | Idempotency                     |
+| Repeatedly failing messages     | Dead-letter topic               |
+| Secondary system failure        | Cascading failure               |
+| Recovery monitoring             | Cloud Monitoring                |
+
+> Key exam takeaway: The objective is not to process the backlog as quickly as possible, but as quickly as the downstream
+infrastructure can safely sustain.
+
+***
+
+**99. You need to coordinate payment, inventory reservation, and shipment creation across three microservices.
+Would you use a saga, Workflows, or another approach? Explain your decision.**
+
+I would implement the Saga Pattern using Google Cloud Workflows as the central orchestrator.
+
+Each microservice would execute its own local transaction. Workflows would coordinate service invocation, retries, error
+handling and compensating operations if a subsequent step permanently fails.
+
+I would also ensure idempotent operations and use the Transactional Outbox Pattern whenever reliable publication of business
+events is required.
+
+This approach provides eventual consistency without requiring distributed database transactions.
+
+**Key exam cheat sheet**
+
+| Exam keyword                               | Think of                 |
+|--------------------------------------------|--------------------------|
+| Distributed business transaction           | Saga Pattern             |
+| Central saga coordinator                   | Workflows                |
+| Event-driven sage                          | Pub/Sub choreography     |
+| Undo completed business operation          | Compensating transaction |
+| Atomic database update and event recording | Transactional Outbox     |
+| Reliable event publication                 | Outbox relay             |
+| Duplicate service invocation               | Idempotency              |
+| Failed compensation                        | Retry and reconciliation |
+| Consistency across microservices           | Eventual consistency     | 
+
+> Key exam takeaway: Saga is an architectural pattern, Workflows is an orchestration service, and Transactional Outbox 
+is a reliability pattern. They are complementary solutions, not mutually exclusive alternatives.
+
+***
+
+**100. A Cloud Run service processes Pub/Sub push requests but frequently exceeds its request timeout. 
+How would you redesign the workload?**
+
+I would first investigate the processing bottleneck using Cloud Monitoring and Cloud Trace.
+
+If processing fits within the Pub/Sub acknowledgement deadline, I would optimize the application and adjust its timeout
+configuration.
+
+For genuinely long-running workloads, I would decouple message reception from execution using Cloud Run Jobs or another
+asynchronous processing service.
+
+I would acknowledge messages after reliable handoff, implement idempotent processing, and configure bounded retries,
+dead-letter handling and execution monitoring.
+
+**Choose the appropriate processing service**
+
+| Workload                         | Recommended approach         |
+|----------------------------------|------------------------------|
+| Slightly exceeds current timeout | Optimize and adjust timeouts |
+| Long-running finite computation  | Cloud Run Jobs               |
+| Continuous message processing    | GKE with StreamingPull       |
+| Large-scale data processing      | Dataflow                     |
+| Controlled HTTP task execution   | Cloud Task                   |
+
+**Key exam cheat sheet**
+
+| Exam keyword                         | Think of                       |
+|--------------------------------------|--------------------------------|
+| Cloud Run request timeout            | Maximum 60 minutes             |
+| Pub/Sub push acknowledgment deadline | Minimum 600 seconds            |
+| Long-running finite workload         | Cloud Run Jobs                 |
+| Continuous background processing     | StreamingPull on GKE           |
+| Early acknowledgment                 | Reliable asynchronous handoff  |
+| Duplicate execution                  | Idempotency                    |
+| Repeated processing failures         | Dead-letter topic              |
+| Performance bottleneck               | Cloud Monitoring / Cloud Trace |
+
+> Key exam takeaway: Increasing timeouts is a configuration adjustment. Decoupling message reception from long-running
+execution ius an architectural solution.
+
+**Week 4 - Essential exam revision cheat sheet**
+
+| Exam scenario                            | Think of                  |
+|------------------------------------------|---------------------------|
+| Asynchronous event distribution          | Pub/Sub                   |
+| Multiple independent consumer            | Separate subscriptions    |
+| Load balancing between consumers         | Shared subscription       |
+| High-throughput pull consumption         | StreamingPull             |
+| Serverless HTTP event consumer           | Pub/Sub push + Cloud Run  |
+| Per-customer message ordering            | Ordering key              |
+| Consumer overload                        | Flow control              |
+| Growing subscription backlog             | Backlog-based autoscaling |
+| Delayed task execution                   | Cloud Tasks               |
+| Third-part API rate limiting             | Cloud Tasks               |
+| React to Cloud Storage events            | Eventarc                  |
+| Standardized event format                | CloudEvents               |
+| Multi-step service coordination          | Workflows                 |
+| Distributed business transaction         | Saga Pattern              |
+| Undo completed operation                 | Compensation              |
+| Reliable detabase-to-message publication | Transactional Outbox      |
+| Persistent consumer deduplication        | Inbox Pattern             |
+| Poison messages                          | Dead-letter topic         |
+| Long-running asynchronous computation    | Cloud Run Jobs            |
+
+
+
+
+
 
 
 
