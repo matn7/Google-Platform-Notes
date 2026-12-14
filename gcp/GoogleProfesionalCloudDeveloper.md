@@ -1252,6 +1252,8 @@ authorization results in HTTP 403 (Forbidden) or PERMISSION_DENIED.
 For example, a Cloud Run application may successfully authenticate using its service account but still fail to publish 
 a Pub/Sub message if the service account lacks the `pubsub.topics.publish` permission.
 
+> Authentication = who you are. Authorization = what you can do.
+
 ***
 
 **27. Explain the principle of least privilege. How would you apply it to a Spring Boot application deployed on Cloud Run?**
@@ -1280,6 +1282,8 @@ This approach applies least privilege at both the cloud infrastructure and appli
 | Permissions | `pubsub.topics.publish`, `storage.objects.get` | `ROLE_ADMIN`, `ROLE_USER`, application authorities      |
 | Enforcement | Google Clous services                          | Spring Security filters and method security             |
 | Example     | Can this service publish to Pub/Sub?           | Can this user cancel an order?                          |
+
+> Dedicated service account + minimum permissions + narrowest resource scope.
 
 ***
 
@@ -1311,6 +1315,8 @@ radius if one workload is compromised.
 | Authorization  | IAM roles and permissions                        | IAM roles and permissions             |
 | Lifecycle      | Managed for a workload                           | Managed for a person                  |
 
+> User account identities as a human; service account identifies a workload.
+
 ***
 
 **29. What are the differences between basic, predefined, and custom IAM roles? When would you create a custom role?**
@@ -1337,6 +1343,8 @@ requirement for additional granularity.
 | Predefined | `roles/pubsub.publisher`, `roles/storage.objectViewer` | Google-managed roles designed for specific services or responsibilities |
 | Custom     | `projects/my-project/roles/customPublisher`            | User-defined collections of supported IAM permissions                   |
 
+> Basic = broad, predefined = service-specific, custom = tailored permissions.
+
 ***
 
 **30. How does Application Default Credentials (ADC) work in a Java application running locally and on Cloud Run?**
@@ -1355,6 +1363,8 @@ server. This eliminates the need to store service account keys in the applicatio
 
 The same Java application code can therefore run locally and in production without changing its authentication logic.
 IAM roles assigned to the active identity determine which Google Cloud resources the application can access.
+
+> Same application code, different credentials sources: local ADS or metadata server.
 
 ***
 
@@ -1409,6 +1419,8 @@ account has permission to publish messages.
 
 This approach avoids long-lived service account keys and provides secure, automatically managed authentication.
 
+> Attached service account + ADC + Pub/Sub Publisher role.
+
 ***
 
 **32. What is Workload Identity Federation, and what security problems does it solve?**
@@ -1425,7 +1437,7 @@ impersonate a Google Cloud service account, depending on the configuration.
 The main security benefit is eliminating long-lived service account keys, which reduces the risk of credentials leakage
 and removed the need for manual key distribution and rotation.
 
-Workload Identity Federation can aso be combined with IAM roles adn attribute-based conditions to restrict access to
+Workload Identity Federation can also be combined with IAM roles adn attribute-based conditions to restrict access to
 specific workloads, repositories, or environments.
 
 For example, GitHub Actions can use OIDC-based Workload Identity Federation to deploy a Sping Boot application to Cloud Run
@@ -1438,6 +1450,8 @@ without storing a Google Cloud service account JSON key in GitHub secrets.
 | Manual key rotation               | Removes the need to rotate downloaded service account keys |
 | Identity management across clouds | Reuses trusted external identities                         |
 | Excessive access                  | Supports IAM conditions and restricted identity mappings   |
+
+> Exchange external identity for short-lived Google Cloud credentials instead of storing keys.
 
 ***
 
@@ -1457,6 +1471,8 @@ whether the calling service account has permission to invoke the target service.
 This approach provides service-to-service authentication without storing service account keys or managing mTLS certificates
 manually. I would also configure ingress restrictions where network-level access controls are required.
 
+> OIDC ID token + target audience + Cloud Run Invoker role.
+
 ***
 
 **34. What is the difference between IAM-based authentication and application-level authorization?**
@@ -1475,6 +1491,8 @@ access-control rules. For example, a user might be allowed to view payments but 
 
 Both layers are important: IAM protects access to cloud resources and service boundaries, while application-level authorization
 enforces fine-grained business permissions.
+
+> IAM controls service access; Spring Security controls business operations.
 
 ***
 
@@ -1498,6 +1516,8 @@ Where supported, I would use direct federated principal access. Alternatively, I
 to impersonate a dedicated Google Cloud IAM service account.
 
 This approach avoids long-lived credentials, isolates permissions between workloads, and follows the principle of least privilege.
+
+> Kubernetes service account + Workload Identity Federation for GKE + scoped BigQuery roles + ADC.
 
 ***
 
@@ -1552,6 +1572,8 @@ the application needs.
 Secret Manager also supports integration with Cloud Run through environment variables or mounted files, so applications do
 not need to embed sensitive values in container images or source code.
 
+> Centralized secrets, IAM, encryption, versioning and auditing.
+
 ***
 
 **37. How would you integrate Secret Manager with a Spring Boot application?**
@@ -1578,6 +1600,8 @@ programmatic retrieval can support dynamic updates.
 | Spring Cloud GCP Secret Manager | Integrates secrets into Spring's configuration system     | Database passwords, API keys, application properties |
 | Secret Manager Java client      | Retrieves secrets programmatically using Google's API     | Dynamic retrieval, custom caching, rotation handling |
 | Cloud Run secret injection      | Exposes secrets as environment variables or mounted files | Simple configuration with minimal Java changes       |
+
+> Spring Cloud GCP Secret Manager + `sm://` + ADC + Secret Accessor role.
 
 ***
 
@@ -1608,6 +1632,8 @@ Both methods use Secret Manager and should be protected with least-privilege IAM
 | Startup behavior              | Instance startup fails if secret retrieval fails | Instance may start, but file reads can fail       |
 | Typical use case              | API keys, static configuration                   | Certificates, files, rotating secrets             |
 
+> Environment variables resolve at startup; mounted secrets can refresh when reread.
+
 ***
 
 **39. How would you implement secret rotation without disrupting application availability?**
@@ -1627,6 +1653,8 @@ Once all instances and dependent credentials are using the new credentials, I wo
 
 The key is to avoid revoking the old credentials before the new one is fully deployed and validated. I would also ensure that
 components, such as database connection pools or HTTP clients reload their credentials correctly.
+
+> Create new credentials -> refresh consumers -> validate -> revoke old credentials.
 
 ***
 
@@ -1650,6 +1678,8 @@ sensitive-data masking.
 
 Finally, I would implement automated security tests, least-privilege access to Cloud Logging, and monitoring for accidental
 credential exposure.
+
+> Revoke, contain, investigate, remediate and prevent recurrence.
 
 ***
 
@@ -1714,6 +1744,8 @@ However, callers must provide a valid identity token and have the necessary invo
 For internal microservices, I would combine restricted ingress with IAM-based authentication and dedicated service accounts
 to achieve defense in depth.
 
+> Ingress controls network reachability; IAM controls invocation permissions.
+
 ***
 
 **42. How would you restrict access to a Cloud Run API so that only authorized internal services can invoke it?**
@@ -1743,6 +1775,8 @@ internal network sources can invoke the API.
 | Authenticate HTTP requests       | OIDC ID token           |
 | Enable internal communication    | Appropriate VPC routing |
 
+> Internal ingress + correct VPC routing + Invoker role + OIDC ID token.
+
 ***
 
 **43. What is the difference between ingress controls, egress controls, and IAM authorization in Cloud Run?**
@@ -1766,6 +1800,8 @@ These mechanisms complement each other and can be combined to provide defense in
 | Egress            | How and where can outgoing traffic travel?  |
 | Authentication    | Who is making the request?                  |
 | IAM authorization | What is that identity allowed to do?        |
+
+> Ingress = incoming traffic; egress = outgoing traffic; IAM = permissions.
 
 ***
 
@@ -1797,6 +1833,8 @@ This approach allows the application to communicate securely with the database w
 > "IAM permissions do not establish network connectivity, and network connectivity does not grant IAM permissions. 
 Cloud SQL Auth Proxy is not a VPN or a VPC connector."
 
+> Private IP + Direct VPC egress + database authentication; connector does not create network connectivity.
+
 ***
 
 **45. What are the roles of HTTPS, OAuth 2.0, OpenID Connect, and JWT in securing cloud-native applications?**
@@ -1825,6 +1863,8 @@ for authenticated service-to-service communication with Cloud Run.
 | Google Cloud use case | Pub/Sub, BigQuery, Secret Manager APIs | Authenticated Cloud Run invocation           |
 | Authorization         | Scopes and resource-specific policies  | Target service separately checks permissions |
 
+> HTTPS = transport security, OAuth = authorization, OIDC = authentication, JWT = token format.
+
 ***
 
 | Question                            | Key takeaway                                                                          |
@@ -1834,6 +1874,38 @@ for authenticated service-to-service communication with Cloud Run.
 | Q43 - Network controls              | Ingress, egress and IAM serve different purposes                                      | 
 | Q44 - Private database connectivity | VPC connectivity + secure connector + database authentication                         |
 | Q45 - Security protocols            | HTTPS protects transport, OAuth authorizes, OIDC authenticates, JWT represents claims |
+
+***
+
+## TOP 301–325
+
+| Nr  | Niemiecki       | Angielski                  | Polski                    |
+|-----|-----------------|----------------------------|---------------------------|
+| 301 | die Mutter      | mother                     | matka                     |
+| 302 | der Vater       | father                     | ojciec                    |
+| 303 | die Eltern      | parents                    | rodzice                   |
+| 304 | das Kind        | child                      | dziecko                   |
+| 305 | der Sohn        | son                        | syn                       |
+| 306 | die Tochter     | daughter                   | córka                     |
+| 307 | der Bruder      | brother                    | brat                      |
+| 308 | die Schwester   | sister                     | siostra                   |
+| 309 | die Geschwister | siblings                   | rodzeństwo                |
+| 310 | die Großmutter  | grandmother                | babcia                    |
+| 311 | der Großvater   | grandfather                | dziadek                   |
+| 312 | die Großeltern  | grandparents               | dziadkowie                |
+| 313 | der Mann        | man / husband              | mężczyzna / mąż           |
+| 314 | die Frau        | woman / wife               | kobieta / żona            |
+| 315 | die Freundin    | female friend / girlfriend | przyjaciółka / dziewczyna |
+| 316 | der Nachbar     | neighbor                   | sąsiad                    |
+| 317 | der Gast        | guest                      | gość                      |
+| 318 | das Baby        | baby                       | niemowlę                  |
+| 319 | der Junge       | boy                        | chłopiec                  |
+| 320 | das Mädchen     | girl                       | dziewczynka               |
+| 321 | der Geburtstag  | birthday                   | urodziny                  |
+| 322 | das Geschenk    | gift / present             | prezent                   |
+| 323 | die Hochzeit    | wedding                    | ślub / wesele             |
+| 324 | heiraten        | to marry / to get married  | brać ślub                 |
+| 325 | feiern          | to celebrate               | świętować                 |
 
 ***
 
@@ -1869,6 +1941,8 @@ This approach reduces the attack surface and limits the potential blast radius i
 | Role selection | What operations can the identity perform?           |
 | Resource scope | On which resources can it perform those operations? |
 
+> Replace Editor with topic-scoped Pub/Sub Publisher on a dedicated service account.
+
 ***
 
 **47. A developer downloads a service account JSON key to connect a local Java application to BigQuery.
@@ -1896,6 +1970,8 @@ managing them in a secret store.
 
 > "Whenever a certification question proposes storing, distributing, or rotating service account JSON keys, 
 first consider whether you can eliminate those keys entirely."
+
+> Avoid long-lived keys; use local ADC or service account impersonation.
 
 ***
 
@@ -1931,6 +2007,8 @@ custom mTLS infrastructure of long-lived service account keys.
 > Internal ingress (optional) -> Network isolation. 
 
 > Remember: for standard Cloud Run service-to-service authentication, think OIDC + IAM + HTTPS first, not mTLS.
+
+> HTTPS + Google-signed ID token + correct audience + Invoker role.
 
 ***
 
@@ -1970,6 +2048,8 @@ Finally, I would enable audit logging and monitor authentication failures to det
 
 > Secret storage is only one part of secret management. A complete solution must address the entire credential lifecycle:
 creation, storage, access, rotation, validation, revocation, and auditing.
+
+> Separate environments, identities and secrets; automate rotation and consumer refresh. 
 
 ***
 
@@ -2017,6 +2097,40 @@ Cloud Storage without introducing excessive permissions.
 | Static outbound public IP                    | VPC egress + Cloud NAT                                          |
 | IAM troubleshooting                          | Actual principal + permission + resource + audit logs           |
 
+> Identify actual principal -> verify Workload Identity -> check IAM permissions -> inspect audit logs.
+
+***
+
+## TOP 326–350
+
+| Nr  | Niemiecki         | Angielski             | Polski                |
+|-----|-------------------|-----------------------|-----------------------|
+| 326 | die Wohnung       | apartment / flat      | mieszkanie            |
+| 327 | das Gebäude       | building              | budynek               |
+| 328 | die Küche         | kitchen               | kuchnia               |
+| 329 | das Badezimmer    | bathroom              | łazienka              |
+| 330 | das Schlafzimmer  | bedroom               | sypialnia             |
+| 331 | das Wohnzimmer    | living room           | salon                 |
+| 332 | der Flur          | hallway / corridor    | przedpokój / korytarz |
+| 333 | der Balkon        | balcony               | balkon                |
+| 334 | der Garten        | garden                | ogród                 |
+| 335 | die Tür           | door                  | drzwi                 |
+| 336 | das Fenster       | window                | okno                  |
+| 337 | die Wand          | wall                  | ściana                |
+| 338 | der Boden         | floor / ground        | podłoga / ziemia      |
+| 339 | die Decke         | ceiling / blanket     | sufit / koc           |
+| 340 | das Dach          | roof                  | dach                  |
+| 341 | die Treppe        | stairs / staircase    | schody                |
+| 342 | der Tisch         | table                 | stół                  |
+| 343 | der Stuhl         | chair                 | krzesło               |
+| 344 | das Bett          | bed                   | łóżko                 |
+| 345 | der Schrank       | cupboard / wardrobe   | szafa                 |
+| 346 | das Sofa          | sofa / couch          | sofa / kanapa         |
+| 347 | die Lampe         | lamp                  | lampa                 |
+| 348 | der Kühlschrank   | refrigerator / fridge | lodówka               |
+| 349 | die Waschmaschine | washing machine       | pralka                |
+| 350 | die Toilette      | toilet                | toaleta               |
+
 ***
 
 # Week 3 — Databases, Storage & Data Consistency.
@@ -2059,6 +2173,38 @@ distinction between SQL and NoSQL.
 
 ***
 
+## TOP 351–375
+
+| Nr  | Niemiecki       | Angielski               | Polski                       |
+|-----|-----------------|-------------------------|------------------------------|
+| 351 | der Beruf       | profession / occupation | zawód                        |
+| 352 | die Firma       | company / firm          | firma                        |
+| 353 | das Unternehmen | company / enterprise    | przedsiębiorstwo             |
+| 354 | das Büro        | office                  | biuro                        |
+| 355 | der Chef        | boss                    | szef                         |
+| 356 | der Kollege     | colleague / coworker    | kolega z pracy               |
+| 357 | die Kollegin    | female colleague        | koleżanka z pracy            |
+| 358 | der Mitarbeiter | employee / staff member | pracownik                    |
+| 359 | der Kunde       | customer / client       | klient                       |
+| 360 | das Team        | team                    | zespół                       |
+| 361 | der Termin      | appointment             | umówione spotkanie / termin  |
+| 362 | die Besprechung | meeting / discussion    | spotkanie / narada           |
+| 363 | die Aufgabe     | task / assignment       | zadanie                      |
+| 364 | das Projekt     | project                 | projekt                      |
+| 365 | der Plan        | plan                    | plan                         |
+| 366 | das Ziel        | goal / objective        | cel                          |
+| 367 | der Erfolg      | success                 | sukces                       |
+| 368 | der Fehler      | mistake / error         | błąd                         |
+| 369 | die Lösung      | solution                | rozwiązanie                  |
+| 370 | die Erfahrung   | experience              | doświadczenie                |
+| 371 | der Vertrag     | contract / agreement    | umowa                        |
+| 372 | das Gehalt      | salary                  | wynagrodzenie / pensja       |
+| 373 | die Pause       | break / pause           | przerwa                      |
+| 374 | die Arbeitszeit | working hours           | czas pracy                   |
+| 375 | der Feierabend  | end of the working day  | koniec pracy / czas po pracy |
+
+***
+
 **52. You are building a transactional order-management system in Java. Which Google Cloud database would you choose, and why?**
 
 I would choose Cloud SQL, preferably PostrgreSQL, because it is a fully managed relational database service that supports
@@ -2080,6 +2226,38 @@ requirements, compatibility and cost.
 
 ***
 
+## TOP 376–400
+
+| Nr  | Niemiecki      | Angielski                     | Polski                  |
+|-----|----------------|-------------------------------|-------------------------|
+| 376 | aufräumen      | to tidy up                    | sprzątać / porządkować  |
+| 377 | putzen         | to clean                      | czyścić / sprzątać      |
+| 378 | duschen        | to shower                     | brać prysznic           |
+| 379 | baden          | to bathe                      | kąpać się               |
+| 380 | sich anziehen  | to get dressed                | ubierać się             |
+| 381 | sich ausziehen | to get undressed              | rozbierać się           |
+| 382 | vorbereiten    | to prepare                    | przygotowywać           |
+| 383 | planen         | to plan                       | planować                |
+| 384 | organisieren   | to organize                   | organizować             |
+| 385 | entscheiden    | to decide                     | decydować               |
+| 386 | ändern         | to change / to modify         | zmieniać / modyfikować  |
+| 387 | verbessern     | to improve                    | poprawiać / ulepszać    |
+| 388 | prüfen         | to check / to examine         | sprawdzać / badać       |
+| 389 | kontrollieren  | to check / to inspect         | kontrolować / sprawdzać |
+| 390 | erledigen      | to complete / to take care of | załatwiać / wykonywać   |
+| 391 | verdienen      | to earn / to deserve          | zarabiać / zasługiwać   |
+| 392 | mieten         | to rent                       | wynajmować od kogoś     |
+| 393 | vermieten      | to rent out                   | wynajmować komuś        |
+| 394 | umziehen       | to move house                 | przeprowadzać się       |
+| 395 | reparieren     | to repair / to fix            | naprawiać               |
+| 396 | verlieren      | to lose                       | tracić / gubić          |
+| 397 | gewinnen       | to win / to gain              | wygrywać / zyskiwać     |
+| 398 | einladen       | to invite                     | zapraszać               |
+| 399 | teilen         | to share / to divide          | dzielić się / dzielić   |
+| 400 | sich ausruhen  | to rest                       | odpoczywać              |
+
+***
+
 **53. When would you choose Firestore instead of Cloud SQL?**
 
 I would choose Firestore instead of Cloud SQL, when the application requires a flexible, document-oriented data model rather
@@ -2098,6 +2276,38 @@ pattern, scalability requirements, and application features rather than the abse
 
 > Key exam takeaway: NoSQL does not mean no ACID, no transactions, or eventual consistency. Firestore is a strongly consistent,
 transactional NoSQL document database.
+
+***
+
+## TOP 401–425
+
+| Nr  | Niemiecki   | Angielski              | Polski               |
+|-----|-------------|------------------------|----------------------|
+| 401 | zufrieden   | satisfied / content    | zadowolony           |
+| 402 | unzufrieden | dissatisfied           | niezadowolony        |
+| 403 | freundlich  | friendly               | przyjazny / uprzejmy |
+| 404 | nett        | nice / kind            | miły                 |
+| 405 | höflich     | polite                 | uprzejmy / grzeczny  |
+| 406 | ehrlich     | honest                 | uczciwy / szczery    |
+| 407 | ruhig       | calm / quiet           | spokojny / cichy     |
+| 408 | nervös      | nervous                | zdenerwowany         |
+| 409 | wütend      | angry / furious        | wściekły / zły       |
+| 410 | böse        | angry / evil           | zły / rozgniewany    |
+| 411 | überrascht  | surprised              | zaskoczony           |
+| 412 | enttäuscht  | disappointed           | rozczarowany         |
+| 413 | stolz       | proud                  | dumny                |
+| 414 | neugierig   | curious                | ciekawy / ciekawski  |
+| 415 | mutig       | brave                  | odważny              |
+| 416 | schüchtern  | shy                    | nieśmiały            |
+| 417 | geduldig    | patient                | cierpliwy            |
+| 418 | ungeduldig  | impatient              | niecierpliwy         |
+| 419 | fleißig     | hardworking / diligent | pracowity / pilny    |
+| 420 | faul        | lazy                   | leniwy               |
+| 421 | klug        | clever / smart         | mądry / bystry       |
+| 422 | dumm        | stupid / foolish       | głupi                |
+| 423 | lustig      | funny / amusing        | zabawny / wesoły     |
+| 424 | ernst       | serious                | poważny              |
+| 425 | einsam      | lonely                 | samotny              |
 
 ***
 
@@ -2131,6 +2341,38 @@ scalability can justify choosing Spanner even for a single-region application.
 
 ***
 
+## TOP 426–450
+
+| Nr  | Niemiecki  | Angielski         | Polski            |
+|-----|------------|-------------------|-------------------|
+| 426 | stark      | strong            | silny             |
+| 427 | schwach    | weak              | słaby             |
+| 428 | schwer     | heavy / difficult | ciężki / trudny   |
+| 429 | leicht     | light / easy      | lekki / łatwy     |
+| 430 | lang       | long              | długi             |
+| 431 | kurz       | short             | krótki            |
+| 432 | hoch       | high / tall       | wysoki            |
+| 433 | niedrig    | low               | niski             |
+| 434 | breit      | wide              | szeroki           |
+| 435 | schmal     | narrow            | wąski             |
+| 436 | dick       | thick / fat       | gruby             |
+| 437 | dünn       | thin              | cienki / szczupły |
+| 438 | voll       | full              | pełny             |
+| 439 | leer       | empty             | pusty             |
+| 440 | sauber     | clean             | czysty            |
+| 441 | schmutzig  | dirty             | brudny            |
+| 442 | trocken    | dry               | suchy             |
+| 443 | nass       | wet               | mokry             |
+| 444 | weich      | soft              | miękki            |
+| 445 | hart       | hard              | twardy            |
+| 446 | hell       | bright / light    | jasny             |
+| 447 | dunkel     | dark              | ciemny            |
+| 448 | laut       | loud              | głośny            |
+| 449 | leise      | quiet / softly    | cichy / cicho     |
+| 450 | bequem     | comfortable       | wygodny           |
+
+***
+
 **55. Why is BigQuery generally not a replacement for a transactional relational database?**
 
 BigQuery is a serverless data warehouse optimized for OLAP workloads rather than OLTP workloads.
@@ -2149,6 +2391,38 @@ warehousing.
 
 > Key exam takeaway: Supporting SQL and ACID transactions does not automatically make a database suitable for OLTP.
 Database selection must consider storage architecture, access pattern, latency, throughput, consistency and cost.
+
+***
+
+## TOP 451–475
+
+| Nr  | Niemiecki       | Angielski                 | Polski                    |
+|-----|-----------------|---------------------------|---------------------------|
+| 451 | interessant     | interesting               | interesujący / ciekawy    |
+| 452 | langweilig      | boring                    | nudny                     |
+| 453 | spannend        | exciting / thrilling      | ekscytujący / pasjonujący |
+| 454 | angenehm        | pleasant                  | przyjemny                 |
+| 455 | unangenehm      | unpleasant                | nieprzyjemny              |
+| 456 | gefährlich      | dangerous                 | niebezpieczny             |
+| 457 | sicher          | safe / certain            | bezpieczny / pewny        |
+| 458 | notwendig       | necessary                 | konieczny / niezbędny     |
+| 459 | nützlich        | useful                    | użyteczny / przydatny     |
+| 460 | praktisch       | practical                 | praktyczny                |
+| 461 | normal          | normal                    | normalny                  |
+| 462 | besonders       | special / especially      | szczególny / szczególnie  |
+| 463 | unterschiedlich | different / various       | różny / odmienny          |
+| 464 | ähnlich         | similar                   | podobny                   |
+| 465 | gleich          | same / equal / right away | taki sam / równy / zaraz  |
+| 466 | anders          | different / differently   | inny / inaczej            |
+| 467 | bekannt         | known / familiar          | znany                     |
+| 468 | unbekannt       | unknown                   | nieznany                  |
+| 469 | beliebt         | popular / well-liked      | popularny / lubiany       |
+| 470 | modern          | modern                    | nowoczesny                |
+| 471 | perfekt         | perfect                   | doskonały / idealny       |
+| 472 | kaputt          | broken                    | zepsuty                   |
+| 473 | offen           | open                      | otwarty                   |
+| 474 | geschlossen     | closed                    | zamknięty                 |
+| 475 | bereit          | ready / willing           | gotowy / chętny           |
 
 ***
 
@@ -2188,6 +2462,38 @@ network path to a private IP address. IAM authorization and network reachability
 
 ***
 
+## TOP 476–500
+
+| Nr  | Niemiecki     | Angielski                   | Polski                             |
+|-----|---------------|-----------------------------|------------------------------------|
+| 476 | das Gefühl    | feeling                     | uczucie / odczucie                 |
+| 477 | die Liebe     | love                        | miłość                             |
+| 478 | die Angst     | fear                        | strach / lęk                       |
+| 479 | die Freude    | joy                         | radość                             |
+| 480 | das Glück     | happiness / luck            | szczęście                          |
+| 481 | die Hoffnung  | hope                        | nadzieja                           |
+| 482 | die Sorge     | worry / concern             | zmartwienie / troska               |
+| 483 | die Wut       | anger / rage                | złość / wściekłość                 |
+| 484 | die Trauer    | sadness / grief             | smutek / żałoba                    |
+| 485 | der Spaß      | fun                         | zabawa / frajda                    |
+| 486 | die Lust      | desire / inclination        | ochota / chęć                      |
+| 487 | der Wunsch    | wish / desire               | życzenie / pragnienie              |
+| 488 | der Traum     | dream                       | sen / marzenie                     |
+| 489 | die Meinung   | opinion                     | opinia / zdanie                    |
+| 490 | das Vertrauen | trust                       | zaufanie                           |
+| 491 | hoffen        | to hope                     | mieć nadzieję                      |
+| 492 | wünschen      | to wish                     | życzyć / pragnąć                   |
+| 493 | lachen        | to laugh                    | śmiać się                          |
+| 494 | lächeln       | to smile                    | uśmiechać się                      |
+| 495 | weinen        | to cry                      | płakać                             |
+| 496 | sich freuen   | to be happy / to rejoice    | cieszyć się                        |
+| 497 | sich ärgern   | to get annoyed              | denerwować się / złościć się       |
+| 498 | sich wundern  | to wonder / to be surprised | dziwić się                         |
+| 499 | vermissen     | to miss                     | tęsknić za kimś / czymś            |
+| 500 | genießen      | to enjoy                    | delektować się / cieszyć się czymś |
+
+***
+
 **57. How does HikariCP connection pooling work, and what challenges can it introduce in serverless applications?**
 
 HikariCP maintains a bounded pool of reusable physical database connections. Instead of establishing a new connection
@@ -2207,6 +2513,38 @@ If necessary, I would introduce an external connection pooler to manage database
 
 > Key exam takeaway: Serverless compute scalability does not automatically translate into database scalability. Connection
 pooling, application autoscaling and database capacity must be designed together.
+
+***
+
+## TOP 501–525
+
+| Nr  | Niemiecki    | Angielski       | Polski                   |
+|-----|--------------|-----------------|--------------------------|
+| 501 | der Körper   | body            | ciało                    |
+| 502 | der Kopf     | head            | głowa                    |
+| 503 | das Gesicht  | face            | twarz                    |
+| 504 | das Auge     | eye             | oko                      |
+| 505 | das Ohr      | ear             | ucho                     |
+| 506 | die Nase     | nose            | nos                      |
+| 507 | der Mund     | mouth           | usta                     |
+| 508 | der Zahn     | tooth           | ząb                      |
+| 509 | die Zunge    | tongue          | język                    |
+| 510 | das Haar     | hair            | włos                     |
+| 511 | der Hals     | neck / throat   | szyja / gardło           |
+| 512 | die Schulter | shoulder        | bark / ramię             |
+| 513 | der Arm      | arm             | ramię / ręka             |
+| 514 | die Hand     | hand            | dłoń / ręka              |
+| 515 | der Finger   | finger          | palec u ręki             |
+| 516 | die Brust    | chest / breast  | klatka piersiowa / pierś |
+| 517 | der Rücken   | back            | plecy                    |
+| 518 | der Bauch    | belly / abdomen | brzuch                   |
+| 519 | das Bein     | leg             | noga                     |
+| 520 | das Knie     | knee            | kolano                   |
+| 521 | der Fuß      | foot            | stopa                    |
+| 522 | die Haut     | skin            | skóra                    |
+| 523 | das Herz     | heart           | serce                    |
+| 524 | das Blut     | blood           | krew                     |
+| 525 | der Knochen  | bone            | kość                     |
 
 ***
 
@@ -2233,6 +2571,38 @@ or evaluate Spanner for long-term horizontal transactional scaling.
 > Key exam takeaway: Optimize connection management before scaling the database. In Google Cloud certificate questions,
 prefer the least complex solution that satisfies the requirements without introducing unnecessary cost or architectural
 changes.
+
+***
+
+## TOP 526–550
+
+| Nr  | Niemiecki        | Angielski             | Polski            |
+|-----|------------------|-----------------------|-------------------|
+| 526 | die Gesundheit   | health                | zdrowie           |
+| 527 | die Krankheit    | illness / disease     | choroba           |
+| 528 | der Schmerz      | pain                  | ból               |
+| 529 | das Fieber       | fever                 | gorączka          |
+| 530 | der Husten       | cough                 | kaszel            |
+| 531 | der Schnupfen    | runny nose            | katar             |
+| 532 | die Erkältung    | cold                  | przeziębienie     |
+| 533 | die Grippe       | flu                   | grypa             |
+| 534 | die Allergie     | allergy               | alergia           |
+| 535 | die Verletzung   | injury                | uraz / kontuzja   |
+| 536 | die Wunde        | wound                 | rana              |
+| 537 | der Unfall       | accident              | wypadek           |
+| 538 | der Arzt         | doctor                | lekarz            |
+| 539 | die Ärztin       | female doctor         | lekarka           |
+| 540 | der Zahnarzt     | dentist               | dentysta          |
+| 541 | der Patient      | patient               | pacjent           |
+| 542 | das Krankenhaus  | hospital              | szpital           |
+| 543 | die Apotheke     | pharmacy              | apteka            |
+| 544 | die Arztpraxis   | doctor's office       | gabinet lekarski  |
+| 545 | das Medikament   | medication            | lek               |
+| 546 | die Tablette     | tablet / pill         | tabletka          |
+| 547 | das Rezept       | prescription / recipe | recepta / przepis |
+| 548 | die Untersuchung | examination           | badanie           |
+| 549 | die Behandlung   | treatment             | leczenie          |
+| 550 | die Operation    | surgery / operation   | operacja          |
 
 ***
 
@@ -2272,6 +2642,38 @@ protect data recoverability. These are three complementary mechanisms addressing
 
 ***
 
+## TOP 551–575
+
+| Nr  | Niemiecki       | Angielski                  | Polski                                |
+|-----|-----------------|----------------------------|---------------------------------------|
+| 551 | wehtun          | to hurt                    | boleć                                 |
+| 552 | husten          | to cough                   | kaszleć                               |
+| 553 | niesen          | to sneeze                  | kichać                                |
+| 554 | atmen           | to breathe                 | oddychać                              |
+| 555 | bluten          | to bleed                   | krwawić                               |
+| 556 | schwitzen       | to sweat                   | pocić się                             |
+| 557 | frieren         | to feel cold / to freeze   | marznąć / zamarzać                    |
+| 558 | sich verletzen  | to injure oneself          | zranić się / doznać urazu             |
+| 559 | sich erkälten   | to catch a cold            | przeziębić się                        |
+| 560 | sich erholen    | to recover / to recuperate | dochodzić do siebie / regenerować się |
+| 561 | untersuchen     | to examine                 | badać                                 |
+| 562 | behandeln       | to treat                   | leczyć / traktować                    |
+| 563 | heilen          | to heal / to cure          | goić się / leczyć                     |
+| 564 | messen          | to measure                 | mierzyć                               |
+| 565 | wiegen          | to weigh                   | ważyć                                 |
+| 566 | schlucken       | to swallow                 | połykać                               |
+| 567 | einschlafen     | to fall asleep             | zasypiać                              |
+| 568 | aufwachen       | to wake up                 | budzić się                            |
+| 569 | sich entspannen | to relax                   | relaksować się                        |
+| 570 | hungrig         | hungry                     | głodny                                |
+| 571 | durstig         | thirsty                    | spragniony                            |
+| 572 | fit             | fit / in shape             | sprawny / w dobrej formie             |
+| 573 | verletzt        | injured                    | ranny / kontuzjowany                  |
+| 574 | erschöpft       | exhausted                  | wyczerpany                            |
+| 575 | schwindelig     | dizzy                      | mający zawroty głowy                  |
+
+***
+
 **60. How would you handle database schema migrations during a zero-downtime deployment?**
 
 I would use the Expand and Contract pattern to ensure backward compatibility between database schema versions during a
@@ -2295,6 +2697,38 @@ database performance throughout the deployment.
 > Key exam takeaway: During a zero-downtime deployment, maintain backward-compatible schemas rather than duplicate databases.
 Expand first, migrate appropriate traffic and data second, and contract last.
  
+***
+
+## TOP 576–600
+
+| Nr  | Niemiecki         | Angielski                         | Polski                              |
+|-----|-------------------|-----------------------------------|-------------------------------------|
+| 576 | der Sport         | sport                             | sport                               |
+| 577 | das Training      | training / workout                | trening                             |
+| 578 | die Bewegung      | movement / physical activity      | ruch / aktywność fizyczna           |
+| 579 | die Übung         | exercise                          | ćwiczenie                           |
+| 580 | der Muskel        | muscle                            | mięsień                             |
+| 581 | die Kraft         | strength / force                  | siła                                |
+| 582 | die Ausdauer      | endurance / stamina               | wytrzymałość                        |
+| 583 | das Gewicht       | weight                            | waga / ciężar                       |
+| 584 | das Fitnessstudio | gym                               | siłownia / klub fitness             |
+| 585 | das Schwimmbad    | swimming pool                     | basen                               |
+| 586 | der Fußball       | football / soccer                 | piłka nożna                         |
+| 587 | der Basketball    | basketball                        | koszykówka                          |
+| 588 | das Tennis        | tennis                            | tenis                               |
+| 589 | die Mannschaft    | team                              | drużyna                             |
+| 590 | das Spiel         | game / match                      | gra / mecz                          |
+| 591 | der Wettbewerb    | competition / contest             | zawody / konkurs                    |
+| 592 | der Sieg          | victory                           | zwycięstwo                          |
+| 593 | die Niederlage    | defeat                            | porażka                             |
+| 594 | trainieren        | to train / to work out            | trenować                            |
+| 595 | schwimmen         | to swim                           | pływać                              |
+| 596 | springen          | to jump                           | skakać                              |
+| 597 | tanzen            | to dance                          | tańczyć                             |
+| 598 | wandern           | to hike                           | wędrować                            |
+| 599 | joggen            | to jog                            | biegać rekreacyjnie                 |
+| 600 | sich bewegen      | to move / to be physically active | ruszać się / być aktywnym fizycznie |
+
 ***
 
 ## Field 3.3 — Firestore, Spanner & Data Modeling.
@@ -3615,6 +4049,121 @@ execution ius an architectural solution.
 | Persistent consumer deduplication        | Inbox Pattern             |
 | Poison messages                          | Dead-letter topic         |
 | Long-running asynchronous computation    | Cloud Run Jobs            |
+
+***
+
+# Week 5 — CI/CD, Containers & Deployment Strategies
+
+Focus: Cloud Build, Artifact Registry, container optimization, automated testing, deployment, and rollback.
+
+## Field 5.1 — Containerization & Java Runtime
+
+**101. What are the best practices for containerizing a Spring Boot application for Cloud Run?**
+
+I would containerize a Spring Boot application using a multi-stage Docker build, a lightweight runtime image and a non-root
+user.
+
+The application should be stateless, support graceful shutdown, use externalized configuration and listen on the port
+provided by Cloud Run.
+
+I would optimize startup time and JVM memory consumption, store secrets in Secret Manager, and publish versioned container
+images to Artifact Registry.
+
+**Key exam cheat sheet**
+
+| Exam keyword                | Think of                          |
+|-----------------------------|-----------------------------------|
+| Large container image       | Multi-stage Docker build          |
+| Container build caching     | Layered images                    |
+| Container security          | Non-root user                     |
+| Cold-start latency          | AOT / startup CPU boost           |
+| Fast Java startup           | GraalVM native image              |
+| Lazy bean initialization    | Deferred initialization cost      |
+| Container memory exhaustion | JVM heap and native memory limits |
+| Cloud Run port              | $PORT                             |
+| Horizontal scaling          | Stateless application             |
+| Sensitive configuration     | Secret Manager                    |
+| Container image repository  | Artifact Registry                 |
+| Instance termination        | Graceful shutdown                 |
+
+> Memory phrase: Buld small, run stateless, start fast, limit memory, run non-root and externalize configuration.
+
+> Key exam takeaway: Containerizing an application for Cloud Run requires optimizing both the container image and the
+application runtime.
+
+***
+
+**102. What is a multi-stage Docker build, and why is it useful for Java applications?**
+
+A multi-stage Docker build uses multiple build stages within a single Dockerfile to separate compilation from application
+execution.
+
+For Java applications, the build stage contains the JDK, Maven and source code, while the final runtime stage contains
+only the required Java runtime and complied application.
+
+This reduces container image size, improves security and eliminates unnecessary build-time dependencies from production.
+
+**Key exam takeaways**
+
+| Exam keyword                       | Think of                          |
+|------------------------------------|-----------------------------------|
+| Multiple Docker build stages       | Multiple `FROM` instructions      |
+| Separate compilation and execution | Multi-stage build                 |
+| Transfer artifacts between stages  | `COPY --from=build`               |
+| Java compilation                   | JDK                               |
+| Java application execution         | JRE                               |
+| Fast subsequent builds             | Docker layer caching              |
+| Maven dependency caching           | Copy `pom.xml` before source code |
+| Smaller attack surface             | Minimal runtime image             |
+| Runtime memory optimization        | JVM configuration                 |
+
+> Memory phrase: Build with everything, run with only what you need.
+
+> Key exam takeaway: Multi-stage builds optimize the final image; layer caching optimizes the build process.
+
+***
+
+**103. How would you optimize the size, startup time, and security of a Java container image?**
+
+I would optimize container image size using multi-stage builds, minimal runtime images and by excluding unnecessary
+dependencies.
+
+To improve startup performance, I would consider Spring Boot lazy initialization, AOT compilation, GraalVM native images
+and Cloud Run startup CPU boost.
+
+For security, I would run the container as a non-root user, regularly update dependencies, scan images using Artifact
+Analysis and enforce deployment policies using Binary Authorization.
+
+Additionally, I would use dedicated service accounts with least-privilege IAM permissions and externalize sensitive 
+configuration using Secret Manager.
+
+**Key exam cheat sheet**
+
+| Exam keyword                     | Think of                  |
+|----------------------------------|---------------------------|
+| Large production image           | Multi-stage build         | 
+| Minimal attack surface           | Distroless image          |
+| Customized Java runtime          | jlink                     |
+| Faster subsequent builds         | Layer caching             |
+| Slow Spring Boot startup         | AOY / lazy initialization |
+| Fast startup and low memory      | GraalVM native image      |
+| JVM class-loading overhead       | CDS                       |
+| Temporary startup CPU allocation | Startup CPU boost         |
+| Avoid frequent cold starts       | Minimum instances         |
+| Container process privileges     | Non-root user             |
+| Google Cloud resource privileges | Least-privilege IAM       |
+| Container vulnerabilities        | Artifact Analysis         |
+| Trusted deployment enforcement   | Binary Authorization      |
+| Embedded credentials             | Secret Manager            |
+
+> Memory phrase: Build small, start fast, run non-root, scan vulnerabilities and deploy trusted images.
+
+> Key exam takeaway: Image size, build speed, runtime memory, startup latency and security are separate optimization areas.
+Improving one does not necessarily improve the others.
+
+***
+
+
 
 
 
