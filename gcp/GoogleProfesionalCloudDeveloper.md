@@ -4830,6 +4830,38 @@ Business logic remains within individual services, while Workflows coordinates t
 
 ***
 
+## TOP 1401–1425
+
+| Nr   | Niemiecki                | Angielski                    | Polski                                 |
+|------|--------------------------|------------------------------|----------------------------------------|
+| 1401 | der Arbeitgeber          | employer                     | pracodawca                             |
+| 1402 | der Arbeitnehmer         | employee                     | pracownik                              |
+| 1403 | der Angestellte          | employee / salaried employee | pracownik etatowy                      |
+| 1404 | die Führungskraft        | manager / executive          | kadra kierownicza / osoba zarządzająca |
+| 1405 | der Geschäftsführer      | managing director            | dyrektor zarządzający                  |
+| 1406 | der Vorgesetzte          | supervisor / superior        | przełożony                             |
+| 1407 | der Unternehmer          | entrepreneur                 | przedsiębiorca                         |
+| 1408 | der Geschäftspartner     | business partner             | partner biznesowy                      |
+| 1409 | der Lieferant            | supplier                     | dostawca                               |
+| 1410 | der Auftraggeber         | client / contracting party   | zleceniodawca                          |
+| 1411 | der Auftragnehmer        | contractor                   | zleceniobiorca / wykonawca             |
+| 1412 | die Abteilung            | department                   | dział                                  |
+| 1413 | die Niederlassung        | branch office                | oddział / filia                        |
+| 1414 | der Standort             | location / business site     | lokalizacja / siedziba                 |
+| 1415 | die Belegschaft          | workforce / staff            | załoga / ogół pracowników              |
+| 1416 | das Personal             | personnel / staff            | personel                               |
+| 1417 | die Personalabteilung    | human resources department   | dział kadr / dział HR                  |
+| 1418 | die Geschäftsleitung     | executive management         | kierownictwo przedsiębiorstwa          |
+| 1419 | der Vorstand             | executive board              | zarząd                                 |
+| 1420 | der Aufsichtsrat         | supervisory board            | rada nadzorcza                         |
+| 1421 | die Hierarchie           | hierarchy                    | hierarchia                             |
+| 1422 | die Organisation         | organization                 | organizacja                            |
+| 1423 | die Unternehmensstruktur | corporate structure          | struktura przedsiębiorstwa             |
+| 1424 | die Unternehmenskultur   | corporate culture            | kultura organizacyjna                  |
+| 1425 | die Branche              | industry / business sector   | branża / sektor gospodarki             |
+
+***
+
 **94. How would you implement delayed processing or scheduled retries using Cloud Tasks?**
 
 I would use Cloud Tasks and configure the task's scheduleTime for delayed execution.
@@ -4856,6 +4888,38 @@ The target Cloud Run endpoint should implement idempotent processing because Clo
 
 ***
 
+## TOP 1426–1450
+
+| Nr   | Niemiecki                | Angielski                                   | Polski                                    |
+|------|--------------------------|---------------------------------------------|-------------------------------------------|
+| 1426 | die Karriere             | career                                      | kariera                                   |
+| 1427 | die Stelle               | position / job                              | stanowisko / posada                       |
+| 1428 | die Stellenanzeige       | job advertisement                           | ogłoszenie o pracę                        |
+| 1429 | die Bewerbung            | job application                             | aplikacja / podanie o pracę               |
+| 1430 | der Bewerber             | applicant / candidate                       | kandydat                                  |
+| 1431 | der Lebenslauf           | CV / résumé                                 | życiorys zawodowy / CV                    |
+| 1432 | das Anschreiben          | cover letter                                | list motywacyjny                          |
+| 1433 | das Vorstellungsgespräch | job interview                               | rozmowa kwalifikacyjna                    |
+| 1434 | die Qualifikation        | qualification                               | kwalifikacja                              |
+| 1435 | die Berufserfahrung      | professional experience                     | doświadczenie zawodowe                    |
+| 1436 | die Weiterbildung        | further training / professional development | dokształcanie / rozwój zawodowy           |
+| 1437 | die Fortbildung          | advanced professional training              | doskonalenie zawodowe                     |
+| 1438 | das Praktikum            | internship                                  | praktyka / staż                           |
+| 1439 | die Probezeit            | probationary period                         | okres próbny                              |
+| 1440 | der Arbeitsvertrag       | employment contract                         | umowa o pracę                             |
+| 1441 | die Vollzeit             | full-time employment                        | pełny etat                                |
+| 1442 | die Teilzeit             | part-time employment                        | niepełny etat                             |
+| 1443 | die Überstunde           | overtime hour                               | nadgodzina                                |
+| 1444 | die Beförderung          | promotion                                   | awans                                     |
+| 1445 | die Gehaltserhöhung      | salary increase / pay rise                  | podwyżka wynagrodzenia                    |
+| 1446 | die Kündigung            | termination / resignation notice            | wypowiedzenie                             |
+| 1447 | die Kündigungsfrist      | notice period                               | okres wypowiedzenia                       |
+| 1448 | die Entlassung           | dismissal / layoff                          | zwolnienie z pracy                        |
+| 1449 | die Rente                | pension                                     | emerytura / renta                         |
+| 1450 | die Work-Life-Balance    | work-life balance                           | równowaga między pracą a życiem prywatnym |
+
+***
+
 **95. What are the differences between orchestration and choreography in distributed systems?**
 
 Orchestration uses a central coordinator to manage the execution sequence, service invocation and failure handling.
@@ -4876,6 +4940,38 @@ In Google Cloud, I would use Workflows for orchestration and Pub/Sub or Eventarc
 | Event routing                     | Eventarc                 |
 | Distributed business transaction  | Saga Pattern             |
 | Undo completed business operation | Compensating transaction |
+
+***
+
+## TOP 1451–1475
+
+| Nr   | Niemiecki                | Angielski                | Polski                           |
+|------|--------------------------|--------------------------|----------------------------------|
+| 1451 | die Strategie            | strategy                 | strategia                        |
+| 1452 | das Geschäftsmodell      | business model           | model biznesowy                  |
+| 1453 | der Geschäftsplan        | business plan            | biznesplan                       |
+| 1454 | die Unternehmensführung  | corporate management     | zarządzanie przedsiębiorstwem    |
+| 1455 | das Management           | management               | zarządzanie / kierownictwo       |
+| 1456 | die Planung              | planning                 | planowanie                       |
+| 1457 | die Umsetzung            | implementation           | wdrożenie / realizacja           |
+| 1458 | die Priorität            | priority                 | priorytet                        |
+| 1459 | die Ressource            | resource                 | zasób                            |
+| 1460 | die Kapazität            | capacity                 | zdolność produkcyjna / pojemność |
+| 1461 | der Prozess              | process                  | proces                           |
+| 1462 | der Arbeitsablauf        | workflow                 | przebieg pracy                   |
+| 1463 | die Effizienz            | efficiency               | efektywność                      |
+| 1464 | die Produktivität        | productivity             | produktywność                    |
+| 1465 | die Kennzahl             | key figure / metric      | wskaźnik                         |
+| 1466 | der Meilenstein          | milestone                | kamień milowy                    |
+| 1467 | die Frist                | deadline / time limit    | termin / okres                   |
+| 1468 | die Zielsetzung          | objective / goal setting | wyznaczanie celów / założony cel |
+| 1469 | die Innovation           | innovation               | innowacja                        |
+| 1470 | die Optimierung          | optimization             | optymalizacja                    |
+| 1471 | die Digitalisierung      | digitalization           | cyfryzacja                       |
+| 1472 | die Automatisierung      | automation               | automatyzacja                    |
+| 1473 | die Nachhaltigkeit       | sustainability           | zrównoważony rozwój              |
+| 1474 | die Wettbewerbsfähigkeit | competitiveness          | konkurencyjność                  |
+| 1475 | die Wertschöpfung        | value creation           | tworzenie wartości               |
 
 ***
 
@@ -4912,6 +5008,38 @@ additional idempotency guarantees ar the external system level.
 
 ***
 
+## TOP 1476–1500
+
+| Nr   | Niemiecki               | Angielski                      | Polski                                |
+|------|-------------------------|--------------------------------|---------------------------------------|
+| 1476 | die Verhandlung         | negotiation                    | negocjacje                            |
+| 1477 | der Kompromiss          | compromise                     | kompromis                             |
+| 1478 | die Präsentation        | presentation                   | prezentacja                           |
+| 1479 | das Protokoll           | minutes / record               | protokół                              |
+| 1480 | die Tagesordnung        | agenda                         | porządek obrad                        |
+| 1481 | die Rückmeldung         | feedback / response            | informacja zwrotna / odpowiedź        |
+| 1482 | die Anfrage             | inquiry / request              | zapytanie                             |
+| 1483 | der Auftrag             | order / assignment             | zlecenie / zamówienie                 |
+| 1484 | die Lieferung           | delivery                       | dostawa                               |
+| 1485 | die Dienstleistung      | service                        | usługa                                |
+| 1486 | das Produkt             | product                        | produkt                               |
+| 1487 | die Zielgruppe          | target audience / target group | grupa docelowa                        |
+| 1488 | die Kundenzufriedenheit | customer satisfaction          | zadowolenie klientów                  |
+| 1489 | der Vertrieb            | sales / distribution           | sprzedaż / dystrybucja                |
+| 1490 | die Werbung             | advertising                    | reklama                               |
+| 1491 | das Marketing           | marketing                      | marketing                             |
+| 1492 | die Marke               | brand                          | marka                                 |
+| 1493 | der Marktanteil         | market share                   | udział w rynku                        |
+| 1494 | die Konkurrenz          | competition / competitors      | konkurencja                           |
+| 1495 | leiten                  | to lead / to manage            | kierować / zarządzać                  |
+| 1496 | delegieren              | to delegate                    | delegować                             |
+| 1497 | koordinieren            | to coordinate                  | koordynować                           |
+| 1498 | beauftragen             | to commission / to assign      | zlecać / powierzać                    |
+| 1499 | kündigen                | to resign / to terminate       | wypowiadać umowę / rezygnować z pracy |
+| 1500 | gründen                 | to establish / to found        | zakładać / tworzyć                    |
+
+***
+
 **97. A subscriber receives messages out of order, causing inconsistent customer account balances. 
 How would you redesign the processing logic?**
 
@@ -4942,6 +5070,38 @@ I would acknowledge messages only after successful processing or durable storage
 problems requiring different mechanisms.
 
 *** 
+
+## TOP 1501–1525
+
+| Nr   | Niemiecki               | Angielski            | Polski                                 |
+|------|-------------------------|----------------------|----------------------------------------|
+| 1501 | die Informatik          | computer science     | informatyka                            |
+| 1502 | die Programmierung      | programming          | programowanie                          |
+| 1503 | der Programmierer       | programmer           | programista                            |
+| 1504 | der Softwareentwickler  | software developer   | programista / deweloper oprogramowania |
+| 1505 | die Softwareentwicklung | software development | rozwój oprogramowania                  |
+| 1506 | die Programmiersprache  | programming language | język programowania                    |
+| 1507 | der Quellcode           | source code          | kod źródłowy                           |
+| 1508 | der Algorithmus         | algorithm            | algorytm                               |
+| 1509 | die Variable            | variable             | zmienna                                |
+| 1510 | die Konstante           | constant             | stała                                  |
+| 1511 | die Funktion            | function             | funkcja                                |
+| 1512 | die Methode             | method               | metoda                                 |
+| 1513 | das Objekt              | object               | obiekt                                 |
+| 1514 | die Schnittstelle       | interface            | interfejs                              |
+| 1515 | der Parameter           | parameter            | parametr                               |
+| 1516 | das Argument            | argument             | argument                               |
+| 1517 | die Schleife            | loop                 | pętla                                  |
+| 1518 | der Datentyp            | data type            | typ danych                             |
+| 1519 | die Datenstruktur       | data structure       | struktura danych                       |
+| 1520 | die Ausnahme            | exception            | wyjątek                                |
+| 1521 | die Fehlermeldung       | error message        | komunikat o błędzie                    |
+| 1522 | die Syntax              | syntax               | składnia                               |
+| 1523 | der Compiler            | compiler             | kompilator                             |
+| 1524 | der Interpreter         | interpreter          | interpreter                            |
+| 1525 | die Laufzeitumgebung    | runtime environment  | środowisko uruchomieniowe              |
+
+***
 
 **98. A Pub/Sub subscription accumulates millions of unacknowledged messages after a downstream database outage. 
 How would you recover safely?**
@@ -4978,6 +5138,38 @@ infrastructure can safely sustain.
 
 ***
 
+## TOP 1526–1550
+
+| Nr   | Niemiecki             | Angielski                  | Polski                      |
+|------|-----------------------|----------------------------|-----------------------------|
+| 1526 | das Betriebssystem    | operating system           | system operacyjny           |
+| 1527 | der Prozessor         | processor                  | procesor                    |
+| 1528 | der Arbeitsspeicher   | random-access memory (RAM) | pamięć operacyjna (RAM)     |
+| 1529 | die Festplatte        | hard drive                 | dysk twardy                 |
+| 1530 | der Speicherplatz     | storage space              | przestrzeń dyskowa          |
+| 1531 | der Server            | server                     | serwer                      |
+| 1532 | der Client            | client                     | klient                      |
+| 1533 | die Datenbank         | database                   | baza danych                 |
+| 1534 | die Tabelle           | table                      | tabela                      |
+| 1535 | die Spalte            | column                     | kolumna                     |
+| 1536 | die Zeile             | row / line                 | wiersz / linia              |
+| 1537 | der Datensatz         | record / data set          | rekord / zbiór danych       |
+| 1538 | die Abfrage           | query                      | zapytanie                   |
+| 1539 | der Primärschlüssel   | primary key                | klucz główny                |
+| 1540 | der Fremdschlüssel    | foreign key                | klucz obcy                  |
+| 1541 | die Transaktion       | transaction                | transakcja                  |
+| 1542 | die Datenverarbeitung | data processing            | przetwarzanie danych        |
+| 1543 | die Datensicherung    | data backup                | tworzenie kopii zapasowych  |
+| 1544 | die Wiederherstellung | recovery / restoration     | odzyskiwanie / przywracanie |
+| 1545 | das Dateisystem       | file system                | system plików               |
+| 1546 | das Verzeichnis       | directory                  | katalog                     |
+| 1547 | der Dateipfad         | file path                  | ścieżka do pliku            |
+| 1548 | die Dateierweiterung  | file extension             | rozszerzenie pliku          |
+| 1549 | die Befehlszeile      | command line               | wiersz poleceń              |
+| 1550 | der Befehl            | command                    | polecenie                   |
+
+***
+
 **99. You need to coordinate payment, inventory reservation, and shipment creation across three microservices.
 Would you use a saga, Workflows, or another approach? Explain your decision.**
 
@@ -5007,6 +5199,38 @@ This approach provides eventual consistency without requiring distributed databa
 
 > Key exam takeaway: Saga is an architectural pattern, Workflows is an orchestration service, and Transactional Outbox 
 is a reliability pattern. They are complementary solutions, not mutually exclusive alternatives.
+
+***
+
+## TOP 1551–1575
+
+| Nr   | Niemiecki                | Angielski                    | Polski                          |
+|------|--------------------------|------------------------------|---------------------------------|
+| 1551 | die IP-Adresse           | IP address                   | adres IP                        |
+| 1552 | der Router               | router                       | router                          |
+| 1553 | die Bandbreite           | bandwidth                    | przepustowość / szerokość pasma |
+| 1554 | die Latenz               | latency                      | opóźnienie                      |
+| 1555 | die Datenübertragung     | data transmission            | transmisja danych               |
+| 1556 | das Netzwerkprotokoll    | network protocol             | protokół sieciowy               |
+| 1557 | die Domäne               | domain                       | domena                          |
+| 1558 | der Browser              | browser                      | przeglądarka internetowa        |
+| 1559 | die Cloud                | cloud                        | chmura obliczeniowa             |
+| 1560 | das Rechenzentrum        | data center                  | centrum danych                  |
+| 1561 | die Infrastruktur        | infrastructure               | infrastruktura                  |
+| 1562 | die Virtualisierung      | virtualization               | wirtualizacja                   |
+| 1563 | der Container            | container                    | kontener                        |
+| 1564 | die Skalierbarkeit       | scalability                  | skalowalność                    |
+| 1565 | die Verfügbarkeit        | availability                 | dostępność                      |
+| 1566 | die Ausfallsicherheit    | fault tolerance / resilience | odporność na awarie             |
+| 1567 | die Cybersicherheit      | cybersecurity                | cyberbezpieczeństwo             |
+| 1568 | die Verschlüsselung      | encryption                   | szyfrowanie                     |
+| 1569 | die Authentifizierung    | authentication               | uwierzytelnianie                |
+| 1570 | die Autorisierung        | authorization                | autoryzacja                     |
+| 1571 | die Zugriffsberechtigung | access permission            | uprawnienie dostępu             |
+| 1572 | die Firewall             | firewall                     | zapora sieciowa                 |
+| 1573 | die Schwachstelle        | vulnerability / weakness     | podatność / słaby punkt         |
+| 1574 | die Schadsoftware        | malware                      | złośliwe oprogramowanie         |
+| 1575 | der Datenschutz          | data protection              | ochrona danych                  |
 
 ***
 
@@ -5076,6 +5300,38 @@ execution ius an architectural solution.
 
 ***
 
+## TOP 1576–1600
+
+| Nr   | Niemiecki                  | Angielski                    | Polski                     |
+|------|----------------------------|------------------------------|----------------------------|
+| 1576 | die Versionsverwaltung     | version control              | kontrola wersji            |
+| 1577 | das Repository             | repository                   | repozytorium               |
+| 1578 | der Zweig                  | branch                       | gałąź                      |
+| 1579 | die Entwicklungsumgebung   | development environment      | środowisko programistyczne |
+| 1580 | die Bereitstellung         | deployment / provisioning    | wdrożenie / udostępnianie  |
+| 1581 | die Wartung                | maintenance                  | utrzymanie / konserwacja   |
+| 1582 | die Fehlerbehebung         | troubleshooting / bug fixing | usuwanie błędów            |
+| 1583 | der Komponententest        | component test               | test komponentu            |
+| 1584 | der Integrationstest       | integration test             | test integracyjny          |
+| 1585 | die Dokumentation          | documentation                | dokumentacja               |
+| 1586 | die künstliche Intelligenz | artificial intelligence (AI) | sztuczna inteligencja (AI) |
+| 1587 | das maschinelle Lernen     | machine learning (ML)        | uczenie maszynowe (ML)     |
+| 1588 | das neuronale Netz         | neural network               | sieć neuronowa             |
+| 1589 | das Sprachmodell           | language model               | model językowy             |
+| 1590 | die Trainingsdaten         | training data                | dane treningowe            |
+| 1591 | die Vorhersage             | prediction / forecast        | predykcja / przewidywanie  |
+| 1592 | die Mustererkennung        | pattern recognition          | rozpoznawanie wzorców      |
+| 1593 | die Datenanalyse           | data analysis                | analiza danych             |
+| 1594 | programmieren              | to program / to code         | programować                |
+| 1595 | kompilieren                | to compile                   | kompilować                 |
+| 1596 | ausführen                  | to execute / to run          | wykonywać / uruchamiać     |
+| 1597 | implementieren             | to implement                 | implementować / wdrażać    |
+| 1598 | konfigurieren              | to configure                 | konfigurować               |
+| 1599 | verschlüsseln              | to encrypt                   | szyfrować                  |
+| 1600 | automatisieren             | to automate                  | automatyzować              |
+
+***
+
 # Week 5 — CI/CD, Containers & Deployment Strategies
 
 Focus: Cloud Build, Artifact Registry, container optimization, automated testing, deployment, and rollback.
@@ -5117,6 +5373,38 @@ application runtime.
 
 ***
 
+## TOP 1601–1625
+
+| Nr   | Niemiecki         | Angielski               | Polski                          |
+|------|-------------------|-------------------------|---------------------------------|
+| 1601 | das Recht         | law / right             | prawo / uprawnienie             |
+| 1602 | das Gesetz        | law / statute           | ustawa / prawo                  |
+| 1603 | die Verfassung    | constitution            | konstytucja                     |
+| 1604 | die Vorschrift    | regulation / rule       | przepis                         |
+| 1605 | die Verordnung    | ordinance / regulation  | rozporządzenie                  |
+| 1606 | die Regel         | rule                    | reguła / zasada                 |
+| 1607 | die Pflicht       | duty / obligation       | obowiązek                       |
+| 1608 | die Gerechtigkeit | justice / fairness      | sprawiedliwość                  |
+| 1609 | das Gericht       | court                   | sąd                             |
+| 1610 | der Richter       | judge                   | sędzia                          |
+| 1611 | der Rechtsanwalt  | lawyer / attorney       | adwokat / prawnik               |
+| 1612 | der Staatsanwalt  | public prosecutor       | prokurator                      |
+| 1613 | der Zeuge         | witness                 | świadek                         |
+| 1614 | der Angeklagte    | defendant / accused     | oskarżony                       |
+| 1615 | das Urteil        | judgment / verdict      | wyrok                           |
+| 1616 | die Klage         | lawsuit / legal action  | pozew / skarga                  |
+| 1617 | der Beweis        | evidence / proof        | dowód                           |
+| 1618 | das Verfahren     | procedure / proceedings | procedura / postępowanie        |
+| 1619 | die Straftat      | criminal offense        | przestępstwo                    |
+| 1620 | die Strafe        | punishment / penalty    | kara                            |
+| 1621 | das Verbrechen    | crime                   | zbrodnia / poważne przestępstwo |
+| 1622 | der Diebstahl     | theft                   | kradzież                        |
+| 1623 | der Betrug        | fraud                   | oszustwo                        |
+| 1624 | die Haftung       | liability               | odpowiedzialność prawna         |
+| 1625 | das Eigentum      | property / ownership    | własność                        |
+
+***
+
 **102. What is a multi-stage Docker build, and why is it useful for Java applications?**
 
 A multi-stage Docker build uses multiple build stages within a single Dockerfile to separate compilation from application
@@ -5144,6 +5432,38 @@ This reduces container image size, improves security and eliminates unnecessary 
 > Memory phrase: Build with everything, run with only what you need.
 
 > Key exam takeaway: Multi-stage builds optimize the final image; layer caching optimizes the build process.
+
+***
+
+## TOP 1626–1650
+
+| Nr   | Niemiecki               | Angielski                           | Polski                                  |
+|------|-------------------------|-------------------------------------|-----------------------------------------|
+| 1626 | die Verwaltung          | administration                      | administracja                           |
+| 1627 | die Behörde             | public authority                    | urząd / organ administracji             |
+| 1628 | das Amt                 | office / public office              | urząd / stanowisko urzędowe             |
+| 1629 | der Beamte              | civil servant                       | urzędnik państwowy                      |
+| 1630 | das Rathaus             | town hall / city hall               | ratusz                                  |
+| 1631 | die Gemeinde            | municipality / community            | gmina / wspólnota                       |
+| 1632 | das Bürgeramt           | citizens' services office           | urząd obsługi obywateli                 |
+| 1633 | das Standesamt          | registry office                     | urząd stanu cywilnego                   |
+| 1634 | die Ausländerbehörde    | immigration office                  | urząd do spraw cudzoziemców             |
+| 1635 | der Antrag              | application / formal request        | wniosek                                 |
+| 1636 | das Formular            | form                                | formularz                               |
+| 1637 | die Unterschrift        | signature                           | podpis                                  |
+| 1638 | der Stempel             | stamp                               | pieczęć / stempel                       |
+| 1639 | die Bescheinigung       | certificate / confirmation          | zaświadczenie                           |
+| 1640 | die Genehmigung         | approval / permit                   | zezwolenie / pozwolenie                 |
+| 1641 | die Erlaubnis           | permission                          | pozwolenie                              |
+| 1642 | der Nachweis            | proof / supporting evidence         | potwierdzenie / dokument poświadczający |
+| 1643 | die Urkunde             | official certificate / deed         | akt / dokument urzędowy                 |
+| 1644 | der Personalausweis     | identity card                       | dowód osobisty                          |
+| 1645 | der Reisepass           | passport                            | paszport                                |
+| 1646 | der Führerschein        | driving license                     | prawo jazdy                             |
+| 1647 | die Staatsangehörigkeit | nationality / citizenship           | obywatelstwo                            |
+| 1648 | der Wohnsitz            | place of residence                  | miejsce zamieszkania                    |
+| 1649 | die Meldebescheinigung  | residence registration certificate  | zaświadczenie o zameldowaniu            |
+| 1650 | der Aufenthaltstitel    | residence permit / residence status | tytuł pobytowy / zezwolenie na pobyt    |
 
 ***
 
@@ -5187,6 +5507,38 @@ Improving one does not necessarily improve the others.
 
 ***
 
+## TOP 1651–1675
+
+| Nr   | Niemiecki              | Angielski                 | Polski                        |
+|------|------------------------|---------------------------|-------------------------------|
+| 1651 | der Staat              | state                     | państwo                       |
+| 1652 | die Regierung          | government                | rząd                          |
+| 1653 | das Parlament          | parliament                | parlament                     |
+| 1654 | der Bundestag          | German federal parliament | niemiecki parlament federalny |
+| 1655 | der Bundesrat          | Federal Council           | Rada Federalna Niemiec        |
+| 1656 | das Bundesland         | federal state             | kraj związkowy / land         |
+| 1657 | das Ministerium        | ministry                  | ministerstwo                  |
+| 1658 | der Minister           | minister                  | minister                      |
+| 1659 | der Bundeskanzler      | federal chancellor        | kanclerz federalny            |
+| 1660 | der Präsident          | president                 | prezydent / przewodniczący    |
+| 1661 | der Bürgermeister      | mayor                     | burmistrz / prezydent miasta  |
+| 1662 | der Abgeordnete        | member of parliament      | poseł / deputowany            |
+| 1663 | die Partei             | political party           | partia polityczna             |
+| 1664 | die Opposition         | opposition                | opozycja                      |
+| 1665 | die Koalition          | coalition                 | koalicja                      |
+| 1666 | die Demokratie         | democracy                 | demokracja                    |
+| 1667 | die Politik            | politics / policy         | polityka                      |
+| 1668 | die Wahl               | election / choice         | wybory / wybór                |
+| 1669 | die Stimme             | vote / voice              | głos                          |
+| 1670 | die Mehrheit           | majority                  | większość                     |
+| 1671 | die Minderheit         | minority                  | mniejszość                    |
+| 1672 | die Abstimmung         | vote / voting             | głosowanie                    |
+| 1673 | die Reform             | reform                    | reforma                       |
+| 1674 | die Menschenrechte     | human rights              | prawa człowieka               |
+| 1675 | die Gleichberechtigung | equal rights              | równouprawnienie              |
+
+***
+
 **104. What is the difference between building container images with Docker and Google Cloud Buildpacks?**
 
 Dockerfile-based builds require developers to explicitly define container construction, including dependencies, base images
@@ -5220,6 +5572,38 @@ requirements or fine-grained container optimization are necessary.
 
 > Key exam takeaway: Buildpacks simplify and standardize container construction, while Dockerfiles provide greater flexibility
 and control. Both produce container images that can be deployed to Cloud Run.
+
+***
+
+## TOP 1676–1700
+
+| Nr   | Niemiecki                | Angielski                           | Polski                                |
+|------|--------------------------|-------------------------------------|---------------------------------------|
+| 1676 | die Bevölkerung          | population                          | ludność / populacja                   |
+| 1677 | der Bürger               | citizen                             | obywatel                              |
+| 1678 | der Einwohner            | resident / inhabitant               | mieszkaniec                           |
+| 1679 | die Gemeinschaft         | community                           | wspólnota / społeczność               |
+| 1680 | die Öffentlichkeit       | public / general public             | opinia publiczna / ogół społeczeństwa |
+| 1681 | die Integration          | integration                         | integracja                            |
+| 1682 | die Migration            | migration                           | migracja                              |
+| 1683 | die Einwanderung         | immigration                         | imigracja                             |
+| 1684 | die Auswanderung         | emigration                          | emigracja                             |
+| 1685 | der Flüchtling           | refugee                             | uchodźca                              |
+| 1686 | die Armut                | poverty                             | ubóstwo / bieda                       |
+| 1687 | die Ungleichheit         | inequality                          | nierówność                            |
+| 1688 | die Diskriminierung      | discrimination                      | dyskryminacja                         |
+| 1689 | die Toleranz             | tolerance                           | tolerancja                            |
+| 1690 | die Solidarität          | solidarity                          | solidarność                           |
+| 1691 | das Ehrenamt             | voluntary position / volunteer work | funkcja społeczna / wolontariat       |
+| 1692 | die Spende               | donation                            | darowizna / datek                     |
+| 1693 | die Polizei              | police                              | policja                               |
+| 1694 | die Feuerwehr            | fire brigade / fire department      | straż pożarna                         |
+| 1695 | genehmigen               | to approve / to authorize           | zatwierdzać / zezwalać                |
+| 1696 | unterschreiben           | to sign                             | podpisywać                            |
+| 1697 | beglaubigen              | to certify / to authenticate        | uwierzytelniać / poświadczać          |
+| 1698 | verurteilen              | to convict / to condemn             | skazywać / potępiać                   |
+| 1699 | verstoßen gegen (+ Akk.) | to violate / to infringe            | naruszać / łamać przepisy             |
+| 1700 | gewährleisten            | to ensure / to guarantee            | zapewniać / gwarantować               |
 
 ***
 
@@ -5269,6 +5653,38 @@ Finally, I would validate the configuration through load testing, GC analysis an
 
 ***
 
+## TOP 1701–1725
+
+| Nr   | Niemiecki            | Angielski                  | Polski                    |
+|------|----------------------|----------------------------|---------------------------|
+| 1701 | die Kultur           | culture                    | kultura                   |
+| 1702 | die Kunst            | art                        | sztuka                    |
+| 1703 | der Künstler         | artist                     | artysta                   |
+| 1704 | das Kunstwerk        | work of art                | dzieło sztuki             |
+| 1705 | das Museum           | museum                     | muzeum                    |
+| 1706 | die Galerie          | gallery                    | galeria                   |
+| 1707 | die Ausstellung      | exhibition                 | wystawa                   |
+| 1708 | das Gemälde          | painting                   | obraz / malowidło         |
+| 1709 | die Zeichnung        | drawing                    | rysunek                   |
+| 1710 | die Skulptur         | sculpture                  | rzeźba                    |
+| 1711 | die Architektur      | architecture               | architektura              |
+| 1712 | das Denkmal          | monument / memorial        | pomnik / zabytek          |
+| 1713 | die Sehenswürdigkeit | tourist attraction / sight | atrakcja turystyczna      |
+| 1714 | die Geschichte       | history / story            | historia / opowieść       |
+| 1715 | die Tradition        | tradition                  | tradycja                  |
+| 1716 | der Brauch           | custom                     | zwyczaj / obyczaj         |
+| 1717 | das Kulturerbe       | cultural heritage          | dziedzictwo kulturowe     |
+| 1718 | die Epoche           | era / epoch                | epoka                     |
+| 1719 | der Stil             | style                      | styl                      |
+| 1720 | die Kreativität      | creativity                 | kreatywność               |
+| 1721 | die Fantasie         | imagination / fantasy      | wyobraźnia / fantazja     |
+| 1722 | die Inspiration      | inspiration                | inspiracja                |
+| 1723 | malen                | to paint                   | malować                   |
+| 1724 | zeichnen             | to draw                    | rysować                   |
+| 1725 | gestalten            | to design / to shape       | projektować / kształtować |
+
+***
+
 **106. What is Cloud Build, and how does it fit into a CI/CD pipeline?**
 
 Cloud Build is a fully managed build automation and continuous integration service that executes configurable build steps
@@ -5300,6 +5716,38 @@ integrate with Cloud Deploy for managed continuous delivery.
 > Memory phrase: Cloud Build builds and tests, Artifact Registry stores, Cloud Deploy delivers, Cloud Run executes.
 
 > Key exam takeaways: Cloud Build is a general-purpose CI/CD automation service, not just a Docker image builder.
+
+***
+
+## TOP 1726–1750
+
+| Nr   | Niemiecki      | Angielski                | Polski                 |
+|------|----------------|--------------------------|------------------------|
+| 1726 | die Musik      | music                    | muzyka                 |
+| 1727 | das Lied       | song                     | piosenka / pieśń       |
+| 1728 | die Melodie    | melody                   | melodia                |
+| 1729 | der Rhythmus   | rhythm                   | rytm                   |
+| 1730 | der Ton        | tone / sound             | ton / dźwięk           |
+| 1731 | der Klang      | sound / resonance        | brzmienie              |
+| 1732 | das Instrument | instrument               | instrument             |
+| 1733 | die Gitarre    | guitar                   | gitara                 |
+| 1734 | das Klavier    | piano                    | fortepian / pianino    |
+| 1735 | die Geige      | violin                   | skrzypce               |
+| 1736 | das Schlagzeug | drum kit / drums         | perkusja               |
+| 1737 | der Sänger     | singer                   | piosenkarz / wokalista |
+| 1738 | der Musiker    | musician                 | muzyk                  |
+| 1739 | der Komponist  | composer                 | kompozytor             |
+| 1740 | das Orchester  | orchestra                | orkiestra              |
+| 1741 | der Chor       | choir                    | chór                   |
+| 1742 | die Band       | band                     | zespół muzyczny        |
+| 1743 | das Konzert    | concert                  | koncert                |
+| 1744 | das Festival   | festival                 | festiwal               |
+| 1745 | die Bühne      | stage                    | scena                  |
+| 1746 | das Publikum   | audience                 | publiczność            |
+| 1747 | der Auftritt   | performance / appearance | występ                 |
+| 1748 | der Applaus    | applause                 | oklaski                |
+| 1749 | singen         | to sing                  | śpiewać                |
+| 1750 | komponieren    | to compose               | komponować             |
 
 ***
 
@@ -5337,21 +5785,397 @@ image to production using Cloud Deploy, with appropriate approval and rollback m
 > Key exam takeaway: Build once, test the actual artifact and promote the same immutable image across environments. 
 Never build an already validated artifact for production.
 
+***
 
+## TOP 1751–1775
 
+| Nr   | Niemiecki            | Angielski                 | Polski                    |
+|------|----------------------|---------------------------|---------------------------|
+| 1751 | das Kino             | cinema / movie theater    | kino                      |
+| 1752 | der Film             | film / movie              | film                      |
+| 1753 | die Serie            | series                    | serial / seria            |
+| 1754 | die Folgeepisode     | subsequent episode        | kolejny odcinek           |
+| 1755 | die Staffel          | season                    | sezon serialu             |
+| 1756 | der Schauspieler     | actor                     | aktor                     |
+| 1757 | die Schauspielerin   | actress                   | aktorka                   |
+| 1758 | der Regisseur        | director                  | reżyser                   |
+| 1759 | das Drehbuch         | screenplay / script       | scenariusz filmowy        |
+| 1760 | die Handlung         | plot / action             | fabuła / akcja            |
+| 1761 | die Szene            | scene                     | scena                     |
+| 1762 | die Rolle            | role                      | rola                      |
+| 1763 | die Hauptfigur       | main character            | główna postać             |
+| 1764 | die Komödie          | comedy                    | komedia                   |
+| 1765 | das Drama            | drama                     | dramat                    |
+| 1766 | der Krimi            | crime story / crime film  | kryminał                  |
+| 1767 | der Dokumentarfilm   | documentary film          | film dokumentalny         |
+| 1768 | der Zeichentrickfilm | animated cartoon          | film rysunkowy            |
+| 1769 | der Untertitel       | subtitle                  | napis / napis dialogowy   |
+| 1770 | die Synchronisation  | dubbing / synchronization | dubbing / synchronizacja  |
+| 1771 | die Premiere         | premiere                  | premiera                  |
+| 1772 | die Vorstellung      | performance / screening   | przedstawienie / seans    |
+| 1773 | das Theater          | theater                   | teatr                     |
+| 1774 | die Eintrittskarte   | admission ticket          | bilet wstępu              |
+| 1775 | auftreten            | to perform / to appear    | występować / pojawiać się |
 
+***
 
+**108. What is Artifact Registry, and how would you securely manage container images?**
 
+Artifact Registry is a fully managed Google Cloud service for storing and distributing container images and software packages.
 
+I would secure repositories using dedicated service accounts and repository-level least-privilege IAM roles.
 
+I would enable vulnerability scanning, enforce trusted deployment policies using Binary Authorization and reference
+production images by immutable digests.
 
+Additionally, I would configure cleanup policies to remove obsolete artifacts while retaining images required for rollback.
 
+**Key exam cheat sheet**
 
+| Exam keyword                    | Think of                    |
+|---------------------------------|-----------------------------|
+| Managed container image storage | Artifact Registry           |
+| Private Maven repository        | Artifact Registry           |
+| Repository-level access         | IAM                         |
+| Pull container images           | Artifact Registry reader    |
+| Push container images           | Artifact Registry Writer    |
+| Identical container layers      | Content-addressable storage |
+| Reproducible deployment         | SHA-256 image digest        |
+| Prevent tag reassignment        | Immutable tags              |
+| Known software vulnerabilities  | Artifact Analysis           |
+| Prevent untrusted deployments   | Binary Authorization        |
+| Remove obsolete images          | Cleanup policies            |
+| Customer-controlled encryption  | CMEK                        |
+| Audit repository access         | Cloud Audit Logs            |
 
+> Memory phrase: Store privately, restrict access, scan vulnerabilities, deploy by digest and clean up obsolete images.
 
+> Key exam takeaway: Artifact Registry stores artifacts, Artifact Analysis detects vulnerabilities, and Binary Authorization
+enforces deployment trust.
 
+***
 
+## TOP 1776–1800
 
+| Nr   | Niemiecki            | Angielski                    | Polski                  |
+|------|----------------------|------------------------------|-------------------------|
+| 1776 | die Literatur        | literature                   | literatura              |
+| 1777 | der Schriftsteller   | writer / author              | pisarz                  |
+| 1778 | der Autor            | author                       | autor                   |
+| 1779 | der Roman            | novel                        | powieść                 |
+| 1780 | das Gedicht          | poem                         | wiersz                  |
+| 1781 | das Märchen          | fairy tale                   | baśń / bajka            |
+| 1782 | das Kapitel          | chapter                      | rozdział                |
+| 1783 | der Verlag           | publishing house             | wydawnictwo             |
+| 1784 | die Veröffentlichung | publication / release        | publikacja / wydanie    |
+| 1785 | die Zeitung          | newspaper                    | gazeta                  |
+| 1786 | die Zeitschrift      | magazine / journal           | czasopismo              |
+| 1787 | der Artikel          | article                      | artykuł                 |
+| 1788 | die Überschrift      | headline / heading           | nagłówek                |
+| 1789 | der Journalist       | journalist                   | dziennikarz             |
+| 1790 | der Bericht          | report                       | raport / relacja        |
+| 1791 | das Interview        | interview                    | wywiad                  |
+| 1792 | die Presse           | press                        | prasa                   |
+| 1793 | die Medien           | media                        | media                   |
+| 1794 | das Fernsehen        | television                   | telewizja               |
+| 1795 | das Radio            | radio                        | radio                   |
+| 1796 | die Sendung          | broadcast / show             | audycja / program       |
+| 1797 | die Unterhaltung     | entertainment / conversation | rozrywka / rozmowa      |
+| 1798 | die Freizeit         | leisure / free time          | czas wolny              |
+| 1799 | das Hobby            | hobby                        | hobby / zainteresowanie |
+| 1800 | veröffentlichen      | to publish / to release      | publikować / wydawać    |
+
+***
+
+**109. How would you implement dependency caching and build optimization in Cloud Build?***
+
+I would  optimize Cloud Build by caching Dokcer layers using Artifact Registry and persisting Maven dependencies in Cloud
+Storage between builds.
+
+I would structure Dockerfiles to separate dependency installation from frequently changing application source code.
+
+Additionally, I would parallelize independent build steps, minimize the build context and select appropriate build machine
+resources.
+
+I would promote previously validated container images across environments without rebuilding them.
+
+**Key exam cheat sheet**
+
+| Exam keyword                         | Think of                            |
+|--------------------------------------|-------------------------------------|
+| Repeated dependency downloads        | Maven dependency caching            |
+| Cache persistence across builds      | Cloud Storage                       | 
+| Reuse Docker layers                  | `--cache-from`                      |
+| BuildKit persistence cache           | Registry-based cache                |
+| Cache upstream packages              | Artifact Registry remote repository |
+| Share files between build steps      | `/workspace` `/volumes`             |
+| Parallel build steps                 | `waitFor`                           |
+| Slow CPU-intensive compilation       | High-CPU machine type               |
+| Excessive source upload              | `.gcloudignore`                     |
+| Large Docker build context           | `.dockerignore`                     |
+| Avoid rebuilding validated artifacts | Build once, deploy many             |
+
+> Memory phrase: Cache dependencies, reuse layers, parallelize steps and build only what has changed.
+
+> Key exam takeaway: Cloud Build is ephemeral. Caching across separate builds requires an explicitly configured persistent
+cache.
+
+***
+
+**110. How would you prevent vulnerable or unapproved container images from being deployed to production?**
+
+I would implement a secure CI/CD pipeline using Cloud Build, Artifact Registry and Artifact Analysis.
+
+The pipeline would scan container images, execute automated tests and create trusted attestations only after all required 
+quality gates passed.
+
+I would configure Binary Authorization to prevent deployments of images without the required attestations.
+
+Finally, I would use Cloud Deploy to promote the same immutable image digest through staging and production environments,
+with mandatory production approval.
+
+**Key exam cheat sheet**
+
+| Exam keyword                         | Think of                            |
+|--------------------------------------|-------------------------------------|
+| Container vulnerability scanning     | Artifact Analysis                   |
+| Block unauthorized image deployment  | Binary Authorization                |
+| Signed evidence of validation        | Attestation                         |
+| Trusted validation authority         | Attestor                            |
+| Secure container storage             | Artifact Registry                   |
+| Automated security checks            | Cloud Build                         |
+| Production deployment approval       | Cloud Deploy                        |
+| Immutable container identification   | Image digest                        |
+| Newly discovered vulnerabilities     | Continuous vulnerability monitoring |
+| Prevent security policy modification | Least-privilege IAM                 |
+
+> Memory phrase: Scan, test, attest, approve and enforce.
+
+> Key exam takeaway: Artifact Analysis detects, Cloud Deploy approves, Binary Authorization enforces.  
+
+**Field 5.2 master cheat sheet**
+
+| Exam requirement                | Google Cloud solution       |
+|---------------------------------|-----------------------------|
+| Build and test application      | Cloud Build                 |
+| Automatically trigger builds    | Cloud Build triggers        |
+| Store container images          | Artifact Registry           |
+| Cache Maven dependencies        | Cloud Storage               |
+| Cache container layers          | Registry-backed build cache |
+| Detect vulnerabilities          | Artifact Analysis           |
+| Prove successful validation     | Attestations                |
+| Block unapproved deployments    | Binary Authorization        |
+| Manage environment promotion    | Cloud Deploy                |
+| Ensure artifact reproducibility | Immutable image digest      |
+
+> Master memory phrase: Cloud Build builds, Artifact Registry stores, Artifact Analysis scans, Binary Authorization protects,
+Cloud Deploy delivers.
+
+***
+
+**111. What is the difference between rolling, blue-green, and canary deployments?**
+
+Rolling deployments gradually replace existing application instances with new ones while maintaining availability.
+
+Blue-green deployments maintain two environments and switch production traffic to the new environment after validation,
+enabling fast rollback.
+
+Canary deployments initially expose a small percentage of production traffic to the new version and progressively increase
+it based on monitoring and validation results.
+
+**Key exam cheat sheet**
+
+| Exam keyword                         | Think of                              |
+|--------------------------------------|---------------------------------------|
+| Gradual instance replacement         | Rolling deployment                    |
+| Two separate environments            | Blue-green                            |
+| Immediate traffic switch             | Blue-green                            |
+| Limited production exposure          | Canary                                |
+| Progressive traffic increase         | Canary                                |
+| Cloud Run traffic splitting          | Revisions                             |
+| Kubernetes instance replacement      | RollingUpdate                         |
+| Automated progressive delivery       | Cloud Deploy                          |
+| Deployment quality verification      | Error rate, latency, business metrics |
+| Backward-compatible database changes | Expand and Contract                   |
+
+> Memory phrase: Rolling replaces instances, blue-green switches environments, canary gradually increases traffic.
+
+> Key exam takeaway: Rolling controls instance replacement, blue-green controls environment switching, and canary controls
+risk through progressive user exposure.
+
+***
+
+**112. How does traffic splitting work in Cloud Run?**
+
+Cloud Run supports percentage-based traffic splitting between immutable application revisions.
+
+For example, I can route 95% of incoming requests to the existing revision and 5% to a newly deployed revision.
+
+Each revision scales independently. I can gradually increase traffic to the new revision based on monitoring results or
+redirect all traffic to the previous revision if problems occur.
+
+This mechanism enables canary deployments, blue-green deployments and fast rollbacks without rebuilding container images.
+
+**Key exam cheat sheet**
+
+| Exam keyword                      | Think of                          |
+|-----------------------------------|-----------------------------------|
+| Immutable application version     | Cloud Run revision                |
+| Percentage-based routing          | Traffic splitting                 |
+| Deploy without production traffic | `--no-traffic`                    |
+| Direct access to a revision       | Revision trg                      |
+| Change traffic allocation         | update-traffic                    |
+| Progressive production exposure   | Canary deployment                 |
+| Immediate traffic switch          | Blue-green deployment             |
+| Fast rollback                     | 100% traffic to previous revision |
+| Revision-specific performance     | Cloud Monitoring                  |
+| Automated progressive delivery    | Cloud Deploy                      |
+
+> Memory phrase: Deploy a revision, split traffic, monitor results, promote or roll back.
+
+> Key exam takeaway: Cloud Run splits traffic between revisions, not instances. Traffic allocation and instance autoscaling
+are separate mechanisms.
+
+***
+
+**113. How would you implement a canary deployment for a Java REST API?**
+
+I would implement a canary deployment using Cloud Deploy and Cloud Run revision-based traffic splitting.
+
+Initially, I would route a small percentage of production traffic to the new revision and monitor error rates, response
+latency, resource utilization and business metrics.
+
+If predefined quality gates pass, I would progressively increase traffic until the new revision receives 100%.
+If validation fails, I would stop the rollout and redirect traffic to the previous stable revision.
+
+**Key exam cheat sheet**
+
+| Exam keyword                      | Think of                      |
+|-----------------------------------|-------------------------------|
+| Limited production exposure       | Canary deployment             |
+| Progressive traffic allocation    | Cloud Run traffic splitting   |
+| Automated deployment stages       | Cloud Deploy                  |
+| Deployment quality gates          | Verification jobs             |
+| Application performance           | Micrometer / Cloud Monitoring |
+| Acceptance service performance    | SLO                           |
+| Hidden performance degradation    | P95 / P99 latency             |
+| Failed canary validation          | Stop promoting and roll back  |
+| Previous stable version           | Immutable revision            |
+| Simultaneous application versions | Backward compatibility        |
+| Database schema compatibility     | Expand and Contract           |
+
+> Memory phrase: Start small, measure, validate, increase traffic or roll back.
+
+> Key exam takeaway: Canary deployment is not simply a gradual deployment. It is a metrics-driven, progressive delivery
+strategy designed to minimize the blast radius of application defects.
+
+***
+
+**114. What is the difference between rolling back application code and rolling back a database schema?**
+
+Application rollback restores a previous application version, for example by redirecting Cloud Run traffic to an earlier
+revision.
+
+Database schema rollback is more complex because it affects persistent data and may require reversing migrations or 
+restoring backups, potentially causing data loss.
+
+I would use backward-compatible migrations and the Expand and Contract pattern to ensure both application versions can
+operate against the same database schema. Where possible, I would prefer corrective forward migrations over destructive
+rollbacks.
+
+**Key exam cheat sheet**
+
+| Exam keyword                         | Think of                    |
+|--------------------------------------|-----------------------------|
+| Restore previous application version | Cloud Run revision rollback |
+| Persistent state modification        | Database migration          |
+| Versioned database migrations        | Flyway / Liquibase          |
+| Zero-downtime schema evolution       | Expand and Contract         |
+| Old and new revisions coexist        | Backward compatibility      |
+| Populate new database columns        | Backfill                    |
+| Destructive schema changes           | Potential data loss         |
+| Database disaster recovery           | Backup / PITR               |
+| Correct a committed migration        | Forward migration           |
+| Safe removal of obsolete columns     | Rollback window             |
+
+> Memory phrase: Roll back code, preserver data, expand first and contract last.
+
+> Key exam takeaway: Application rollback is a deployment operation, whereas database rollback is a state recovery operation.
+Design database migrations so that rolling back application code does not require rolling back the database.
+
+***
+
+**115. How would you design a deployment process that minimizes downtime and protects against breaking changes?**
+
+I would implement a progressive deployment pipeline using Cloud Build, Cloud Deploy and Cloud Run traffic splitting.
+
+Before deployment, I would execute automated integration, contract and security tests and ensure backward compatibility of
+database schemas, REST APIs and event schemas.
+
+I would gradually increase production traffic to the new revision based on predefined quality gates, while monitoring
+application and business metrics.
+
+If validation fails, I would roll back to the previous stable revision. Additionally, I would use feature flags to decouple 
+functionality releases from application deployments. 
+
+**Key exam cheat sheet**
+
+| Exam keyword                      | Think of                    |
+|-----------------------------------|-----------------------------|
+| Minimize deployment downtime      | Canary / blue-green         |
+| Detect incompatible REST APIs     | Contract testing            |
+| Database backward compatibility   | Expand and Contract         |
+| Event schema compatibility        | Schema evolution            |
+| Separate deployment from release  | Feature flags               |
+| Verify application initialization | Startup probes              |
+| Validate critical functionality   | Smoke tests                 |
+| Prevent interrupted requests      | Graceful shutdown           |
+| Metrics-driven promotion          | Quality gates               |
+| Automated progressive delivery    | Cloud Deploy                |
+| Fast application rollback         | Cloud Run traffic splitting |
+
+> Memory phrase: Test contracts, preserve compatibility, deploy gradually, monitor continuously and roll back safely.
+
+> Key exam takeaway: Canary deployment limits the impact of breaking changes. Backward compatibility and automated testing 
+help prevent them.
+
+***
+
+**116. What types of automated tests would you include in a CI/CD pipeline for a Spring Boot microservice?**
+
+I would implement a layered testing strategy including unit, integration, contract, acceptance, end-to-end and smoke tests.
+
+Additionally, I would include performance and resilience testing, static code analysis, dependency vulnerability scanning
+and container image scanning.
+
+I would execute fast tests early in Cloud Build and more expensive tests against deployed test environments. 
+
+Finally, I would use Cloud Deploy verification jobs and Cloud Monitoring metrics as production deployment quality gates.
+
+**Key exam cheat sheet**
+
+| Exam keyword                   | Think of           |
+|--------------------------------|--------------------|
+| Isolated business logic        | Unit tests         |
+| Real database interactions     | Testcontainers     |
+| Microservice API compatibility | Contract tests     |
+| Business requirements          | Acceptance tests   |
+| Complete business workflow     | End-to-end tests   |
+| Post-deployment validation     | Smoke tests        |
+| Latency and throughput         | Performance tests  |
+| Dependency failures            | Resilience tests   |
+| Source code security           | SAST               |
+| Dependency vulnerabilities     | SCA                |
+| Running application security   | DAST               |
+| Container vulnerabilities      | Artifact Analysis  |
+| Automated test execution       | Cloud Build        |
+| Deployment verification        | Cloud Deploy       |
+| Early defect detection         | Shift-left testing |
+
+> Memory phrase: Test logic, integration, contracts, workflows, performance and security before promoting to production.
+
+> Key exam takeaway: A mature CI/CD pipeline balances fast developer feedback with comprehensive production validation. 
+Detect defects early, but verify the actual deployed application before releasing it to users.
 
 
 
