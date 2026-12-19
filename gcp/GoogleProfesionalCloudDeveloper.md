@@ -5922,6 +5922,38 @@ cache.
 
 ***
 
+## TOP 1801–1825
+
+| Nr   | Niemiecki              | Angielski                         | Polski                                      |
+|------|------------------------|-----------------------------------|---------------------------------------------|
+| 1801 | berücksichtigen lassen | to allow to be taken into account | pozwalać na uwzględnienie                   |
+| 1802 | begründen              | to justify / to give reasons      | uzasadniać                                  |
+| 1803 | erläutern              | to explain / to elaborate         | objaśniać / wyjaśniać szczegółowo           |
+| 1804 | verdeutlichen          | to clarify / to illustrate        | unaoczniać / wyjaśniać                      |
+| 1805 | betonen                | to emphasize                      | podkreślać                                  |
+| 1806 | hervorheben            | to highlight / to emphasize       | uwydatniać / wyróżniać                      |
+| 1807 | erwähnen               | to mention                        | wspominać                                   |
+| 1808 | hinweisen              | to point out / to indicate        | wskazywać / zwracać uwagę                   |
+| 1809 | feststellen            | to establish / to determine       | stwierdzać / ustalać                        |
+| 1810 | feststellen lassen     | to have something determined      | zlecać ustalenie czegoś                     |
+| 1811 | nachweisen             | to demonstrate / to prove         | wykazywać / udowadniać                      |
+| 1812 | widerlegen             | to refute / to disprove           | obalać / podważać                           |
+| 1813 | hinterfragen           | to question critically            | kwestionować / poddawać krytycznej analizie |
+| 1814 | bezwecken              | to aim at / to intend             | mieć na celu                                |
+| 1815 | befürworten            | to support / to advocate          | popierać / opowiadać się za                 |
+| 1816 | einwenden              | to object / to raise an objection | zgłaszać zastrzeżenie                       |
+| 1817 | einräumen              | to concede / to admit             | przyznawać / dopuszczać                     |
+| 1818 | zugeben                | to admit / to acknowledge         | przyznawać się / przyznawać                 |
+| 1819 | bestreiten             | to deny / to dispute              | zaprzeczać / kwestionować                   |
+| 1820 | voraussetzen           | to presuppose / to require        | zakładać / wymagać                          |
+| 1821 | folgern                | to infer / to conclude            | wnioskować                                  |
+| 1822 | ableiten               | to derive / to deduce             | wyprowadzać / wnioskować                    |
+| 1823 | einschließen           | to include / to enclose           | obejmować / zawierać                        |
+| 1824 | ausschließen           | to exclude / to rule out          | wykluczać                                   |
+| 1825 | rechtfertigen          | to justify                        | usprawiedliwiać / uzasadniać                |
+
+***
+
 **110. How would you prevent vulnerable or unapproved container images from being deployed to production?**
 
 I would implement a secure CI/CD pipeline using Cloud Build, Artifact Registry and Artifact Analysis.
@@ -5973,6 +6005,38 @@ Cloud Deploy delivers.
 
 ***
 
+## TOP 1826–1850
+
+| Nr   | Niemiecki            | Angielski                           | Polski                                 |
+|------|----------------------|-------------------------------------|----------------------------------------|
+| 1826 | bewältigen           | to cope with / to overcome          | radzić sobie z / przezwyciężać         |
+| 1827 | überwinden           | to overcome                         | pokonywać / przezwyciężać              |
+| 1828 | meistern             | to master / to cope with            | opanowywać / radzić sobie              |
+| 1829 | anstreben            | to strive for / to pursue           | dążyć do czegoś                        |
+| 1830 | erzielen             | to achieve / to obtain              | osiągać / uzyskiwać                    |
+| 1831 | fördern              | to promote / to foster              | wspierać / wspomagać rozwój            |
+| 1832 | fordern              | to demand / to challenge            | żądać / stawiać wymagania              |
+| 1833 | auffordern           | to request / to urge                | wzywać / nakłaniać                     |
+| 1834 | vermitteln           | to convey / to mediate              | przekazywać / pośredniczyć             |
+| 1835 | erwerben             | to acquire / to obtain              | nabywać / zdobywać                     |
+| 1836 | aneignen             | to acquire / to appropriate         | przyswajać sobie / przywłaszczać sobie |
+| 1837 | erweitern            | to expand / to extend               | rozszerzać / poszerzać                 |
+| 1838 | vertiefen            | to deepen                           | pogłębiać                              |
+| 1839 | verstärken           | to strengthen / to intensify        | wzmacniać / nasilać                    |
+| 1840 | verringern           | to decrease / to reduce             | zmniejszać                             |
+| 1841 | beschleunigen        | to accelerate                       | przyspieszać                           |
+| 1842 | verzögern            | to delay                            | opóźniać                               |
+| 1843 | beeinträchtigen      | to impair / to adversely affect     | pogarszać / negatywnie wpływać         |
+| 1844 | gefährden            | to endanger / to jeopardize         | zagrażać / narażać                     |
+| 1845 | gewährleisten lassen | to have something ensured           | zlecać zapewnienie czegoś              |
+| 1846 | sicherstellen        | to ensure / to make sure            | zapewniać / upewniać się               |
+| 1847 | bewahren             | to preserve / to retain             | zachowywać / chronić                   |
+| 1848 | beseitigen           | to eliminate / to remove            | usuwać / eliminować                    |
+| 1849 | verzichten müssen    | to have to do without               | musieć z czegoś zrezygnować            |
+| 1850 | veranlassen          | to arrange / to cause / to initiate | zarządzać / powodować / inicjować      |
+
+***
+
 **111. What is the difference between rolling, blue-green, and canary deployments?**
 
 Rolling deployments gradually replace existing application instances with new ones while maintaining availability.
@@ -6002,6 +6066,38 @@ it based on monitoring and validation results.
 
 > Key exam takeaway: Rolling controls instance replacement, blue-green controls environment switching, and canary controls
 risk through progressive user exposure.
+
+***
+
+## TOP 1851–1875
+
+| Nr   | Niemiecki         | Angielski                       | Polski                                |
+|------|-------------------|---------------------------------|---------------------------------------|
+| 1851 | anspruchsvoll     | demanding / sophisticated       | wymagający / ambitny                  |
+| 1852 | herausfordernd    | challenging                     | stanowiący wyzwanie                   |
+| 1853 | umfangreich       | extensive / comprehensive       | obszerny / rozległy                   |
+| 1854 | vielfältig        | diverse / varied                | różnorodny                            |
+| 1855 | vielseitig        | versatile / multifaceted        | wszechstronny / wielostronny          |
+| 1856 | komplex           | complex                         | złożony / skomplikowany               |
+| 1857 | kompliziert       | complicated                     | skomplikowany                         |
+| 1858 | eindeutig         | unambiguous / clear             | jednoznaczny                          |
+| 1859 | mehrdeutig        | ambiguous                       | wieloznaczny / niejednoznaczny        |
+| 1860 | nachvollziehbar   | comprehensible / understandable | zrozumiały / możliwy do prześledzenia |
+| 1861 | überzeugend       | convincing / persuasive         | przekonujący                          |
+| 1862 | glaubwürdig       | credible / trustworthy          | wiarygodny                            |
+| 1863 | fragwürdig        | questionable / dubious          | wątpliwy / budzący zastrzeżenia       |
+| 1864 | widersprüchlich   | contradictory / inconsistent    | sprzeczny / niespójny                 |
+| 1865 | zutreffend        | accurate / applicable           | trafny / zgodny z prawdą              |
+| 1866 | angemessen        | appropriate / adequate          | odpowiedni / stosowny                 |
+| 1867 | unangemessen      | inappropriate / inadequate      | nieodpowiedni / niestosowny           |
+| 1868 | erforderlich sein | to be required                  | być wymaganym                         |
+| 1869 | unvermeidlich     | inevitable / unavoidable        | nieunikniony                          |
+| 1870 | außergewöhnlich   | exceptional / extraordinary     | wyjątkowy / niezwykły                 |
+| 1871 | bemerkenswert     | remarkable / noteworthy         | godny uwagi                           |
+| 1872 | erheblich         | considerable / substantial      | znaczny / istotny                     |
+| 1873 | geringfügig       | minor / negligible              | nieznaczny / niewielki                |
+| 1874 | ausschlaggebend   | decisive / determining          | rozstrzygający / decydujący           |
+| 1875 | maßgeblich        | authoritative / crucial         | miarodajny / kluczowy                 |
 
 ***
 
@@ -6038,6 +6134,38 @@ are separate mechanisms.
 
 ***
 
+## TOP 1876–1900
+
+| Nr   | Niemiecki       | Angielski                       | Polski                                    |
+|------|-----------------|---------------------------------|-------------------------------------------|
+| 1876 | dementsprechend | accordingly                     | odpowiednio / stosownie do tego           |
+| 1877 | demzufolge      | consequently / therefore        | w konsekwencji / w związku z tym          |
+| 1878 | folglich        | consequently / hence            | w konsekwencji / zatem                    |
+| 1879 | somit           | thus / therefore                | tym samym / zatem                         |
+| 1880 | infolgedessen   | as a consequence / consequently | wskutek tego / w następstwie tego         |
+| 1881 | demnach         | accordingly / therefore         | zatem / według tego                       |
+| 1882 | hingegen        | by contrast / whereas           | natomiast / w przeciwieństwie do tego     |
+| 1883 | dennoch         | nevertheless / nonetheless      | niemniej jednak / mimo to                 |
+| 1884 | vielmehr        | rather / instead                | raczej / wręcz przeciwnie                 |
+| 1885 | andernfalls     | otherwise                       | w przeciwnym razie                        |
+| 1886 | andernorts      | elsewhere                       | gdzie indziej                             |
+| 1887 | diesbezüglich   | in this regard                  | w tym zakresie / w tej kwestii            |
+| 1888 | insofern        | insofar / to that extent        | o tyle / w tym zakresie                   |
+| 1889 | inwiefern       | to what extent / in what way    | w jakim stopniu / pod jakim względem      |
+| 1890 | gegebenenfalls  | if necessary / where applicable | w razie potrzeby / ewentualnie            |
+| 1891 | gegebenenorts   | at the given location           | w danym miejscu                           |
+| 1892 | keineswegs      | by no means                     | bynajmniej / w żadnym wypadku             |
+| 1893 | durchaus        | quite / certainly / indeed      | jak najbardziej / całkiem                 |
+| 1894 | zweifellos      | undoubtedly                     | niewątpliwie / bez wątpienia              |
+| 1895 | offensichtlich  | obviously / evidently           | oczywiście / ewidentnie                   |
+| 1896 | ausdrücklich    | explicitly / expressly          | wyraźnie / jednoznacznie                  |
+| 1897 | ausschließlich  | exclusively / solely            | wyłącznie                                 |
+| 1898 | überwiegend     | predominantly / mostly          | przeważnie / w większości                 |
+| 1899 | zunehmend       | increasingly                    | coraz bardziej / w coraz większym stopniu |
+| 1900 | langfristig     | long-term / in the long run     | długoterminowy / długofalowo              |
+
+***
+
 **113. How would you implement a canary deployment for a Java REST API?**
 
 I would implement a canary deployment using Cloud Deploy and Cloud Run revision-based traffic splitting.
@@ -6068,6 +6196,38 @@ If validation fails, I would stop the rollout and redirect traffic to the previo
 
 > Key exam takeaway: Canary deployment is not simply a gradual deployment. It is a metrics-driven, progressive delivery
 strategy designed to minimize the blast radius of application defects.
+
+***
+
+## TOP 1901–1925
+
+| Nr   | Niemiecki           | Angielski                              | Polski                          |
+|------|---------------------|----------------------------------------|---------------------------------|
+| 1901 | auf jeden Fall      | definitely / in any case               | w każdym razie / zdecydowanie   |
+| 1902 | auf keinen Fall     | under no circumstances                 | w żadnym wypadku                |
+| 1903 | im Grunde genommen  | basically / fundamentally              | w gruncie rzeczy                |
+| 1904 | im Allgemeinen      | generally / in general                 | ogólnie rzecz biorąc            |
+| 1905 | in der Regel        | as a rule / usually                    | z reguły                        |
+| 1906 | in der Tat          | indeed / in fact                       | rzeczywiście / istotnie         |
+| 1907 | im Prinzip          | in principle                           | w zasadzie                      |
+| 1908 | im Voraus           | in advance                             | z wyprzedzeniem / z góry        |
+| 1909 | im Nachhinein       | in hindsight / afterwards              | po fakcie / z perspektywy czasu |
+| 1910 | im Laufe der Zeit   | over time                              | z biegiem czasu                 |
+| 1911 | von Zeit zu Zeit    | from time to time                      | od czasu do czasu               |
+| 1912 | ab und zu           | now and then                           | od czasu do czasu               |
+| 1913 | nach wie vor        | still / as before                      | nadal / w dalszym ciągu         |
+| 1914 | hin und wieder      | every now and then                     | co jakiś czas                   |
+| 1915 | früher oder später  | sooner or later                        | prędzej czy później             |
+| 1916 | früher als erwartet | earlier than expected                  | wcześniej niż oczekiwano        |
+| 1917 | nach und nach       | gradually / little by little           | stopniowo / krok po kroku       |
+| 1918 | Schritt für Schritt | step by step                           | krok po kroku                   |
+| 1919 | Tag für Tag         | day after day                          | dzień po dniu                   |
+| 1920 | auf Dauer           | in the long run / permanently          | na dłuższą metę / na stałe      |
+| 1921 | vor allem           | above all / especially                 | przede wszystkim                |
+| 1922 | unter anderem       | among other things                     | między innymi                   |
+| 1923 | unter Umständen     | possibly / under certain circumstances | w pewnych okolicznościach       |
+| 1924 | je nach             | depending on                           | w zależności od                 |
+| 1925 | so gut wie          | practically / almost                   | praktycznie / niemal            |
 
 ***
 
@@ -6102,6 +6262,38 @@ rollbacks.
 
 > Key exam takeaway: Application rollback is a deployment operation, whereas database rollback is a state recovery operation.
 Design database migrations so that rolling back application code does not require rolling back the database.
+
+***
+
+## TOP 1926–1950
+
+| Nr   | Niemiecki             | Angielski                         | Polski                                  |
+|------|-----------------------|-----------------------------------|-----------------------------------------|
+| 1926 | keine Ahnung haben    | to have no idea                   | nie mieć pojęcia                        |
+| 1927 | Bescheid wissen       | to be informed / to know          | wiedzieć / być poinformowanym           |
+| 1928 | Bescheid geben        | to let someone know               | dawać znać                              |
+| 1929 | recht haben           | to be right                       | mieć rację                              |
+| 1930 | unrecht haben         | to be wrong                       | nie mieć racji                          |
+| 1931 | Glück haben           | to be lucky                       | mieć szczęście                          |
+| 1932 | Pech haben            | to be unlucky                     | mieć pecha                              |
+| 1933 | Lust auf etwas haben  | to feel like something            | mieć na coś ochotę                      |
+| 1934 | es eilig haben        | to be in a hurry                  | spieszyć się                            |
+| 1935 | es satt haben         | to be fed up                      | mieć czegoś dość                        |
+| 1936 | sich Zeit nehmen      | to take one's time                | poświęcić sobie czas / nie spieszyć się |
+| 1937 | sich Mühe geben       | to make an effort                 | starać się / przykładać się             |
+| 1938 | sich Sorgen machen    | to worry                          | martwić się                             |
+| 1939 | sich Gedanken machen  | to think something over           | zastanawiać się / rozmyślać             |
+| 1940 | sich etwas merken     | to remember something             | zapamiętywać coś                        |
+| 1941 | sich etwas vornehmen  | to intend to do something         | postanawiać coś zrobić                  |
+| 1942 | sich etwas überlegen  | to think something over           | przemyśleć coś                          |
+| 1943 | in Ordnung sein       | to be all right                   | być w porządku                          |
+| 1944 | außer Betrieb sein    | to be out of order                | być nieczynnym / niesprawnym            |
+| 1945 | zur Verfügung stehen  | to be available                   | być do dyspozycji                       |
+| 1946 | zur Verfügung stellen | to make available                 | udostępniać / oddawać do dyspozycji     |
+| 1947 | in der Lage sein      | to be able to                     | być w stanie                            |
+| 1948 | infrage kommen        | to be an option                   | wchodzić w grę                          |
+| 1949 | eine Rolle spielen    | to play a role / to matter        | odgrywać rolę / mieć znaczenie          |
+| 1950 | Wert auf etwas legen  | to attach importance to something | przywiązywać do czegoś wagę             |
 
 ***
 
@@ -6141,6 +6333,38 @@ help prevent them.
 
 ***
 
+## TOP 1951–1975
+
+| Nr   | Niemiecki                              | Angielski                            | Polski                                          |
+|------|----------------------------------------|--------------------------------------|-------------------------------------------------|
+| 1951 | die Nase voll haben                    | to be fed up                         | mieć czegoś po dziurki w nosie                  |
+| 1952 | die Daumen drücken                     | to keep one's fingers crossed        | trzymać kciuki                                  |
+| 1953 | den Kopf verlieren                     | to lose one's head                   | stracić głowę / panowanie nad sobą              |
+| 1954 | einen kühlen Kopf bewahren             | to keep a cool head                  | zachować zimną krew                             |
+| 1955 | etwas im Kopf haben                    | to have something in mind            | mieć coś w głowie                               |
+| 1956 | auf dem Schlauch stehen                | to be unable to understand           | nie móc czegoś pojąć                            |
+| 1957 | nur Bahnhof verstehen                  | to understand nothing at all         | kompletnie nic nie rozumieć                     |
+| 1958 | Tomaten auf den Augen haben            | to fail to see the obvious           | nie dostrzegać oczywistych rzeczy               |
+| 1959 | um den heißen Brei herumreden          | to beat around the bush              | owijać w bawełnę                                |
+| 1960 | ins Schwarze treffen                   | to hit the nail on the head          | trafić w sedno                                  |
+| 1961 | den Nagel auf den Kopf treffen         | to hit the nail on the head          | trafić w sedno                                  |
+| 1962 | aus einer Mücke einen Elefanten machen | to make a mountain out of a molehill | robić z igły widły                              |
+| 1963 | zwei Fliegen mit einer Klappe schlagen | to kill two birds with one stone     | upiec dwie pieczenie na jednym ogniu            |
+| 1964 | die Katze aus dem Sack lassen          | to let the cat out of the bag        | wyjawić tajemnicę                               |
+| 1965 | die Katze im Sack kaufen               | to buy a pig in a poke               | kupować kota w worku                            |
+| 1966 | den Faden verlieren                    | to lose one's train of thought       | zgubić wątek                                    |
+| 1967 | auf dem Holzweg sein                   | to be on the wrong track             | być w błędzie / iść złym tropem                 |
+| 1968 | über den eigenen Schatten springen     | to overcome one's inhibitions        | przełamać własne opory                          |
+| 1969 | ins kalte Wasser springen              | to jump in at the deep end           | rzucić się na głęboką wodę                      |
+| 1970 | am Ball bleiben                        | to keep at it / to stay on the ball  | nie odpuszczać / wytrwale działać               |
+| 1971 | die Ärmel hochkrempeln                 | to roll up one's sleeves             | zakasać rękawy                                  |
+| 1972 | alles unter einen Hut bringen          | to juggle everything                 | pogodzić wszystko ze sobą                       |
+| 1973 | jemandem unter die Arme greifen        | to lend someone a helping hand       | wyciągnąć do kogoś pomocną dłoń                 |
+| 1974 | auf eigenen Beinen stehen              | to stand on one's own two feet       | stać na własnych nogach                         |
+| 1975 | den Wald vor lauter Bäumen nicht sehen | to miss the forest for the trees     | nie dostrzegać całości przez nadmiar szczegółów |
+
+***
+
 **116. What types of automated tests would you include in a CI/CD pipeline for a Spring Boot microservice?**
 
 I would implement a layered testing strategy including unit, integration, contract, acceptance, end-to-end and smoke tests.
@@ -6176,6 +6400,671 @@ Finally, I would use Cloud Deploy verification jobs and Cloud Monitoring metrics
 
 > Key exam takeaway: A mature CI/CD pipeline balances fast developer feedback with comprehensive production validation. 
 Detect defects early, but verify the actual deployed application before releasing it to users.
+
+***
+
+## TOP 1976–2000
+
+| Nr   | Niemiecki                    | Angielski                            | Polski                                 |
+|------|------------------------------|--------------------------------------|----------------------------------------|
+| 1976 | meiner Meinung nach          | in my opinion                        | moim zdaniem                           |
+| 1977 | meines Erachtens             | in my view                           | według mnie / moim zdaniem             |
+| 1978 | aus meiner Sicht             | from my perspective                  | z mojego punktu widzenia               |
+| 1979 | soweit ich weiß              | as far as I know                     | o ile wiem                             |
+| 1980 | soweit ich mich erinnere     | as far as I remember                 | o ile pamiętam                         |
+| 1981 | ehrlich gesagt               | frankly speaking / honestly          | szczerze mówiąc                        |
+| 1982 | genau genommen               | strictly speaking                    | ściśle rzecz biorąc                    |
+| 1983 | anders ausgedrückt           | in other words                       | inaczej mówiąc                         |
+| 1984 | kurz gesagt                  | in short                             | krótko mówiąc                          |
+| 1985 | mit anderen Worten           | in other words                       | innymi słowy                           |
+| 1986 | was mich betrifft            | as far as I am concerned             | jeśli o mnie chodzi                    |
+| 1987 | was das angeht               | as far as that is concerned          | jeśli o to chodzi                      |
+| 1988 | es kommt darauf an           | it depends                           | to zależy                              |
+| 1989 | es geht darum, dass ...      | the point is that ...                | chodzi o to, że ...                    |
+| 1990 | davon ausgehen, dass ...     | to assume that ...                   | zakładać, że ...                       |
+| 1991 | den Eindruck haben, dass ... | to have the impression that ...      | mieć wrażenie, że ...                  |
+| 1992 | der Ansicht sein, dass ...   | to be of the opinion that ...        | być zdania, że ...                     |
+| 1993 | etwas in Betracht ziehen     | to take something into consideration | brać coś pod uwagę                     |
+| 1994 | etwas in Kauf nehmen         | to accept an undesirable consequence | godzić się na niepożądane konsekwencje |
+| 1995 | etwas zur Kenntnis nehmen    | to take note of something            | przyjmować coś do wiadomości           |
+| 1996 | etwas in Anspruch nehmen     | to make use of something             | korzystać z czegoś                     |
+| 1997 | etwas zum Ausdruck bringen   | to express something                 | wyrażać coś                            |
+| 1998 | etwas in die Tat umsetzen    | to put something into practice       | wcielać coś w życie                    |
+| 1999 | den Überblick behalten       | to keep track of things              | zachowywać orientację w sytuacji       |
+| 2000 | Übung macht den Meister      | practice makes perfect               | praktyka czyni mistrza                 |
+
+***
+
+**117. How would you test integration with Pub/Sub, Cloud SQL, and Cloud Storage?**
+
+I would use Testcontainers with PostgreSQL or MySQL for Cloud SQL integration testing, the official Pub/Sub emulator for
+messaging and Fake GCS Server for Cloud Storage operations.
+
+These tests would run automatically in Cloud Build.
+
+Additionally, I would deploy the application to an isolated Google Cloud test environment to validate real service integration,
+IAM permissions, authentication and networking.
+
+I would use dedicated test resources and ensure reliable cleanup after test execution.
+
+**Key exam cheat sheet**
+
+| Exam keyword                   | Think of                       |
+|--------------------------------|--------------------------------|
+| Isolated integration testing   | Testcontainers                 |
+| Local Pub/Sub testing          | Pub/Sub emulator               |
+| Local PostgreSQL testing       | PostgreSQL Testcontainers      |
+| Local Cloud Storage simulation | Fake GCS Server                |
+| Emulator authentication        | `NoCredentialsProvider`        |
+| Real IAM permission validation | Dedicated GCP test environment |
+| Database migration testing     | Flyway / Liquibase             |
+| Duplicate message processing   | Idempotency tests              |
+| Automated integration testing  | Cloud Build                    |
+| Real managed-service behavior  | Cloud integration tests        |
+| Test environment isolation     | Separate GCP project           |
+| Temporary test resources       | Automated cleanup              |
+
+> Memory phrase: Emulate locally, integrate in the cloud, validate permissions and clean up resources.
+
+> Key exam takeaway: Emulators validate application behavior, while real cloud integration tests validate infrastructure,
+security and managed-service behavior. Both are complementary.
+
+***
+
+## TOP 2001–2025
+
+| Nr   | Niemiecki        | Angielski                         | Polski                    |
+|------|------------------|-----------------------------------|---------------------------|
+| 2001 | der Haushalt     | household                         | gospodarstwo domowe       |
+| 2002 | die Einrichtung  | furnishings / interior furnishing | wyposażenie / umeblowanie |
+| 2003 | die Möbel        | furniture                         | meble                     |
+| 2004 | der Sessel       | armchair                          | fotel                     |
+| 2005 | das Regal        | shelf / shelving unit             | półka / regał             |
+| 2006 | die Kommode      | chest of drawers                  | komoda                    |
+| 2007 | die Schublade    | drawer                            | szuflada                  |
+| 2008 | der Schreibtisch | desk                              | biurko                    |
+| 2009 | der Nachttisch   | bedside table                     | stolik nocny              |
+| 2010 | der Spiegel      | mirror                            | lustro                    |
+| 2011 | der Teppich      | carpet / rug                      | dywan                     |
+| 2012 | der Vorhang      | curtain                           | zasłona                   |
+| 2013 | das Rollo        | roller blind                      | roleta                    |
+| 2014 | das Kissen       | pillow / cushion                  | poduszka                  |
+| 2015 | die Bettwäsche   | bed linen                         | pościel                   |
+| 2016 | das Bettlaken    | bed sheet                         | prześcieradło             |
+| 2017 | die Bettdecke    | duvet / blanket                   | kołdra                    |
+| 2018 | die Matratze     | mattress                          | materac                   |
+| 2019 | der Kleiderbügel | clothes hanger                    | wieszak na ubrania        |
+| 2020 | die Garderobe    | coat rack / cloakroom             | wieszak / garderoba       |
+| 2021 | die Heizung      | heating / heating system          | ogrzewanie                |
+| 2022 | der Heizkörper   | radiator                          | grzejnik                  |
+| 2023 | die Klimaanlage  | air conditioning                  | klimatyzacja              |
+| 2024 | der Ventilator   | fan                               | wentylator                |
+| 2025 | die Beleuchtung  | lighting                          | oświetlenie               |
+
+***
+
+**118. How would you manage configuration differences between development, staging, and production?**
+
+I would use Spring Profiles to manage application-specific configuration differences and externalize environment-dependent
+values using Cloud Run environment variables.
+
+Sensitive configuration would be stored in Secret Manager and accessed through dedicated service accounts with least-privilege
+permissions.
+
+I would isolate development, staging and production using separate Google Cloud projects and manage infrastructure consistency
+using Terraform.
+
+Finally, I would promote the same immutable container image across all environments without rebuilding it.
+
+**Key exam cheat sheet**
+
+| Exam keyword                           | Think of                         |
+|----------------------------------------|----------------------------------|
+| Spring environment selection           | Spring Profiles                  |
+| Activate Spring profile                | `SPRING_PROFILES_ACTIVE`         |
+| Environment-specific configuration     | Environment variables            |
+| Sensitive configuration                | Secret Manager                   |
+| Configuration outside application code | Externalized configuration       |
+| Environment isolation                  | Separate GCP projects            |
+| Environment-specific permissions       | Dedicated service accounts       |
+| Consistent infrastructure              | Terraform                        |
+| Environment promotion                  | Cloud Deploy                     |
+| Identical artifact across environments | Immutable image digest           |
+| Separate deployment from release       | Feature flags                    |
+| Twelve-factor application              | Configuration in the environment |
+
+> Memory phrase: Build once, configure externally, isolate environments and protect secrets.
+
+> Key exam takeaway: Application code should remain identical across environments. 
+
+***
+
+## TOP 2026–2050
+
+| Nr   | Niemiecki          | Angielski           | Polski                           |
+|------|--------------------|---------------------|----------------------------------|
+| 2026 | das Haushaltsgerät | household appliance | urządzenie gospodarstwa domowego |
+| 2027 | der Geschirrspüler | dishwasher          | zmywarka                         |
+| 2028 | der Herd           | stove / cooker      | kuchenka                         |
+| 2029 | der Backofen       | oven                | piekarnik                        |
+| 2030 | die Mikrowelle     | microwave           | mikrofalówka                     |
+| 2031 | der Wasserkocher   | electric kettle     | czajnik elektryczny              |
+| 2032 | die Kaffeemaschine | coffee machine      | ekspres do kawy                  |
+| 2033 | der Toaster        | toaster             | toster                           |
+| 2034 | das Gefrierfach    | freezer compartment | komora zamrażarki                |
+| 2035 | die Gefriertruhe   | chest freezer       | zamrażarka skrzyniowa            |
+| 2036 | der Staubsauger    | vacuum cleaner      | odkurzacz                        |
+| 2037 | das Bügeleisen     | iron                | żelazko                          |
+| 2038 | das Bügelbrett     | ironing board       | deska do prasowania              |
+| 2039 | der Wäschetrockner | tumble dryer        | suszarka bębnowa                 |
+| 2040 | der Wäscheständer  | drying rack         | suszarka na pranie               |
+| 2041 | der Föhn           | hair dryer          | suszarka do włosów               |
+| 2042 | die Badewanne      | bathtub             | wanna                            |
+| 2043 | die Dusche         | shower              | prysznic                         |
+| 2044 | das Waschbecken    | washbasin / sink    | umywalka                         |
+| 2045 | der Wasserhahn     | tap / faucet        | kran                             |
+| 2046 | der Abfluss        | drain               | odpływ                           |
+| 2047 | das Handtuch       | towel               | ręcznik                          |
+| 2048 | die Seife          | soap                | mydło                            |
+| 2049 | die Zahnbürste     | toothbrush          | szczoteczka do zębów             |
+| 2050 | die Zahnpasta      | toothpaste          | pasta do zębów                   |
+
+***
+
+**119. What is the role of infrastructure as code, and how would you use Terraform to provision Google Cloud resources?**
+
+Infrastructure as Code enables declarative, reproducible and version controlled infrastructure management.
+
+I would use Terraform with the Google Cloud provider to provision resources such as Cloud Run services, Pub/Sub topics,
+Cloud SQL databases and IAM permissions.
+
+I would use reusable modules and environment-specific variables, store Terraform state securely in Cloud Storage and 
+integrate validation, planning and approved infrastructure changes into a Cloud Build pipeline.
+
+**Terraform workflow**
+
+| Command            | Responsibility                       |
+|--------------------|--------------------------------------|
+| terraform init     | Initialize providers and backend     |
+| terraform fmt      | Standardize configuration formatting |
+| terraform validate | Validate configuration               | 
+| terraform plan     | Preview infrastructure changes       |
+| terraform apply    | Execute infrastructure changes       |
+| terraform destroy  | Remove managed infrastructure        |
+
+**Key exam cheat sheet**
+
+| Exam keyword                           | Think of               |
+|----------------------------------------|------------------------|
+| Version-controlled infrastructure      | Infrastructure as Code |
+| Declarative resource provisioning      | Terraform              |
+| Terraform configuration language       | HCL                    |
+| Google Cloud resource management       | Google provider        |
+| Preview infrastructure changes         | terraform plan         |
+| Execute infrastructure changes         | terraform apply        |
+| Resource mapping                       | Terraform state        |
+| Shared remote state                    | GCS backend            |
+| Prevent concurrent state modifications | State locking          |
+| State recovery                         | Bucket versioning      |
+| Reusable infrastructure definitions    | Terraform modules      |
+| Environment-specific configuration     | Input variables        |
+| Manual infrastructure modifications    | Configuration drift    |
+| Automated infrastructure provisioning  | Cloud Build            |
+| Keyless Terraform authentication       | ADC                    |
+
+> Memory phrase: Declare, version, validate, plan, approve, apply and protect state.
+
+> Key exam takeaway: Terraform is not simply a deployment tool. It manages infrastructure lifecycle by reconciling
+declared configuration, Terraform state and actual cloud resources.
+
+***
+
+## TOP 2051–2075
+
+| Nr   | Niemiecki            | Angielski               | Polski                   |
+|------|----------------------|-------------------------|--------------------------|
+| 2051 | die Hausarbeit       | housework               | prace domowe             |
+| 2052 | die Reinigung        | cleaning                | czyszczenie / sprzątanie |
+| 2053 | das Reinigungsmittel | cleaning product        | środek czyszczący        |
+| 2054 | das Waschmittel      | laundry detergent       | środek do prania         |
+| 2055 | das Spülmittel       | dishwashing liquid      | płyn do mycia naczyń     |
+| 2056 | der Weichspüler      | fabric softener         | płyn do płukania tkanin  |
+| 2057 | der Schwamm          | sponge                  | gąbka                    |
+| 2058 | der Lappen           | cleaning cloth / rag    | ścierka / szmatka        |
+| 2059 | der Besen            | broom                   | miotła                   |
+| 2060 | der Wischmopp        | mop                     | mop                      |
+| 2061 | der Eimer            | bucket                  | wiadro                   |
+| 2062 | die Kehrschaufel     | dustpan                 | szufelka                 |
+| 2063 | der Mülleimer        | rubbish bin / trash can | kosz na śmieci           |
+| 2064 | der Müllbeutel       | rubbish bag / trash bag | worek na śmieci          |
+| 2065 | der Staub            | dust                    | kurz                     |
+| 2066 | der Schmutz          | dirt                    | brud                     |
+| 2067 | der Fleck            | stain / spot            | plama                    |
+| 2068 | die Wäsche           | laundry                 | pranie / bielizna        |
+| 2069 | das Geschirr         | dishes / crockery       | naczynia                 |
+| 2070 | staubsaugen          | to vacuum               | odkurzać                 |
+| 2071 | fegen                | to sweep                | zamiatać                 |
+| 2072 | wischen              | to wipe / to mop        | wycierać / myć mopem     |
+| 2073 | bügeln               | to iron                 | prasować                 |
+| 2074 | trocknen             | to dry                  | suszyć / schnąć          |
+| 2075 | lüften               | to ventilate / to air   | wietrzyć                 |
+
+***
+
+**120. How would you implement deployment approvals and prevent unauthorized production releases?**
+
+I would configure Cloud Deploy with mandatory production target approvals and implement separation of duties using IAM. 
+
+Only authorized approvers would be permitted to approve production rollouts, while dedicated deployment service accounts
+would execute deployments.
+
+I would restrict direct production deployment permissions and enforce trusted container image policies using Binary
+Authorization.
+
+Additionally, I could integrate ServiceNow for enterprise change management and use Cloud Audit Logs to maintain an audit trail.
+
+**Key exam cheat sheet**
+
+| Exam keyword                       | Think of                  |
+|------------------------------------|---------------------------|
+| Mandatory production approval      | Cloud Deploy              |
+| Enable target approval             | `requireApproval: true`   |
+| Authorized deployment approver     | Cloud Deploy Approver     |
+| Create application releases        | Cloud Deploy Releaser     |
+| Separate approval and execution    | Separation of duties      |
+| Enterprise change management       | ServiceNow                |
+| Prevent pipeline bypass            | Least-privilege IAM       |
+| Prevent untrusted image deployment | Binary Authorization      |
+| Deployment execution identity      | Dedicated service account |
+| Compliance evidence                | Cloud Audit Logs          |
+| Previously validated artifact      | Immutable image digest    |
+
+> Memory phrase: Build, validate, approve, enforce, deploy and audit.
+
+> Key exam takeaway: Approvals gets control who authorizes, IAM controls who can deploy, and Binary Authorization controls
+which images can be deployed.
+
+| General engineering concept   | GCP-specific solution        |
+|-------------------------------|------------------------------|
+| Automated integration testing | Cloud Build and emulators    |
+| Environment isolation         | Separate GCP projects        |
+| Sensitive configuration       | Secret Manager               |
+| Remote Terraform state        | Cloud Storage backend        |
+| Production approval           | Cloud Deploy                 |
+| Deployment security           | IAM and Binary Authorization |
+| Compliance auditing           | Cloud Audit Logs             |
+
+***
+
+## TOP 2076–2100
+
+| Nr   | Niemiecki           | Angielski                | Polski                  |
+|------|---------------------|--------------------------|-------------------------|
+| 2076 | das Werkzeug        | tool                     | narzędzie               |
+| 2077 | der Hammer          | hammer                   | młotek                  |
+| 2078 | der Schraubendreher | screwdriver              | śrubokręt               |
+| 2079 | die Zange           | pliers                   | szczypce / kombinerki   |
+| 2080 | die Bohrmaschine    | drill                    | wiertarka               |
+| 2081 | der Akkuschrauber   | cordless screwdriver     | wkrętarka akumulatorowa |
+| 2082 | die Säge            | saw                      | piła                    |
+| 2083 | die Schraube        | screw                    | śruba / wkręt           |
+| 2084 | der Nagel           | nail                     | gwóźdź                  |
+| 2085 | der Dübel           | wall plug / anchor       | kołek rozporowy         |
+| 2086 | das Maßband         | measuring tape           | taśma miernicza         |
+| 2087 | die Wasserwaage     | spirit level             | poziomica               |
+| 2088 | die Leiter          | ladder                   | drabina                 |
+| 2089 | der Klebstoff       | adhesive / glue          | klej                    |
+| 2090 | das Klebeband       | adhesive tape            | taśma klejąca           |
+| 2091 | der Pinsel          | paintbrush               | pędzel                  |
+| 2092 | die Farbrolle       | paint roller             | wałek malarski          |
+| 2093 | die Tapete          | wallpaper                | tapeta                  |
+| 2094 | die Fliese          | tile                     | płytka / kafelek        |
+| 2095 | die Renovierung     | renovation               | remont / renowacja      |
+| 2096 | renovieren          | to renovate              | remontować / odnawiać   |
+| 2097 | bohren              | to drill                 | wiercić                 |
+| 2098 | schrauben           | to screw                 | przykręcać / wkręcać    |
+| 2099 | kleben              | to glue / to stick       | kleić / przyklejać      |
+| 2100 | montieren           | to assemble / to install | montować                |
+
+***
+
+## Field 5.5 — Follow-up Challenges.
+
+**121. Your Cloud Build pipeline takes 25 minutes to build and deploy a Java application. How would you investigate and optimize it?**
+
+I would investigate Cloud Build step execution times and logs to identify bottlenecks.
+
+I would optimize dependency downloads using persistent Maven caching, reuse Docker layers through Artifact Registry and 
+parallelize independent build steps using `waitFor`.
+
+For CPU-intensive compilation, I would benchmark higher-CPU build machines.
+
+Additionally, I would separate expensive performance and resilience tests into dedicated pipelines while retaining
+mandatory production quality gates.
+
+Finally, I would measure build duration and cost before and after each optimization.
+
+**Key exam cheat sheet**
+
+| Exam keyword                        | Think of                    |
+|-------------------------------------|-----------------------------|
+| Identify slow build steps           | Build history and logs      |
+| Longest dependent execution path    | Critical path               |
+| Repeated Maven downloads            | Persistent dependency cache |
+| Cache across separate builds        | Cloud Storage               |
+| Repeated Docker layer creation      | Registry-backed cache       |
+| Independent build steps             | `waitFor`                   |
+| CPU-intensive compilation           | High-CPU machine type       |
+| Expensive performance tests         | Dedicated testing pipeline  |
+| Faster developer feedback           | Shift-left testing          |
+| Repeated artifact creation          | Build once, deploy many     |
+| Validate optimization effectiveness | Benchmarking                |
+
+> Memory phrase: Measure fit, cache dependencies, reuse layers, parallelize execution and separate expensive tests.
+
+> Key exam takeaway: Optimize the pipeline's critical path without sacrificing deployment quality. Moving tests is often
+beneficial; eliminating necessary validation is not.
+
+***
+
+## TOP 2101–2120
+
+| Nr   | Niemiecki        | Angielski                | Polski               |
+|------|------------------|--------------------------|----------------------|
+| 2101 | das Lebensmittel | food product / foodstuff | artykuł spożywczy    |
+| 2102 | die Zutat        | ingredient               | składnik             |
+| 2103 | die Ernährung    | nutrition / diet         | odżywianie           |
+| 2104 | das Mehl         | flour                    | mąka                 |
+| 2105 | der Zucker       | sugar                    | cukier               |
+| 2106 | das Salz         | salt                     | sól                  |
+| 2107 | das Öl           | oil                      | olej                 |
+| 2108 | das Olivenöl     | olive oil                | oliwa z oliwek       |
+| 2109 | der Essig        | vinegar                  | ocet                 |
+| 2110 | der Honig        | honey                    | miód                 |
+| 2111 | die Sahne        | cream                    | śmietana / śmietanka |
+| 2112 | der Joghurt      | yogurt                   | jogurt               |
+| 2113 | der Quark        | quark / curd cheese      | twaróg               |
+| 2114 | die Hefe         | yeast                    | drożdże              |
+| 2115 | das Backpulver   | baking powder            | proszek do pieczenia |
+| 2116 | die Haferflocken | rolled oats              | płatki owsiane       |
+| 2117 | die Nudeln       | pasta / noodles          | makaron              |
+| 2118 | die Marmelade    | jam / marmalade          | dżem / marmolada     |
+| 2119 | die Wurst        | sausage                  | kiełbasa / wędlina   |
+| 2120 | der Schinken     | ham                      | szynka               |
+
+***
+
+**122. A new Cloud Run revision starts successfully but returns HTTP 500 errors for 20% of requests. How would you detect 
+the problem and roll back safely?**
+
+I would detect the increased HTTP 500 error rate using Cloud Monitoring alerts and compare metrics between Cloud Run revisions.
+
+I would immediately stop the rollout and redirect production traffic to the previous stable revision, assuming database
+compatibility is preserved.
+
+I would verify service recovery and investigate the root cause using Cloud Logging, Cloud Trace and application metrics.
+
+After implementing and testing a fix, I would deploy a new revision using a controlled canary strategy.
+
+**Key exam cheat sheet**
+
+| Exam keyword                         | Think of                        |
+|--------------------------------------|---------------------------------|
+| Detect increased HTTP errors         | Cloud Monitoring                |
+| Automatic failure notification       | Alerting policy                 |
+| Revision-specific failures           | Revision-level metrics          |
+| Java exception investigation         | Cloud Logging                   |
+| Distributed request investigation    | Cloud Trace                     |
+| Successful startup                   | Startup probe                   |
+| Application functionality validation | Smoke tests                     |
+| Immediate production recovery        | Traffic rollback                |
+| Stop unsuccessful rollout            | Cloud Deploy                    |
+| Safe application rollback            | Database backward compatibility |
+| Controlled redeployment              | Canary strategy                 |
+| Investigate underlying defect        | Root cause analysis             |
+
+> Memory phrase: Detect, isolate, roll back, verify recovery, investigate and redeploy.
+
+> Key exam takeaway: Monitor revisions individually. Aggregated service metrics can hide serious defects in a canary
+revision receiving only a small percentage of production traffic.
+
+***
+
+## TOP 2121–2140
+
+| Nr   | Niemiecki       | Angielski            | Polski          |
+|------|-----------------|----------------------|-----------------|
+| 2121 | die Tomate      | tomato               | pomidor         |
+| 2122 | die Gurke       | cucumber             | ogórek          |
+| 2123 | die Karotte     | carrot               | marchew         |
+| 2124 | die Zwiebel     | onion                | cebula          |
+| 2125 | der Knoblauch   | garlic               | czosnek         |
+| 2126 | die Paprika     | bell pepper          | papryka         |
+| 2127 | der Kohl        | cabbage              | kapusta         |
+| 2128 | der Blumenkohl  | cauliflower          | kalafior        |
+| 2129 | der Brokkoli    | broccoli             | brokuł          |
+| 2130 | der Spinat      | spinach              | szpinak         |
+| 2131 | die Zucchini    | zucchini / courgette | cukinia         |
+| 2132 | die Aubergine   | eggplant / aubergine | bakłażan        |
+| 2133 | die Erbse       | pea                  | groch / groszek |
+| 2134 | die Bohne       | bean                 | fasola          |
+| 2135 | die Linse       | lentil               | soczewica       |
+| 2136 | die Kichererbse | chickpea             | ciecierzyca     |
+| 2137 | der Mais        | corn / maize         | kukurydza       |
+| 2138 | der Kürbis      | pumpkin / squash     | dynia           |
+| 2139 | der Sellerie    | celery / celeriac    | seler           |
+| 2140 | die Rote Bete   | beetroot             | burak ćwikłowy  |
+
+***
+
+**123. Your application requires a database schema change that is incompatible with the previous version.
+How would you plan a zero-downtime deployment?**
+
+I would implement the Expand and Contract pattern using Liquibase to manage version-controlled database migration.
+
+First, I would introduce backward-compatible schema changes, synchronize writes and migrate existing data. Then, I would
+gradually deploy the new application version using Cloud Run traffic splitting.
+
+After verifying application stability and data consistency, I would retire the previous revision and remove obsolete schema
+elements once rollback is no longer required.
+
+**Key exam cheat sheet**
+
+| Exam keyword                         | Think of                        |
+|--------------------------------------|---------------------------------|
+| Version-controlled schema migrations | Liquibase / Flayway             |
+| Incompatible schema change           | Expand and Contract             |
+| Backward-compatible migration        | Additive schema changes         |
+| Migrate historical records           | Batch backfill                  |
+| Synchronize old and new columns      | Dual writes / database triggers |
+| Gradual application deployment       | Cloud Run traffic splitting     |
+| Independent migration execution      | Cloud Run Jobs / Cloud Build    |
+| Safe application rollback            | Backward-compatible schema      |
+| Destructive schema changes           | Contract phase                  |
+| Database disaster recovery           | Backups and PITR                |
+
+> Memory phrase: Expand, synchronize, backfill, deploy, verify and contract. 
+
+> Key exam takeaway: Liquibase is the migration tool. Expand and Contract is the zero-downtime deployment strategy.
+You need both a migration mechanism and a compatibility strategy.
+
+***
+
+## TOP 2141–2160
+
+| Nr   | Niemiecki        | Angielski            | Polski             |
+|------|------------------|----------------------|--------------------|
+| 2141 | die Birne        | pear                 | gruszka            |
+| 2142 | die Banane       | banana               | banan              |
+| 2143 | die Orange       | orange               | pomarańcza         |
+| 2144 | die Zitrone      | lemon                | cytryna            |
+| 2145 | die Limette      | lime                 | limonka            |
+| 2146 | die Erdbeere     | strawberry           | truskawka          |
+| 2147 | die Himbeere     | raspberry            | malina             |
+| 2148 | die Heidelbeere  | blueberry / bilberry | borówka / jagoda   |
+| 2149 | die Brombeere    | blackberry           | jeżyna             |
+| 2150 | die Kirsche      | cherry               | wiśnia / czereśnia |
+| 2151 | die Pflaume      | plum                 | śliwka             |
+| 2152 | der Pfirsich     | peach                | brzoskwinia        |
+| 2153 | die Aprikose     | apricot              | morela             |
+| 2154 | die Weintraube   | grape                | winogrono          |
+| 2155 | die Wassermelone | watermelon           | arbuz              |
+| 2156 | die Ananas       | pineapple            | ananas             |
+| 2157 | die Mango        | mango                | mango              |
+| 2158 | die Avocado      | avocado              | awokado            |
+| 2159 | die Walnuss      | walnut               | orzech włoski      |
+| 2160 | die Mandel       | almond               | migdał             |
+
+***
+
+**124. A production container image contains a critical security vulnerability. How would you identify affected
+deployments and remediate the issue?**
+
+I would use Artifact Analysis to identify the critical vulnerability and determine the affected container image digest.
+
+I would identify production workloads running that image, access the security risk and apply immediate mitigation where
+necessary.
+
+Then, I would update vulnerable dependencies, rebuild and scan the image using Cloud Build, generate the required attestations
+and deploy the patched version through Cloud Deploy.
+
+I would enforce Binary Authorization policies to prevent unauthorized or unapproved images from being deployed.
+
+**Key exam cheat sheet**
+
+| Exam keyword                          | Think of                           |
+|---------------------------------------|------------------------------------|
+| Container vulnerability scanning      | Artifact Analysis                  |
+| Vulnerability identifier              | CVE                                |
+| Identify exact container version      | SHA-256 digest                     |
+| Discover affected cloud resources     | Cloud Asset Inventory              |
+| Trusted security verification         | Attestation                        |
+| Deployment policy enforcement         | Binary Authorization               |
+| Patch vulnerable dependencies         | Rebuild container image            |
+| Automated security validation         | Cloud Build                        |
+| Controlled remediation rollout        | Cloud Deploy                       |
+| Newly discovered vulnerabilities      | Continuous vulnerability analysis  |
+| Prevent vulnerable image redeployment | Revoke attestation / update policy |
+
+> Memory phrase: Scan, identify, assess, patch, rebuild, attest, deploy and enforce.
+
+> Key exam takeaway: Artifact Analysis detects. Binary Authorization enforces. Cloud Build rebuilds. Cloud Deploy delivers.
+
+***
+
+## TOP 2161–2180
+
+| Nr   | Niemiecki        | Angielski         | Polski                        |
+|------|------------------|-------------------|-------------------------------|
+| 2161 | das Gewürz       | spice / seasoning | przyprawa                     |
+| 2162 | das Kraut        | herb              | zioło                         |
+| 2163 | der Pfeffer      | pepper            | pieprz                        |
+| 2164 | der Zimt         | cinnamon          | cynamon                       |
+| 2165 | der Ingwer       | ginger            | imbir                         |
+| 2166 | die Kurkuma      | turmeric          | kurkuma                       |
+| 2167 | der Kreuzkümmel  | cumin             | kmin rzymski                  |
+| 2168 | der Kümmel       | caraway           | kminek                        |
+| 2169 | das Basilikum    | basil             | bazylia                       |
+| 2170 | die Petersilie   | parsley           | pietruszka / natka pietruszki |
+| 2171 | der Dill         | dill              | koperek                       |
+| 2172 | der Rosmarin     | rosemary          | rozmaryn                      |
+| 2173 | der Thymian      | thyme             | tymianek                      |
+| 2174 | der Oregano      | oregano           | oregano                       |
+| 2175 | die Minze        | mint              | mięta                         |
+| 2176 | die Vanille      | vanilla           | wanilia                       |
+| 2177 | die Muskatnuss   | nutmeg            | gałka muszkatołowa            |
+| 2178 | das Lorbeerblatt | bay leaf          | liść laurowy                  |
+| 2179 | der Senf         | mustard           | musztarda                     |
+| 2180 | die Soße         | sauce / gravy     | sos                           |
+
+***
+
+**125. Your team manages 30 microservices with independent release schedules. How would you design a scalable CI/CD
+strategy that supports consistent standards without tightly coupling deployments?**
+
+I would implement independent Cloud Build triggers and Cloud Deploy delivery pipelines for each microservice while 
+maintaining reusable, version-controlled CI/CD templates.
+
+Each service would build, test and publish immutable container images to Artifact Registry independently.
+
+I would enforce consistent security and quality standards using Artifact Analysis, Binary Authorization and production 
+approval gates.
+
+Backward-compatible APIs, event schemas and consumer-driven contract testing would allow services to evolve independently.
+Shared dependency updates would be rolled out gradually to affected services.
+
+**Key exam cheat sheet**
+
+| Exam keyword                     | Think of                        |
+|----------------------------------|---------------------------------|
+| Independent release schedules    | Per-service pipelines           |
+| Consistent CI/CD standards       | Reusable pipeline templates     |
+| Source code changes              | Cloud Build triggers            |
+| Monorepo selective builds        | File path filtering             |
+| Immutable artifacts              | Artifact Registry image digests |
+| Independent deployment lifecycle | Cloud Deploy                    |
+| Consistent infrastructure        | Terraform modules               |
+| Prevent breaking API changes     | Contract testing                |
+| Independent service evolution    | Backward compatibility          |
+| Centralized security enforcement | Binary Authorization            |
+
+> Memory phrase: Standardize pipelines, isolate releases, automate triggers and prevent contracts.
+
+**Week 5 - Essential revision topics**
+
+| Topic                | What to remember                    |
+|----------------------|-------------------------------------|
+| Cloud Build          | Build, test and automate            |
+| Artifact Registry    | Store and version artifacts         |
+| Artifact Analysis    | Detect vulnerabilities              |
+| Binary Authorization | Enforce image policies              |
+| Cloud Deploy         | Promote, approve and roll back      |
+| Terraform            | Provision and manage infrastructure |
+| Liquibase            | Execute database migrations         |
+| Expand and Contract  | Preserve schema compatibility       |
+| Cloud Monitoring     | Detect deployment failures          |
+| Contract testing     | Preserve service independence       |
+
+> Week 5 master memory phrase: Build once, test automatically, scan continuously, approve explicitly, deploy gradually
+and roll back safely.
+
+***
+
+## TOP 2181–2200
+
+| Nr   | Niemiecki         | Angielski                  | Polski             |
+|------|-------------------|----------------------------|--------------------|
+| 2181 | der Topf          | pot / saucepan             | garnek             |
+| 2182 | die Pfanne        | frying pan                 | patelnia           |
+| 2183 | das Schneidebrett | cutting board              | deska do krojenia  |
+| 2184 | das Messer        | knife                      | nóż                |
+| 2185 | die Gabel         | fork                       | widelec            |
+| 2186 | der Löffel        | spoon                      | łyżka              |
+| 2187 | das Sieb          | sieve / strainer           | sitko / cedzak     |
+| 2188 | die Schüssel      | bowl                       | miska              |
+| 2189 | der Schneebesen   | whisk                      | trzepaczka         |
+| 2190 | die Reibe         | grater                     | tarka              |
+| 2191 | schneiden         | to cut / to slice          | kroić / ciąć       |
+| 2192 | schälen           | to peel                    | obierać            |
+| 2193 | hacken            | to chop                    | siekać             |
+| 2194 | rühren            | to stir                    | mieszać            |
+| 2195 | kneten            | to knead                   | zagniatać          |
+| 2196 | würzen            | to season                  | przyprawiać        |
+| 2197 | braten            | to fry / to roast          | smażyć / piec      |
+| 2198 | backen            | to bake                    | piec               |
+| 2199 | dünsten           | to cook gently / to braise | dusić              |
+| 2200 | servieren         | to serve                   | podawać / serwować |
+
+***
+
+
+
+
+
+
+
+
+
 
 
 
