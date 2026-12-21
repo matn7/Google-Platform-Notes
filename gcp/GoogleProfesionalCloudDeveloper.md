@@ -661,7 +661,7 @@ Finally, I would monitor unacknowledged messages, oldest message age, processing
 
 **Memory phrase.**
 
-> "Publish durably -> Consume -> Process transactionally -> Acknowledge -> Retry failures -> Dead-letter poison messages."
+> "Publish durably -> Consume -> Process transactional -> Acknowledge -> Retry failures -> Dead-letter poison messages."
 
 > "Pub/Sub subscriptions distribute or fan out messages; acknowledgments track completion; idempotency handles duplicates."
 
@@ -889,7 +889,7 @@ timeouts, and slow queries.
 To mitigate the issue, I would calculate a connection budget and configure smaller connection pools per instance. I would
 also set an appropriate Cloud Run maximum instance count to protect the database.
 
-Depending on the database technology, I might introduce a connection pooler such as PgBouncer, optimize slow queries, or
+Depending on the database technology, I might introduce a connection poller such as PgBouncer, optimize slow queries, or
 reduce the time transactions hold connections.
 
 Finally, I would load-test the application and monitor database utilization to verify that scaling remains stable.
@@ -1075,7 +1075,7 @@ and expose an authenticated HTTP endpoint in Spring Boot.
 
 This allows Cloud Run to scale on incoming messages without maintaining a continuously running pooling thread. 
 
-I would ensure messages are processed idempotently, acknowledge them only after successful processing, and configure retries
+I would ensure messages are processed idempotent, acknowledge them only after successful processing, and configure retries
 and a dead-letter topic.
 
 If the workload requires pull-specific flow control or continuous processing, I would evaluate Cloud Run worker pools or
@@ -2562,7 +2562,7 @@ configure appropriate Cloud Run scaling and concurrency limit.
 
 I would also optimize database queries, keep transactions short, and monitor connection utilization.
 
-If necessary, I would introduce an external connection pooler such as PgBouncer to reduce the number of physical database 
+If necessary, I would introduce an external connection poller such as PgBouncer to reduce the number of physical database 
 connections.
 
 If these measures were insufficient because of actual database resource limitations, I would vertically scale Cloud SQL
@@ -2679,7 +2679,7 @@ protect data recoverability. These are three complementary mechanisms addressing
 I would use the Expand and Contract pattern to ensure backward compatibility between database schema versions during a
 zero-downtime deployment.
 
-First, I would introduce non-blocking schema changes, such as adding new columns ot tables, without removing existing
+First, I would introduce non-blocking schema changes, such as adding new columns to tables, without removing existing
 schema elements.
 
 Next, I would deploy a transactional application version, synchronize and migrate existing data, and gradually shift traffic 
@@ -2741,7 +2741,7 @@ It typically uses normalization to minimize data duplication and SQL joins to re
 Document-oriented data modeling organizes data into self-contained documents with flexible schemas. Documents can contain 
 nested objects and arrays, and different documents within the same collection may have different fields.
 
-Document-oriented databases often use denormalization to optimize common application access patterns and reduce the need
+Document-oriented databases often use de-normalization to optimize common application access patterns and reduce the need
 for joins. However, this can introduce data duplication and additional consistency-management challenges.
 
 Google Cloud SQL and Spanner are examples of relational databases, while Firestore is an example of a document-oriented
@@ -3139,7 +3139,7 @@ the application backend.
 |-----------------------------------------------|-------------------------------------------------|
 | Sign download URLs                            | Signing identity needs `storage.objects.get`    |
 | Sign URLs for new object uploads              | Signing identity needs `storage.objects.create` |
-| Download objects                              | `roles/stoirage.objectViewer`                   |
+| Download objects                              | `roles/storage.objectViewer`                    |
 | Create new objects                            | `roles/storage.objectCreator`                   |
 | Manage object contents                        | `roles/storage.objectUser`                      |
 | Sign using IAM Credentials API                | `iam.serviceAccount.signBlob`                   |
@@ -7056,6 +7056,620 @@ and roll back safely.
 | 2200 | servieren         | to serve                   | podawać / serwować |
 
 ***
+
+# Week 6 — Observability, Performance & Reliability.
+
+Focus: Cloud Logging, Cloud Monitoring, Cloud Trace, OpenTelemetry, SLOs, troubleshooting, and cost optimization.
+
+## Field 6.1 — Logging & Monitoring.
+
+**126. What is the difference between logs, metrics, and traces?**
+
+Logs represent individual timestamped events containing detailed information about application execution.
+
+Metrics are numerical measurements collected over time and used for monitoring, alerting and performance analysis.
+
+Traces represent the execution path of individual requests across distributed components, using spans to identify 
+latency and dependencies.
+
+In Google Cloud, I would use Cloud Logging, Cloud Monitoring and Cloud Trace, combined with OpenTelemetry instrumentation
+to correlate telemetry across microservices.
+
+**Key exam cheat sheet**
+
+| Exam keyword                      | Think of          |
+|-----------------------------------|-------------------|
+| Individual application event      | Logs              |
+| Numerical time-series measurement | Metrics           |
+| Distributed request execution     | Traces            |
+| Structured JSON events            | Cloud Logging     |
+| Dashboards and alerting           | Cloud Monitoring  |
+| Distributed latency analysis      | Cloud Trace       |
+| Individual traced operation       | Span              |
+| Request correlation               | Trace ID          |
+| Java application metrics          | Micrometer        |
+| Vendor-neutral instrumentation    | OpenTelemetry     |
+| Latency percentiles               | p50, p95, p99     |
+| Cross-service context propagation | W3C Trace Context |
+
+> Memory phrase: Metrics detect, traces locate, logs explain.
+
+> Key exam takeaway: These mechanisms complement rather than replace each other. Effective observability requires correlating
+all three to understand system behavior and investigate production failures.
+
+***
+
+## TOP 2201–2220
+
+| Nr   | Niemiecki              | Angielski                | Polski                  |
+|------|------------------------|--------------------------|-------------------------|
+| 2201 | das Fahrzeug           | vehicle                  | pojazd                  |
+| 2202 | der Personenkraftwagen | passenger car            | samochód osobowy        |
+| 2203 | der Lastkraftwagen     | truck / lorry            | samochód ciężarowy      |
+| 2204 | das Motorrad           | motorcycle               | motocykl                |
+| 2205 | der Lieferwagen        | delivery van             | samochód dostawczy      |
+| 2206 | der Anhänger           | trailer                  | przyczepa               |
+| 2207 | der Wohnwagen          | caravan / travel trailer | przyczepa kempingowa    |
+| 2208 | das Wohnmobil          | motorhome                | kamper                  |
+| 2209 | der Motor              | engine / motor           | silnik                  |
+| 2210 | das Getriebe           | gearbox / transmission   | skrzynia biegów         |
+| 2211 | die Kupplung           | clutch                   | sprzęgło                |
+| 2212 | die Bremse             | brake                    | hamulec                 |
+| 2213 | das Gaspedal           | accelerator pedal        | pedał gazu              |
+| 2214 | das Lenkrad            | steering wheel           | kierownica              |
+| 2215 | der Reifen             | tire / tyre              | opona                   |
+| 2216 | die Felge              | wheel rim                | felga                   |
+| 2217 | die Motorhaube         | hood / bonnet            | maska samochodu         |
+| 2218 | der Kofferraum         | trunk / boot             | bagażnik                |
+| 2219 | die Windschutzscheibe  | windshield / windscreen  | przednia szyba          |
+| 2220 | der Scheibenwischer    | windshield wiper         | wycieraczka samochodowa |
+
+***
+
+**127. How would you implement structured JSON logging in a Spring Boot application running on Cloud Run?**
+
+I would use SLF4J with Logback and configure structured JSON logging in Spring Boot.
+
+I would include contextual fields such as severity, operation name, business identifiers and trace information.
+
+The application would write JSON logs to standard output, allowing Cloud Run to automatically collect and forward them 
+to Cloud Logging.
+
+This enables structured filtering, log-based metrics, alerting and distributed trace correlation without installing 
+additional logging agents.
+
+**Key exam cheat sheet**
+
+| Exam keyword                          | Think of                   |
+|---------------------------------------|----------------------------|
+| Java logging abstraction              | SLF4J                      |
+| Logging implementation                | Logback / Log4j2           |
+| Machine-readable logging              | Structured JSON            |
+| Native Spring Boot structured logging | Spring Boot 3.4+           |
+| Additional contextual fields          | MDC / key-value pairs      |
+| Automatic Cloud Run logging           | stdout / stderr            |
+| Structured log data                   | jsonPayload                |
+| Unstructured log data                 | textPayload                |
+| Log severity                          | severity field             |
+| Search application logs               | Logs Explorer              |
+| Distributed log correlation           | Trace ID                   |
+| Generate metrics from logs            | Log-based metrics          |
+| Protect sensitive information         | Log masking / allowlisting |
+
+> Memory phrase: SLF4J abstracts, Logback formats, Cloud Run collects, Cloud Logging analyses.
+
+> Key exam takeaway: On Cloud Run, write structured JSON logs to standard output and let Google Cloud handle collection,
+storage and querying.
+
+***
+
+## TOP 2221–2240
+
+| Nr   | Niemiecki               | Angielski                    | Polski                              |
+|------|-------------------------|------------------------------|-------------------------------------|
+| 2221 | der Scheinwerfer        | headlight                    | reflektor                           |
+| 2222 | der Blinker             | turn signal / indicator      | kierunkowskaz                       |
+| 2223 | der Rückspiegel         | rearview mirror              | lusterko wsteczne                   |
+| 2224 | der Seitenspiegel       | side mirror                  | lusterko boczne                     |
+| 2225 | der Sicherheitsgurt     | seat belt                    | pas bezpieczeństwa                  |
+| 2226 | die Handbremse          | handbrake / parking brake    | hamulec ręczny                      |
+| 2227 | der Auspuff             | exhaust pipe                 | rura wydechowa                      |
+| 2228 | der Kraftstoff          | fuel                         | paliwo                              |
+| 2229 | das Benzin              | petrol / gasoline            | benzyna                             |
+| 2230 | der Diesel              | diesel fuel                  | olej napędowy                       |
+| 2231 | der Tank                | fuel tank                    | zbiornik paliwa                     |
+| 2232 | die Tankstelle          | petrol station / gas station | stacja paliw                        |
+| 2233 | die Reichweite          | range                        | zasięg                              |
+| 2234 | der Kraftstoffverbrauch | fuel consumption             | zużycie paliwa / spalanie           |
+| 2235 | der Kilometerstand      | mileage / odometer reading   | przebieg pojazdu                    |
+| 2236 | das Ersatzteil          | spare part                   | część zamienna                      |
+| 2237 | die Werkstatt           | repair shop / workshop       | warsztat                            |
+| 2238 | die Panne               | breakdown                    | awaria pojazdu                      |
+| 2239 | die Hauptuntersuchung   | periodic vehicle inspection  | okresowe badanie techniczne pojazdu |
+| 2240 | das Kennzeichen         | license plate / number plate | tablica rejestracyjna               |
+
+***
+
+**128. How would you correlate logs across multiple microservices processing the same request?**
+
+I would use OpenTelemetry or Micrometer tracing to propagate a common Trace ID across microservices suing the W3C Trace
+Context standard.
+
+Each service would include the Trace ID and its operation-specific Span ID in structured JSON logs.
+
+I would configure Cloud Logging-compatible trace fields to correlate log entries across services and associate them with
+distributed traces in Cloud Trace.
+
+**Key exam cheat sheet**
+
+| Exam keyword                        | Think of                       |
+|-------------------------------------|--------------------------------|
+| Distributed request identification  | Trace ID                       |
+| Individual operation identification | Span ID                        |
+| Cross-service trace propagation     | W3C Trace Context              |
+| HTTP trace propagation              | traceparent header             |
+| Asynchronous trace propagation      | Pub/Sub message attributes     |
+| Automatic instrumentation           | OpenTelemetry                  |
+| Spring Boot tracing                 | Micrometer Tracing             |
+| Logging context                     | SLF4J MDS                      |
+| Cloud Logging trace correlation     | `logging.googleapis.com/trace` |
+| Distributed execution visualization | Cloud Trace                    |
+| Search correlated logs              | Logs Explorer                  |
+
+> Memory phrase: One request, one trace, multiple spans, correlated logs.
+
+> Key exam takeaway: Generating a Trace ID is only the first step. Propagating it consistently across synchronous and
+asynchronous communication boundaries enables distributed observability.
+
+***
+
+## TOP 2241–2260
+
+| Nr   | Niemiecki                      | Angielski                     | Polski                       |
+|------|--------------------------------|-------------------------------|------------------------------|
+| 2241 | der Verkehr                    | traffic                       | ruch drogowy                 |
+| 2242 | der Straßenverkehr             | road traffic                  | ruch uliczny / drogowy       |
+| 2243 | die Autobahn                   | motorway / highway            | autostrada                   |
+| 2244 | die Landstraße                 | country road                  | droga pozamiejska            |
+| 2245 | die Fahrbahn                   | carriageway / roadway         | jezdnia                      |
+| 2246 | der Fahrstreifen               | traffic lane                  | pas ruchu                    |
+| 2247 | die Kreuzung                   | intersection / crossroads     | skrzyżowanie                 |
+| 2248 | der Kreisverkehr               | roundabout                    | rondo                        |
+| 2249 | die Ampel                      | traffic light                 | sygnalizacja świetlna        |
+| 2250 | das Verkehrsschild             | traffic sign                  | znak drogowy                 |
+| 2251 | der Zebrastreifen              | zebra crossing                | przejście dla pieszych       |
+| 2252 | der Gehweg                     | sidewalk / pavement           | chodnik                      |
+| 2253 | der Radweg                     | cycle path / bike lane        | droga rowerowa               |
+| 2254 | die Vorfahrt                   | right of way                  | pierwszeństwo przejazdu      |
+| 2255 | die Geschwindigkeitsbegrenzung | speed limit                   | ograniczenie prędkości       |
+| 2256 | der Stau                       | traffic jam                   | korek drogowy                |
+| 2257 | die Umleitung                  | detour / diversion            | objazd                       |
+| 2258 | die Baustelle                  | construction site / roadworks | plac budowy / roboty drogowe |
+| 2259 | die Ausfahrt                   | exit                          | zjazd / wyjazd               |
+| 2260 | die Maut                       | road toll                     | opłata drogowa               |
+
+***
+
+**129. What are log-based metrics, and when would you use them?**
+
+Log-based metrics are numerical measurements generated from logs entries matching predefined filters.
+
+I would use counter metrics to count application errors or business events and distribution metrics to analyze numerical
+values extracted from structured logs.
+
+These metrics can be integrated with Cloud Monitoring to create dashboards and alerting policies. They are particularly 
+useful when the required information is already available in logs but no corresponding native metric exists.
+
+**Key exam cheat sheet**
+
+| Exam keyword                         | Think of                 |
+|--------------------------------------|--------------------------|
+| Generate metrics from logs           | Log-based metrics        |
+| Count matching events                | Counter metric           |
+| Extract numerical measurements       | Distributed metric       |
+| Select relevant log entries          | Logging filter           |
+| Extract structured values            | jsonPayload              |
+| Visualize metric trends              | Cloud Monitoring         |
+| Automatic incident notification      | Alerting policy          |
+| Direct Java instrumentation          | Micrometer               |
+| Too many unique label values         | High cardinality         |
+| Historical log analysis              | Log Analytics / BigQuery |
+| Existing infrastructure measurements | Native metrics           |
+
+> Memory phrase: Filter logs, count events, extract values, monitor and alert.
+
+> Key exam takeaway: Use native metrics when available, log-based metrics when information already exists in logs, and
+custom instrumentation when neither provides the required measurements.
+
+***
+
+**130. How would you design dashboards to monitor the health of a production Java application?**
+
+I would design Cloud Monitoring dashboards around the four golden signals: latency, traffic, errors and saturation.
+
+Using Spring Boot Actuator and Micrometer, I would collect JVM metrics, garbage collection statistics, HTTP request
+metrics and database connection pool measurements.
+
+I would also monitor Cloud Run infrastructure and downstream dependencies, configure SLO-based alerting and use Grafana
+as an optional visualization platform.
+
+**Key exam cheat sheet**
+
+| Exam keyword                       | Think of                             |
+|------------------------------------|--------------------------------------|
+| Production health dashboard        | Cloud Monitoring                     |
+| Four Golden Signals                | Latency, traffic, errors, saturation |
+| Java application instrumentation   | Micrometer                           |
+| Spring Boot operational endpoints  | Actuator                             |
+| JVM memory pressure                | Heap utilization and GC pauses       |
+| Database connection saturation     | HikariCP metrics                     |
+| Prometheus-compatible monitoring   | Managed Service for Prometheus       |
+| Alternative visualization platform | Grafana                              |
+| User experience measurements       | SLIs                                 |
+| Reliability targets                | SLOs                                 |
+| Excessive reliability degradation  | Error-budget burn rate               |
+| Automatic incident notification    | Alerting policies                    |
+
+> Memory phrase: Monitor the user first, the application second, the JVM third and dependencies throughout.
+
+> Key exam takeaway: JVM metrics explain application behavior, but the Four Golden Signals determine whether the service
+is healthy from an operational perspective.
+
+> Field 6.1 master memory phrase: Metrics detect, traces locate, logs explain, dashboards visualize and alerts notify.
+
+***
+
+## TOP 2261–2280
+
+| Nr   | Niemiecki          | Angielski                       | Polski                 |
+|------|--------------------|---------------------------------|------------------------|
+| 2261 | das Verkehrsmittel | means of transport              | środek transportu      |
+| 2262 | der Nahverkehr     | local transport                 | transport lokalny      |
+| 2263 | der Fernverkehr    | long-distance transport         | transport dalekobieżny |
+| 2264 | die Straßenbahn    | tram / streetcar                | tramwaj                |
+| 2265 | die Fähre          | ferry                           | prom                   |
+| 2266 | das Schiff         | ship                            | statek                 |
+| 2267 | der Hafen          | port / harbor                   | port                   |
+| 2268 | der Bahnsteig      | railway platform                | peron                  |
+| 2269 | das Gleis          | railway track                   | tor kolejowy           |
+| 2270 | der Fahrplan       | timetable / schedule            | rozkład jazdy          |
+| 2271 | die Verspätung     | delay                           | opóźnienie             |
+| 2272 | die Abfahrt        | departure                       | odjazd                 |
+| 2273 | die Ankunft        | arrival                         | przyjazd / przybycie   |
+| 2274 | der Abflug         | flight departure                | odlot                  |
+| 2275 | die Landung        | landing                         | lądowanie              |
+| 2276 | das Handgepäck     | hand luggage / carry-on luggage | bagaż podręczny        |
+| 2277 | das Aufgabegepäck  | checked baggage                 | bagaż rejestrowany     |
+| 2278 | die Bordkarte      | boarding pass                   | karta pokładowa        |
+| 2279 | die Gepäckausgabe  | baggage claim                   | odbiór bagażu          |
+| 2280 | der Zoll           | customs / customs duty          | urząd celny / cło      |
+
+***
+
+## Field 6.2 — Distributed Tracing & OpenTelemetry.
+
+**131. What is distributed tracing, and why is it important in a microservices architecture?**
+
+Distributed tracing is an observability mechanism that tracks individual requests across multiple services in a distributed
+system.
+
+Each trace has a common Trace ID and consists of multiple spans representing individual operations, each with a unique
+Span ID.
+
+Distributed tracing helps identify performance bottlenecks, dependency failures and request execution paths.
+
+In Google Cloud, I would use OpenTelemetry instrumentation, W3C Trace Context propagation and Cloud Trace for
+visualization and performance analysis.
+
+**Key exam cheat sheet**
+
+| Exam keyword                      | Think of            |
+|-----------------------------------|---------------------|
+| End-to-end request tracking       | Distributed tracing |
+| Common request identifier         | Trace ID            |
+| Individual operation              | Span                |
+| Unique operation identifier       | Span ID             |
+| Nested operations                 | Parent-child spans  |
+| Cross-service propagation         | W3C Trace Context   |
+| Vendor-neutral instrumentation    | OpenTelemetry       |
+| Distributed latency visualization | Cloud Trace         |
+| Spring Boot tracing               | Micrometer tracing  |
+| Reduce telemetry overhead         | Trace sampling      |
+| Prioritize slow or failed traces  | Tail-based sampling |
+| Correlate traces with logs        | Trace ID            |
+
+> Memory phrase: One trace, many spans, shared context, visible bottlenecks.
+
+> Key exam takeaway: A span represents an operation, not necessarily an entire microservice. A single service can generate
+multiple spans for HTTP calls, database queries and internal processing.
+
+***
+
+## TOP 2281–2300
+
+| Nr   | Niemiecki              | Angielski                    | Polski                    |
+|------|------------------------|------------------------------|---------------------------|
+| 2281 | die Logistik           | logistics                    | logistyka                 |
+| 2282 | der Transport          | transport / transportation   | transport                 |
+| 2283 | die Fracht             | freight / cargo              | ładunek / fracht          |
+| 2284 | die Spedition          | freight forwarding company   | firma spedycyjna          |
+| 2285 | das Lager              | warehouse / storage facility | magazyn                   |
+| 2286 | der Lagerbestand       | inventory / stock            | stan magazynowy           |
+| 2287 | die Lieferkette        | supply chain                 | łańcuch dostaw            |
+| 2288 | der Versand            | shipping / dispatch          | wysyłka                   |
+| 2289 | die Zustellung         | delivery                     | doręczenie                |
+| 2290 | die Sendungsverfolgung | shipment tracking            | śledzenie przesyłki       |
+| 2291 | der Lieferschein       | delivery note                | dokument dostawy          |
+| 2292 | die Lieferfrist        | delivery deadline            | termin dostawy            |
+| 2293 | tanken                 | to refuel                    | tankować                  |
+| 2294 | bremsen                | to brake                     | hamować                   |
+| 2295 | überholen              | to overtake / to pass        | wyprzedzać                |
+| 2296 | ausweichen             | to avoid / to swerve         | omijać / wykonywać unik   |
+| 2297 | abschleppen            | to tow                       | holować                   |
+| 2298 | befördern              | to transport / to convey     | przewozić / transportować |
+| 2299 | verladen               | to load cargo                | załadowywać ładunek       |
+| 2300 | zustellen              | to deliver                   | doręczać                  |
+
+***
+
+**132. How would you integrate OpenTelemetry with a Spring Boot application?**
+
+I would integrate OpenTelemetry with Spring Boot using Actuator, Micrometer Tracing and the OpenTelemetry bridge.
+
+I would configure automatic instrumentation, W3C Trace Context propagation, sampling and OTLP export to an 
+OpenTelemetry Collector.
+
+The Collector would process and export telemetry to Google Cloud observability services, including Cloud Trace and
+Cloud Monitoring.
+
+Alternatively, I could use the OpenTelemetry Java Agent to instrument existing application with minimal code changes.
+
+**Key exam cheat sheet**
+
+| Exam keyword                          | Think of                         |
+|---------------------------------------|----------------------------------|
+| Vendor-neutral observability          | OpenTelemetry                    |
+| Spring Boot metrics abstraction       | Micrometer                       |
+| Spring Boot tracing abstraction       | Micrometer Tracing               |
+| Connect Micrometer with OpenTelemetry | `micrometer-tracing-bridge-otel` |
+| Instrument without code changes       | OpenTelemetry Java Agent         |
+| Telemetry transport protocol          | OTLP                             |
+| Centralized telemetry processing      | OpenTelemetry Collector          |
+| Reduce telemetry volume               | Sampling                         |
+| Cross-service context propagation     | W3C Trace Context                |
+| Distributed tracing backend           | Cloud Trace                      |
+| Keyless Google Cloud authentication   | ADC                              |
+| Batch telemetry export                | Collector batch processor        |
+
+> Memory phrase: Instrument, propagate, sample, collect, export and visualize.
+
+> Key exam takeaway: Micrometer provides the Spring Boot observability abstraction, OpenTelemetry provides standardized
+instrumentation and telemetry transport, and Google Cloud provides the observability backends. 
+
+***
+
+**133. What are trace IDs and span IDs, and how are they propagated between services?**
+
+A Trace ID is a globally unique identifier representing an entire distributed trace, while a Span ID identifies an
+individual operation within that trace.
+
+Parent Span IDs establish relationships between operations.
+
+I would use OpenTelemetry and W3C Trace Context to propagate trace identifiers through HTTP headers, gRPC metadata or
+Pub/Sub message attributes.
+
+Each receiving service would preserve the Trace ID and generate new Span IDs for its operations, enabling end-to-snd
+visualization in Cloud Trace.
+
+**Key exam cheat sheet**
+
+| Exam keyword                     | Think of                  |
+|----------------------------------|---------------------------|
+| Entire distributed trace         | Trace ID                  |
+| Individual operation             | Span ID                   |
+| Relationship between operations  | Parent Span ID            |
+| Trace ID length                  | 128 bits                  |
+| Span ID length                   | 64 bits                   |
+| Standard context propagation     | W3C Trace Context         |
+| HTTP propagation                 | traceparent               |
+| Messaging propagation            | Message attributes        |
+| Context injection adn extraction | OpenTelemetry propagators |
+| Asynchronous context loss        | Context-aware executors   |
+| Trace visualization              | Cloud Trace               |
+| Log correlation                  | Trace ID and MDC          |
+
+> Memory phrase: Preserve the trace, create a span, link the parent, propagate the context.
+
+> Key exam takeaway: Trace IDs identify distributed execution, Span IDs, identify individual operations, and context
+propagation connects those operations into a coherent distributed trace.
+
+***
+
+**134. How would you trace a request that travels through Cloud Run, Pub/Sub, and a GKE-based worker?**
+
+I would instrument both the Cloud Run application and the GKE worker using OpenTelemetry.
+
+The Cloud Run publisher would inject trace context into Pub/Sub message attributes. The GKE subscriber would extract this
+context and create related processing spans.
+
+I would export telemetry to Cloud Trace to analyze the distributed execution path and use Cloud Logging for correlated
+diagnostic information.
+
+Additionally, I would use Cloud Monitoring to investigate Pub/Sub backlog and processing latency.
+
+**Key exam cheat sheet**
+
+| Exam keyword                        | Think of                 |
+|-------------------------------------|--------------------------|
+| End-to-end distributed tracing      | Cloud Trace              |
+| Asynchronous communication boundary | Pub/Sub                  |
+| Propagate trace context             | Message attributes       |
+| Publisher-side propagation          | Context injection        |
+| Subscriber-side propagation         | Context extraction       |
+| Standard trace header               | traceparent              |
+| Asynchronous span relationships     | Span links               |
+| Automatic instrumentation           | OpenTelemetry            |
+| Centralized telemetry export        | OpenTelemetry Collector  |
+| Trace writing permissions           | `roles/cloudtrace.agent` |
+| Messaging backlog and throughput    | Cloud Monitoring         |
+| Correlated diagnostic information   | Cloud Logging            |
+
+> Memory phrase: Instrument, inject, publish, extract, process and trace.
+
+> Key exam takeaway: HTTP propagates trace context through headers; Pub/Sub propagates it through message attributes.
+Cloud Trace visualizes the execution, while Cloud Monitoring measures system health.
+
+***
+
+**135. How would you investigate a request that has low application processing time but high end-to-end latency?**
+
+I would use Cloud Trace to analyze the distributed request execution path and indentify operations contributing most to
+end-to-end latency.
+
+I would investigate network, calls, database queries, connection pool waiting, cold starts and request queueing.
+
+I would correlate traces with Cloud Monitoring metrics and Cloud Logging entries. If significant latency remains 
+unexplained, I would add OpenTelemetry instrumentation around previously uninstrumented operations.
+
+Finally, I would optimize the identified bottleneck and verify improvements using p95 and p99 latency measurements.
+
+**Key exam cheat sheet**
+
+| Exam keyword                      | Think of                   |
+|-----------------------------------|----------------------------|
+| Distributed latency investigation | Cloud Trace                |
+| Slowest request operation         | Span duration              |
+| Unexpected trace duration         | Missing instrumentation    |
+| Low CPU but high latency          | I/O waiting or contention  |
+| Database connection waiting       | HikariCP saturation        |
+| Slow SQL queries                  | Query Insights             |
+| Serverless startup overhead       | Clod starts                |
+| Asynchronous processing delay     | Pub/Sub backlog            |
+| JVM performance investigation     | Java Flight Recorder       |
+| Additional operation visibility   | OpenTelemetry custom spans |
+| Rare slow requests                | p95 / p99 latency          |
+| Correlate system measurements     | Cloud Monitoring           |
+
+> Memory phrase: Trace the request, separate execution from waiting, identify the bottleneck and measure the improvement.
+
+> Key exam takeaway: Optimize the component responsible for latency, not necessarily the component executing application code.
+
+> Field 6.2 master memory phase: Instrument operations, propagate context, collect spans, export telemetry and locate
+bottlenecks.
+
+***
+
+## Field 6.3 — SLI, SLO & Reliability Engineering.
+
+**136. What is the difference between an SLI, an SLO, and an SLA?**
+
+An SLI is a quantitative measurement of service reliability, such as availability or request latency.
+
+An SLO defines the target value of an SLI over a specified measurement period. 
+
+An SLI is a formal agreement defining service commitments and the consequences of failing to meet them.
+
+I would use Cloud Monitoring to track SLIs, evaluate SLO complaince and monitor error-budget consumption. 
+
+**Key exam cheat sheet**
+
+| Exam keyword                      | Think of              |
+|-----------------------------------|-----------------------|
+| Actual reliability measurement    | SLI                   |
+| Internal reliability target       | SLO                   |
+| Contractual service commitment    | SLA                   |
+| Financial consequences            | SLA violation         |
+| Three nines                       | 99.9%                 |
+| Permitted unreliability           | Error budget          |
+| Speed of error-budget consumption | Brun rate             |
+| Reliability safety margin         | SLO stricter than SLA |
+| Reliability tracking              | Cloud Monitoring      |
+| User-centric reliability          | Google SRE            |
+
+> Memory phrase: SLI measures, SLO targets, SLA promises, error budget permits failure.
+
+> Key exam takeaway: Measure actual reliability with SLIs, manage engineering decisions with SLOs and define contractual
+obligations with SLAs.
+
+***
+
+**137. How would you define meaningful SLIs and SLOs for a customer-facing REST API?**
+
+I would define user-centric SLIs based on request availability, latency and response correctness.
+
+For each SLI, I would establish a measurable SLO over a defined measurement window, such as 99.99% successful requests
+and 99% of request completing within 300 milliseconds over 30 days.
+
+I would maintain an internal SLO stricter than the contractual SLA, provided the additional reliability is economically 
+justified.
+
+Finally, I would use Cloud Monitoring to track SLO compliance and configure error-budget burn-rate alerts.
+
+**Key exam cheat sheet**
+
+| Exam keyword                     | Think of                   |
+|----------------------------------|----------------------------|
+| Actual service measurement       | SLI                        |
+| Internal reliability target      | SLO                        |
+| Contractual commitment           | SLA                        |
+| Customer-facing reliability      | User-centric SLIs          |
+| Successful request ration        | Availability SLI           |
+| Requests below latency threshold | Latency SLI                |
+| Correct business responses       | Correctness SLI            |
+| Defined evaluation period        | Rolling measurement window |
+| Acceptable failure rate          | Error budget               |
+| Reliability safety margin        | SLO structer than SLA      |
+| Reliability versus cost          | SRE trade-off              |
+| SLO compliance tracking          | Cloud Monitoring           |
+| Rapid error-budget consumption   | Burn-rate alerting         |
+
+> Memory phrase: Measure what customer experience, set realistic targets, preserve a safety margin and monitor the error
+budget.
+
+> Key exam takeaway: Meaningful SLOs measure customer experience rather than infrastructure utilization. Higher availability
+targets are not automatically better - they must be justified by business requirements.
+
+***
+
+**138. What is an error budget, and how can it influence deployment decisions?**
+
+An error budget represents the amount of unreliability permitted by an SLO over a defined measurement window.
+
+It helps balance feature development with operational reliability.
+
+When sufficient error budget remains, teams can continue deploying new features. When the budget is nearly exhausted
+or consumed rapidly, teams should restrict risky deployments and prioritize reliability improvements.
+
+I would use Cloud Monitoring to track error-budget consumption and configure burn-rate alerts, supported by a predefined
+error-budget policy.
+
+**Key exam cheat sheet**
+
+| Exam keyword                    | Think of               |
+|---------------------------------|------------------------|
+| Permitted unreliability         | Error budget           |
+| Error-budget calculation        | 100% - SLO             |
+| Actual failures                 | Consumed error budget  |
+| Speed of budget consumption     | Burn rate              |
+| Sustainable consumption rate    | 1 * burn rate          |
+| Deployment restrictions         | Error-budget policy    |
+| Exhausted error budget          | Prioritize reliability |
+| Rapid reliability deterioration | Burn-rate alerts       |
+| SLO tracking                    | Cloud Monitoring       |
+| Innovation versus reliability   | Google SRE             |
+
+> Memory phrase: Set the objective, calculate the budget, monitor the burn, control the releases.
+
+> Key exam takeaway: Error budgets transform reliability measurements into objective engineering and deployment decisions.
+
+***
+
+**139. How would you design alerts that detect real user-impacting problems while minimizing alert fatigue?**
+
+
+
+
+
 
 
 
