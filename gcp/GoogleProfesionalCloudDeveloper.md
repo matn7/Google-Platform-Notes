@@ -6,30 +6,30 @@ Focus: Compute platforms, scalability, reliability, event-driven architecture, a
 
 ## Section 1: Compute Services & Architecture.
 
-**1. What are the key differences between Cloud Run, Google Kubernetes Engine (GKE), Cloud Functions, and App Engine? 
+**1. What are the key differences between Cloud Run, Google Kubernetes Engine (GKE), Cloud Functions, and App Engine?
 In which scenarios would you choose each service?**
 
 Google Cloud provides several compute platforms that differ in their level of abstraction, operational control, and workload requirements.
 
-**Cloud Run** is a fully managed platform for running containerized applications without managing servers or Kubernetes clusters. 
-It supports automatic scaling, including scale-to-zero for eligible workloads. 
+**Cloud Run** is a fully managed platform for running containerized applications without managing servers or Kubernetes clusters.
+It supports automatic scaling, including scale-to-zero for eligible workloads.
 It is suitable for REST APIs, microservices, event-driven applications, and batch processing through Cloud Run Jobs.
 
-**Google Kubernetes Engine (GKE)** is a managed Kubernetes service that provides greater control over container orchestration, 
-networking, scaling, and workload configuration. 
+**Google Kubernetes Engine (GKE)** is a managed Kubernetes service that provides greater control over container orchestration,
+networking, scaling, and workload configuration.
 It is particularly useful for complex microservice architectures and workloads requiring Kubernetes-specific capabilities.
 GKE Autopilot reduces operational overhead compared with Standard mode.
 
-**Cloud Functions (Cloud Run functions)** provides a function-oriented serverless model for executing code in response 
-to HTTP requests or events, such as Pub/Sub messages or Cloud Storage changes. 
+**Cloud Functions (Cloud Run functions)** provides a function-oriented serverless model for executing code in response
+to HTTP requests or events, such as Pub/Sub messages or Cloud Storage changes.
 It is well suited for focused event handlers and integrations.
 
-**App Engine** is a fully managed application platform that supports deployment using supported runtimes. 
-Its Standard environment offers a more constrained runtime with automatic scaling, while Flexible runs applications 
+**App Engine** is a fully managed application platform that supports deployment using supported runtimes.
+Its Standard environment offers a more constrained runtime with automatic scaling, while Flexible runs applications
 in containers on managed Compute Engine VMs.
 
-**In summary**, I would choose Cloud Run for containerized APIs and microservices with minimal operational overhead, 
-GKE when I need Kubernetes-specific control, Cloud Run functions for focused event handlers, and App Engine for 
+**In summary**, I would choose Cloud Run for containerized APIs and microservices with minimal operational overhead,
+GKE when I need Kubernetes-specific control, Cloud Run functions for focused event handlers, and App Engine for
 applications that fit its runtime and deployment model.
 
 | Feature                   | Cloud Run           | GKE                       | Cloud Run functions  | App Engine                               |
@@ -40,28 +40,26 @@ applications that fit its runtime and deployment model.
 | Scale to zero             | Yes, for services   | Depends on workload setup | Yes                  | Depends on environment and configuration |
 | Best fit                  | APIs. microservices | Complex orchestration     | Event handlers       | Runtime-based web apps                   |
 
-**A company has 15 Java Spring Boot microservices deployed on GKE. The services expose REST APIs, communicate through Pub/Sub, 
+**A company has 15 Java Spring Boot microservices deployed on GKE. The services expose REST APIs, communicate through Pub/Sub,
 and do not require custom Kubernetes networking or operators. The team spends significant time maintaining Kubernetes infrastructure.
 Would you recommend migrating these services to Cloud Run? What benefits, limitations, and migration risks would you consider?**
 
-Yes, I would consider migrating these microservices from GKE to Cloud Run because they are containerized Java applications 
+Yes, I would consider migrating these microservices from GKE to Cloud Run because they are containerized Java applications
 that expose REST APIs and communicate through Pub/Sub, without requiring Kubernetes-specific features.
 
 The main benefit would be reduced operational overhead. Cloud Run provides fully managed infrastructure, automatic scaling,
 and built-in support for containerized workloads. It can also scale to zero, potentially reducing costs during periods of low traffic.
 
-However, I would first verify that the services are suitable for Cloud Run. I would examine whether they are stateless, 
+However, I would first verify that the services are suitable for Cloud Run. I would examine whether they are stateless,
 how they handle background processing, their resource requirements, startup times, request timeouts, and database connection management.
 
-I would also consider the differences in health checks, networking, and scaling behavior. For Java Spring Boot applications, 
+I would also consider the differences in health checks, networking, and scaling behavior. For Java Spring Boot applications,
 cold starts and memory consumption could affect latency and cost.
 
-I would recommend migrating one representative service first, running load tests, comparing operational costs, and validating 
+I would recommend migrating one representative service first, running load tests, comparing operational costs, and validating
 Pub/Sub integration, observability, and failure recovery before migrating the remaining services.
 
-***
-
-## TOP 001–025
+## TOP 1–20
 
 | Nr  | Niemiecki  | Angielski               | Polski               |
 |-----|------------|-------------------------|----------------------|
@@ -85,13 +83,9 @@ Pub/Sub integration, observability, and failure recovery before migrating the re
 | 18  | es         | it                      | ono / to             |
 | 19  | ihr        | you (plural)            | wy                   |
 | 20  | was        | what                    | co                   |
-| 21  | wer        | who                     | kto                  |
-| 22  | wo         | where                   | gdzie                |
-| 23  | wann       | when                    | kiedy                |
-| 24  | warum      | why                     | dlaczego             |
-| 25  | wie        | how                     | jak                  |
 
 ***
+
 
 **2. You are designing a Java Spring Boot REST API that receives unpredictable traffic, ranging from zero to several thousand requests per second.
 Which Google Cloud compute service would you choose, and why?**
@@ -128,12 +122,15 @@ runtime environment.
 
 > "Cloud Run first for stateless, bursty APIs. GKE when Kubernetes control is justified."
 
-***
-
-## TOP 026–050
+## TOP 21–40
 
 | Nr  | Niemiecki  | Angielski           | Polski             |
 |-----|------------|---------------------|--------------------|
+| 21  | wer        | who                 | kto                |
+| 22  | wo         | where               | gdzie              |
+| 23  | wann       | when                | kiedy              |
+| 24  | warum      | why                 | dlaczego           |
+| 25  | wie        | how                 | jak                |
 | 26  | welcher    | which               | który              |
 | 27  | machen     | to do / to make     | robić              |
 | 28  | gehen      | to go               | iść                |
@@ -149,18 +146,9 @@ runtime environment.
 | 38  | hören      | to hear / to listen | słyszeć / słuchać  |
 | 39  | brauchen   | to need             | potrzebować        |
 | 40  | geben      | to give             | dawać              |
-| 41  | nehmen     | to take             | brać               |
-| 42  | finden     | to find             | znajdować          |
-| 43  | denken     | to think            | myśleć             |
-| 44  | fragen     | to ask              | pytać              |
-| 45  | antworten  | to answer           | odpowiadać         |
-| 46  | helfen     | to help             | pomagać            |
-| 47  | lernen     | to learn            | uczyć się          |
-| 48  | arbeiten   | to work             | pracować           |
-| 49  | essen      | to eat              | jeść               |
-| 50  | trinken    | to drink            | pić                |
 
 ***
+
 
 **3. How does concurrency work in Cloud Run, and how does it affect application performance, resource utilization, and scaling?**
 
@@ -168,7 +156,7 @@ Cloud Run concurrency defines how many HTTP requests a single container instance
 
 It's different from autoscaling, which increase or decreases number of instances base on demand.
 
-Higher concurrency can improve resource utilization and reduce the number of instances needed, particularly for I/O-bound 
+Higher concurrency can improve resource utilization and reduce the number of instances needed, particularly for I/O-bound
 applications. However, if too many requests compete for CPU, memory, threads, or database connections, latency can increase.
 
 Lower concurrency can provide better request isolation, but it may cause Cloud Run to create more instances, increasing
@@ -187,12 +175,20 @@ The goal is to find a balance between throughput, latency, cost, and downstream 
 
 > "Higher concurrency improves utilization until resource contention increases latency."
 
-***
-
-## TOP 051–075
+## TOP 41–60
 
 | Nr  | Niemiecki  | Angielski            | Polski         |
 |-----|------------|----------------------|----------------|
+| 41  | nehmen     | to take              | brać           |
+| 42  | finden     | to find              | znajdować      |
+| 43  | denken     | to think             | myśleć         |
+| 44  | fragen     | to ask               | pytać          |
+| 45  | antworten  | to answer            | odpowiadać     |
+| 46  | helfen     | to help              | pomagać        |
+| 47  | lernen     | to learn             | uczyć się      |
+| 48  | arbeiten   | to work              | pracować       |
+| 49  | essen      | to eat               | jeść           |
+| 50  | trinken    | to drink             | pić            |
 | 51  | schlafen   | to sleep             | spać           |
 | 52  | kaufen     | to buy               | kupować        |
 | 53  | bezahlen   | to pay               | płacić         |
@@ -203,25 +199,11 @@ The goal is to find a balance between throughput, latency, cost, and downstream 
 | 58  | groß       | big / tall           | duży / wysoki  |
 | 59  | klein      | small                | mały           |
 | 60  | viel       | much / a lot         | dużo           |
-| 61  | wenig      | little / not much    | mało           |
-| 62  | mehr       | more                 | więcej         |
-| 63  | sehr       | very                 | bardzo         |
-| 64  | auch       | also / too           | również / też  |
-| 65  | nur        | only                 | tylko          |
-| 66  | schon      | already              | już            |
-| 67  | noch       | still / yet          | jeszcze        |
-| 68  | immer      | always               | zawsze         |
-| 69  | nie        | never                | nigdy          |
-| 70  | heute      | today                | dzisiaj        |
-| 71  | morgen     | tomorrow             | jutro          |
-| 72  | gestern    | yesterday            | wczoraj        |
-| 73  | jetzt      | now                  | teraz          |
-| 74  | später     | later                | później        |
-| 75  | hier       | here                 | tutaj          |
 
 ***
 
-**4. What are the differences between Cloud Run autoscaling and GKE Horizontal Pod Autoscaling (HPA)? 
+
+**4. What are the differences between Cloud Run autoscaling and GKE Horizontal Pod Autoscaling (HPA)?
 What are the advantages and limitations of each approach?**
 
 Both Cloud Run autoscaling and GKE Horizontal Pod Autoscaling increase or decrease application capacity based on demand,
@@ -238,7 +220,7 @@ However, HPA only scales pods. The cluster must also have enough compute capacit
 
 Cloud Run offers simplicity and lower operational overhead, while GKE HPA provides more flexibility for complex workloads.
 
-For a typical stateless Spring Boot REST API, I would prefer Cloud Run. I would choose GKE when Kubernetes-specific capabilities 
+For a typical stateless Spring Boot REST API, I would prefer Cloud Run. I would choose GKE when Kubernetes-specific capabilities
 or more advanced workload control justify the added complexity.
 
 **Cloud Run vs. GKE HPA.**
@@ -258,39 +240,33 @@ or more advanced workload control justify the added complexity.
 
 > "Cloud Run scales instances and manages compute. HPA scales pods; GKE must provide capacity."
 
-***
+## TOP 61–80
 
-## TOP 076–100
-
-| Nr  | Niemiecki          | Angielski           | Polski                    |
-|-----|--------------------|---------------------|---------------------------|
-| 76  | dort               | there               | tam                       |
-| 77  | mit                | with                | z                         |
-| 78  | ohne               | without             | bez                       |
-| 79  | für                | for                 | dla / za                  |
-| 80  | in                 | in / into           | w / do                    |
-| 81  | auf                | on / onto           | na                        |
-| 82  | zu                 | to                  | do                        |
-| 83  | von                | from / of           | od / z                    |
-| 84  | weil               | because             | ponieważ                  |
-| 85  | wenn               | if / when           | jeśli / kiedy             |
-| 86  | das Wasser         | water               | woda                      |
-| 87  | das Essen          | food / meal         | jedzenie / posiłek        |
-| 88  | das Geld           | money               | pieniądze                 |
-| 89  | die Zeit           | time                | czas                      |
-| 90  | der Tag            | day                 | dzień                     |
-| 91  | die Nacht          | night               | noc                       |
-| 92  | das Haus           | house               | dom                       |
-| 93  | die Arbeit         | work / job          | praca                     |
-| 94  | die Familie        | family              | rodzina                   |
-| 95  | der Freund         | friend / boyfriend  | przyjaciel / chłopak      |
-| 96  | die Frage          | question            | pytanie                   |
-| 97  | das Problem        | problem             | problem                   |
-| 98  | die Hilfe          | help                | pomoc                     |
-| 99  | der Mensch         | person / human      | człowiek                  |
-| 100 | die Entschuldigung | apology / excuse me | przeprosiny / przepraszam |
+| Nr  | Niemiecki  | Angielski         | Polski        |
+|-----|------------|-------------------|---------------|
+| 61  | wenig      | little / not much | mało          |
+| 62  | mehr       | more              | więcej        |
+| 63  | sehr       | very              | bardzo        |
+| 64  | auch       | also / too        | również / też |
+| 65  | nur        | only              | tylko         |
+| 66  | schon      | already           | już           |
+| 67  | noch       | still / yet       | jeszcze       |
+| 68  | immer      | always            | zawsze        |
+| 69  | nie        | never             | nigdy         |
+| 70  | heute      | today             | dzisiaj       |
+| 71  | morgen     | tomorrow          | jutro         |
+| 72  | gestern    | yesterday         | wczoraj       |
+| 73  | jetzt      | now               | teraz         |
+| 74  | später     | later             | później       |
+| 75  | hier       | here              | tutaj         |
+| 76  | dort       | there             | tam           |
+| 77  | mit        | with              | z             |
+| 78  | ohne       | without           | bez           |
+| 79  | für        | for               | dla / za      |
+| 80  | in         | in / into         | w / do        |
 
 ***
+
 
 **5. Your team needs to migrate a monolithic Java application to Google Cloud. What factors would you consider when deciding
 between Cloud Run and GKE?**
@@ -301,7 +277,7 @@ choosing a platform based on its size or complexity.
 I would check whether the application is stateless, how it handles sessions and background processing, its startup time,
 memory consumption, and scaling requirements.
 
-If it's primarily an HTTP-based application that can run in a container and does not require specialized infrastructure, 
+If it's primarily an HTTP-based application that can run in a container and does not require specialized infrastructure,
 I would initially consider Cloud Run because it provides managed scaling and reduces operational overhead.
 
 I would consider GKE if the application requires Kubernetes-specific capabilities, more control over workload orchestration,
@@ -330,39 +306,33 @@ Finally, I would validate the chosen approach with a proof of concept before com
 
 > "Choose Cloud Run by default when the workload fits; choose GKE when specific requirements justify Kubernetes."
 
-***
+## TOP 81–100
 
-## TOP 101–125
-
-| Nr  | Niemiecki  | Angielski                     | Polski                 |
-|-----|------------|-------------------------------|------------------------|
-| 101 | werden     | to become                     | stawać się             |
-| 102 | sollen     | should / to be supposed to    | mieć powinność         |
-| 103 | dürfen     | may / to be allowed to        | móc / mieć pozwolenie  |
-| 104 | mögen      | to like                       | lubić                  |
-| 105 | bleiben    | to stay                       | zostawać               |
-| 106 | lassen     | to let / to leave             | pozwalać / zostawiać   |
-| 107 | bringen    | to bring                      | przynosić              |
-| 108 | holen      | to fetch / to get             | przynosić / odbierać   |
-| 109 | suchen     | to search / to look for       | szukać                 |
-| 110 | zeigen     | to show                       | pokazywać              |
-| 111 | kennen     | to know / to be familiar with | znać                   |
-| 112 | glauben    | to believe                    | wierzyć / sądzić       |
-| 113 | meinen     | to mean / to think            | mieć na myśli / uważać |
-| 114 | heißen     | to be called                  | nazywać się            |
-| 115 | leben      | to live                       | żyć                    |
-| 116 | lieben     | to love                       | kochać                 |
-| 117 | warten     | to wait                       | czekać                 |
-| 118 | beginnen   | to begin                      | zaczynać               |
-| 119 | aufhören   | to stop                       | przestawać             |
-| 120 | lesen      | to read                       | czytać                 |
-| 121 | schreiben  | to write                      | pisać                  |
-| 122 | spielen    | to play                       | grać / bawić się       |
-| 123 | laufen     | to run / to walk              | biegać / chodzić       |
-| 124 | stehen     | to stand                      | stać                   |
-| 125 | sitzen     | to sit                        | siedzieć               |
+| Nr  | Niemiecki          | Angielski           | Polski                    |
+|-----|--------------------|---------------------|---------------------------|
+| 81  | auf                | on / onto           | na                        |
+| 82  | zu                 | to                  | do                        |
+| 83  | von                | from / of           | od / z                    |
+| 84  | weil               | because             | ponieważ                  |
+| 85  | wenn               | if / when           | jeśli / kiedy             |
+| 86  | das Wasser         | water               | woda                      |
+| 87  | das Essen          | food / meal         | jedzenie / posiłek        |
+| 88  | das Geld           | money               | pieniądze                 |
+| 89  | die Zeit           | time                | czas                      |
+| 90  | der Tag            | day                 | dzień                     |
+| 91  | die Nacht          | night               | noc                       |
+| 92  | das Haus           | house               | dom                       |
+| 93  | die Arbeit         | work / job          | praca                     |
+| 94  | die Familie        | family              | rodzina                   |
+| 95  | der Freund         | friend / boyfriend  | przyjaciel / chłopak      |
+| 96  | die Frage          | question            | pytanie                   |
+| 97  | das Problem        | problem             | problem                   |
+| 98  | die Hilfe          | help                | pomoc                     |
+| 99  | der Mensch         | person / human      | człowiek                  |
+| 100 | die Entschuldigung | apology / excuse me | przeprosiny / przepraszam |
 
 ***
+
 
 ## Section 2: Scalability, Reliability & Resilience.
 
@@ -374,7 +344,7 @@ means increasing the CPU or memory available to each instance.
 In Cloud Run, horizontal scaling is managed automatically based on traffic and CPU utilization. For vertical scaling, we
 configure the CPU and memory allocated to each container instance.
 
-In GKE, horizontal scaling is typically handled by the Horizontal Pod Autoscaler, which adjusts the number of pod replicas 
+In GKE, horizontal scaling is typically handled by the Horizontal Pod Autoscaler, which adjusts the number of pod replicas
 based on CPU, memory, or custom metrics.
 
 Vertical scaling in GKE can be achieved by adjusting pod resource requests and limits, potentially using Vertical Pod Autoscaler.
@@ -401,6 +371,31 @@ In practice, I would choose based on the application's bottlenecks and validate 
 > "Horizontal = More instances. Vertical = Bigger instances."
 
 > "Cloud Run: managed instances + configured resources. GKE: HPA + VPA + node autoscaling."
+
+## TOP 101–120
+
+| Nr  | Niemiecki  | Angielski                     | Polski                 |
+|-----|------------|-------------------------------|------------------------|
+| 101 | werden     | to become                     | stawać się             |
+| 102 | sollen     | should / to be supposed to    | mieć powinność         |
+| 103 | dürfen     | may / to be allowed to        | móc / mieć pozwolenie  |
+| 104 | mögen      | to like                       | lubić                  |
+| 105 | bleiben    | to stay                       | zostawać               |
+| 106 | lassen     | to let / to leave             | pozwalać / zostawiać   |
+| 107 | bringen    | to bring                      | przynosić              |
+| 108 | holen      | to fetch / to get             | przynosić / odbierać   |
+| 109 | suchen     | to search / to look for       | szukać                 |
+| 110 | zeigen     | to show                       | pokazywać              |
+| 111 | kennen     | to know / to be familiar with | znać                   |
+| 112 | glauben    | to believe                    | wierzyć / sądzić       |
+| 113 | meinen     | to mean / to think            | mieć na myśli / uważać |
+| 114 | heißen     | to be called                  | nazywać się            |
+| 115 | leben      | to live                       | żyć                    |
+| 116 | lieben     | to love                       | kochać                 |
+| 117 | warten     | to wait                       | czekać                 |
+| 118 | beginnen   | to begin                      | zaczynać               |
+| 119 | aufhören   | to stop                       | przestawać             |
+| 120 | lesen      | to read                       | czytać                 |
 
 ***
 
@@ -442,6 +437,31 @@ Finally, I would reproduce the issue through load testing and verify that the ch
 
 > "Measure the bottleneck before changing the scaling configuration."
 
+## TOP 121–140
+
+| Nr  | Niemiecki     | Angielski              | Polski                       |
+|-----|---------------|------------------------|------------------------------|
+| 121 | schreiben     | to write               | pisać                        |
+| 122 | spielen       | to play                | grać / bawić się             |
+| 123 | laufen        | to run / to walk       | biegać / chodzić             |
+| 124 | stehen        | to stand               | stać                         |
+| 125 | sitzen        | to sit                 | siedzieć                     |
+| 126 | liegen        | to lie / to be located | leżeć / znajdować się        |
+| 127 | öffnen        | to open                | otwierać                     |
+| 128 | schließen     | to close               | zamykać                      |
+| 129 | vergessen     | to forget              | zapominać                    |
+| 130 | sich erinnern | to remember            | pamiętać / przypominać sobie |
+| 131 | erklären      | to explain             | wyjaśniać                    |
+| 132 | erzählen      | to tell / to narrate   | opowiadać                    |
+| 133 | versuchen     | to try                 | próbować                     |
+| 134 | benutzen      | to use                 | używać                       |
+| 135 | bekommen      | to get / to receive    | dostawać / otrzymywać        |
+| 136 | treffen       | to meet                | spotykać                     |
+| 137 | besuchen      | to visit               | odwiedzać                    |
+| 138 | anrufen       | to call                | dzwonić                      |
+| 139 | schicken      | to send                | wysyłać                      |
+| 140 | kosten        | to cost                | kosztować                    |
+
 ***
 
 **8. What is a cold start in a serverless environment? How can you reduce its impact on a Java application running on Cloud Run?**
@@ -482,13 +502,38 @@ testing to verify the improvements.
 
 > "Cold cache = Application is running, but data hasn't been cached yet."
 
+## TOP 141–160
+
+| Nr  | Niemiecki   | Angielski          | Polski               |
+|-----|-------------|--------------------|----------------------|
+| 141 | bestellen   | to order           | zamawiać             |
+| 142 | verkaufen   | to sell            | sprzedawać           |
+| 143 | tragen      | to carry / to wear | nosić                |
+| 144 | kochen      | to cook            | gotować              |
+| 145 | waschen     | to wash            | myć / prać           |
+| 146 | aufstehen   | to get up          | wstawać              |
+| 147 | ankommen    | to arrive          | przybywać / docierać |
+| 148 | reisen      | to travel          | podróżować           |
+| 149 | passieren   | to happen          | wydarzać się         |
+| 150 | sich fühlen | to feel            | czuć się             |
+| 151 | richtig     | correct / right    | poprawny / właściwy  |
+| 152 | falsch      | wrong / incorrect  | błędny / niepoprawny |
+| 153 | wichtig     | important          | ważny                |
+| 154 | einfach     | easy / simple      | łatwy / prosty       |
+| 155 | schwierig   | difficult          | trudny               |
+| 156 | schnell     | fast / quickly     | szybki / szybko      |
+| 157 | langsam     | slow / slowly      | powolny / powoli     |
+| 158 | neu         | new                | nowy                 |
+| 159 | alt         | old                | stary                |
+| 160 | jung        | young              | młody                |
+
 ***
 
 **9. What is graceful shutdown, and why is it important for Java applications running in containers? How would you implement it in Spring Boot?**
 
 Graceful shutdown is a mechanism that allows an application to finish in-flight requests and release resources before terminating.
 
-It's particularly important for containerized Java applications because containers may be stopped during deployments, 
+It's particularly important for containerized Java applications because containers may be stopped during deployments,
 autoscaling, or infrastructure maintenance.
 
 Typically, the application receives a SIGTERM signal, which initiates the shutdown process.
@@ -516,7 +561,32 @@ The goal is to minimize field requests, interrupted operations, and data inconsi
 
 > "SIGTERM -> Stop new work -> Finish in-flight requests -> Release resources -> Exit."
 
-> "Graceful shutdown reduces disruption, but idempotency protects correctness." 
+> "Graceful shutdown reduces disruption, but idempotency protects correctness."
+
+## TOP 161–180
+
+| Nr  | Niemiecki  | Angielski             | Polski                  |
+|-----|------------|-----------------------|-------------------------|
+| 161 | schön      | beautiful / nice      | piękny / ładny          |
+| 162 | teuer      | expensive             | drogi                   |
+| 163 | billig     | cheap                 | tani                    |
+| 164 | warm       | warm                  | ciepły                  |
+| 165 | kalt       | cold                  | zimny                   |
+| 166 | heiß       | hot                   | gorący                  |
+| 167 | müde       | tired                 | zmęczony                |
+| 168 | krank      | sick / ill            | chory                   |
+| 169 | gesund     | healthy               | zdrowy                  |
+| 170 | glücklich  | happy                 | szczęśliwy              |
+| 171 | traurig    | sad                   | smutny                  |
+| 172 | fertig     | ready / finished      | gotowy / skończony      |
+| 173 | frei       | free / available      | wolny / dostępny        |
+| 174 | möglich    | possible              | możliwy                 |
+| 175 | zusammen   | together              | razem                   |
+| 176 | vielleicht | maybe / perhaps       | może / być może         |
+| 177 | natürlich  | naturally / of course | naturalnie / oczywiście |
+| 178 | wirklich   | really                | naprawdę                |
+| 179 | genau      | exactly               | dokładnie               |
+| 180 | genug      | enough                | wystarczająco           |
 
 ***
 
@@ -546,52 +616,46 @@ The goal is to recover from temporary failures without creating additional load 
 
 > "Retries recover from transient failures. Circuit breakers prevent cascading failures. Idempotency protects correctness."
 
-***
+## TOP 181–200
 
-## TOP 126–150
-
-| Nr  | Niemiecki     | Angielski              | Polski                       |
-|-----|---------------|------------------------|------------------------------|
-| 126 | liegen        | to lie / to be located | leżeć / znajdować się        |
-| 127 | öffnen        | to open                | otwierać                     |
-| 128 | schließen     | to close               | zamykać                      |
-| 129 | vergessen     | to forget              | zapominać                    |
-| 130 | sich erinnern | to remember            | pamiętać / przypominać sobie |
-| 131 | erklären      | to explain             | wyjaśniać                    |
-| 132 | erzählen      | to tell / to narrate   | opowiadać                    |
-| 133 | versuchen     | to try                 | próbować                     |
-| 134 | benutzen      | to use                 | używać                       |
-| 135 | bekommen      | to get / to receive    | dostawać / otrzymywać        |
-| 136 | treffen       | to meet                | spotykać                     |
-| 137 | besuchen      | to visit               | odwiedzać                    |
-| 138 | anrufen       | to call                | dzwonić                      |
-| 139 | schicken      | to send                | wysyłać                      |
-| 140 | kosten        | to cost                | kosztować                    |
-| 141 | bestellen     | to order               | zamawiać                     |
-| 142 | verkaufen     | to sell                | sprzedawać                   |
-| 143 | tragen        | to carry / to wear     | nosić                        |
-| 144 | kochen        | to cook                | gotować                      |
-| 145 | waschen       | to wash                | myć / prać                   |
-| 146 | aufstehen     | to get up              | wstawać                      |
-| 147 | ankommen      | to arrive              | przybywać / docierać         |
-| 148 | reisen        | to travel              | podróżować                   |
-| 149 | passieren     | to happen              | wydarzać się                 |
-| 150 | sich fühlen   | to feel                | czuć się                     |
+| Nr  | Niemiecki  | Angielski                   | Polski              |
+|-----|------------|-----------------------------|---------------------|
+| 181 | fast       | almost                      | prawie              |
+| 182 | oft        | often                       | często              |
+| 183 | manchmal   | sometimes                   | czasami             |
+| 184 | selten     | rarely                      | rzadko              |
+| 185 | wieder     | again                       | znowu / ponownie    |
+| 186 | sofort     | immediately                 | natychmiast         |
+| 187 | bald       | soon                        | wkrótce             |
+| 188 | früh       | early                       | wcześnie            |
+| 189 | spät       | late                        | późno               |
+| 190 | zuerst     | first / at first            | najpierw            |
+| 191 | dann       | then                        | potem / wtedy       |
+| 192 | danach     | afterwards                  | później / następnie |
+| 193 | deshalb    | therefore / that's why      | dlatego             |
+| 194 | trotzdem   | nevertheless / despite that | mimo to             |
+| 195 | also       | so / therefore              | więc / zatem        |
+| 196 | vor        | before / in front of        | przed               |
+| 197 | nach       | after / to                  | po / do             |
+| 198 | über       | over / above / about        | nad / ponad / o     |
+| 199 | unter      | under / below               | pod / poniżej       |
+| 200 | zwischen   | between                     | między / pomiędzy   |
 
 ***
+
 
 ## Field 1.3 — Event-Driven Architecture.
 
 **11. What are the main differences between synchronous and asynchronous communication in a microservices architecture?
 When would you prefer one over the other?**
 
-Synchronous communication means the caller waits for the downstream service to respond before continuing with dependent 
+Synchronous communication means the caller waits for the downstream service to respond before continuing with dependent
 processing. REST or gRPC are common examples.
 
-I would prefer synchronous communication when the result is immediately required, such as validating authentication or 
+I would prefer synchronous communication when the result is immediately required, such as validating authentication or
 retrieving information needed to complete a request.
 
-Asynchronous communication allows services to exchange messages or events without waiting for processing to finish. 
+Asynchronous communication allows services to exchange messages or events without waiting for processing to finish.
 Technologies such as Kafka or Pub/Sub are commonly used.
 
 I would prefer asynchronous communication for background processing, event distribution, or workflows that can tolerate
@@ -623,6 +687,31 @@ asynchronous messaging for independent downstream processing.
 > "Synchronous = Wait for the result. Asynchronous = Decouple the work."
 
 > "Choose based on immediacy, coupling, reliability, and consistency requirements."
+
+## TOP 201–220
+
+| Nr  | Niemiecki       | Angielski            | Polski              |
+|-----|-----------------|----------------------|---------------------|
+| 201 | die Stadt       | city / town          | miasto              |
+| 202 | das Land        | country              | kraj                |
+| 203 | die Straße      | street               | ulica               |
+| 204 | der Weg         | way / path           | droga / ścieżka     |
+| 205 | der Platz       | place / square       | miejsce / plac      |
+| 206 | die Adresse     | address              | adres               |
+| 207 | der Bahnhof     | train station        | dworzec kolejowy    |
+| 208 | der Flughafen   | airport              | lotnisko            |
+| 209 | die Haltestelle | stop                 | przystanek          |
+| 210 | der Zug         | train                | pociąg              |
+| 211 | der Bus         | bus                  | autobus             |
+| 212 | das Auto        | car                  | samochód            |
+| 213 | das Fahrrad     | bicycle              | rower               |
+| 214 | das Flugzeug    | airplane             | samolot             |
+| 215 | das Taxi        | taxi                 | taksówka            |
+| 216 | die U-Bahn      | subway / underground | metro               |
+| 217 | die Fahrkarte   | ticket               | bilet komunikacyjny |
+| 218 | die Reise       | journey / trip       | podróż              |
+| 219 | der Urlaub      | vacation / holiday   | urlop / wakacje     |
+| 220 | das Hotel       | hotel                | hotel               |
 
 ***
 
@@ -665,6 +754,31 @@ Finally, I would monitor unacknowledged messages, oldest message age, processing
 
 > "Pub/Sub subscriptions distribute or fan out messages; acknowledgments track completion; idempotency handles duplicates."
 
+## TOP 221–240
+
+| Nr  | Niemiecki     | Angielski              | Polski              |
+|-----|---------------|------------------------|---------------------|
+| 221 | das Zimmer    | room                   | pokój               |
+| 222 | der Schlüssel | key                    | klucz               |
+| 223 | der Koffer    | suitcase               | walizka             |
+| 224 | die Tasche    | bag                    | torba               |
+| 225 | der Rucksack  | backpack               | plecak              |
+| 226 | links         | left                   | w lewo / po lewej   |
+| 227 | rechts        | right                  | w prawo / po prawej |
+| 228 | geradeaus     | straight ahead         | prosto              |
+| 229 | zurück        | back                   | z powrotem          |
+| 230 | weit          | far                    | daleko              |
+| 231 | nah           | near / close           | blisko              |
+| 232 | oben          | above / upstairs       | na górze            |
+| 233 | unten         | below / downstairs     | na dole             |
+| 234 | draußen       | outside                | na zewnątrz         |
+| 235 | drinnen       | inside                 | wewnątrz            |
+| 236 | neben         | next to / beside       | obok                |
+| 237 | gegenüber     | opposite / across from | naprzeciwko         |
+| 238 | durch         | through                | przez               |
+| 239 | bis           | until / up to          | do / aż do          |
+| 240 | entlang       | along                  | wzdłuż              |
+
 ***
 
 **13. What is idempotency, and why is it particularly important in event-driven systems?
@@ -697,6 +811,31 @@ the same event concurrently.
 
 > "Use a unique constraint, not just a read-before-write check."
 
+## TOP 241–260
+
+| Nr  | Niemiecki      | Angielski                | Polski             |
+|-----|----------------|--------------------------|--------------------|
+| 241 | abfahren       | to depart                | odjeżdżać          |
+| 242 | einsteigen     | to get on / to get in    | wsiadać            |
+| 243 | aussteigen     | to get off / to get out  | wysiadać           |
+| 244 | umsteigen      | to change / to transfer  | przesiadać się     |
+| 245 | abbiegen       | to turn                  | skręcać            |
+| 246 | parken         | to park                  | parkować           |
+| 247 | fliegen        | to fly                   | latać / lecieć     |
+| 248 | buchen         | to book                  | rezerwować         |
+| 249 | reservieren    | to reserve               | rezerwować         |
+| 250 | abholen        | to pick up               | odbierać           |
+| 251 | das Geschäft   | shop / store             | sklep              |
+| 252 | der Supermarkt | supermarket              | supermarket        |
+| 253 | der Markt      | market                   | rynek / targ       |
+| 254 | der Preis      | price                    | cena               |
+| 255 | die Rechnung   | bill / invoice           | rachunek / faktura |
+| 256 | die Kasse      | checkout / cash register | kasa               |
+| 257 | das Bargeld    | cash                     | gotówka            |
+| 258 | die Karte      | card / map               | karta / mapa       |
+| 259 | der Rabatt     | discount                 | rabat / zniżka     |
+| 260 | das Angebot    | offer / special offer    | oferta / promocja  |
+
 ***
 
 **14. How would you handle duplicate messages, out-of-order delivery, and poison messages in a Pub/Sub-based architecture?**
@@ -712,7 +851,7 @@ same entity. I would also include version number or sequence numbers in events s
 For poison messages, I would configure retry policies and a dead-letter topic with a maximum delivery attempt threshold.
 Messages that repeatedly fail would be moved to the dead-letter topic for investigation and possible replay.
 
-Finally, I would monitor duplicate rates, processing failures, backlog age, and dead-letter volume to detect reliability 
+Finally, I would monitor duplicate rates, processing failures, backlog age, and dead-letter volume to detect reliability
 problems early.
 
 **Memory phrase.**
@@ -723,11 +862,36 @@ problems early.
 
 > "Poison messages -> Bounded retries + dead-letter topic."
 
+## TOP 261–280
+
+| Nr  | Niemiecki       | Angielski               | Polski               |
+|-----|-----------------|-------------------------|----------------------|
+| 261 | die Größe       | size                    | rozmiar / wielkość   |
+| 262 | die Farbe       | color                   | kolor                |
+| 263 | die Kleidung    | clothing                | odzież / ubrania     |
+| 264 | die Hose        | trousers / pants        | spodnie              |
+| 265 | das Hemd        | shirt                   | koszula              |
+| 266 | das T-Shirt     | T-shirt                 | koszulka             |
+| 267 | die Jacke       | jacket                  | kurtka               |
+| 268 | der Schuh       | shoe                    | but                  |
+| 269 | das Kleid       | dress                   | sukienka             |
+| 270 | passen          | to fit / to suit        | pasować              |
+| 271 | anprobieren     | to try on               | przymierzać          |
+| 272 | wählen          | to choose               | wybierać             |
+| 273 | wechseln        | to change / to exchange | zmieniać / wymieniać |
+| 274 | sparen          | to save                 | oszczędzać           |
+| 275 | einkaufen       | to shop                 | robić zakupy         |
+| 276 | das Restaurant  | restaurant              | restauracja          |
+| 277 | das Café        | café                    | kawiarnia            |
+| 278 | die Speisekarte | menu                    | menu / karta dań     |
+| 279 | das Frühstück   | breakfast               | śniadanie            |
+| 280 | das Mittagessen | lunch                   | obiad                |
+
 ***
 
 **15. When would you choose Pub/Sub instead of Cloud Tasks or Eventarc? Explain the architectural trade-offs.**
 
-I would choose Google Cloud Pub/Sub when building an event-driven architecture where multiple independent services need 
+I would choose Google Cloud Pub/Sub when building an event-driven architecture where multiple independent services need
 to consume the same events.
 
 Pub/Sub supports asynchronous communication, durable subscriptions, independent consumers, and high-throughput message
@@ -763,39 +927,33 @@ I would choose based on whether I'm distributing business events, executing comm
 
 > "Fan-out -> Pub/Sub. Controlled work -> Cloud Tasks. Cloud events -> Eventarc."
 
-***
+## TOP 281–300
 
-## TOP 151–175
-
-| Nr  | Niemiecki  | Angielski         | Polski               |
-|-----|------------|-------------------|----------------------|
-| 151 | richtig    | correct / right   | poprawny / właściwy  |
-| 152 | falsch     | wrong / incorrect | błędny / niepoprawny |
-| 153 | wichtig    | important         | ważny                |
-| 154 | einfach    | easy / simple     | łatwy / prosty       |
-| 155 | schwierig  | difficult         | trudny               |
-| 156 | schnell    | fast / quickly    | szybki / szybko      |
-| 157 | langsam    | slow / slowly     | powolny / powoli     |
-| 158 | neu        | new               | nowy                 |
-| 159 | alt        | old               | stary                |
-| 160 | jung       | young             | młody                |
-| 161 | schön      | beautiful / nice  | piękny / ładny       |
-| 162 | teuer      | expensive         | drogi                |
-| 163 | billig     | cheap             | tani                 |
-| 164 | warm       | warm              | ciepły               |
-| 165 | kalt       | cold              | zimny                |
-| 166 | heiß       | hot               | gorący               |
-| 167 | müde       | tired             | zmęczony             |
-| 168 | krank      | sick / ill        | chory                |
-| 169 | gesund     | healthy           | zdrowy               |
-| 170 | glücklich  | happy             | szczęśliwy           |
-| 171 | traurig    | sad               | smutny               |
-| 172 | fertig     | ready / finished  | gotowy / skończony   |
-| 173 | frei       | free / available  | wolny / dostępny     |
-| 174 | möglich    | possible          | możliwy              |
-| 175 | zusammen   | together          | razem                |
+| Nr  | Niemiecki      | Angielski  | Polski     |
+|-----|----------------|------------|------------|
+| 281 | das Abendessen | dinner     | kolacja    |
+| 282 | das Brot       | bread      | chleb      |
+| 283 | das Brötchen   | bread roll | bułka      |
+| 284 | die Butter     | butter     | masło      |
+| 285 | der Käse       | cheese     | ser        |
+| 286 | das Fleisch    | meat       | mięso      |
+| 287 | der Fisch      | fish       | ryba       |
+| 288 | das Ei         | egg        | jajko      |
+| 289 | das Gemüse     | vegetables | warzywa    |
+| 290 | das Obst       | fruit      | owoce      |
+| 291 | der Apfel      | apple      | jabłko     |
+| 292 | die Kartoffel  | potato     | ziemniak   |
+| 293 | der Reis       | rice       | ryż        |
+| 294 | die Milch      | milk       | mleko      |
+| 295 | der Kaffee     | coffee     | kawa       |
+| 296 | der Tee        | tea        | herbata    |
+| 297 | der Saft       | juice      | sok        |
+| 298 | das Bier       | beer       | piwo       |
+| 299 | der Hunger     | hunger     | głód       |
+| 300 | der Durst      | thirst     | pragnienie |
 
 ***
+
 
 ## Field 1.4 — Application Design & Best Practices.
 
@@ -818,7 +976,7 @@ applications because JVM and Spring Boot initialization can affect cold-start la
 
 Logs should be written to standard output and standard error so Cloud Logging can collect them.
 
-I would also follow the principle of separating build, release, and run stages and treating backing services as attached resources. 
+I would also follow the principle of separating build, release, and run stages and treating backing services as attached resources.
 
 **All twelve factors.**
 
@@ -842,6 +1000,31 @@ I would also follow the principle of separating build, release, and run stages a
 > "Config outside, state outside, logs outside, start fast, shutdown gracefully."
 
 > "3 - Config, 6 - Processes, 7 - Port binding, 9 - Disposability, 11 - Logs."
+
+## TOP 301–320
+
+| Nr  | Niemiecki       | Angielski                  | Polski                    |
+|-----|-----------------|----------------------------|---------------------------|
+| 301 | die Mutter      | mother                     | matka                     |
+| 302 | der Vater       | father                     | ojciec                    |
+| 303 | die Eltern      | parents                    | rodzice                   |
+| 304 | das Kind        | child                      | dziecko                   |
+| 305 | der Sohn        | son                        | syn                       |
+| 306 | die Tochter     | daughter                   | córka                     |
+| 307 | der Bruder      | brother                    | brat                      |
+| 308 | die Schwester   | sister                     | siostra                   |
+| 309 | die Geschwister | siblings                   | rodzeństwo                |
+| 310 | die Großmutter  | grandmother                | babcia                    |
+| 311 | der Großvater   | grandfather                | dziadek                   |
+| 312 | die Großeltern  | grandparents               | dziadkowie                |
+| 313 | der Mann        | man / husband              | mężczyzna / mąż           |
+| 314 | die Frau        | woman / wife               | kobieta / żona            |
+| 315 | die Freundin    | female friend / girlfriend | przyjaciółka / dziewczyna |
+| 316 | der Nachbar     | neighbor                   | sąsiad                    |
+| 317 | der Gast        | guest                      | gość                      |
+| 318 | das Baby        | baby                       | niemowlę                  |
+| 319 | der Junge       | boy                        | chłopiec                  |
+| 320 | das Mädchen     | girl                       | dziewczynka               |
 
 ***
 
@@ -873,6 +1056,31 @@ disk for correctness.
 
 > "Keep application instances disposable; keep essential state in shared, durable services."
 
+## TOP 321–340
+
+| Nr  | Niemiecki        | Angielski                 | Polski                |
+|-----|------------------|---------------------------|-----------------------|
+| 321 | der Geburtstag   | birthday                  | urodziny              |
+| 322 | das Geschenk     | gift / present            | prezent               |
+| 323 | die Hochzeit     | wedding                   | ślub / wesele         |
+| 324 | heiraten         | to marry / to get married | brać ślub             |
+| 325 | feiern           | to celebrate              | świętować             |
+| 326 | die Wohnung      | apartment / flat          | mieszkanie            |
+| 327 | das Gebäude      | building                  | budynek               |
+| 328 | die Küche        | kitchen                   | kuchnia               |
+| 329 | das Badezimmer   | bathroom                  | łazienka              |
+| 330 | das Schlafzimmer | bedroom                   | sypialnia             |
+| 331 | das Wohnzimmer   | living room               | salon                 |
+| 332 | der Flur         | hallway / corridor        | przedpokój / korytarz |
+| 333 | der Balkon       | balcony                   | balkon                |
+| 334 | der Garten       | garden                    | ogród                 |
+| 335 | die Tür          | door                      | drzwi                 |
+| 336 | das Fenster      | window                    | okno                  |
+| 337 | die Wand         | wall                      | ściana                |
+| 338 | der Boden        | floor / ground            | podłoga / ziemia      |
+| 339 | die Decke        | ceiling / blanket         | sufit / koc           |
+| 340 | das Dach         | roof                      | dach                  |
+
 ***
 
 **18. Your Cloud Run service communicates with a database and experiences connection exhaustion during traffic spikes.
@@ -902,6 +1110,31 @@ The key principle is that application autoscaling must respect downstream databa
 
 > "Scale the application, but protect the database."
 
+## TOP 341–360
+
+| Nr  | Niemiecki         | Angielski               | Polski            |
+|-----|-------------------|-------------------------|-------------------|
+| 341 | die Treppe        | stairs / staircase      | schody            |
+| 342 | der Tisch         | table                   | stół              |
+| 343 | der Stuhl         | chair                   | krzesło           |
+| 344 | das Bett          | bed                     | łóżko             |
+| 345 | der Schrank       | cupboard / wardrobe     | szafa             |
+| 346 | das Sofa          | sofa / couch            | sofa / kanapa     |
+| 347 | die Lampe         | lamp                    | lampa             |
+| 348 | der Kühlschrank   | refrigerator / fridge   | lodówka           |
+| 349 | die Waschmaschine | washing machine         | pralka            |
+| 350 | die Toilette      | toilet                  | toaleta           |
+| 351 | der Beruf         | profession / occupation | zawód             |
+| 352 | die Firma         | company / firm          | firma             |
+| 353 | das Unternehmen   | company / enterprise    | przedsiębiorstwo  |
+| 354 | das Büro          | office                  | biuro             |
+| 355 | der Chef          | boss                    | szef              |
+| 356 | der Kollege       | colleague / coworker    | kolega z pracy    |
+| 357 | die Kollegin      | female colleague        | koleżanka z pracy |
+| 358 | der Mitarbeiter   | employee / staff member | pracownik         |
+| 359 | der Kunde         | customer / client       | klient            |
+| 360 | das Team          | team                    | zespół            |
+
 ***
 
 **19. How would you design a highly available Java application on Google Cloud that must continue operating during a regional outage?
@@ -910,7 +1143,7 @@ What trade-offs would you consider?**
 To design a highly available Spring Boot application that survives a regional outage, I would deploy the service across at
 least two Google Cloud regions.
 
-I would use a global external Application Load Balancer with regional backends and health checks to route traffic away 
+I would use a global external Application Load Balancer with regional backends and health checks to route traffic away
 from an unavailable region.
 
 Since application availability also depends on data availability, I would design a cross-region database recovery strategy
@@ -932,6 +1165,31 @@ Finally, I would regularly test regional failover to verify that the system can 
 > "Multi-region compute + Multi-region data + Traffic failover + Tested recovery."
 
 > "RTO determines how hast we recover. RPO determines how much data we can lose."
+
+## TOP 361–380
+
+| Nr  | Niemiecki       | Angielski              | Polski                       |
+|-----|-----------------|------------------------|------------------------------|
+| 361 | der Termin      | appointment            | umówione spotkanie / termin  |
+| 362 | die Besprechung | meeting / discussion   | spotkanie / narada           |
+| 363 | die Aufgabe     | task / assignment      | zadanie                      |
+| 364 | das Projekt     | project                | projekt                      |
+| 365 | der Plan        | plan                   | plan                         |
+| 366 | das Ziel        | goal / objective       | cel                          |
+| 367 | der Erfolg      | success                | sukces                       |
+| 368 | der Fehler      | mistake / error        | błąd                         |
+| 369 | die Lösung      | solution               | rozwiązanie                  |
+| 370 | die Erfahrung   | experience             | doświadczenie                |
+| 371 | der Vertrag     | contract / agreement   | umowa                        |
+| 372 | das Gehalt      | salary                 | wynagrodzenie / pensja       |
+| 373 | die Pause       | break / pause          | przerwa                      |
+| 374 | die Arbeitszeit | working hours          | czas pracy                   |
+| 375 | der Feierabend  | end of the working day | koniec pracy / czas po pracy |
+| 376 | aufräumen       | to tidy up             | sprzątać / porządkować       |
+| 377 | putzen          | to clean               | czyścić / sprzątać           |
+| 378 | duschen         | to shower              | brać prysznic                |
+| 379 | baden           | to bathe               | kąpać się                    |
+| 380 | sich anziehen   | to get dressed         | ubierać się                  |
 
 ***
 
@@ -976,39 +1234,33 @@ Finally, I would use distributed tracing, metrics, and alerts to monitor the ent
 
 > "Quorum protects replicated data consistency. Saga protects distributed business workflow consistency."
 
-***
+## TOP 381–400
 
-## TOP 176–200
-
-| Nr  | Niemiecki  | Angielski                   | Polski                  |
-|-----|------------|-----------------------------|-------------------------|
-| 176 | vielleicht | maybe / perhaps             | może / być może         |
-| 177 | natürlich  | naturally / of course       | naturalnie / oczywiście |
-| 178 | wirklich   | really                      | naprawdę                |
-| 179 | genau      | exactly                     | dokładnie               |
-| 180 | genug      | enough                      | wystarczająco           |
-| 181 | fast       | almost                      | prawie                  |
-| 182 | oft        | often                       | często                  |
-| 183 | manchmal   | sometimes                   | czasami                 |
-| 184 | selten     | rarely                      | rzadko                  |
-| 185 | wieder     | again                       | znowu / ponownie        |
-| 186 | sofort     | immediately                 | natychmiast             |
-| 187 | bald       | soon                        | wkrótce                 |
-| 188 | früh       | early                       | wcześnie                |
-| 189 | spät       | late                        | późno                   |
-| 190 | zuerst     | first / at first            | najpierw                |
-| 191 | dann       | then                        | potem / wtedy           |
-| 192 | danach     | afterwards                  | później / następnie     |
-| 193 | deshalb    | therefore / that's why      | dlatego                 |
-| 194 | trotzdem   | nevertheless / despite that | mimo to                 |
-| 195 | also       | so / therefore              | więc / zatem            |
-| 196 | vor        | before / in front of        | przed                   |
-| 197 | nach       | after / to                  | po / do                 |
-| 198 | über       | over / above / about        | nad / ponad / o         |
-| 199 | unter      | under / below               | pod / poniżej           |
-| 200 | zwischen   | between                     | między / pomiędzy       |
+| Nr  | Niemiecki      | Angielski                     | Polski                  |
+|-----|----------------|-------------------------------|-------------------------|
+| 381 | sich ausziehen | to get undressed              | rozbierać się           |
+| 382 | vorbereiten    | to prepare                    | przygotowywać           |
+| 383 | planen         | to plan                       | planować                |
+| 384 | organisieren   | to organize                   | organizować             |
+| 385 | entscheiden    | to decide                     | decydować               |
+| 386 | ändern         | to change / to modify         | zmieniać / modyfikować  |
+| 387 | verbessern     | to improve                    | poprawiać / ulepszać    |
+| 388 | prüfen         | to check / to examine         | sprawdzać / badać       |
+| 389 | kontrollieren  | to check / to inspect         | kontrolować / sprawdzać |
+| 390 | erledigen      | to complete / to take care of | załatwiać / wykonywać   |
+| 391 | verdienen      | to earn / to deserve          | zarabiać / zasługiwać   |
+| 392 | mieten         | to rent                       | wynajmować od kogoś     |
+| 393 | vermieten      | to rent out                   | wynajmować komuś        |
+| 394 | umziehen       | to move house                 | przeprowadzać się       |
+| 395 | reparieren     | to repair / to fix            | naprawiać               |
+| 396 | verlieren      | to lose                       | tracić / gubić          |
+| 397 | gewinnen       | to win / to gain              | wygrywać / zyskiwać     |
+| 398 | einladen       | to invite                     | zapraszać               |
+| 399 | teilen         | to share / to divide          | dzielić się / dzielić   |
+| 400 | sich ausruhen  | to rest                       | odpoczywać              |
 
 ***
+
 
 ## Field 1.5 — Follow-up Challenges.
 
@@ -1027,7 +1279,7 @@ However, I wouldn't migrate all 15 services immediately.
 First, I would assess whether the services are stateless, how they consumer Pub/Sub messages, whether they require background
 processing, and their CPU, memory, concurrency, and latency requirements.
 
-I would also evaluate Spring Boot cold starts, database connection limits, security, networking, and the cost difference 
+I would also evaluate Spring Boot cold starts, database connection limits, security, networking, and the cost difference
 between Cloud Run and GKE.
 
 Then I would select one low-risk service for a proof of concept, compare performance and operational costs, and validate
@@ -1060,6 +1312,31 @@ Kubernetes-specific requirements.
 
 > "Choose the simplest platform that satisfies the workload's requirements - not the platform with most features."
 
+## TOP 401–420
+
+| Nr  | Niemiecki   | Angielski              | Polski               |
+|-----|-------------|------------------------|----------------------|
+| 401 | zufrieden   | satisfied / content    | zadowolony           |
+| 402 | unzufrieden | dissatisfied           | niezadowolony        |
+| 403 | freundlich  | friendly               | przyjazny / uprzejmy |
+| 404 | nett        | nice / kind            | miły                 |
+| 405 | höflich     | polite                 | uprzejmy / grzeczny  |
+| 406 | ehrlich     | honest                 | uczciwy / szczery    |
+| 407 | ruhig       | calm / quiet           | spokojny / cichy     |
+| 408 | nervös      | nervous                | zdenerwowany         |
+| 409 | wütend      | angry / furious        | wściekły / zły       |
+| 410 | böse        | angry / evil           | zły / rozgniewany    |
+| 411 | überrascht  | surprised              | zaskoczony           |
+| 412 | enttäuscht  | disappointed           | rozczarowany         |
+| 413 | stolz       | proud                  | dumny                |
+| 414 | neugierig   | curious                | ciekawy / ciekawski  |
+| 415 | mutig       | brave                  | odważny              |
+| 416 | schüchtern  | shy                    | nieśmiały            |
+| 417 | geduldig    | patient                | cierpliwy            |
+| 418 | ungeduldig  | impatient              | niecierpliwy         |
+| 419 | fleißig     | hardworking / diligent | pracowity / pilny    |
+| 420 | faul        | lazy                   | leniwy               |
+
 ***
 
 **22. A Java microservice uses a continuously running Pub/Sub pull subscriber on GKE. Your team wants to migrate it to Cloud Run.
@@ -1073,7 +1350,7 @@ allocation could cause processing to stop when there are no HTTP requests. The s
 My preferred approach for a typical event-driven microservice would be to change the Pub/Sub subscription to push delivery
 and expose an authenticated HTTP endpoint in Spring Boot.
 
-This allows Cloud Run to scale on incoming messages without maintaining a continuously running pooling thread. 
+This allows Cloud Run to scale on incoming messages without maintaining a continuously running pooling thread.
 
 I would ensure messages are processed idempotent, acknowledge them only after successful processing, and configure retries
 and a dead-letter topic.
@@ -1088,6 +1365,31 @@ Finally, I would load-test the new architecture and compare cost, latency, and r
 > "GKE worker = Always pooling. Cloud Run service = Request-driven."
 
 > "Push for request-driven processing; continuous CPU or worker pools for long-running pull subscriptions."
+
+## TOP 421–440
+
+| Nr  | Niemiecki  | Angielski         | Polski            |
+|-----|------------|-------------------|-------------------|
+| 421 | klug       | clever / smart    | mądry / bystry    |
+| 422 | dumm       | stupid / foolish  | głupi             |
+| 423 | lustig     | funny / amusing   | zabawny / wesoły  |
+| 424 | ernst      | serious           | poważny           |
+| 425 | einsam     | lonely            | samotny           |
+| 426 | stark      | strong            | silny             |
+| 427 | schwach    | weak              | słaby             |
+| 428 | schwer     | heavy / difficult | ciężki / trudny   |
+| 429 | leicht     | light / easy      | lekki / łatwy     |
+| 430 | lang       | long              | długi             |
+| 431 | kurz       | short             | krótki            |
+| 432 | hoch       | high / tall       | wysoki            |
+| 433 | niedrig    | low               | niski             |
+| 434 | breit      | wide              | szeroki           |
+| 435 | schmal     | narrow            | wąski             |
+| 436 | dick       | thick / fat       | gruby             |
+| 437 | dünn       | thin              | cienki / szczupły |
+| 438 | voll       | full              | pełny             |
+| 439 | leer       | empty             | pusty             |
+| 440 | sauber     | clean             | czysty            |
 
 ***
 
@@ -1108,7 +1410,7 @@ by spreading requests across more instances.
 
 However, lower concurrency can increase instance count, cost, cold starts, and total database connections.
 
-I would choose the highest concurrency that consistently meets our latency and reliability objectives without overloading 
+I would choose the highest concurrency that consistently meets our latency and reliability objectives without overloading
 downstream dependencies.
 
 | Metric                   | What it tells you                                  |
@@ -1129,12 +1431,37 @@ downstream dependencies.
 
 > "Lower concurrency -> More instances, potentially more downstream pressure."
 
+## TOP 441–460
+
+| Nr  | Niemiecki   | Angielski            | Polski                    |
+|-----|-------------|----------------------|---------------------------|
+| 441 | schmutzig   | dirty                | brudny                    |
+| 442 | trocken     | dry                  | suchy                     |
+| 443 | nass        | wet                  | mokry                     |
+| 444 | weich       | soft                 | miękki                    |
+| 445 | hart        | hard                 | twardy                    |
+| 446 | hell        | bright / light       | jasny                     |
+| 447 | dunkel      | dark                 | ciemny                    |
+| 448 | laut        | loud                 | głośny                    |
+| 449 | leise       | quiet / softly       | cichy / cicho             |
+| 450 | bequem      | comfortable          | wygodny                   |
+| 451 | interessant | interesting          | interesujący / ciekawy    |
+| 452 | langweilig  | boring               | nudny                     |
+| 453 | spannend    | exciting / thrilling | ekscytujący / pasjonujący |
+| 454 | angenehm    | pleasant             | przyjemny                 |
+| 455 | unangenehm  | unpleasant           | nieprzyjemny              |
+| 456 | gefährlich  | dangerous            | niebezpieczny             |
+| 457 | sicher      | safe / certain       | bezpieczny / pewny        |
+| 458 | notwendig   | necessary            | konieczny / niezbędny     |
+| 459 | nützlich    | useful               | użyteczny / przydatny     |
+| 460 | praktisch   | practical            | praktyczny                |
+
 ***
 
 **24. Your Spring Boot application takes 20 seconds to start. The business requires consistently low API latency.
 How would you address this requirement without unnecessarily increasing infrastructure costs?**
 
-First, I would profile the Spring Boot startup process to understand why it takes 20 seconds. I would investigate 
+First, I would profile the Spring Boot startup process to understand why it takes 20 seconds. I would investigate
 dependency initialization, database connectivity, component scanning, and any expensive startup operations.
 
 I would optimize startup by removing unnecessary initialization, considering lazy beans where appropriate, and evaluating
@@ -1152,16 +1479,41 @@ Finally, I would monitor p95 and p99 latency, startup time, cold-start frequency
 
 **Memory phrase.**
 
-> "Optimize startup first, keep minimal warm capacity, then tune scaling." 
+> "Optimize startup first, keep minimal warm capacity, then tune scaling."
 
 > "Lazy initialization reduces startup work, but may shift the delay to the first request."
+
+## TOP 461–480
+
+| Nr  | Niemiecki       | Angielski                 | Polski                   |
+|-----|-----------------|---------------------------|--------------------------|
+| 461 | normal          | normal                    | normalny                 |
+| 462 | besonders       | special / especially      | szczególny / szczególnie |
+| 463 | unterschiedlich | different / various       | różny / odmienny         |
+| 464 | ähnlich         | similar                   | podobny                  |
+| 465 | gleich          | same / equal / right away | taki sam / równy / zaraz |
+| 466 | anders          | different / differently   | inny / inaczej           |
+| 467 | bekannt         | known / familiar          | znany                    |
+| 468 | unbekannt       | unknown                   | nieznany                 |
+| 469 | beliebt         | popular / well-liked      | popularny / lubiany      |
+| 470 | modern          | modern                    | nowoczesny               |
+| 471 | perfekt         | perfect                   | doskonały / idealny      |
+| 472 | kaputt          | broken                    | zepsuty                  |
+| 473 | offen           | open                      | otwarty                  |
+| 474 | geschlossen     | closed                    | zamknięty                |
+| 475 | bereit          | ready / willing           | gotowy / chętny          |
+| 476 | das Gefühl      | feeling                   | uczucie / odczucie       |
+| 477 | die Liebe       | love                      | miłość                   |
+| 478 | die Angst       | fear                      | strach / lęk             |
+| 479 | die Freude      | joy                       | radość                   |
+| 480 | das Glück       | happiness / luck          | szczęście                |
 
 ***
 
 **25. Your team proposes migrating every Kubernetes workload to Cloud Run to simplify operations. What types of workloads
 would you challenge, and why?**
 
-I would challenge the idea of migrating every Kubernetes workloads to Cloud Run because the right platform depends on the 
+I would challenge the idea of migrating every Kubernetes workloads to Cloud Run because the right platform depends on the
 workload's requirement.
 
 Cloud Run is a strong choice for stateless REST APIs and event-driven services, but I would examine stateful workloads,
@@ -1196,39 +1548,33 @@ I would recommend migration suitable workloads incrementally rather than enforci
 
 > "Cloud Run by default for suitable managed workload; GKE when Kubernetes capabilities are justified."
 
-***
+## TOP 481–500
 
-## TOP 201–225
-
-| Nr  | Niemiecki       | Angielski            | Polski              |
-|-----|-----------------|----------------------|---------------------|
-| 201 | die Stadt       | city / town          | miasto              |
-| 202 | das Land        | country              | kraj                |
-| 203 | die Straße      | street               | ulica               |
-| 204 | der Weg         | way / path           | droga / ścieżka     |
-| 205 | der Platz       | place / square       | miejsce / plac      |
-| 206 | die Adresse     | address              | adres               |
-| 207 | der Bahnhof     | train station        | dworzec kolejowy    |
-| 208 | der Flughafen   | airport              | lotnisko            |
-| 209 | die Haltestelle | stop                 | przystanek          |
-| 210 | der Zug         | train                | pociąg              |
-| 211 | der Bus         | bus                  | autobus             |
-| 212 | das Auto        | car                  | samochód            |
-| 213 | das Fahrrad     | bicycle              | rower               |
-| 214 | das Flugzeug    | airplane             | samolot             |
-| 215 | das Taxi        | taxi                 | taksówka            |
-| 216 | die U-Bahn      | subway / underground | metro               |
-| 217 | die Fahrkarte   | ticket               | bilet komunikacyjny |
-| 218 | die Reise       | journey / trip       | podróż              |
-| 219 | der Urlaub      | vacation / holiday   | urlop / wakacje     |
-| 220 | das Hotel       | hotel                | hotel               |
-| 221 | das Zimmer      | room                 | pokój               |
-| 222 | der Schlüssel   | key                  | klucz               |
-| 223 | der Koffer      | suitcase             | walizka             |
-| 224 | die Tasche      | bag                  | torba               |
-| 225 | der Rucksack    | backpack             | plecak              |
+| Nr  | Niemiecki     | Angielski                   | Polski                             |
+|-----|---------------|-----------------------------|------------------------------------|
+| 481 | die Hoffnung  | hope                        | nadzieja                           |
+| 482 | die Sorge     | worry / concern             | zmartwienie / troska               |
+| 483 | die Wut       | anger / rage                | złość / wściekłość                 |
+| 484 | die Trauer    | sadness / grief             | smutek / żałoba                    |
+| 485 | der Spaß      | fun                         | zabawa / frajda                    |
+| 486 | die Lust      | desire / inclination        | ochota / chęć                      |
+| 487 | der Wunsch    | wish / desire               | życzenie / pragnienie              |
+| 488 | der Traum     | dream                       | sen / marzenie                     |
+| 489 | die Meinung   | opinion                     | opinia / zdanie                    |
+| 490 | das Vertrauen | trust                       | zaufanie                           |
+| 491 | hoffen        | to hope                     | mieć nadzieję                      |
+| 492 | wünschen      | to wish                     | życzyć / pragnąć                   |
+| 493 | lachen        | to laugh                    | śmiać się                          |
+| 494 | lächeln       | to smile                    | uśmiechać się                      |
+| 495 | weinen        | to cry                      | płakać                             |
+| 496 | sich freuen   | to be happy / to rejoice    | cieszyć się                        |
+| 497 | sich ärgern   | to get annoyed              | denerwować się / złościć się       |
+| 498 | sich wundern  | to wonder / to be surprised | dziwić się                         |
+| 499 | vermissen     | to miss                     | tęsknić za kimś / czymś            |
+| 500 | genießen      | to enjoy                    | delektować się / cieszyć się czymś |
 
 ***
+
 
 # Week 2 — Security, IAM & Application Authentication
 
@@ -1241,7 +1587,7 @@ Focus: Identity and Access Management, service accounts, secrets, authentication
 Authentication verifies the identity of a user or service, while authorization determines what actions that identity is
 permitted to perform.
 
-In Google Cloud, authentication can be performed using service accounts, OAuth 2.0 access tokens, or OIDC ID tokens, 
+In Google Cloud, authentication can be performed using service accounts, OAuth 2.0 access tokens, or OIDC ID tokens,
 depending on the service and use case.
 
 Authorization is typically enforced through IAM policies, roles, and permissions, following the principle of least privilege.
@@ -1249,10 +1595,35 @@ Authorization is typically enforced through IAM policies, roles, and permissions
 An authentication failure commonly results in HTTP 401 (Unauthorized) or the gRPC UNAUTHENTICATED status, whereas as
 authorization results in HTTP 403 (Forbidden) or PERMISSION_DENIED.
 
-For example, a Cloud Run application may successfully authenticate using its service account but still fail to publish 
+For example, a Cloud Run application may successfully authenticate using its service account but still fail to publish
 a Pub/Sub message if the service account lacks the `pubsub.topics.publish` permission.
 
 > Authentication = who you are. Authorization = what you can do.
+
+## TOP 501–520
+
+| Nr  | Niemiecki    | Angielski       | Polski                   |
+|-----|--------------|-----------------|--------------------------|
+| 501 | der Körper   | body            | ciało                    |
+| 502 | der Kopf     | head            | głowa                    |
+| 503 | das Gesicht  | face            | twarz                    |
+| 504 | das Auge     | eye             | oko                      |
+| 505 | das Ohr      | ear             | ucho                     |
+| 506 | die Nase     | nose            | nos                      |
+| 507 | der Mund     | mouth           | usta                     |
+| 508 | der Zahn     | tooth           | ząb                      |
+| 509 | die Zunge    | tongue          | język                    |
+| 510 | das Haar     | hair            | włos                     |
+| 511 | der Hals     | neck / throat   | szyja / gardło           |
+| 512 | die Schulter | shoulder        | bark / ramię             |
+| 513 | der Arm      | arm             | ramię / ręka             |
+| 514 | die Hand     | hand            | dłoń / ręka              |
+| 515 | der Finger   | finger          | palec u ręki             |
+| 516 | die Brust    | chest / breast  | klatka piersiowa / pierś |
+| 517 | der Rücken   | back            | plecy                    |
+| 518 | der Bauch    | belly / abdomen | brzuch                   |
+| 519 | das Bein     | leg             | noga                     |
+| 520 | das Knie     | knee            | kolano                   |
 
 ***
 
@@ -1265,7 +1636,7 @@ Foa a Spring Boot application deployed on Cloud Run, I would create a dedicated 
 Run service.
 
 I would grant only the necessary IAM roles, scoped to specific resources whenever possible. For example, it the application
-needs to publish messages to a Pub/Sub topic, I would grant `roles/pubsub.publisher` on that topic rather than at the 
+needs to publish messages to a Pub/Sub topic, I would grant `roles/pubsub.publisher` on that topic rather than at the
 project level.
 
 I would use Application Default Credentials (ADC) to authenticate to Google Cloud services without managing service account keys.
@@ -1285,6 +1656,31 @@ This approach applies least privilege at both the cloud infrastructure and appli
 
 > Dedicated service account + minimum permissions + narrowest resource scope.
 
+## TOP 521–540
+
+| Nr  | Niemiecki      | Angielski         | Polski          |
+|-----|----------------|-------------------|-----------------|
+| 521 | der Fuß        | foot              | stopa           |
+| 522 | die Haut       | skin              | skóra           |
+| 523 | das Herz       | heart             | serce           |
+| 524 | das Blut       | blood             | krew            |
+| 525 | der Knochen    | bone              | kość            |
+| 526 | die Gesundheit | health            | zdrowie         |
+| 527 | die Krankheit  | illness / disease | choroba         |
+| 528 | der Schmerz    | pain              | ból             |
+| 529 | das Fieber     | fever             | gorączka        |
+| 530 | der Husten     | cough             | kaszel          |
+| 531 | der Schnupfen  | runny nose        | katar           |
+| 532 | die Erkältung  | cold              | przeziębienie   |
+| 533 | die Grippe     | flu               | grypa           |
+| 534 | die Allergie   | allergy           | alergia         |
+| 535 | die Verletzung | injury            | uraz / kontuzja |
+| 536 | die Wunde      | wound             | rana            |
+| 537 | der Unfall     | accident          | wypadek         |
+| 538 | der Arzt       | doctor            | lekarz          |
+| 539 | die Ärztin     | female doctor     | lekarka         |
+| 540 | der Zahnarzt   | dentist           | dentysta        |
+
 ***
 
 **28. What is a Google Cloud service account, and how does it differ from a user account?**
@@ -1297,13 +1693,13 @@ service, a GKE application, or an automated CI/CD pipeline.
 
 A service account is not a permission itself. Permissions are granted to it through IAM roles and policies.
 
-For example, a Spring Boot application running on Cloud Run can use a dedicated service account with the 
+For example, a Spring Boot application running on Cloud Run can use a dedicated service account with the
 `roles/pubsub.publisher` role to publish messages to a specific topic.
 
 The application can authenticate using Application Default Credentials and short-lived credentials provided by the runtime,
 without storing service account keys.
 
-Using separate service accounts for different applications supports the principle of least privilege and reduces the blast 
+Using separate service accounts for different applications supports the principle of least privilege and reduces the blast
 radius if one workload is compromised.
 
 | Feature        | Service Account                                  | User Account                          |
@@ -1316,6 +1712,31 @@ radius if one workload is compromised.
 | Lifecycle      | Managed for a workload                           | Managed for a person                  |
 
 > User account identities as a human; service account identifies a workload.
+
+## TOP 541–560
+
+| Nr  | Niemiecki        | Angielski                  | Polski                                |
+|-----|------------------|----------------------------|---------------------------------------|
+| 541 | der Patient      | patient                    | pacjent                               |
+| 542 | das Krankenhaus  | hospital                   | szpital                               |
+| 543 | die Apotheke     | pharmacy                   | apteka                                |
+| 544 | die Arztpraxis   | doctor's office            | gabinet lekarski                      |
+| 545 | das Medikament   | medication                 | lek                                   |
+| 546 | die Tablette     | tablet / pill              | tabletka                              |
+| 547 | das Rezept       | prescription / recipe      | recepta / przepis                     |
+| 548 | die Untersuchung | examination                | badanie                               |
+| 549 | die Behandlung   | treatment                  | leczenie                              |
+| 550 | die Operation    | surgery / operation        | operacja                              |
+| 551 | wehtun           | to hurt                    | boleć                                 |
+| 552 | husten           | to cough                   | kaszleć                               |
+| 553 | niesen           | to sneeze                  | kichać                                |
+| 554 | atmen            | to breathe                 | oddychać                              |
+| 555 | bluten           | to bleed                   | krwawić                               |
+| 556 | schwitzen        | to sweat                   | pocić się                             |
+| 557 | frieren          | to feel cold / to freeze   | marznąć / zamarzać                    |
+| 558 | sich verletzen   | to injure oneself          | zranić się / doznać urazu             |
+| 559 | sich erkälten    | to catch a cold            | przeziębić się                        |
+| 560 | sich erholen     | to recover / to recuperate | dochodzić do siebie / regenerować się |
 
 ***
 
@@ -1330,7 +1751,7 @@ Predefined roles are managed by Google and provide permissions for specific serv
 `roles/pubsub.publisher` allows publishing messages to Pub/Sub topics, while `roles/storage.objectViewer` provides read
 access to Cloud Storage objects.
 
-Custom roles are user-defined collections of supported IAM permissions. I would create a custom role when existing predefined 
+Custom roles are user-defined collections of supported IAM permissions. I would create a custom role when existing predefined
 roles grant more permissions than required and a more granular permission set is necessary.
 
 Whenever possible, I would prefer predefined roles scoped to specific resources because they are easier to maintain and
@@ -1344,6 +1765,31 @@ requirement for additional granularity.
 | Custom     | `projects/my-project/roles/customPublisher`            | User-defined collections of supported IAM permissions                   |
 
 > Basic = broad, predefined = service-specific, custom = tailored permissions.
+
+## TOP 561–580
+
+| Nr  | Niemiecki       | Angielski                    | Polski                    |
+|-----|-----------------|------------------------------|---------------------------|
+| 561 | untersuchen     | to examine                   | badać                     |
+| 562 | behandeln       | to treat                     | leczyć / traktować        |
+| 563 | heilen          | to heal / to cure            | goić się / leczyć         |
+| 564 | messen          | to measure                   | mierzyć                   |
+| 565 | wiegen          | to weigh                     | ważyć                     |
+| 566 | schlucken       | to swallow                   | połykać                   |
+| 567 | einschlafen     | to fall asleep               | zasypiać                  |
+| 568 | aufwachen       | to wake up                   | budzić się                |
+| 569 | sich entspannen | to relax                     | relaksować się            |
+| 570 | hungrig         | hungry                       | głodny                    |
+| 571 | durstig         | thirsty                      | spragniony                |
+| 572 | fit             | fit / in shape               | sprawny / w dobrej formie |
+| 573 | verletzt        | injured                      | ranny / kontuzjowany      |
+| 574 | erschöpft       | exhausted                    | wyczerpany                |
+| 575 | schwindelig     | dizzy                        | mający zawroty głowy      |
+| 576 | der Sport       | sport                        | sport                     |
+| 577 | das Training    | training / workout           | trening                   |
+| 578 | die Bewegung    | movement / physical activity | ruch / aktywność fizyczna |
+| 579 | die Übung       | exercise                     | ćwiczenie                 |
+| 580 | der Muskel      | muscle                       | mięsień                   |
 
 ***
 
@@ -1366,39 +1812,33 @@ IAM roles assigned to the active identity determine which Google Cloud resources
 
 > Same application code, different credentials sources: local ADS or metadata server.
 
-***
+## TOP 581–600
 
-## TOP 226–250
-
-| Nr  | Niemiecki   | Angielski               | Polski              |
-|-----|-------------|-------------------------|---------------------|
-| 226 | links       | left                    | w lewo / po lewej   |
-| 227 | rechts      | right                   | w prawo / po prawej |
-| 228 | geradeaus   | straight ahead          | prosto              |
-| 229 | zurück      | back                    | z powrotem          |
-| 230 | weit        | far                     | daleko              |
-| 231 | nah         | near / close            | blisko              |
-| 232 | oben        | above / upstairs        | na górze            |
-| 233 | unten       | below / downstairs      | na dole             |
-| 234 | draußen     | outside                 | na zewnątrz         |
-| 235 | drinnen     | inside                  | wewnątrz            |
-| 236 | neben       | next to / beside        | obok                |
-| 237 | gegenüber   | opposite / across from  | naprzeciwko         |
-| 238 | durch       | through                 | przez               |
-| 239 | bis         | until / up to           | do / aż do          |
-| 240 | entlang     | along                   | wzdłuż              |
-| 241 | abfahren    | to depart               | odjeżdżać           |
-| 242 | einsteigen  | to get on / to get in   | wsiadać             |
-| 243 | aussteigen  | to get off / to get out | wysiadać            |
-| 244 | umsteigen   | to change / to transfer | przesiadać się      |
-| 245 | abbiegen    | to turn                 | skręcać             |
-| 246 | parken      | to park                 | parkować            |
-| 247 | fliegen     | to fly                  | latać / lecieć      |
-| 248 | buchen      | to book                 | rezerwować          |
-| 249 | reservieren | to reserve              | rezerwować          |
-| 250 | abholen     | to pick up              | odbierać            |
+| Nr  | Niemiecki         | Angielski                         | Polski                              |
+|-----|-------------------|-----------------------------------|-------------------------------------|
+| 581 | die Kraft         | strength / force                  | siła                                |
+| 582 | die Ausdauer      | endurance / stamina               | wytrzymałość                        |
+| 583 | das Gewicht       | weight                            | waga / ciężar                       |
+| 584 | das Fitnessstudio | gym                               | siłownia / klub fitness             |
+| 585 | das Schwimmbad    | swimming pool                     | basen                               |
+| 586 | der Fußball       | football / soccer                 | piłka nożna                         |
+| 587 | der Basketball    | basketball                        | koszykówka                          |
+| 588 | das Tennis        | tennis                            | tenis                               |
+| 589 | die Mannschaft    | team                              | drużyna                             |
+| 590 | das Spiel         | game / match                      | gra / mecz                          |
+| 591 | der Wettbewerb    | competition / contest             | zawody / konkurs                    |
+| 592 | der Sieg          | victory                           | zwycięstwo                          |
+| 593 | die Niederlage    | defeat                            | porażka                             |
+| 594 | trainieren        | to train / to work out            | trenować                            |
+| 595 | schwimmen         | to swim                           | pływać                              |
+| 596 | springen          | to jump                           | skakać                              |
+| 597 | tanzen            | to dance                          | tańczyć                             |
+| 598 | wandern           | to hike                           | wędrować                            |
+| 599 | joggen            | to jog                            | biegać rekreacyjnie                 |
+| 600 | sich bewegen      | to move / to be physically active | ruszać się / być aktywnym fizycznie |
 
 ***
+
 
 ## Field 2.2 — Workload Identity & Service Authentication.
 
@@ -1407,7 +1847,7 @@ IAM roles assigned to the active identity determine which Google Cloud resources
 A Spring Boot application running on Cloud Run can authenticate to Pub/Sub using Application Default Credentials (ADC) without
 storing service account keys.
 
-First, I would create a dedicated service account and attach it to the Cloud Run service. Then I would grant the service 
+First, I would create a dedicated service account and attach it to the Cloud Run service. Then I would grant the service
 account the `roles/pubsub.publisher` IAM role on the specific topic it needs to access, following the principle of least
 privilege.
 
@@ -1420,6 +1860,31 @@ account has permission to publish messages.
 This approach avoids long-lived service account keys and provides secure, automatically managed authentication.
 
 > Attached service account + ADC + Pub/Sub Publisher role.
+
+## TOP 601–620
+
+| Nr  | Niemiecki  | Angielski    | Polski            |
+|-----|------------|--------------|-------------------|
+| 601 | die Natur  | nature       | przyroda / natura |
+| 602 | die Welt   | world        | świat             |
+| 603 | die Erde   | earth / soil | ziemia            |
+| 604 | der Himmel | sky / heaven | niebo             |
+| 605 | die Sonne  | sun          | słońce            |
+| 606 | der Mond   | moon         | księżyc           |
+| 607 | der Stern  | star         | gwiazda           |
+| 608 | der Berg   | mountain     | góra              |
+| 609 | das Tal    | valley       | dolina            |
+| 610 | der Wald   | forest       | las               |
+| 611 | die Wiese  | meadow       | łąka              |
+| 612 | das Feld   | field        | pole              |
+| 613 | der Fluss  | river        | rzeka             |
+| 614 | der See    | lake         | jezioro           |
+| 615 | das Meer   | sea          | morze             |
+| 616 | der Ozean  | ocean        | ocean             |
+| 617 | der Strand | beach        | plaża             |
+| 618 | die Insel  | island       | wyspa             |
+| 619 | die Küste  | coast        | wybrzeże          |
+| 620 | der Hügel  | hill         | wzgórze           |
 
 ***
 
@@ -1453,13 +1918,38 @@ without storing a Google Cloud service account JSON key in GitHub secrets.
 
 > Exchange external identity for short-lived Google Cloud credentials instead of storing keys.
 
+## TOP 621–640
+
+| Nr  | Niemiecki      | Angielski       | Polski          |
+|-----|----------------|-----------------|-----------------|
+| 621 | der Stein      | stone           | kamień          |
+| 622 | der Sand       | sand            | piasek          |
+| 623 | die Luft       | air             | powietrze       |
+| 624 | das Feuer      | fire            | ogień           |
+| 625 | die Landschaft | landscape       | krajobraz       |
+| 626 | das Wetter     | weather         | pogoda          |
+| 627 | die Temperatur | temperature     | temperatura     |
+| 628 | der Regen      | rain            | deszcz          |
+| 629 | der Schnee     | snow            | śnieg           |
+| 630 | der Wind       | wind            | wiatr           |
+| 631 | die Wolke      | cloud           | chmura          |
+| 632 | der Nebel      | fog             | mgła            |
+| 633 | das Gewitter   | thunderstorm    | burza           |
+| 634 | der Blitz      | lightning       | błyskawica      |
+| 635 | der Donner     | thunder         | grzmot          |
+| 636 | der Sturm      | storm           | wichura / burza |
+| 637 | das Eis        | ice / ice cream | lód / lody      |
+| 638 | der Frost      | frost           | mróz            |
+| 639 | die Hitze      | heat            | upał / gorąco   |
+| 640 | die Kälte      | cold            | zimno / chłód   |
+
 ***
 
 **33. How would you securely authenticate communication between two private Cloud Run services?**
 
 To Securely authenticate communication between two private Cloud Run services, I would use Google Cloud IAM and OIDC ID tokens.
 
-First, I would assign a dedicated service account to the calling Cloud Run service and grant it the `roles/run.invoker` 
+First, I would assign a dedicated service account to the calling Cloud Run service and grant it the `roles/run.invoker`
 role on the target service.
 
 When making an HTTP request, the calling application obtains a Google-signed ID token through the Cloud Run metadata server,
@@ -1472,6 +1962,31 @@ This approach provides service-to-service authentication without storing service
 manually. I would also configure ingress restrictions where network-level access controls are required.
 
 > OIDC ID token + target audience + Cloud Run Invoker role.
+
+## TOP 641–660
+
+| Nr  | Niemiecki      | Angielski     | Polski            |
+|-----|----------------|---------------|-------------------|
+| 641 | die Jahreszeit | season        | pora roku         |
+| 642 | der Frühling   | spring        | wiosna            |
+| 643 | der Sommer     | summer        | lato              |
+| 644 | der Herbst     | autumn / fall | jesień            |
+| 645 | der Winter     | winter        | zima              |
+| 646 | sonnig         | sunny         | słoneczny         |
+| 647 | bewölkt        | cloudy        | pochmurny         |
+| 648 | windig         | windy         | wietrzny          |
+| 649 | regnen         | to rain       | padać (o deszczu) |
+| 650 | schneien       | to snow       | padać (o śniegu)  |
+| 651 | das Tier       | animal        | zwierzę           |
+| 652 | der Hund       | dog           | pies              |
+| 653 | die Katze      | cat           | kot               |
+| 654 | der Vogel      | bird          | ptak              |
+| 655 | das Pferd      | horse         | koń               |
+| 656 | die Kuh        | cow           | krowa             |
+| 657 | das Schwein    | pig           | świnia            |
+| 658 | das Schaf      | sheep         | owca              |
+| 659 | die Ziege      | goat          | koza              |
+| 660 | das Huhn       | chicken / hen | kura              |
 
 ***
 
@@ -1494,9 +2009,34 @@ enforces fine-grained business permissions.
 
 > IAM controls service access; Spring Security controls business operations.
 
+## TOP 661–680
+
+| Nr  | Niemiecki         | Angielski     | Polski        |
+|-----|-------------------|---------------|---------------|
+| 661 | die Ente          | duck          | kaczka        |
+| 662 | das Kaninchen     | rabbit        | królik        |
+| 663 | die Maus          | mouse         | mysz          |
+| 664 | der Bär           | bear          | niedźwiedź    |
+| 665 | der Wolf          | wolf          | wilk          |
+| 666 | der Fuchs         | fox           | lis           |
+| 667 | der Löwe          | lion          | lew           |
+| 668 | der Elefant       | elephant      | słoń          |
+| 669 | der Affe          | monkey / ape  | małpa         |
+| 670 | die Schlange      | snake / queue | wąż / kolejka |
+| 671 | der Frosch        | frog          | żaba          |
+| 672 | die Biene         | bee           | pszczoła      |
+| 673 | der Schmetterling | butterfly     | motyl         |
+| 674 | die Spinne        | spider        | pająk         |
+| 675 | das Insekt        | insect        | owad          |
+| 676 | die Pflanze       | plant         | roślina       |
+| 677 | der Baum          | tree          | drzewo        |
+| 678 | die Blume         | flower        | kwiat         |
+| 679 | das Gras          | grass         | trawa         |
+| 680 | das Blatt         | leaf / sheet  | liść / kartka |
+
 ***
 
-**35. A Java application running on GKE needs to access BigQuery. How would you configure workload identity 
+**35. A Java application running on GKE needs to access BigQuery. How would you configure workload identity
 and permissions securely?**
 
 I would use Workload Identity Federation for GKE to allow the Java application to authenticate to BigQuery without storing
@@ -1519,39 +2059,33 @@ This approach avoids long-lived credentials, isolates permissions between worklo
 
 > Kubernetes service account + Workload Identity Federation for GKE + scoped BigQuery roles + ADC.
 
-***
+## TOP 681–700
 
-## TOP 251–275
-
-| Nr  | Niemiecki      | Angielski                | Polski               |
-|-----|----------------|--------------------------|----------------------|
-| 251 | das Geschäft   | shop / store             | sklep                |
-| 252 | der Supermarkt | supermarket              | supermarket          |
-| 253 | der Markt      | market                   | rynek / targ         |
-| 254 | der Preis      | price                    | cena                 |
-| 255 | die Rechnung   | bill / invoice           | rachunek / faktura   |
-| 256 | die Kasse      | checkout / cash register | kasa                 |
-| 257 | das Bargeld    | cash                     | gotówka              |
-| 258 | die Karte      | card / map               | karta / mapa         |
-| 259 | der Rabatt     | discount                 | rabat / zniżka       |
-| 260 | das Angebot    | offer / special offer    | oferta / promocja    |
-| 261 | die Größe      | size                     | rozmiar / wielkość   |
-| 262 | die Farbe      | color                    | kolor                |
-| 263 | die Kleidung   | clothing                 | odzież / ubrania     |
-| 264 | die Hose       | trousers / pants         | spodnie              |
-| 265 | das Hemd       | shirt                    | koszula              |
-| 266 | das T-Shirt    | T-shirt                  | koszulka             |
-| 267 | die Jacke      | jacket                   | kurtka               |
-| 268 | der Schuh      | shoe                     | but                  |
-| 269 | das Kleid      | dress                    | sukienka             |
-| 270 | passen         | to fit / to suit         | pasować              |
-| 271 | anprobieren    | to try on                | przymierzać          |
-| 272 | wählen         | to choose                | wybierać             |
-| 273 | wechseln       | to change / to exchange  | zmieniać / wymieniać |
-| 274 | sparen         | to save                  | oszczędzać           |
-| 275 | einkaufen      | to shop                  | robić zakupy         |
+| Nr  | Niemiecki    | Angielski                   | Polski           |
+|-----|--------------|-----------------------------|------------------|
+| 681 | der Ast      | branch                      | gałąź            |
+| 682 | die Wurzel   | root                        | korzeń           |
+| 683 | der Samen    | seed                        | nasiono          |
+| 684 | der Pilz     | mushroom / fungus           | grzyb            |
+| 685 | die Rose     | rose                        | róża             |
+| 686 | die Umwelt   | environment                 | środowisko       |
+| 687 | das Klima    | climate                     | klimat           |
+| 688 | die Energie  | energy                      | energia          |
+| 689 | der Strom    | electricity / current       | prąd             |
+| 690 | der Müll     | garbage / rubbish           | śmieci           |
+| 691 | der Abfall   | waste                       | odpad            |
+| 692 | das Plastik  | plastic                     | plastik          |
+| 693 | das Papier   | paper                       | papier           |
+| 694 | das Glas     | glass                       | szkło / szklanka |
+| 695 | das Holz     | wood                        | drewno           |
+| 696 | wachsen      | to grow                     | rosnąć           |
+| 697 | blühen       | to bloom                    | kwitnąć          |
+| 698 | pflanzen     | to plant                    | sadzić           |
+| 699 | schützen     | to protect                  | chronić          |
+| 700 | verschmutzen | to pollute / to contaminate | zanieczyszczać   |
 
 ***
+
 
 ## Field 2.3 — Secrets & Sensitive Configuration
 
@@ -1566,7 +2100,7 @@ Secret Manager is preferable to storing credentials directly in source code or p
 it reduces the risk of accidental exposure and allows access to be centrally controlled and audited.
 
 For example, a Spring Boot application running on Cloud Run can use its dedicated service account and Application Default
-Credentials to retrieve a secret. I would grant the `roles/secretmanager.secretAccessor` role only on the specific secret 
+Credentials to retrieve a secret. I would grant the `roles/secretmanager.secretAccessor` role only on the specific secret
 the application needs.
 
 Secret Manager also supports integration with Cloud Run through environment variables or mounted files, so applications do
@@ -1574,11 +2108,36 @@ not need to embed sensitive values in container images or source code.
 
 > Centralized secrets, IAM, encryption, versioning and auditing.
 
+## TOP 701–720
+
+| Nr  | Niemiecki      | Angielski             | Polski                |
+|-----|----------------|-----------------------|-----------------------|
+| 701 | der Computer   | computer              | komputer              |
+| 702 | der Laptop     | laptop                | laptop                |
+| 703 | das Handy      | mobile phone          | telefon komórkowy     |
+| 704 | das Smartphone | smartphone            | smartfon              |
+| 705 | der Bildschirm | screen / monitor      | ekran / monitor       |
+| 706 | die Tastatur   | keyboard              | klawiatura            |
+| 707 | der Drucker    | printer               | drukarka              |
+| 708 | das Gerät      | device                | urządzenie            |
+| 709 | das Kabel      | cable                 | kabel                 |
+| 710 | der Akku       | rechargeable battery  | akumulator / bateria  |
+| 711 | die Batterie   | battery               | bateria               |
+| 712 | die Steckdose  | power outlet / socket | gniazdko elektryczne  |
+| 713 | das Ladegerät  | charger               | ładowarka             |
+| 714 | die Kamera     | camera                | aparat / kamera       |
+| 715 | das Foto       | photo                 | zdjęcie               |
+| 716 | das Video      | video                 | film / nagranie wideo |
+| 717 | die Datei      | file                  | plik                  |
+| 718 | der Ordner     | folder / binder       | folder / segregator   |
+| 719 | das Programm   | program               | program               |
+| 720 | die Software   | software              | oprogramowanie        |
+
 ***
 
 **37. How would you integrate Secret Manager with a Spring Boot application?**
 
-I would integrate Google Secret Manager with Spring Boot using Spring Cloud GCP Secret Manager, the Secret Manager Java 
+I would integrate Google Secret Manager with Spring Boot using Spring Cloud GCP Secret Manager, the Secret Manager Java
 client library, or Cloud Run's native secret injection.
 
 For a typical Spring Boot application, I would use the Spring Cloud GCP Secret Manager starter and reference secrets in
@@ -1603,6 +2162,31 @@ programmatic retrieval can support dynamic updates.
 
 > Spring Cloud GCP Secret Manager + `sm://` + ADC + Secret Accessor role.
 
+## TOP 721–740
+
+| Nr  | Niemiecki       | Angielski                | Polski                     |
+|-----|-----------------|--------------------------|----------------------------|
+| 721 | die Hardware    | hardware                 | sprzęt komputerowy         |
+| 722 | die Anwendung   | application / use        | aplikacja / zastosowanie   |
+| 723 | das System      | system                   | system                     |
+| 724 | die Daten       | data                     | dane                       |
+| 725 | die Technik     | technology / technique   | technika / technologia     |
+| 726 | das Internet    | internet                 | internet                   |
+| 727 | die Webseite    | web page                 | strona internetowa         |
+| 728 | das Netzwerk    | network                  | sieć                       |
+| 729 | die Verbindung  | connection               | połączenie                 |
+| 730 | das WLAN        | Wi-Fi / wireless network | Wi-Fi / sieć bezprzewodowa |
+| 731 | das Passwort    | password                 | hasło                      |
+| 732 | der Benutzer    | user                     | użytkownik                 |
+| 733 | das Konto       | account                  | konto                      |
+| 734 | die Einstellung | setting / attitude       | ustawienie / nastawienie   |
+| 735 | die Nachricht   | message / news           | wiadomość                  |
+| 736 | die E-Mail      | email                    | e-mail                     |
+| 737 | der Anhang      | attachment / appendix    | załącznik / aneks          |
+| 738 | der Link        | link                     | odnośnik / link            |
+| 739 | speichern       | to save / to store       | zapisywać / przechowywać   |
+| 740 | löschen         | to delete / to erase     | usuwać / kasować           |
+
 ***
 
 **38. What are the differences between accessing secrets through environment variables and mounted volumes in Cloud Run?**
@@ -1620,7 +2204,7 @@ without restarting the instance.
 Mounted volumes are particularly useful for certificates, private keys, and frequently rotated secrets, while environment
 variables are simpler for relatively static configuration.
 
-Both methods use Secret Manager and should be protected with least-privilege IAM permissions, typically 
+Both methods use Secret Manager and should be protected with least-privilege IAM permissions, typically
 `roles/secretmanager.secretAccessor` on the specific secret.
 
 | Feature                       | Environment variable                             | Mounted Volume                                    |
@@ -1633,6 +2217,31 @@ Both methods use Secret Manager and should be protected with least-privilege IAM
 | Typical use case              | API keys, static configuration                   | Certificates, files, rotating secrets             |
 
 > Environment variables resolve at startup; mounted secrets can refresh when reread.
+
+## TOP 741–760
+
+| Nr  | Niemiecki        | Angielski                  | Polski                                |
+|-----|------------------|----------------------------|---------------------------------------|
+| 741 | herunterladen    | to download                | pobierać                              |
+| 742 | hochladen        | to upload                  | przesyłać na serwer                   |
+| 743 | installieren     | to install                 | instalować                            |
+| 744 | aktualisieren    | to update                  | aktualizować                          |
+| 745 | kopieren         | to copy                    | kopiować                              |
+| 746 | einfügen         | to insert / to paste       | wstawiać / wklejać                    |
+| 747 | klicken          | to click                   | klikać                                |
+| 748 | sich anmelden    | to log in / to register    | logować się / rejestrować się         |
+| 749 | sich abmelden    | to log out / to deregister | wylogowywać się / wyrejestrowywać się |
+| 750 | verbinden        | to connect                 | łączyć                                |
+| 751 | die Schule       | school                     | szkoła                                |
+| 752 | die Universität  | university                 | uniwersytet                           |
+| 753 | der Kindergarten | kindergarten               | przedszkole                           |
+| 754 | der Lehrer       | teacher                    | nauczyciel                            |
+| 755 | die Lehrerin     | female teacher             | nauczycielka                          |
+| 756 | der Schüler      | pupil / school student     | uczeń                                 |
+| 757 | der Student      | university student         | student                               |
+| 758 | der Unterricht   | lesson / instruction       | lekcja / zajęcia                      |
+| 759 | die Klasse       | class                      | klasa                                 |
+| 760 | der Kurs         | course                     | kurs                                  |
 
 ***
 
@@ -1656,6 +2265,31 @@ components, such as database connection pools or HTTP clients reload their crede
 
 > Create new credentials -> refresh consumers -> validate -> revoke old credentials.
 
+## TOP 761–780
+
+| Nr  | Niemiecki        | Angielski                       | Polski                   |
+|-----|------------------|---------------------------------|--------------------------|
+| 761 | das Fach         | subject / field                 | przedmiot / dziedzina    |
+| 762 | die Prüfung      | exam / examination              | egzamin                  |
+| 763 | die Note         | grade / mark                    | ocena                    |
+| 764 | das Zeugnis      | school report / certificate     | świadectwo               |
+| 765 | die Ausbildung   | vocational training / education | kształcenie zawodowe     |
+| 766 | das Studium      | university studies              | studia                   |
+| 767 | die Bildung      | education                       | edukacja / wykształcenie |
+| 768 | das Wissen       | knowledge                       | wiedza                   |
+| 769 | die Wissenschaft | science                         | nauka                    |
+| 770 | die Forschung    | research                        | badania naukowe          |
+| 771 | das Buch         | book                            | książka                  |
+| 772 | das Heft         | notebook / exercise book        | zeszyt                   |
+| 773 | der Stift        | pen / pencil                    | długopis / ołówek        |
+| 774 | die Bibliothek   | library                         | biblioteka               |
+| 775 | die Hausaufgabe  | homework assignment             | zadanie domowe           |
+| 776 | die Sprache      | language                        | język                    |
+| 777 | das Wort         | word                            | słowo                    |
+| 778 | der Satz         | sentence                        | zdanie                   |
+| 779 | der Text         | text                            | tekst                    |
+| 780 | der Buchstabe    | letter                          | litera                   |
+
 ***
 
 **40. Your application accidentally logs an authentication token. What immediate actions would you take, and how would
@@ -1673,13 +2307,38 @@ which resources might have been compromised.
 I would also remediate the affected logs and any exported copies while preserving necessary incident evidence.
 
 To prevent similar incidents, I would avoid logging sensitive information such as authentication tokens, passwords, and
-authorization headers. Where request logging is necessary, I would use allowlist-based logging and centralized 
+authorization headers. Where request logging is necessary, I would use allowlist-based logging and centralized
 sensitive-data masking.
 
 Finally, I would implement automated security tests, least-privilege access to Cloud Logging, and monitoring for accidental
 credential exposure.
 
 > Revoke, contain, investigate, remediate and prevent recurrence.
+
+## TOP 781–800
+
+| Nr  | Niemiecki       | Angielski              | Polski                   |
+|-----|-----------------|------------------------|--------------------------|
+| 781 | die Zahl        | number                 | liczba                   |
+| 782 | die Nummer      | number                 | numer                    |
+| 783 | die Bedeutung   | meaning / significance | znaczenie                |
+| 784 | die Übersetzung | translation            | tłumaczenie              |
+| 785 | die Aussprache  | pronunciation          | wymowa                   |
+| 786 | die Grammatik   | grammar                | gramatyka                |
+| 787 | das Wörterbuch  | dictionary             | słownik                  |
+| 788 | das Gespräch    | conversation           | rozmowa                  |
+| 789 | die Information | information            | informacja               |
+| 790 | die Antwort     | answer                 | odpowiedź                |
+| 791 | das Beispiel    | example                | przykład                 |
+| 792 | übersetzen      | to translate           | tłumaczyć                |
+| 793 | wiederholen     | to repeat              | powtarzać                |
+| 794 | üben            | to practice            | ćwiczyć                  |
+| 795 | studieren       | to study at university | studiować                |
+| 796 | unterrichten    | to teach               | nauczać                  |
+| 797 | bestehen        | to pass / to exist     | zdawać egzamin / istnieć |
+| 798 | buchstabieren   | to spell               | literować                |
+| 799 | beschreiben     | to describe            | opisywać                 |
+| 800 | diskutieren     | to discuss             | dyskutować               |
 
 ***
 
@@ -1693,37 +2352,6 @@ credential exposure.
 
 ***
 
-## TOP 276–300
-
-| Nr  | Niemiecki       | Angielski  | Polski           |
-|-----|-----------------|------------|------------------|
-| 276 | das Restaurant  | restaurant | restauracja      |
-| 277 | das Café        | café       | kawiarnia        |
-| 278 | die Speisekarte | menu       | menu / karta dań |
-| 279 | das Frühstück   | breakfast  | śniadanie        |
-| 280 | das Mittagessen | lunch      | obiad            |
-| 281 | das Abendessen  | dinner     | kolacja          |
-| 282 | das Brot        | bread      | chleb            |
-| 283 | das Brötchen    | bread roll | bułka            |
-| 284 | die Butter      | butter     | masło            |
-| 285 | der Käse        | cheese     | ser              |
-| 286 | das Fleisch     | meat       | mięso            |
-| 287 | der Fisch       | fish       | ryba             |
-| 288 | das Ei          | egg        | jajko            |
-| 289 | das Gemüse      | vegetables | warzywa          |
-| 290 | das Obst        | fruit      | owoce            |
-| 291 | der Apfel       | apple      | jabłko           |
-| 292 | die Kartoffel   | potato     | ziemniak         |
-| 293 | der Reis        | rice       | ryż              |
-| 294 | die Milch       | milk       | mleko            |
-| 295 | der Kaffee      | coffee     | kawa             |
-| 296 | der Tee         | tea        | herbata          |
-| 297 | der Saft        | juice      | sok              |
-| 298 | das Bier        | beer       | piwo             |
-| 299 | der Hunger      | hunger     | głód             |
-| 300 | der Durst       | thirst     | pragnienie       |
-
-***
 
 ## Field 2.4 — Networking & API Security.
 
@@ -1745,6 +2373,31 @@ For internal microservices, I would combine restricted ingress with IAM-based au
 to achieve defense in depth.
 
 > Ingress controls network reachability; IAM controls invocation permissions.
+
+## TOP 801–820
+
+| Nr  | Niemiecki     | Angielski                   | Polski                          |
+|-----|---------------|-----------------------------|---------------------------------|
+| 801 | erreichen     | to reach / to achieve       | osiągać / docierać              |
+| 802 | erwarten      | to expect                   | oczekiwać / spodziewać się      |
+| 803 | erlauben      | to allow / to permit        | pozwalać / zezwalać             |
+| 804 | verbieten     | to forbid / to prohibit     | zabraniać                       |
+| 805 | empfehlen     | to recommend                | polecać / rekomendować          |
+| 806 | anbieten      | to offer                    | oferować                        |
+| 807 | ablehnen      | to reject / to decline      | odrzucać / odmawiać             |
+| 808 | akzeptieren   | to accept                   | akceptować                      |
+| 809 | zustimmen     | to agree                    | zgadzać się                     |
+| 810 | widersprechen | to disagree / to contradict | nie zgadzać się / zaprzeczać    |
+| 811 | versprechen   | to promise                  | obiecywać                       |
+| 812 | vermeiden     | to avoid                    | unikać                          |
+| 813 | verhindern    | to prevent                  | zapobiegać / uniemożliwiać      |
+| 814 | unterstützen  | to support                  | wspierać                        |
+| 815 | entwickeln    | to develop                  | rozwijać / opracowywać          |
+| 816 | entstehen     | to arise / to emerge        | powstawać                       |
+| 817 | entdecken     | to discover                 | odkrywać                        |
+| 818 | erkennen      | to recognize / to realize   | rozpoznawać / uświadamiać sobie |
+| 819 | vergleichen   | to compare                  | porównywać                      |
+| 820 | unterscheiden | to distinguish              | rozróżniać                      |
 
 ***
 
@@ -1777,16 +2430,41 @@ internal network sources can invoke the API.
 
 > Internal ingress + correct VPC routing + Invoker role + OIDC ID token.
 
+## TOP 821–840
+
+| Nr  | Niemiecki          | Angielski                         | Polski                             |
+|-----|--------------------|-----------------------------------|------------------------------------|
+| 821 | beweisen           | to prove                          | udowadniać                         |
+| 822 | bestätigen         | to confirm                        | potwierdzać                        |
+| 823 | behaupten          | to claim / to assert              | twierdzić / utrzymywać             |
+| 824 | vermuten           | to assume / to suspect            | przypuszczać / podejrzewać         |
+| 825 | bezweifeln         | to doubt                          | wątpić w coś                       |
+| 826 | sich entscheiden   | to make a decision                | decydować się                      |
+| 827 | sich interessieren | to be interested                  | interesować się                    |
+| 828 | sich beschäftigen  | to occupy oneself / to deal with  | zajmować się                       |
+| 829 | sich kümmern       | to take care of                   | troszczyć się / zajmować się       |
+| 830 | sich bemühen       | to make an effort                 | starać się                         |
+| 831 | sich konzentrieren | to concentrate                    | koncentrować się                   |
+| 832 | sich gewöhnen      | to get used to                    | przyzwyczajać się                  |
+| 833 | sich vorstellen    | to imagine / to introduce oneself | wyobrażać sobie / przedstawiać się |
+| 834 | sich entschuldigen | to apologize                      | przepraszać                        |
+| 835 | sich beschweren    | to complain                       | skarżyć się                        |
+| 836 | sich unterhalten   | to have a conversation            | rozmawiać                          |
+| 837 | sich verhalten     | to behave                         | zachowywać się                     |
+| 838 | sich beeilen       | to hurry                          | spieszyć się                       |
+| 839 | sich verspäten     | to be late                        | spóźniać się                       |
+| 840 | sich wundern über  | to be surprised at                | dziwić się czemuś                  |
+
 ***
 
 **43. What is the difference between ingress controls, egress controls, and IAM authorization in Cloud Run?**
 
 Ingress controls, egress controls, and IAM authorization address different aspects of Cloud Run security.
 
-Ingress controls determine where incoming requests can originate from, such as the public internet, internal networks, 
+Ingress controls determine where incoming requests can originate from, such as the public internet, internal networks,
 or an external Application Load Balancer.
 
-Egress controls determine how outbound traffic from a Cloud Run service is routed. Using Direct VPC egress or Serverless 
+Egress controls determine how outbound traffic from a Cloud Run service is routed. Using Direct VPC egress or Serverless
 VPC Access, I can route traffic through a VPC and apply network security policies to restrict access to specific destinations.
 
 IAM authorization determines which authenticated identities are permitted to perform specific operations. For example, the
@@ -1802,6 +2480,31 @@ These mechanisms complement each other and can be combined to provide defense in
 | IAM authorization | What is that identity allowed to do?        |
 
 > Ingress = incoming traffic; egress = outgoing traffic; IAM = permissions.
+
+## TOP 841–860
+
+| Nr  | Niemiecki     | Angielski               | Polski                     |
+|-----|---------------|-------------------------|----------------------------|
+| 841 | teilnehmen    | to participate          | uczestniczyć               |
+| 842 | stattfinden   | to take place           | odbywać się                |
+| 843 | fortsetzen    | to continue             | kontynuować                |
+| 844 | abschließen   | to complete / to lock   | kończyć / zamykać na klucz |
+| 845 | fehlen        | to be missing / to lack | brakować                   |
+| 846 | gehören       | to belong               | należeć                    |
+| 847 | enthalten     | to contain              | zawierać                   |
+| 848 | bedeuten      | to mean                 | oznaczać                   |
+| 849 | funktionieren | to function / to work   | funkcjonować / działać     |
+| 850 | abhängen      | to depend               | zależeć                    |
+| 851 | obwohl        | although / even though  | chociaż / mimo że          |
+| 852 | während       | while / during          | podczas gdy / podczas      |
+| 853 | bevor         | before                  | zanim                      |
+| 854 | nachdem       | after                   | po tym jak                 |
+| 855 | sobald        | as soon as              | jak tylko                  |
+| 856 | solange       | as long as              | dopóki / tak długo jak     |
+| 857 | falls         | if / in case            | jeśli / w przypadku gdy    |
+| 858 | damit         | so that / with it       | żeby / aby / tym           |
+| 859 | dass          | that                    | że                         |
+| 860 | ob            | whether / if            | czy                        |
 
 ***
 
@@ -1830,10 +2533,35 @@ This approach allows the application to communicate securely with the database w
 | Requires a separate process                    | No                | Typically yes         | No              |
 | Supports automatic IAM database authentication | No                | Yes                   | Yes             |
 
-> "IAM permissions do not establish network connectivity, and network connectivity does not grant IAM permissions. 
+> "IAM permissions do not establish network connectivity, and network connectivity does not grant IAM permissions.
 Cloud SQL Auth Proxy is not a VPN or a VPC connector."
 
 > Private IP + Direct VPC egress + database authentication; connector does not create network connectivity.
+
+## TOP 861–880
+
+| Nr  | Niemiecki        | Angielski                   | Polski                        |
+|-----|------------------|-----------------------------|-------------------------------|
+| 861 | sondern          | but rather                  | lecz / tylko                  |
+| 862 | denn             | because / for               | ponieważ / bowiem             |
+| 863 | außerdem         | furthermore / besides       | ponadto / poza tym            |
+| 864 | jedoch           | however                     | jednak                        |
+| 865 | allerdings       | however / admittedly        | jednak / wprawdzie            |
+| 866 | deswegen         | therefore / for that reason | dlatego / z tego powodu       |
+| 867 | dadurch          | thereby / as a result       | przez to / dzięki temu        |
+| 868 | sonst            | otherwise / else            | w przeciwnym razie / poza tym |
+| 869 | entweder         | either                      | albo                          |
+| 870 | weder            | neither                     | ani                           |
+| 871 | sowohl           | both                        | zarówno                       |
+| 872 | ebenso           | likewise / equally          | tak samo / również            |
+| 873 | immerhin         | at least / after all        | przynajmniej / mimo wszystko  |
+| 874 | wahrscheinlich   | probably                    | prawdopodobnie                |
+| 875 | tatsächlich      | actually / in fact          | rzeczywiście / faktycznie     |
+| 876 | die Möglichkeit  | possibility / opportunity   | możliwość                     |
+| 877 | die Entscheidung | decision                    | decyzja                       |
+| 878 | der Grund        | reason / basis              | powód / podstawa              |
+| 879 | die Ursache      | cause                       | przyczyna                     |
+| 880 | die Folge        | consequence / sequence      | skutek / następstwo           |
 
 ***
 
@@ -1865,6 +2593,31 @@ for authenticated service-to-service communication with Cloud Run.
 
 > HTTPS = transport security, OAuth = authorization, OIDC = authentication, JWT = token format.
 
+## TOP 881–900
+
+| Nr  | Niemiecki           | Angielski               | Polski                      |
+|-----|---------------------|-------------------------|-----------------------------|
+| 881 | das Ergebnis        | result                  | wynik / rezultat            |
+| 882 | der Unterschied     | difference              | różnica                     |
+| 883 | der Vorteil         | advantage / benefit     | zaleta / korzyść            |
+| 884 | der Nachteil        | disadvantage / drawback | wada / minus                |
+| 885 | die Veränderung     | change                  | zmiana                      |
+| 886 | die Entwicklung     | development             | rozwój                      |
+| 887 | der Fortschritt     | progress                | postęp                      |
+| 888 | die Zukunft         | future                  | przyszłość                  |
+| 889 | die Vergangenheit   | past                    | przeszłość                  |
+| 890 | die Gegenwart       | present                 | teraźniejszość              |
+| 891 | die Verantwortung   | responsibility          | odpowiedzialność            |
+| 892 | die Freiheit        | freedom                 | wolność                     |
+| 893 | die Sicherheit      | safety / security       | bezpieczeństwo              |
+| 894 | die Wahrheit        | truth                   | prawda                      |
+| 895 | die Lüge            | lie                     | kłamstwo                    |
+| 896 | die Beziehung       | relationship / relation | relacja / związek           |
+| 897 | die Gesellschaft    | society / company       | społeczeństwo / towarzystwo |
+| 898 | die Situation       | situation               | sytuacja                    |
+| 899 | die Bedingung       | condition               | warunek                     |
+| 900 | die Herausforderung | challenge               | wyzwanie                    |
+
 ***
 
 | Question                            | Key takeaway                                                                          |
@@ -1877,37 +2630,6 @@ for authenticated service-to-service communication with Cloud Run.
 
 ***
 
-## TOP 301–325
-
-| Nr  | Niemiecki       | Angielski                  | Polski                    |
-|-----|-----------------|----------------------------|---------------------------|
-| 301 | die Mutter      | mother                     | matka                     |
-| 302 | der Vater       | father                     | ojciec                    |
-| 303 | die Eltern      | parents                    | rodzice                   |
-| 304 | das Kind        | child                      | dziecko                   |
-| 305 | der Sohn        | son                        | syn                       |
-| 306 | die Tochter     | daughter                   | córka                     |
-| 307 | der Bruder      | brother                    | brat                      |
-| 308 | die Schwester   | sister                     | siostra                   |
-| 309 | die Geschwister | siblings                   | rodzeństwo                |
-| 310 | die Großmutter  | grandmother                | babcia                    |
-| 311 | der Großvater   | grandfather                | dziadek                   |
-| 312 | die Großeltern  | grandparents               | dziadkowie                |
-| 313 | der Mann        | man / husband              | mężczyzna / mąż           |
-| 314 | die Frau        | woman / wife               | kobieta / żona            |
-| 315 | die Freundin    | female friend / girlfriend | przyjaciółka / dziewczyna |
-| 316 | der Nachbar     | neighbor                   | sąsiad                    |
-| 317 | der Gast        | guest                      | gość                      |
-| 318 | das Baby        | baby                       | niemowlę                  |
-| 319 | der Junge       | boy                        | chłopiec                  |
-| 320 | das Mädchen     | girl                       | dziewczynka               |
-| 321 | der Geburtstag  | birthday                   | urodziny                  |
-| 322 | das Geschenk    | gift / present             | prezent                   |
-| 323 | die Hochzeit    | wedding                    | ślub / wesele             |
-| 324 | heiraten        | to marry / to get married  | brać ślub                 |
-| 325 | feiern          | to celebrate               | świętować                 |
-
-***
 
 ## Field 2.5 — Follow-up Challenges.
 
@@ -1943,6 +2665,31 @@ This approach reduces the attack surface and limits the potential blast radius i
 
 > Replace Editor with topic-scoped Pub/Sub Publisher on a dedicated service account.
 
+## TOP 901–920
+
+| Nr  | Niemiecki       | Angielski                           | Polski                       |
+|-----|-----------------|-------------------------------------|------------------------------|
+| 901 | benötigen       | to require / to need                | potrzebować / wymagać        |
+| 902 | schaffen        | to manage / to create               | dawać radę / tworzyć         |
+| 903 | versuchen       | to try / to attempt                 | próbować / usiłować          |
+| 904 | anbieten        | to offer                            | oferować                     |
+| 905 | auswählen       | to select / to choose               | wybierać / selekcjonować     |
+| 906 | anwenden        | to apply / to use                   | stosować                     |
+| 907 | durchführen     | to carry out / to conduct           | przeprowadzać / realizować   |
+| 908 | umsetzen        | to implement / to put into practice | wdrażać / realizować         |
+| 909 | ermöglichen     | to enable / to make possible        | umożliwiać                   |
+| 910 | gewährleisten   | to ensure / to guarantee            | zapewniać / gwarantować      |
+| 911 | berücksichtigen | to consider / to take into account  | uwzględniać / brać pod uwagę |
+| 912 | beurteilen      | to assess / to judge                | oceniać / osądzać            |
+| 913 | bewerten        | to evaluate / to rate               | oceniać / wartościować       |
+| 914 | beeinflussen    | to influence                        | wpływać na                   |
+| 915 | überzeugen      | to convince / to persuade           | przekonywać                  |
+| 916 | lösen           | to solve / to loosen                | rozwiązywać / poluzowywać    |
+| 917 | ersetzen        | to replace                          | zastępować                   |
+| 918 | ergänzen        | to supplement / to complete         | uzupełniać                   |
+| 919 | reduzieren      | to reduce                           | redukować / zmniejszać       |
+| 920 | erhöhen         | to increase / to raise              | zwiększać / podwyższać       |
+
 ***
 
 **47. A developer downloads a service account JSON key to connect a local Java application to BigQuery.
@@ -1951,10 +2698,10 @@ What risks does this introduce, and what alternatives would you recommend?**
 Downloading a service account JSON key introduces security risks because it contains a long-lived private key that could
 be accidentally exposed through source code repositories, logs, backups, or insecure local storage.
 
-If the key is compromised, an attacker could authenticate as the service account and access resources according to its 
+If the key is compromised, an attacker could authenticate as the service account and access resources according to its
 IAM permissions.
 
-For local Java development, I would recommend using Application Default Credentials with the developer's Google account 
+For local Java development, I would recommend using Application Default Credentials with the developer's Google account
 or service account impersonation.
 
 Service account impersonation allows the developer to obtain short-lived access tokens without downloading or managing
@@ -1968,10 +2715,35 @@ For production workloads, I would use attached service accounts or Workload Iden
 Although Secret Manager can securely store credentials, I would prefer eliminating service account keys entirely rather than
 managing them in a secret store.
 
-> "Whenever a certification question proposes storing, distributing, or rotating service account JSON keys, 
+> "Whenever a certification question proposes storing, distributing, or rotating service account JSON keys,
 first consider whether you can eliminate those keys entirely."
 
 > Avoid long-lived keys; use local ADC or service account impersonation.
+
+## TOP 921–940
+
+| Nr  | Niemiecki      | Angielski                   | Polski                         |
+|-----|----------------|-----------------------------|--------------------------------|
+| 921 | sinken         | to decrease / to sink       | spadać / tonąć                 |
+| 922 | steigen        | to rise / to climb          | wzrastać / wspinać się         |
+| 923 | sich ergeben   | to result / to arise        | wynikać / pojawiać się         |
+| 924 | beitragen      | to contribute               | przyczyniać się / wnosić wkład |
+| 925 | verfügen       | to have at one's disposal   | dysponować                     |
+| 926 | zuverlässig    | reliable                    | niezawodny / godny zaufania    |
+| 927 | verantwortlich | responsible                 | odpowiedzialny                 |
+| 928 | selbstständig  | independent / self-employed | samodzielny / samozatrudniony  |
+| 929 | unabhängig     | independent                 | niezależny                     |
+| 930 | abhängig       | dependent                   | zależny                        |
+| 931 | erfolgreich    | successful                  | odnoszący sukcesy              |
+| 932 | erfahren       | experienced                 | doświadczony                   |
+| 933 | geeignet       | suitable                    | odpowiedni / nadający się      |
+| 934 | verfügbar      | available                   | dostępny                       |
+| 935 | erforderlich   | required / necessary        | wymagany / niezbędny           |
+| 936 | ausreichend    | sufficient                  | wystarczający                  |
+| 937 | wesentlich     | essential / substantial     | istotny / zasadniczy           |
+| 938 | entscheidend   | crucial / decisive          | kluczowy / decydujący          |
+| 939 | sinnvoll       | meaningful / sensible       | sensowny / rozsądny            |
+| 940 | deutlich       | clear / distinct            | wyraźny / jednoznaczny         |
 
 ***
 
@@ -2004,11 +2776,36 @@ custom mTLS infrastructure of long-lived service account keys.
 
 > HTTPS -> Transport security.
 
-> Internal ingress (optional) -> Network isolation. 
+> Internal ingress (optional) -> Network isolation.
 
 > Remember: for standard Cloud Run service-to-service authentication, think OIDC + IAM + HTTPS first, not mTLS.
 
 > HTTPS + Google-signed ID token + correct audience + Invoker role.
+
+## TOP 941–960
+
+| Nr  | Niemiecki       | Angielski                    | Polski                    |
+|-----|-----------------|------------------------------|---------------------------|
+| 941 | ausführlich     | detailed / comprehensive     | szczegółowy / obszerny    |
+| 942 | vollständig     | complete                     | kompletny / pełny         |
+| 943 | teilweise       | partly / partially           | częściowo                 |
+| 944 | gemeinsam       | joint / together             | wspólny / wspólnie        |
+| 945 | persönlich      | personal / personally        | osobisty / osobiście      |
+| 946 | öffentlich      | public / publicly            | publiczny / publicznie    |
+| 947 | privat          | private                      | prywatny                  |
+| 948 | freiwillig      | voluntary / voluntarily      | dobrowolny / dobrowolnie  |
+| 949 | flexibel        | flexible                     | elastyczny                |
+| 950 | bewusst         | conscious / deliberate       | świadomy / świadomie      |
+| 951 | eigentlich      | actually / really            | właściwie / tak naprawdę  |
+| 952 | jedenfalls      | in any case                  | w każdym razie            |
+| 953 | grundsätzlich   | in principle / fundamentally | zasadniczo / co do zasady |
+| 954 | normalerweise   | normally / usually           | zazwyczaj / normalnie     |
+| 955 | beispielsweise  | for example                  | na przykład               |
+| 956 | beziehungsweise | respectively / or rather     | odpowiednio / względnie   |
+| 957 | insbesondere    | especially / in particular   | w szczególności           |
+| 958 | mindestens      | at least                     | co najmniej               |
+| 959 | höchstens       | at most                      | najwyżej / maksymalnie    |
+| 960 | ungefähr        | approximately / about        | około / mniej więcej      |
 
 ***
 
@@ -2019,12 +2816,12 @@ I would use Google Cloud Secret Manager to securely store and manage third-party
 
 I would maintain separate API keys and secrets for development, testing, and production to ensure environment isolation.
 
-Each application would use a dedicated identity and receive the `roles/secretmanager.secretAccessor` role only on the 
+Each application would use a dedicated identity and receive the `roles/secretmanager.secretAccessor` role only on the
 required secret.
 
 I would use Application Default Credentials to access Secret Manager without introducing additional service account keys.
 
-To automate rotation, I would configure a Secret Manager rotation schedule and use Pub/Sub notifications to trigger a 
+To automate rotation, I would configure a Secret Manager rotation schedule and use Pub/Sub notifications to trigger a
 dedicated rotation service.
 
 The rotation service would generate a new API key at the third-party provider, store it as a new secret version, and allow
@@ -2049,7 +2846,32 @@ Finally, I would enable audit logging and monitor authentication failures to det
 > Secret storage is only one part of secret management. A complete solution must address the entire credential lifecycle:
 creation, storage, access, rotation, validation, revocation, and auditing.
 
-> Separate environments, identities and secrets; automate rotation and consumer refresh. 
+> Separate environments, identities and secrets; automate rotation and consumer refresh.
+
+## TOP 961–980
+
+| Nr  | Niemiecki         | Angielski                  | Polski                           |
+|-----|-------------------|----------------------------|----------------------------------|
+| 961 | insgesamt         | overall / in total         | ogółem / łącznie                 |
+| 962 | hauptsächlich     | mainly / primarily         | głównie / przede wszystkim       |
+| 963 | lediglich         | merely / only              | jedynie / wyłącznie              |
+| 964 | unbedingt         | absolutely / without fail  | koniecznie / bezwzględnie        |
+| 965 | offenbar          | apparently / evidently     | najwyraźniej / widocznie         |
+| 966 | vermutlich        | presumably / probably      | przypuszczalnie                  |
+| 967 | inzwischen        | meanwhile / by now         | w międzyczasie / tymczasem       |
+| 968 | mittlerweile      | by now / meanwhile         | do tej pory / w międzyczasie     |
+| 969 | bisher            | so far / until now         | dotychczas / do tej pory         |
+| 970 | künftig           | in the future / henceforth | w przyszłości / odtąd            |
+| 971 | kürzlich          | recently                   | niedawno                         |
+| 972 | regelmäßig        | regularly                  | regularnie                       |
+| 973 | gelegentlich      | occasionally               | sporadycznie / od czasu do czasu |
+| 974 | plötzlich         | suddenly                   | nagle                            |
+| 975 | schließlich       | finally / after all        | w końcu / ostatecznie / przecież |
+| 976 | die Voraussetzung | prerequisite / requirement | warunek wstępny                  |
+| 977 | die Anforderung   | requirement / demand       | wymaganie                        |
+| 978 | die Fähigkeit     | ability / skill            | umiejętność / zdolność           |
+| 979 | die Kenntnis      | knowledge / familiarity    | znajomość / wiedza               |
+| 980 | die Maßnahme      | measure / action           | środek / działanie               |
 
 ***
 
@@ -2061,7 +2883,7 @@ A 403 Permission Denied error typically indicates an authorization failure or an
 I would first inspect the application logs to identify the failed Cloud Storage operation, the required permission, and the
 target resource.
 
-Next, I would verify which Kubernetes ServiceAccount the application is using and ensure that Workload Identity Federation 
+Next, I would verify which Kubernetes ServiceAccount the application is using and ensure that Workload Identity Federation
 for GKE is configured correctly.
 
 I would check whether the application uses Application Default Credentials and whether the actual workload identity has the
@@ -2073,7 +2895,7 @@ level.
 I would use Cloud Audit Logs and IAM Policy Troubleshooter to identify the actual caller and the reason for the authorization
 failure.
 
-If the IAM configuration is correct, I would investigate additional restrictions such as IAM deny policies and VPC Service 
+If the IAM configuration is correct, I would investigate additional restrictions such as IAM deny policies and VPC Service
 Controls.
 
 Finally, I would apply the minimum required configuration change and verify that the application can successfully access
@@ -2099,39 +2921,33 @@ Cloud Storage without introducing excessive permissions.
 
 > Identify actual principal -> verify Workload Identity -> check IAM permissions -> inspect audit logs.
 
-***
+## TOP 981–1000
 
-## TOP 326–350
-
-| Nr  | Niemiecki         | Angielski             | Polski                |
-|-----|-------------------|-----------------------|-----------------------|
-| 326 | die Wohnung       | apartment / flat      | mieszkanie            |
-| 327 | das Gebäude       | building              | budynek               |
-| 328 | die Küche         | kitchen               | kuchnia               |
-| 329 | das Badezimmer    | bathroom              | łazienka              |
-| 330 | das Schlafzimmer  | bedroom               | sypialnia             |
-| 331 | das Wohnzimmer    | living room           | salon                 |
-| 332 | der Flur          | hallway / corridor    | przedpokój / korytarz |
-| 333 | der Balkon        | balcony               | balkon                |
-| 334 | der Garten        | garden                | ogród                 |
-| 335 | die Tür           | door                  | drzwi                 |
-| 336 | das Fenster       | window                | okno                  |
-| 337 | die Wand          | wall                  | ściana                |
-| 338 | der Boden         | floor / ground        | podłoga / ziemia      |
-| 339 | die Decke         | ceiling / blanket     | sufit / koc           |
-| 340 | das Dach          | roof                  | dach                  |
-| 341 | die Treppe        | stairs / staircase    | schody                |
-| 342 | der Tisch         | table                 | stół                  |
-| 343 | der Stuhl         | chair                 | krzesło               |
-| 344 | das Bett          | bed                   | łóżko                 |
-| 345 | der Schrank       | cupboard / wardrobe   | szafa                 |
-| 346 | das Sofa          | sofa / couch          | sofa / kanapa         |
-| 347 | die Lampe         | lamp                  | lampa                 |
-| 348 | der Kühlschrank   | refrigerator / fridge | lodówka               |
-| 349 | die Waschmaschine | washing machine       | pralka                |
-| 350 | die Toilette      | toilet                | toaleta               |
+| Nr   | Niemiecki               | Angielski                   | Polski                        |
+|------|-------------------------|-----------------------------|-------------------------------|
+| 981  | der Zweck               | purpose                     | cel / przeznaczenie           |
+| 982  | der Bedarf              | need / demand               | zapotrzebowanie / potrzeba    |
+| 983  | der Aufwand             | effort / expenditure        | nakład pracy / nakład środków |
+| 984  | der Nutzen              | benefit / utility           | korzyść / pożytek             |
+| 985  | der Wert                | value                       | wartość                       |
+| 986  | die Qualität            | quality                     | jakość                        |
+| 987  | die Leistung            | performance / achievement   | wydajność / osiągnięcie       |
+| 988  | die Verbesserung        | improvement                 | poprawa / ulepszenie          |
+| 989  | die Unterstützung       | support / assistance        | wsparcie / pomoc              |
+| 990  | die Zusammenarbeit      | cooperation / collaboration | współpraca                    |
+| 991  | die Vereinbarung        | agreement / arrangement     | porozumienie / ustalenie      |
+| 992  | die Zustimmung          | consent / approval          | zgoda / akceptacja            |
+| 993  | der Vorschlag           | suggestion / proposal       | propozycja / sugestia         |
+| 994  | die Empfehlung          | recommendation              | rekomendacja / zalecenie      |
+| 995  | die Gelegenheit         | opportunity / occasion      | okazja / sposobność           |
+| 996  | das Verhalten           | behavior                    | zachowanie                    |
+| 997  | der Einfluss            | influence                   | wpływ                         |
+| 998  | das Risiko              | risk                        | ryzyko                        |
+| 999  | die Chance              | chance / opportunity        | szansa                        |
+| 1000 | die Zukunftsperspektive | future prospects            | perspektywa na przyszłość     |
 
 ***
+
 
 # Week 3 — Databases, Storage & Data Consistency.
 
@@ -2147,7 +2963,7 @@ It is suitable for traditional transactional applications requiring SQL queries 
 Firestore is a serverless NoSQL document database that provides automatic scaling, strong consistency, and real-time
 synchronization. It is commonly used for mobile and web applications.
 
-Spanner is a horizontally scalable, distributed database that provides ACID transactions and external consistency across 
+Spanner is a horizontally scalable, distributed database that provides ACID transactions and external consistency across
 distributed infrastructure. It is suitable for large-scale, mission-critical transactional systems.
 
 Bigtable is a distributed NoSQL wide-column database optimized for high-throughput, low-latency access to massive datasets,
@@ -2171,46 +2987,40 @@ guarantees, and cost.
 > Key exam takeaway: Database selection is driven by access patterns and application requirements, not simply by the
 distinction between SQL and NoSQL.
 
-***
+## TOP 1001–1020
 
-## TOP 351–375
-
-| Nr  | Niemiecki       | Angielski               | Polski                       |
-|-----|-----------------|-------------------------|------------------------------|
-| 351 | der Beruf       | profession / occupation | zawód                        |
-| 352 | die Firma       | company / firm          | firma                        |
-| 353 | das Unternehmen | company / enterprise    | przedsiębiorstwo             |
-| 354 | das Büro        | office                  | biuro                        |
-| 355 | der Chef        | boss                    | szef                         |
-| 356 | der Kollege     | colleague / coworker    | kolega z pracy               |
-| 357 | die Kollegin    | female colleague        | koleżanka z pracy            |
-| 358 | der Mitarbeiter | employee / staff member | pracownik                    |
-| 359 | der Kunde       | customer / client       | klient                       |
-| 360 | das Team        | team                    | zespół                       |
-| 361 | der Termin      | appointment             | umówione spotkanie / termin  |
-| 362 | die Besprechung | meeting / discussion    | spotkanie / narada           |
-| 363 | die Aufgabe     | task / assignment       | zadanie                      |
-| 364 | das Projekt     | project                 | projekt                      |
-| 365 | der Plan        | plan                    | plan                         |
-| 366 | das Ziel        | goal / objective        | cel                          |
-| 367 | der Erfolg      | success                 | sukces                       |
-| 368 | der Fehler      | mistake / error         | błąd                         |
-| 369 | die Lösung      | solution                | rozwiązanie                  |
-| 370 | die Erfahrung   | experience              | doświadczenie                |
-| 371 | der Vertrag     | contract / agreement    | umowa                        |
-| 372 | das Gehalt      | salary                  | wynagrodzenie / pensja       |
-| 373 | die Pause       | break / pause           | przerwa                      |
-| 374 | die Arbeitszeit | working hours           | czas pracy                   |
-| 375 | der Feierabend  | end of the working day  | koniec pracy / czas po pracy |
+| Nr   | Niemiecki  | Angielski  | Polski         |
+|------|------------|------------|----------------|
+| 1001 | null       | zero       | zero           |
+| 1002 | eins       | one        | jeden          |
+| 1003 | zwei       | two        | dwa            |
+| 1004 | drei       | three      | trzy           |
+| 1005 | vier       | four       | cztery         |
+| 1006 | fünf       | five       | pięć           |
+| 1007 | sechs      | six        | sześć          |
+| 1008 | sieben     | seven      | siedem         |
+| 1009 | acht       | eight      | osiem          |
+| 1010 | neun       | nine       | dziewięć       |
+| 1011 | zehn       | ten        | dziesięć       |
+| 1012 | elf        | eleven     | jedenaście     |
+| 1013 | zwölf      | twelve     | dwanaście      |
+| 1014 | dreizehn   | thirteen   | trzynaście     |
+| 1015 | vierzehn   | fourteen   | czternaście    |
+| 1016 | fünfzehn   | fifteen    | piętnaście     |
+| 1017 | sechzehn   | sixteen    | szesnaście     |
+| 1018 | siebzehn   | seventeen  | siedemnaście   |
+| 1019 | achtzehn   | eighteen   | osiemnaście    |
+| 1020 | neunzehn   | nineteen   | dziewiętnaście |
 
 ***
+
 
 **52. You are building a transactional order-management system in Java. Which Google Cloud database would you choose, and why?**
 
 I would choose Cloud SQL, preferably PostrgreSQL, because it is a fully managed relational database service that supports
 ACID transactions, relational constraints, and complex SQL queries.
 
-These capabilities are important for an order-management system, where operations such as order creation and inventory 
+These capabilities are important for an order-management system, where operations such as order creation and inventory
 updates must be performed consistently and atomically.
 
 Cloud SQL also integrates well with Java technologies such as JDBC, Spring Data JPA, and Hibernate.
@@ -2224,39 +3034,33 @@ If these requirements changed in future, I would reconsider Spanner as an altern
 Spanner support ACID. The primary differentiators are distributed architecture, horizontal scalability, availability
 requirements, compatibility and cost.
 
-***
+## TOP 1021–1040
 
-## TOP 376–400
-
-| Nr  | Niemiecki      | Angielski                     | Polski                  |
-|-----|----------------|-------------------------------|-------------------------|
-| 376 | aufräumen      | to tidy up                    | sprzątać / porządkować  |
-| 377 | putzen         | to clean                      | czyścić / sprzątać      |
-| 378 | duschen        | to shower                     | brać prysznic           |
-| 379 | baden          | to bathe                      | kąpać się               |
-| 380 | sich anziehen  | to get dressed                | ubierać się             |
-| 381 | sich ausziehen | to get undressed              | rozbierać się           |
-| 382 | vorbereiten    | to prepare                    | przygotowywać           |
-| 383 | planen         | to plan                       | planować                |
-| 384 | organisieren   | to organize                   | organizować             |
-| 385 | entscheiden    | to decide                     | decydować               |
-| 386 | ändern         | to change / to modify         | zmieniać / modyfikować  |
-| 387 | verbessern     | to improve                    | poprawiać / ulepszać    |
-| 388 | prüfen         | to check / to examine         | sprawdzać / badać       |
-| 389 | kontrollieren  | to check / to inspect         | kontrolować / sprawdzać |
-| 390 | erledigen      | to complete / to take care of | załatwiać / wykonywać   |
-| 391 | verdienen      | to earn / to deserve          | zarabiać / zasługiwać   |
-| 392 | mieten         | to rent                       | wynajmować od kogoś     |
-| 393 | vermieten      | to rent out                   | wynajmować komuś        |
-| 394 | umziehen       | to move house                 | przeprowadzać się       |
-| 395 | reparieren     | to repair / to fix            | naprawiać               |
-| 396 | verlieren      | to lose                       | tracić / gubić          |
-| 397 | gewinnen       | to win / to gain              | wygrywać / zyskiwać     |
-| 398 | einladen       | to invite                     | zapraszać               |
-| 399 | teilen         | to share / to divide          | dzielić się / dzielić   |
-| 400 | sich ausruhen  | to rest                       | odpoczywać              |
+| Nr   | Niemiecki      | Angielski  | Polski       |
+|------|----------------|------------|--------------|
+| 1021 | zwanzig        | twenty     | dwadzieścia  |
+| 1022 | dreißig        | thirty     | trzydzieści  |
+| 1023 | fünfzig        | fifty      | pięćdziesiąt |
+| 1024 | hundert        | hundred    | sto          |
+| 1025 | tausend        | thousand   | tysiąc       |
+| 1026 | der Montag     | Monday     | poniedziałek |
+| 1027 | der Dienstag   | Tuesday    | wtorek       |
+| 1028 | der Mittwoch   | Wednesday  | środa        |
+| 1029 | der Donnerstag | Thursday   | czwartek     |
+| 1030 | der Freitag    | Friday     | piątek       |
+| 1031 | der Samstag    | Saturday   | sobota       |
+| 1032 | der Sonntag    | Sunday     | niedziela    |
+| 1033 | der Januar     | January    | styczeń      |
+| 1034 | der Februar    | February   | luty         |
+| 1035 | der März       | March      | marzec       |
+| 1036 | der April      | April      | kwiecień     |
+| 1037 | der Mai        | May        | maj          |
+| 1038 | der Juni       | June       | czerwiec     |
+| 1039 | der Juli       | July       | lipiec       |
+| 1040 | der August     | August     | sierpień     |
 
 ***
+
 
 **53. When would you choose Firestore instead of Cloud SQL?**
 
@@ -2277,39 +3081,33 @@ pattern, scalability requirements, and application features rather than the abse
 > Key exam takeaway: NoSQL does not mean no ACID, no transactions, or eventual consistency. Firestore is a strongly consistent,
 transactional NoSQL document database.
 
-***
+## TOP 1041–1060
 
-## TOP 401–425
-
-| Nr  | Niemiecki   | Angielski              | Polski               |
-|-----|-------------|------------------------|----------------------|
-| 401 | zufrieden   | satisfied / content    | zadowolony           |
-| 402 | unzufrieden | dissatisfied           | niezadowolony        |
-| 403 | freundlich  | friendly               | przyjazny / uprzejmy |
-| 404 | nett        | nice / kind            | miły                 |
-| 405 | höflich     | polite                 | uprzejmy / grzeczny  |
-| 406 | ehrlich     | honest                 | uczciwy / szczery    |
-| 407 | ruhig       | calm / quiet           | spokojny / cichy     |
-| 408 | nervös      | nervous                | zdenerwowany         |
-| 409 | wütend      | angry / furious        | wściekły / zły       |
-| 410 | böse        | angry / evil           | zły / rozgniewany    |
-| 411 | überrascht  | surprised              | zaskoczony           |
-| 412 | enttäuscht  | disappointed           | rozczarowany         |
-| 413 | stolz       | proud                  | dumny                |
-| 414 | neugierig   | curious                | ciekawy / ciekawski  |
-| 415 | mutig       | brave                  | odważny              |
-| 416 | schüchtern  | shy                    | nieśmiały            |
-| 417 | geduldig    | patient                | cierpliwy            |
-| 418 | ungeduldig  | impatient              | niecierpliwy         |
-| 419 | fleißig     | hardworking / diligent | pracowity / pilny    |
-| 420 | faul        | lazy                   | leniwy               |
-| 421 | klug        | clever / smart         | mądry / bystry       |
-| 422 | dumm        | stupid / foolish       | głupi                |
-| 423 | lustig      | funny / amusing        | zabawny / wesoły     |
-| 424 | ernst       | serious                | poważny              |
-| 425 | einsam      | lonely                 | samotny              |
+| Nr   | Niemiecki       | Angielski             | Polski           |
+|------|-----------------|-----------------------|------------------|
+| 1041 | der September   | September             | wrzesień         |
+| 1042 | der Oktober     | October               | październik      |
+| 1043 | der November    | November              | listopad         |
+| 1044 | der Dezember    | December              | grudzień         |
+| 1045 | die Woche       | week                  | tydzień          |
+| 1046 | der Monat       | month                 | miesiąc          |
+| 1047 | das Jahr        | year                  | rok              |
+| 1048 | das Wochenende  | weekend               | weekend          |
+| 1049 | der Feiertag    | public holiday        | dzień świąteczny |
+| 1050 | der Kalender    | calendar              | kalendarz        |
+| 1051 | die Sekunde     | second                | sekunda          |
+| 1052 | die Minute      | minute                | minuta           |
+| 1053 | die Stunde      | hour                  | godzina          |
+| 1054 | die Uhr         | clock / watch         | zegar / zegarek  |
+| 1055 | der Morgen      | morning               | poranek          |
+| 1056 | der Vormittag   | morning / before noon | przedpołudnie    |
+| 1057 | der Mittag      | noon / midday         | południe         |
+| 1058 | der Nachmittag  | afternoon             | popołudnie       |
+| 1059 | der Abend       | evening               | wieczór          |
+| 1060 | die Mitternacht | midnight              | północ           |
 
 ***
+
 
 **54. What architectural requirements would justify choosing Spanner over Cloud SQL?**
 
@@ -2339,39 +3137,33 @@ because of its lower complexity, database engine compatibility, and potentially 
 > Key exam takeaways: Global distribution is sufficient but not necessary to justify Spanner. Massive horizontal transactional
 scalability can justify choosing Spanner even for a single-region application.
 
-***
+## TOP 1061–1080
 
-## TOP 426–450
-
-| Nr  | Niemiecki  | Angielski         | Polski            |
-|-----|------------|-------------------|-------------------|
-| 426 | stark      | strong            | silny             |
-| 427 | schwach    | weak              | słaby             |
-| 428 | schwer     | heavy / difficult | ciężki / trudny   |
-| 429 | leicht     | light / easy      | lekki / łatwy     |
-| 430 | lang       | long              | długi             |
-| 431 | kurz       | short             | krótki            |
-| 432 | hoch       | high / tall       | wysoki            |
-| 433 | niedrig    | low               | niski             |
-| 434 | breit      | wide              | szeroki           |
-| 435 | schmal     | narrow            | wąski             |
-| 436 | dick       | thick / fat       | gruby             |
-| 437 | dünn       | thin              | cienki / szczupły |
-| 438 | voll       | full              | pełny             |
-| 439 | leer       | empty             | pusty             |
-| 440 | sauber     | clean             | czysty            |
-| 441 | schmutzig  | dirty             | brudny            |
-| 442 | trocken    | dry               | suchy             |
-| 443 | nass       | wet               | mokry             |
-| 444 | weich      | soft              | miękki            |
-| 445 | hart       | hard              | twardy            |
-| 446 | hell       | bright / light    | jasny             |
-| 447 | dunkel     | dark              | ciemny            |
-| 448 | laut       | loud              | głośny            |
-| 449 | leise      | quiet / softly    | cichy / cicho     |
-| 450 | bequem     | comfortable       | wygodny           |
+| Nr   | Niemiecki    | Angielski                         | Polski                   |
+|------|--------------|-----------------------------------|--------------------------|
+| 1061 | das Datum    | date                              | data                     |
+| 1062 | der Moment   | moment                            | chwila / moment          |
+| 1063 | die Dauer    | duration                          | czas trwania             |
+| 1064 | täglich      | daily                             | codziennie               |
+| 1065 | wöchentlich  | weekly                            | co tydzień               |
+| 1066 | monatlich    | monthly                           | co miesiąc               |
+| 1067 | jährlich     | annually / yearly                 | corocznie / co roku      |
+| 1068 | pünktlich    | punctual / on time                | punktualny / punktualnie |
+| 1069 | rechtzeitig  | in time / timely                  | w porę / na czas         |
+| 1070 | vorgestern   | the day before yesterday          | przedwczoraj             |
+| 1071 | übermorgen   | the day after tomorrow            | pojutrze                 |
+| 1072 | morgens      | in the morning                    | rano / rankami           |
+| 1073 | abends       | in the evening                    | wieczorem / wieczorami   |
+| 1074 | unterwegs    | on the way / on the move          | w drodze                 |
+| 1075 | gleichzeitig | simultaneously / at the same time | jednocześnie             |
+| 1076 | weiß         | white                             | biały                    |
+| 1077 | schwarz      | black                             | czarny                   |
+| 1078 | rot          | red                               | czerwony                 |
+| 1079 | blau         | blue                              | niebieski                |
+| 1080 | grün         | green                             | zielony                  |
 
 ***
+
 
 **55. Why is BigQuery generally not a replacement for a transactional relational database?**
 
@@ -2380,7 +3172,7 @@ BigQuery is a serverless data warehouse optimized for OLAP workloads rather than
 It uses columnar storage and distributed query execution, making it efficient for scanning, aggregation, and analyzing
 massive datasets.
 
-Traditional relational databases such as Cloud SQL are optimized for frequent, low-latency reads and writes, individual 
+Traditional relational databases such as Cloud SQL are optimized for frequent, low-latency reads and writes, individual
 record updates, and highly concurrent transactional operations.
 
 Although BigQuery supports DML operations and ACID transactions, its architecture is not optimized for typical transactional
@@ -2392,39 +3184,33 @@ warehousing.
 > Key exam takeaway: Supporting SQL and ACID transactions does not automatically make a database suitable for OLTP.
 Database selection must consider storage architecture, access pattern, latency, throughput, consistency and cost.
 
-***
+## TOP 1081–1100
 
-## TOP 451–475
-
-| Nr  | Niemiecki       | Angielski                 | Polski                    |
-|-----|-----------------|---------------------------|---------------------------|
-| 451 | interessant     | interesting               | interesujący / ciekawy    |
-| 452 | langweilig      | boring                    | nudny                     |
-| 453 | spannend        | exciting / thrilling      | ekscytujący / pasjonujący |
-| 454 | angenehm        | pleasant                  | przyjemny                 |
-| 455 | unangenehm      | unpleasant                | nieprzyjemny              |
-| 456 | gefährlich      | dangerous                 | niebezpieczny             |
-| 457 | sicher          | safe / certain            | bezpieczny / pewny        |
-| 458 | notwendig       | necessary                 | konieczny / niezbędny     |
-| 459 | nützlich        | useful                    | użyteczny / przydatny     |
-| 460 | praktisch       | practical                 | praktyczny                |
-| 461 | normal          | normal                    | normalny                  |
-| 462 | besonders       | special / especially      | szczególny / szczególnie  |
-| 463 | unterschiedlich | different / various       | różny / odmienny          |
-| 464 | ähnlich         | similar                   | podobny                   |
-| 465 | gleich          | same / equal / right away | taki sam / równy / zaraz  |
-| 466 | anders          | different / differently   | inny / inaczej            |
-| 467 | bekannt         | known / familiar          | znany                     |
-| 468 | unbekannt       | unknown                   | nieznany                  |
-| 469 | beliebt         | popular / well-liked      | popularny / lubiany       |
-| 470 | modern          | modern                    | nowoczesny                |
-| 471 | perfekt         | perfect                   | doskonały / idealny       |
-| 472 | kaputt          | broken                    | zepsuty                   |
-| 473 | offen           | open                      | otwarty                   |
-| 474 | geschlossen     | closed                    | zamknięty                 |
-| 475 | bereit          | ready / willing           | gotowy / chętny           |
+| Nr   | Niemiecki  | Angielski                | Polski                 |
+|------|------------|--------------------------|------------------------|
+| 1081 | gelb       | yellow                   | żółty                  |
+| 1082 | braun      | brown                    | brązowy                |
+| 1083 | grau       | gray / grey              | szary                  |
+| 1084 | orange     | orange                   | pomarańczowy           |
+| 1085 | rosa       | pink                     | różowy                 |
+| 1086 | lila       | purple                   | fioletowy              |
+| 1087 | bunt       | colorful / multicolored  | kolorowy / wielobarwny |
+| 1088 | mein       | my                       | mój                    |
+| 1089 | dein       | your (informal singular) | twój                   |
+| 1090 | unser      | our                      | nasz                   |
+| 1091 | euer       | your (informal plural)   | wasz                   |
+| 1092 | jemand     | someone / somebody       | ktoś                   |
+| 1093 | niemand    | nobody / no one          | nikt                   |
+| 1094 | etwas      | something                | coś                    |
+| 1095 | nichts     | nothing                  | nic                    |
+| 1096 | alles      | everything               | wszystko               |
+| 1097 | jeder      | everyone / each          | każdy                  |
+| 1098 | beide      | both                     | obaj / obie / oba      |
+| 1099 | selbst     | oneself / even           | sam / nawet            |
+| 1100 | allein     | alone                    | sam / samotnie         |
 
 ***
+
 
 **56. How would you securely connect a Spring Boot application running on Cloud Run to Cloud SQL?**
 
@@ -2434,7 +3220,7 @@ Cloud SQL Auth Proxy.
 I would assign a dedicated service account to the Cloud Run application and grant it the `roles/cloudsql.client` IAM role.
 The application would authenticate using Application Default Credentials without storing service account keys.
 
-If private network connectivity is required, I would configure Cloud SQL with a private IP address and use Direct VPC egress 
+If private network connectivity is required, I would configure Cloud SQL with a private IP address and use Direct VPC egress
 or Serverless VPC Access to establish connectivity.
 
 For database authentication, I would prefer automatic IAM database authentication where appropriate, or securely store
@@ -2460,39 +3246,33 @@ Finally, I would configure HikariCP connection pooling and control Cloud Run sca
 > Key exam takeaway: The Cloud SQL Auth Proxy and Java Connector provide secure connectivity but do not establish a missing
 network path to a private IP address. IAM authorization and network reachability must both be configured correctly.
 
-***
+## TOP 1101–1120
 
-## TOP 476–500
-
-| Nr  | Niemiecki     | Angielski                   | Polski                             |
-|-----|---------------|-----------------------------|------------------------------------|
-| 476 | das Gefühl    | feeling                     | uczucie / odczucie                 |
-| 477 | die Liebe     | love                        | miłość                             |
-| 478 | die Angst     | fear                        | strach / lęk                       |
-| 479 | die Freude    | joy                         | radość                             |
-| 480 | das Glück     | happiness / luck            | szczęście                          |
-| 481 | die Hoffnung  | hope                        | nadzieja                           |
-| 482 | die Sorge     | worry / concern             | zmartwienie / troska               |
-| 483 | die Wut       | anger / rage                | złość / wściekłość                 |
-| 484 | die Trauer    | sadness / grief             | smutek / żałoba                    |
-| 485 | der Spaß      | fun                         | zabawa / frajda                    |
-| 486 | die Lust      | desire / inclination        | ochota / chęć                      |
-| 487 | der Wunsch    | wish / desire               | życzenie / pragnienie              |
-| 488 | der Traum     | dream                       | sen / marzenie                     |
-| 489 | die Meinung   | opinion                     | opinia / zdanie                    |
-| 490 | das Vertrauen | trust                       | zaufanie                           |
-| 491 | hoffen        | to hope                     | mieć nadzieję                      |
-| 492 | wünschen      | to wish                     | życzyć / pragnąć                   |
-| 493 | lachen        | to laugh                    | śmiać się                          |
-| 494 | lächeln       | to smile                    | uśmiechać się                      |
-| 495 | weinen        | to cry                      | płakać                             |
-| 496 | sich freuen   | to be happy / to rejoice    | cieszyć się                        |
-| 497 | sich ärgern   | to get annoyed              | denerwować się / złościć się       |
-| 498 | sich wundern  | to wonder / to be surprised | dziwić się                         |
-| 499 | vermissen     | to miss                     | tęsknić za kimś / czymś            |
-| 500 | genießen      | to enjoy                    | delektować się / cieszyć się czymś |
+| Nr   | Niemiecki     | Angielski                   | Polski                       |
+|------|---------------|-----------------------------|------------------------------|
+| 1101 | anfangen      | to start / to begin         | zaczynać                     |
+| 1102 | aufmachen     | to open                     | otwierać                     |
+| 1103 | zumachen      | to close                    | zamykać                      |
+| 1104 | anmachen      | to turn on                  | włączać                      |
+| 1105 | ausmachen     | to turn off / to arrange    | wyłączać / ustalać           |
+| 1106 | einschalten   | to switch on                | włączać                      |
+| 1107 | ausschalten   | to switch off               | wyłączać                     |
+| 1108 | mitkommen     | to come along               | iść / jechać z kimś          |
+| 1109 | mitbringen    | to bring along              | przynosić ze sobą            |
+| 1110 | mitnehmen     | to take along               | zabierać ze sobą             |
+| 1111 | mitmachen     | to join in / to participate | przyłączać się / brać udział |
+| 1112 | zurückkommen  | to come back                | wracać                       |
+| 1113 | zurückgehen   | to go back                  | wracać / cofać się           |
+| 1114 | zurückfahren  | to drive back               | wracać pojazdem              |
+| 1115 | zurückgeben   | to give back / to return    | oddawać / zwracać            |
+| 1116 | zurückbringen | to bring back               | przynosić z powrotem         |
+| 1117 | zurückrufen   | to call back                | oddzwaniać                   |
+| 1118 | weggehen      | to go away / to leave       | odchodzić / wychodzić        |
+| 1119 | wegfahren     | to drive away / to leave    | odjeżdżać / wyjeżdżać        |
+| 1120 | wegwerfen     | to throw away               | wyrzucać                     |
 
 ***
+
 
 **57. How does HikariCP connection pooling work, and what challenges can it introduce in serverless applications?**
 
@@ -2514,47 +3294,41 @@ If necessary, I would introduce an external connection pooler to manage database
 > Key exam takeaway: Serverless compute scalability does not automatically translate into database scalability. Connection
 pooling, application autoscaling and database capacity must be designed together.
 
-***
+## TOP 1121–1140
 
-## TOP 501–525
-
-| Nr  | Niemiecki    | Angielski       | Polski                   |
-|-----|--------------|-----------------|--------------------------|
-| 501 | der Körper   | body            | ciało                    |
-| 502 | der Kopf     | head            | głowa                    |
-| 503 | das Gesicht  | face            | twarz                    |
-| 504 | das Auge     | eye             | oko                      |
-| 505 | das Ohr      | ear             | ucho                     |
-| 506 | die Nase     | nose            | nos                      |
-| 507 | der Mund     | mouth           | usta                     |
-| 508 | der Zahn     | tooth           | ząb                      |
-| 509 | die Zunge    | tongue          | język                    |
-| 510 | das Haar     | hair            | włos                     |
-| 511 | der Hals     | neck / throat   | szyja / gardło           |
-| 512 | die Schulter | shoulder        | bark / ramię             |
-| 513 | der Arm      | arm             | ramię / ręka             |
-| 514 | die Hand     | hand            | dłoń / ręka              |
-| 515 | der Finger   | finger          | palec u ręki             |
-| 516 | die Brust    | chest / breast  | klatka piersiowa / pierś |
-| 517 | der Rücken   | back            | plecy                    |
-| 518 | der Bauch    | belly / abdomen | brzuch                   |
-| 519 | das Bein     | leg             | noga                     |
-| 520 | das Knie     | knee            | kolano                   |
-| 521 | der Fuß      | foot            | stopa                    |
-| 522 | die Haut     | skin            | skóra                    |
-| 523 | das Herz     | heart           | serce                    |
-| 524 | das Blut     | blood           | krew                     |
-| 525 | der Knochen  | bone            | kość                     |
+| Nr   | Niemiecki    | Angielski                           | Polski                  |
+|------|--------------|-------------------------------------|-------------------------|
+| 1121 | weglaufen    | to run away                         | uciekać                 |
+| 1122 | wegnehmen    | to take away                        | zabierać / odbierać     |
+| 1123 | losgehen     | to set off / to start               | wyruszać / zaczynać się |
+| 1124 | losfahren    | to set off by vehicle               | ruszać pojazdem         |
+| 1125 | loslassen    | to let go / to release              | puszczać / uwalniać     |
+| 1126 | aufpassen    | to pay attention / to watch out     | uważać / pilnować       |
+| 1127 | aufschreiben | to write down                       | zapisywać               |
+| 1128 | aufheben     | to pick up / to keep                | podnosić / zachowywać   |
+| 1129 | aufbauen     | to build up / to assemble           | budować / montować      |
+| 1130 | abbauen      | to dismantle / to reduce            | demontować / redukować  |
+| 1131 | aufstellen   | to set up / to put up               | ustawiać / stawiać      |
+| 1132 | aufteilen    | to divide up                        | dzielić / rozdzielać    |
+| 1133 | aufladen     | to charge / to load                 | ładować / naładowywać   |
+| 1134 | aufgeben     | to give up / to hand in             | poddawać się / nadawać  |
+| 1135 | aufnehmen    | to record / to take in              | nagrywać / przyjmować   |
+| 1136 | auffallen    | to stand out / to attract attention | rzucać się w oczy       |
+| 1137 | auffüllen    | to refill / to top up               | uzupełniać / napełniać  |
+| 1138 | ausfüllen    | to fill in / to fill out            | wypełniać               |
+| 1139 | auspacken    | to unpack                           | rozpakowywać            |
+| 1140 | einpacken    | to pack / to wrap                   | pakować / zawijać       |
 
 ***
 
-**58. A Cloud Run service scales from 5 to 100 instances, causing database connection exhaustion. How would you resolve 
+
+**58. A Cloud Run service scales from 5 to 100 instances, causing database connection exhaustion. How would you resolve
 the problem?**
 
-I would first investigate whether the connection exhaustion is caused by excessive connection pools, connection leaks, 
+I would first investigate whether the connection exhaustion is caused by excessive connection pools, connection leaks,
 long-running transactions, or insufficient database capacity.
 
-Since each Cloud Run, instance maintains its own HikariCP connection pool, horizontal application scaling can significantly 
+Since each Cloud Run, instance maintains its own HikariCP connection pool, horizontal application scaling can significantly
 increase the total number of database connections.
 
 I would calculate the available database connection budget reduce the maximum connection pool size per instance, and
@@ -2562,7 +3336,7 @@ configure appropriate Cloud Run scaling and concurrency limit.
 
 I would also optimize database queries, keep transactions short, and monitor connection utilization.
 
-If necessary, I would introduce an external connection poller such as PgBouncer to reduce the number of physical database 
+If necessary, I would introduce an external connection poller such as PgBouncer to reduce the number of physical database
 connections.
 
 If these measures were insufficient because of actual database resource limitations, I would vertically scale Cloud SQL
@@ -2572,39 +3346,33 @@ or evaluate Spanner for long-term horizontal transactional scaling.
 prefer the least complex solution that satisfies the requirements without introducing unnecessary cost or architectural
 changes.
 
-***
+## TOP 1141–1160
 
-## TOP 526–550
-
-| Nr  | Niemiecki        | Angielski             | Polski            |
-|-----|------------------|-----------------------|-------------------|
-| 526 | die Gesundheit   | health                | zdrowie           |
-| 527 | die Krankheit    | illness / disease     | choroba           |
-| 528 | der Schmerz      | pain                  | ból               |
-| 529 | das Fieber       | fever                 | gorączka          |
-| 530 | der Husten       | cough                 | kaszel            |
-| 531 | der Schnupfen    | runny nose            | katar             |
-| 532 | die Erkältung    | cold                  | przeziębienie     |
-| 533 | die Grippe       | flu                   | grypa             |
-| 534 | die Allergie     | allergy               | alergia           |
-| 535 | die Verletzung   | injury                | uraz / kontuzja   |
-| 536 | die Wunde        | wound                 | rana              |
-| 537 | der Unfall       | accident              | wypadek           |
-| 538 | der Arzt         | doctor                | lekarz            |
-| 539 | die Ärztin       | female doctor         | lekarka           |
-| 540 | der Zahnarzt     | dentist               | dentysta          |
-| 541 | der Patient      | patient               | pacjent           |
-| 542 | das Krankenhaus  | hospital              | szpital           |
-| 543 | die Apotheke     | pharmacy              | apteka            |
-| 544 | die Arztpraxis   | doctor's office       | gabinet lekarski  |
-| 545 | das Medikament   | medication            | lek               |
-| 546 | die Tablette     | tablet / pill         | tabletka          |
-| 547 | das Rezept       | prescription / recipe | recepta / przepis |
-| 548 | die Untersuchung | examination           | badanie           |
-| 549 | die Behandlung   | treatment             | leczenie          |
-| 550 | die Operation    | surgery / operation   | operacja          |
+| Nr   | Niemiecki    | Angielski                   | Polski                      |
+|------|--------------|-----------------------------|-----------------------------|
+| 1141 | ausgeben     | to spend / to issue         | wydawać                     |
+| 1142 | ausleihen    | to borrow / to lend         | pożyczać / wypożyczać       |
+| 1143 | ausdrucken   | to print out                | drukować                    |
+| 1144 | ausschneiden | to cut out                  | wycinać                     |
+| 1145 | aussehen     | to look / to appear         | wyglądać                    |
+| 1146 | ausgehen     | to go out / to run out      | wychodzić / kończyć się     |
+| 1147 | ausfallen    | to be canceled / to fail    | nie odbyć się / ulec awarii |
+| 1148 | ausreichen   | to be sufficient            | wystarczać                  |
+| 1149 | aussprechen  | to pronounce / to express   | wymawiać / wypowiadać       |
+| 1150 | ausprobieren | to try out / to test        | wypróbowywać / testować     |
+| 1151 | einziehen    | to move in                  | wprowadzać się              |
+| 1152 | ausziehen    | to move out / to take off   | wyprowadzać się / zdejmować |
+| 1153 | einrichten   | to furnish / to set up      | urządzać / konfigurować     |
+| 1154 | einstellen   | to adjust / to hire         | ustawiać / zatrudniać       |
+| 1155 | einschätzen  | to assess / to estimate     | oceniać / szacować          |
+| 1156 | eintragen    | to enter / to register      | wpisywać / rejestrować      |
+| 1157 | einreichen   | to submit                   | składać / przedkładać       |
+| 1158 | einführen    | to introduce / to import    | wprowadzać / importować     |
+| 1159 | einhalten    | to comply with / to observe | przestrzegać / dotrzymywać  |
+| 1160 | einnehmen    | to take / to occupy         | przyjmować / zajmować       |
 
 ***
+
 
 **59. What are the differences between high availability, read replicas, and backups in Cloud SQL?**
 
@@ -2640,39 +3408,33 @@ its availability, scalability, and disaster recovery objectives.
 > Key exam takeaway: High availability protects service availability, read replicas improve read scalability, and backups
 protect data recoverability. These are three complementary mechanisms addressing three different problems.
 
-***
+## TOP 1161–1180
 
-## TOP 551–575
-
-| Nr  | Niemiecki       | Angielski                  | Polski                                |
-|-----|-----------------|----------------------------|---------------------------------------|
-| 551 | wehtun          | to hurt                    | boleć                                 |
-| 552 | husten          | to cough                   | kaszleć                               |
-| 553 | niesen          | to sneeze                  | kichać                                |
-| 554 | atmen           | to breathe                 | oddychać                              |
-| 555 | bluten          | to bleed                   | krwawić                               |
-| 556 | schwitzen       | to sweat                   | pocić się                             |
-| 557 | frieren         | to feel cold / to freeze   | marznąć / zamarzać                    |
-| 558 | sich verletzen  | to injure oneself          | zranić się / doznać urazu             |
-| 559 | sich erkälten   | to catch a cold            | przeziębić się                        |
-| 560 | sich erholen    | to recover / to recuperate | dochodzić do siebie / regenerować się |
-| 561 | untersuchen     | to examine                 | badać                                 |
-| 562 | behandeln       | to treat                   | leczyć / traktować                    |
-| 563 | heilen          | to heal / to cure          | goić się / leczyć                     |
-| 564 | messen          | to measure                 | mierzyć                               |
-| 565 | wiegen          | to weigh                   | ważyć                                 |
-| 566 | schlucken       | to swallow                 | połykać                               |
-| 567 | einschlafen     | to fall asleep             | zasypiać                              |
-| 568 | aufwachen       | to wake up                 | budzić się                            |
-| 569 | sich entspannen | to relax                   | relaksować się                        |
-| 570 | hungrig         | hungry                     | głodny                                |
-| 571 | durstig         | thirsty                    | spragniony                            |
-| 572 | fit             | fit / in shape             | sprawny / w dobrej formie             |
-| 573 | verletzt        | injured                    | ranny / kontuzjowany                  |
-| 574 | erschöpft       | exhausted                  | wyczerpany                            |
-| 575 | schwindelig     | dizzy                      | mający zawroty głowy                  |
+| Nr   | Niemiecki  | Angielski                    | Polski                                   |
+|------|------------|------------------------------|------------------------------------------|
+| 1161 | einfallen  | to occur to someone          | przychodzić komuś do głowy               |
+| 1162 | eingeben   | to enter / to input          | wprowadzać dane / wpisywać               |
+| 1163 | einbauen   | to install / to build in     | montować / wbudowywać                    |
+| 1164 | einteilen  | to divide / to allocate      | dzielić / przydzielać                    |
+| 1165 | einsehen   | to realize / to inspect      | zdawać sobie sprawę / przeglądać         |
+| 1166 | abgeben    | to hand in / to hand over    | oddawać / przekazywać                    |
+| 1167 | absagen    | to cancel                    | odwoływać                                |
+| 1168 | zusagen    | to accept / to promise       | przyjmować zaproszenie / obiecywać       |
+| 1169 | abschicken | to send off / to dispatch    | wysyłać                                  |
+| 1170 | abnehmen   | to lose weight / to decrease | chudnąć / zmniejszać się                 |
+| 1171 | zunehmen   | to gain weight / to increase | przybierać na wadze / wzrastać           |
+| 1172 | abwaschen  | to wash up                   | zmywać naczynia                          |
+| 1173 | ablaufen   | to expire / to proceed       | wygasać / przebiegać                     |
+| 1174 | abwarten   | to wait and see              | wyczekiwać / poczekać na rozwój wydarzeń |
+| 1175 | abstellen  | to put down / to switch off  | odstawiać / wyłączać                     |
+| 1176 | ansehen    | to look at / to watch        | oglądać / przyglądać się                 |
+| 1177 | anhören    | to listen to                 | słuchać / wysłuchiwać                    |
+| 1178 | ansprechen | to address / to approach     | zagadywać / poruszać temat               |
+| 1179 | annehmen   | to accept / to assume        | przyjmować / zakładać                    |
+| 1180 | angeben    | to state / to show off       | podawać / przechwalać się                |
 
 ***
+
 
 **60. How would you handle database schema migrations during a zero-downtime deployment?**
 
@@ -2682,10 +3444,10 @@ zero-downtime deployment.
 First, I would introduce non-blocking schema changes, such as adding new columns to tables, without removing existing
 schema elements.
 
-Next, I would deploy a transactional application version, synchronize and migrate existing data, and gradually shift traffic 
+Next, I would deploy a transactional application version, synchronize and migrate existing data, and gradually shift traffic
 to the new Cloud Run revision.
 
-Once all application instances use the new schema, data consistency has been validated, and the rollback window has passed, 
+Once all application instances use the new schema, data consistency has been validated, and the rollback window has passed,
 I would remove obsolete schema elements.
 
 I would manage schema migrations using Flyway or Liquibase and execute them through a dedicated migration job or CI/CD
@@ -2696,40 +3458,34 @@ database performance throughout the deployment.
 
 > Key exam takeaway: During a zero-downtime deployment, maintain backward-compatible schemas rather than duplicate databases.
 Expand first, migrate appropriate traffic and data second, and contract last.
- 
-***
 
-## TOP 576–600
+## TOP 1181–1200
 
-| Nr  | Niemiecki         | Angielski                         | Polski                              |
-|-----|-------------------|-----------------------------------|-------------------------------------|
-| 576 | der Sport         | sport                             | sport                               |
-| 577 | das Training      | training / workout                | trening                             |
-| 578 | die Bewegung      | movement / physical activity      | ruch / aktywność fizyczna           |
-| 579 | die Übung         | exercise                          | ćwiczenie                           |
-| 580 | der Muskel        | muscle                            | mięsień                             |
-| 581 | die Kraft         | strength / force                  | siła                                |
-| 582 | die Ausdauer      | endurance / stamina               | wytrzymałość                        |
-| 583 | das Gewicht       | weight                            | waga / ciężar                       |
-| 584 | das Fitnessstudio | gym                               | siłownia / klub fitness             |
-| 585 | das Schwimmbad    | swimming pool                     | basen                               |
-| 586 | der Fußball       | football / soccer                 | piłka nożna                         |
-| 587 | der Basketball    | basketball                        | koszykówka                          |
-| 588 | das Tennis        | tennis                            | tenis                               |
-| 589 | die Mannschaft    | team                              | drużyna                             |
-| 590 | das Spiel         | game / match                      | gra / mecz                          |
-| 591 | der Wettbewerb    | competition / contest             | zawody / konkurs                    |
-| 592 | der Sieg          | victory                           | zwycięstwo                          |
-| 593 | die Niederlage    | defeat                            | porażka                             |
-| 594 | trainieren        | to train / to work out            | trenować                            |
-| 595 | schwimmen         | to swim                           | pływać                              |
-| 596 | springen          | to jump                           | skakać                              |
-| 597 | tanzen            | to dance                          | tańczyć                             |
-| 598 | wandern           | to hike                           | wędrować                            |
-| 599 | joggen            | to jog                            | biegać rekreacyjnie                 |
-| 600 | sich bewegen      | to move / to be physically active | ruszać się / być aktywnym fizycznie |
+| Nr   | Niemiecki        | Angielski                     | Polski                           |
+|------|------------------|-------------------------------|----------------------------------|
+| 1181 | anziehen         | to put on / to attract        | zakładać / przyciągać            |
+| 1182 | anhalten         | to stop / to continue         | zatrzymywać się / utrzymywać się |
+| 1183 | anpassen         | to adapt / to adjust          | dostosowywać / dopasowywać       |
+| 1184 | anschließen      | to connect                    | podłączać / przyłączać           |
+| 1185 | anschauen        | to look at / to watch         | oglądać / patrzeć na             |
+| 1186 | nachfragen       | to inquire / to ask again     | dopytywać                        |
+| 1187 | nachdenken       | to think about / to reflect   | zastanawiać się / rozmyślać      |
+| 1188 | nachschlagen     | to look up                    | sprawdzać w słowniku lub źródle  |
+| 1189 | nachholen        | to catch up / to make up for  | nadrabiać                        |
+| 1190 | nachprüfen       | to verify / to double-check   | weryfikować / sprawdzać ponownie |
+| 1191 | vorlesen         | to read aloud                 | czytać na głos                   |
+| 1192 | vorzeigen        | to show / to present          | okazywać / przedstawiać          |
+| 1193 | vorhaben         | to intend / to plan           | zamierzać / mieć w planach       |
+| 1194 | vorschlagen      | to suggest / to propose       | proponować / sugerować           |
+| 1195 | vorkommen        | to occur / to happen          | występować / zdarzać się         |
+| 1196 | weitergehen      | to go on / to continue        | iść dalej / trwać dalej          |
+| 1197 | weitermachen     | to carry on / to continue     | kontynuować / robić dalej        |
+| 1198 | weitergeben      | to pass on / to forward       | przekazywać dalej                |
+| 1199 | zusammenarbeiten | to cooperate / to collaborate | współpracować                    |
+| 1200 | zusammenfassen   | to summarize                  | podsumowywać / streszczać        |
 
 ***
+
 
 ## Field 3.3 — Firestore, Spanner & Data Modeling.
 
@@ -2738,7 +3494,7 @@ Expand first, migrate appropriate traffic and data second, and contract last.
 Relational data modeling organizes data into tables with predefined schemas, primary keys, foreign keys, and relationships.
 It typically uses normalization to minimize data duplication and SQL joins to retrieve related information.
 
-Document-oriented data modeling organizes data into self-contained documents with flexible schemas. Documents can contain 
+Document-oriented data modeling organizes data into self-contained documents with flexible schemas. Documents can contain
 nested objects and arrays, and different documents within the same collection may have different fields.
 
 Document-oriented databases often use de-normalization to optimize common application access patterns and reduce the need
@@ -2751,39 +3507,33 @@ database. Bigtable belongs to a different NoSQL category called wide-column data
 data modeling is primarily organized around application access patterns. Choose the database based on how the application
 reads, writes and maintains data - not simply whether its schema is flexible.
 
-***
+## TOP 1201–1220
 
-## TOP 601–625 - przyroda, pogoda i otoczenie.
-
-| Nr  | Niemiecki      | Angielski    | Polski            |
-|-----|----------------|--------------|-------------------|
-| 601 | die Natur      | nature       | przyroda / natura |
-| 602 | die Welt       | world        | świat             |
-| 603 | die Erde       | earth / soil | ziemia            |
-| 604 | der Himmel     | sky / heaven | niebo             |
-| 605 | die Sonne      | sun          | słońce            |
-| 606 | der Mond       | moon         | księżyc           |
-| 607 | der Stern      | star         | gwiazda           |
-| 608 | der Berg       | mountain     | góra              |
-| 609 | das Tal        | valley       | dolina            |
-| 610 | der Wald       | forest       | las               |
-| 611 | die Wiese      | meadow       | łąka              |
-| 612 | das Feld       | field        | pole              |
-| 613 | der Fluss      | river        | rzeka             |
-| 614 | der See        | lake         | jezioro           |
-| 615 | das Meer       | sea          | morze             |
-| 616 | der Ozean      | ocean        | ocean             |
-| 617 | der Strand     | beach        | plaża             |
-| 618 | die Insel      | island       | wyspa             |
-| 619 | die Küste      | coast        | wybrzeże          |
-| 620 | der Hügel      | hill         | wzgórze           |
-| 621 | der Stein      | stone        | kamień            |
-| 622 | der Sand       | sand         | piasek            |
-| 623 | die Luft       | air          | powietrze         |
-| 624 | das Feuer      | fire         | ogień             |
-| 625 | die Landschaft | landscape    | krajobraz         |
+| Nr   | Niemiecki                       | Angielski                  | Polski                            |
+|------|---------------------------------|----------------------------|-----------------------------------|
+| 1201 | sich bedanken bei (+ Dat.)      | to thank someone           | dziękować komuś                   |
+| 1202 | sich bedanken für (+ Akk.)      | to be thankful for         | dziękować za coś                  |
+| 1203 | sich verabschieden von (+ Dat.) | to say goodbye to          | żegnać się z kimś                 |
+| 1204 | sich vorstellen bei (+ Dat.)    | to introduce oneself to    | przedstawiać się komuś            |
+| 1205 | sich bewerben um (+ Akk.)       | to apply for               | ubiegać się o coś                 |
+| 1206 | sich bewerben bei (+ Dat.)      | to apply to a company      | aplikować do firmy                |
+| 1207 | sich erkundigen nach (+ Dat.)   | to inquire about           | dowiadywać się o coś              |
+| 1208 | sich informieren über (+ Akk.)  | to get information about   | zasięgać informacji o czymś       |
+| 1209 | sich einigen auf (+ Akk.)       | to agree on                | uzgadniać coś                     |
+| 1210 | sich einigen mit (+ Dat.)       | to reach an agreement with | porozumiewać się z kimś           |
+| 1211 | sich streiten mit (+ Dat.)      | to argue with              | kłócić się z kimś                 |
+| 1212 | sich streiten um (+ Akk.)       | to argue over              | kłócić się o coś                  |
+| 1213 | sich verlieben in (+ Akk.)      | to fall in love with       | zakochiwać się w kimś             |
+| 1214 | sich trennen von (+ Dat.)       | to separate from           | rozstawać się z kimś              |
+| 1215 | sich treffen mit (+ Dat.)       | to meet with               | spotykać się z kimś               |
+| 1216 | sich verabreden mit (+ Dat.)    | to arrange to meet with    | umawiać się z kimś                |
+| 1217 | sich unterhalten über (+ Akk.)  | to talk about              | rozmawiać o czymś                 |
+| 1218 | sich austauschen mit (+ Dat.)   | to exchange ideas with     | wymieniać się informacjami z kimś |
+| 1219 | sich entschließen zu (+ Dat.)   | to resolve to              | decydować się na coś              |
+| 1220 | sich entschuldigen für (+ Akk.) | to apologize for           | przepraszać za coś                |
 
 ***
+
 
 **62. How do Firestore transactions and batched writes work, and when would you use each?**
 
@@ -2792,7 +3542,7 @@ Firestore transactions and batched writes both provide atomicity across multiple
 Transactions support read-modify-write operations and are used when write operations depend on the current database state.
 Firestore provides serializable transaction isolation and can automatically retry transactions when concurrency conflicts occur.
 
-Batched writes group multiple create, update, and delete operations into a single atomic commit without requiring 
+Batched writes group multiple create, update, and delete operations into a single atomic commit without requiring
 transactional reads.
 
 I would use transactions for inventory management, balance transfer, or operations requiring validation of existing data.
@@ -2818,39 +3568,33 @@ For large-scale data imports where atomicity across all documents is unnecessary
 > Key exam takeaway: Do not distinguish Firestore transactions and batched writes by the number of documents. Distinguish
 them by whether the write operations depend on the current database state. Both provide atomicity.
 
-***
+## TOP 1221–1240
 
-## TOP 626–650
-
-| Nr  | Niemiecki      | Angielski       | Polski            |
-|-----|----------------|-----------------|-------------------|
-| 626 | das Wetter     | weather         | pogoda            |
-| 627 | die Temperatur | temperature     | temperatura       |
-| 628 | der Regen      | rain            | deszcz            |
-| 629 | der Schnee     | snow            | śnieg             |
-| 630 | der Wind       | wind            | wiatr             |
-| 631 | die Wolke      | cloud           | chmura            |
-| 632 | der Nebel      | fog             | mgła              |
-| 633 | das Gewitter   | thunderstorm    | burza             |
-| 634 | der Blitz      | lightning       | błyskawica        |
-| 635 | der Donner     | thunder         | grzmot            |
-| 636 | der Sturm      | storm           | wichura / burza   |
-| 637 | das Eis        | ice / ice cream | lód / lody        |
-| 638 | der Frost      | frost           | mróz              |
-| 639 | die Hitze      | heat            | upał / gorąco     |
-| 640 | die Kälte      | cold            | zimno / chłód     |
-| 641 | die Jahreszeit | season          | pora roku         |
-| 642 | der Frühling   | spring          | wiosna            |
-| 643 | der Sommer     | summer          | lato              |
-| 644 | der Herbst     | autumn / fall   | jesień            |
-| 645 | der Winter     | winter          | zima              |
-| 646 | sonnig         | sunny           | słoneczny         |
-| 647 | bewölkt        | cloudy          | pochmurny         |
-| 648 | windig         | windy           | wietrzny          |
-| 649 | regnen         | to rain         | padać (o deszczu) |
-| 650 | schneien       | to snow         | padać (o śniegu)  |
+| Nr   | Niemiecki                        | Angielski                    | Polski                         |
+|------|----------------------------------|------------------------------|--------------------------------|
+| 1221 | sich schämen für (+ Akk.)        | to be ashamed of             | wstydzić się czegoś            |
+| 1222 | sich fürchten vor (+ Dat.)       | to be afraid of              | bać się czegoś                 |
+| 1223 | sich sorgen um (+ Akk.)          | to worry about               | martwić się o kogoś / coś      |
+| 1224 | sich sehnen nach (+ Dat.)        | to long for                  | tęsknić za czymś / kimś        |
+| 1225 | sich verlassen auf (+ Akk.)      | to rely on                   | polegać na kimś / czymś        |
+| 1226 | sich anpassen an (+ Akk.)        | to adapt to                  | dostosowywać się do czegoś     |
+| 1227 | sich vorbereiten auf (+ Akk.)    | to prepare for               | przygotowywać się do czegoś    |
+| 1228 | sich konzentrieren auf (+ Akk.)  | to focus on                  | koncentrować się na czymś      |
+| 1229 | sich spezialisieren auf (+ Akk.) | to specialize in             | specjalizować się w czymś      |
+| 1230 | sich gewöhnen an (+ Akk.)        | to get used to               | przyzwyczajać się do czegoś    |
+| 1231 | sich bemühen um (+ Akk.)         | to make an effort to obtain  | starać się o coś               |
+| 1232 | sich kümmern um (+ Akk.)         | to take care of              | zajmować się kimś / czymś      |
+| 1233 | sich beschäftigen mit (+ Dat.)   | to deal with                 | zajmować się czymś             |
+| 1234 | sich beteiligen an (+ Dat.)      | to take part in              | brać udział w czymś            |
+| 1235 | sich engagieren für (+ Akk.)     | to be committed to           | angażować się na rzecz czegoś  |
+| 1236 | sich einsetzen für (+ Akk.)      | to advocate for / to support | działać na rzecz czegoś        |
+| 1237 | sich entscheiden für (+ Akk.)    | to decide in favor of        | decydować się na coś           |
+| 1238 | sich entscheiden gegen (+ Akk.)  | to decide against            | decydować się przeciwko czemuś |
+| 1239 | sich interessieren für (+ Akk.)  | to be interested in          | interesować się czymś          |
+| 1240 | sich beziehen auf (+ Akk.)       | to refer to                  | odnosić się do czegoś          |
 
 ***
+
 
 **63. How would you design a Firestore data model for an application with millions of users?**
 
@@ -2862,10 +3606,10 @@ messages, or notifications.
 I would use de-normalization where appropriate to reduce unnecessary document reads, while considering data consistency
 and write amplification.
 
-To ensure scalability, I would use distributed document IDs, avoid frequently updates shared documents, and implement 
+To ensure scalability, I would use distributed document IDs, avoid frequently updates shared documents, and implement
 distributed counters where necessary.
 
-I would optimize indexes, minimize index fanout, use cursor-based pagination, and gradually increase traffic according to 
+I would optimize indexes, minimize index fanout, use cursor-based pagination, and gradually increase traffic according to
 the 500/50/5 rule.
 
 Finally, I would use transactions and batched writes when atomicity is required, configure appropriate access controls,
@@ -2890,39 +3634,33 @@ and monitor latency, contention, and operational cost.
 Scalability requires distributing reads and writes, minimizing contention, and designing documents and indexes around
 application access patterns.
 
-***
+## TOP 1241–1260
 
-## TOP 651–675
-
-| Nr  | Niemiecki         | Angielski     | Polski        |
-|-----|-------------------|---------------|---------------|
-| 651 | das Tier          | animal        | zwierzę       |
-| 652 | der Hund          | dog           | pies          |
-| 653 | die Katze         | cat           | kot           |
-| 654 | der Vogel         | bird          | ptak          |
-| 655 | das Pferd         | horse         | koń           |
-| 656 | die Kuh           | cow           | krowa         |
-| 657 | das Schwein       | pig           | świnia        |
-| 658 | das Schaf         | sheep         | owca          |
-| 659 | die Ziege         | goat          | koza          |
-| 660 | das Huhn          | chicken / hen | kura          |
-| 661 | die Ente          | duck          | kaczka        |
-| 662 | das Kaninchen     | rabbit        | królik        |
-| 663 | die Maus          | mouse         | mysz          |
-| 664 | der Bär           | bear          | niedźwiedź    |
-| 665 | der Wolf          | wolf          | wilk          |
-| 666 | der Fuchs         | fox           | lis           |
-| 667 | der Löwe          | lion          | lew           |
-| 668 | der Elefant       | elephant      | słoń          |
-| 669 | der Affe          | monkey / ape  | małpa         |
-| 670 | die Schlange      | snake / queue | wąż / kolejka |
-| 671 | der Frosch        | frog          | żaba          |
-| 672 | die Biene         | bee           | pszczoła      |
-| 673 | der Schmetterling | butterfly     | motyl         |
-| 674 | die Spinne        | spider        | pająk         |
-| 675 | das Insekt        | insect        | owad          |
+| Nr   | Niemiecki                       | Angielski                      | Polski                                     |
+|------|---------------------------------|--------------------------------|--------------------------------------------|
+| 1241 | sich beschränken auf (+ Akk.)   | to limit oneself to            | ograniczać się do czegoś                   |
+| 1242 | sich orientieren an (+ Dat.)    | to use as a guide              | kierować się czymś / wzorować się na czymś |
+| 1243 | sich richten nach (+ Dat.)      | to follow / to be guided by    | stosować się do czegoś                     |
+| 1244 | sich unterscheiden von (+ Dat.) | to differ from                 | różnić się od czegoś                       |
+| 1245 | sich eignen für (+ Akk.)        | to be suitable for             | nadawać się do czegoś                      |
+| 1246 | sich lohnen                     | to be worthwhile               | opłacać się / być wartym zachodu           |
+| 1247 | sich verbessern                 | to improve                     | poprawiać się                              |
+| 1248 | sich verschlechtern             | to deteriorate                 | pogarszać się                              |
+| 1249 | sich entwickeln                 | to develop                     | rozwijać się                               |
+| 1250 | sich verändern                  | to change                      | zmieniać się                               |
+| 1251 | warten auf (+ Akk.)             | to wait for                    | czekać na kogoś / coś                      |
+| 1252 | hoffen auf (+ Akk.)             | to hope for                    | mieć nadzieję na coś                       |
+| 1253 | denken an (+ Akk.)              | to think of                    | myśleć o kimś / czymś                      |
+| 1254 | nachdenken über (+ Akk.)        | to think about / to reflect on | zastanawiać się nad czymś                  |
+| 1255 | glauben an (+ Akk.)             | to believe in                  | wierzyć w coś / kogoś                      |
+| 1256 | träumen von (+ Dat.)            | to dream of / about            | marzyć o czymś / śnić o czymś              |
+| 1257 | sprechen mit (+ Dat.)           | to speak with                  | rozmawiać z kimś                           |
+| 1258 | sprechen über (+ Akk.)          | to speak about                 | rozmawiać o czymś                          |
+| 1259 | erzählen von (+ Dat.)           | to tell about                  | opowiadać o czymś                          |
+| 1260 | berichten über (+ Akk.)         | to report on                   | relacjonować coś                           |
 
 ***
+
 
 **64. What consistency and transaction guarantees does Spanner provide?**
 
@@ -2937,7 +3675,7 @@ transaction coordination.
 It also supports strongly consistent reads and configurable stale reads, allowing applications to trade data freshness for
 lower read latency when appropriate.
 
-These capabilities make Spanner suitable for globally distributed transactional systems that require horizontal scalability 
+These capabilities make Spanner suitable for globally distributed transactional systems that require horizontal scalability
 without sacrificing strong consistency.
 
 **Key exam cheat sheet.**
@@ -2957,39 +3695,33 @@ without sacrificing strong consistency.
 > Key exam takeaway: Spanner = distributed ACID + external consistency + horizontal scalability. Remember that external
 consistency is stronger than ordinary serializability because it also preserves real-world transaction ordering.
 
-***
+## TOP 1261–1280
 
-## TOP 676–700
-
-| Nr  | Niemiecki    | Angielski                   | Polski           |
-|-----|--------------|-----------------------------|------------------|
-| 676 | die Pflanze  | plant                       | roślina          |
-| 677 | der Baum     | tree                        | drzewo           |
-| 678 | die Blume    | flower                      | kwiat            |
-| 679 | das Gras     | grass                       | trawa            |
-| 680 | das Blatt    | leaf / sheet                | liść / kartka    |
-| 681 | der Ast      | branch                      | gałąź            |
-| 682 | die Wurzel   | root                        | korzeń           |
-| 683 | der Samen    | seed                        | nasiono          |
-| 684 | der Pilz     | mushroom / fungus           | grzyb            |
-| 685 | die Rose     | rose                        | róża             |
-| 686 | die Umwelt   | environment                 | środowisko       |
-| 687 | das Klima    | climate                     | klimat           |
-| 688 | die Energie  | energy                      | energia          |
-| 689 | der Strom    | electricity / current       | prąd             |
-| 690 | der Müll     | garbage / rubbish           | śmieci           |
-| 691 | der Abfall   | waste                       | odpad            |
-| 692 | das Plastik  | plastic                     | plastik          |
-| 693 | das Papier   | paper                       | papier           |
-| 694 | das Glas     | glass                       | szkło / szklanka |
-| 695 | das Holz     | wood                        | drewno           |
-| 696 | wachsen      | to grow                     | rosnąć           |
-| 697 | blühen       | to bloom                    | kwitnąć          |
-| 698 | pflanzen     | to plant                    | sadzić           |
-| 699 | schützen     | to protect                  | chronić          |
-| 700 | verschmutzen | to pollute / to contaminate | zanieczyszczać   |
+| Nr   | Niemiecki               | Angielski                  | Polski                         |
+|------|-------------------------|----------------------------|--------------------------------|
+| 1261 | fragen nach (+ Dat.)    | to ask about / for         | pytać o coś                    |
+| 1262 | bitten um (+ Akk.)      | to ask for / to request    | prosić o coś                   |
+| 1263 | antworten auf (+ Akk.)  | to respond to              | odpowiadać na coś              |
+| 1264 | reagieren auf (+ Akk.)  | to react to                | reagować na coś                |
+| 1265 | achten auf (+ Akk.)     | to pay attention to        | zwracać uwagę na coś           |
+| 1266 | aufpassen auf (+ Akk.)  | to look after / to watch   | uważać na coś / pilnować kogoś |
+| 1267 | verzichten auf (+ Akk.) | to do without / to give up | rezygnować z czegoś            |
+| 1268 | bestehen auf (+ Dat.)   | to insist on               | nalegać na coś                 |
+| 1269 | bestehen aus (+ Dat.)   | to consist of              | składać się z czegoś           |
+| 1270 | abhängen von (+ Dat.)   | to depend on               | zależeć od czegoś              |
+| 1271 | gehören zu (+ Dat.)     | to belong to               | należeć do czegoś              |
+| 1272 | passen zu (+ Dat.)      | to match / to suit         | pasować do czegoś              |
+| 1273 | führen zu (+ Dat.)      | to lead to                 | prowadzić do czegoś            |
+| 1274 | beitragen zu (+ Dat.)   | to contribute to           | przyczyniać się do czegoś      |
+| 1275 | verfügen über (+ Akk.)  | to have at one's disposal  | dysponować czymś               |
+| 1276 | teilnehmen an (+ Dat.)  | to participate in          | uczestniczyć w czymś           |
+| 1277 | arbeiten an (+ Dat.)    | to work on                 | pracować nad czymś             |
+| 1278 | arbeiten für (+ Akk.)   | to work for                | pracować dla kogoś             |
+| 1279 | beginnen mit (+ Dat.)   | to begin with              | zaczynać od czegoś             |
+| 1280 | aufhören mit (+ Dat.)   | to stop doing              | przestawać coś robić           |
 
 ***
+
 
 **65. How would you identify and avoid hotspots in Firestore, Bigtable, or Spanner?**
 
@@ -3001,7 +3733,7 @@ Hotspots occur when a disproportionate number of operations target a single docu
 In Firestore, I would use automatically generated document IDs, distributed counters, and optimized indexes to avoid
 concentrated writes.
 
-In Bigtable, I would design row keys using distributed prefixes and avoid timestamp-first keys that concentrate sequential 
+In Bigtable, I would design row keys using distributed prefixes and avoid timestamp-first keys that concentrate sequential
 writes.
 
 In Spanner, I would avoid monotonically increasing primary keys by using random UUIDs, bit-reversed sequences, or hash-based
@@ -3013,39 +3745,33 @@ access patterns.
 > Key exam takeaway: Horizontal scalability requires evenly distributed workloads. Adding database capacity does not necessarily
 > resolve hotspots caused by poor key design or contention on a single record.
 
-***
+## TOP 1281–1300
 
-## TOP 701–725 - technologia, edukacja i komunikacja
-
-| Nr  | Niemiecki      | Angielski              | Polski                   |
-|-----|----------------|------------------------|--------------------------|
-| 701 | der Computer   | computer               | komputer                 |
-| 702 | der Laptop     | laptop                 | laptop                   |
-| 703 | das Handy      | mobile phone           | telefon komórkowy        |
-| 704 | das Smartphone | smartphone             | smartfon                 |
-| 705 | der Bildschirm | screen / monitor       | ekran / monitor          |
-| 706 | die Tastatur   | keyboard               | klawiatura               |
-| 707 | der Drucker    | printer                | drukarka                 |
-| 708 | das Gerät      | device                 | urządzenie               |
-| 709 | das Kabel      | cable                  | kabel                    |
-| 710 | der Akku       | rechargeable battery   | akumulator / bateria     |
-| 711 | die Batterie   | battery                | bateria                  |
-| 712 | die Steckdose  | power outlet / socket  | gniazdko elektryczne     |
-| 713 | das Ladegerät  | charger                | ładowarka                |
-| 714 | die Kamera     | camera                 | aparat / kamera          |
-| 715 | das Foto       | photo                  | zdjęcie                  |
-| 716 | das Video      | video                  | film / nagranie wideo    |
-| 717 | die Datei      | file                   | plik                     |
-| 718 | der Ordner     | folder / binder        | folder / segregator      |
-| 719 | das Programm   | program                | program                  |
-| 720 | die Software   | software               | oprogramowanie           |
-| 721 | die Hardware   | hardware               | sprzęt komputerowy       |
-| 722 | die Anwendung  | application / use      | aplikacja / zastosowanie |
-| 723 | das System     | system                 | system                   |
-| 724 | die Daten      | data                   | dane                     |
-| 725 | die Technik    | technology / technique | technika / technologia   |
+| Nr   | Niemiecki                   | Angielski                 | Polski                                   |
+|------|-----------------------------|---------------------------|------------------------------------------|
+| 1281 | rechnen mit (+ Dat.)        | to expect / to count on   | liczyć się z czymś / spodziewać się      |
+| 1282 | kämpfen für (+ Akk.)        | to fight for              | walczyć o coś / w obronie czegoś         |
+| 1283 | kämpfen gegen (+ Akk.)      | to fight against          | walczyć przeciwko czemuś                 |
+| 1284 | kämpfen um (+ Akk.)         | to struggle for           | walczyć o zdobycie czegoś                |
+| 1285 | leiden an (+ Dat.)          | to suffer from an illness | cierpieć na chorobę                      |
+| 1286 | leiden unter (+ Dat.)       | to suffer from            | cierpieć z powodu czegoś                 |
+| 1287 | warnen vor (+ Dat.)         | to warn against           | ostrzegać przed czymś                    |
+| 1288 | schützen vor (+ Dat.)       | to protect against        | chronić przed czymś                      |
+| 1289 | hindern an (+ Dat.)         | to prevent from           | przeszkadzać w czymś / uniemożliwiać coś |
+| 1290 | überzeugen von (+ Dat.)     | to convince of            | przekonywać do czegoś                    |
+| 1291 | zweifeln an (+ Dat.)        | to doubt                  | wątpić w coś                             |
+| 1292 | vertrauen auf (+ Akk.)      | to trust / to rely on     | ufać / polegać na czymś                  |
+| 1293 | protestieren gegen (+ Akk.) | to protest against        | protestować przeciwko czemuś             |
+| 1294 | abstimmen über (+ Akk.)     | to vote on                | głosować nad czymś                       |
+| 1295 | diskutieren über (+ Akk.)   | to discuss                | dyskutować o czymś                       |
+| 1296 | verhandeln mit (+ Dat.)     | to negotiate with         | negocjować z kimś                        |
+| 1297 | profitieren von (+ Dat.)    | to benefit from           | korzystać z czegoś                       |
+| 1298 | investieren in (+ Akk.)     | to invest in              | inwestować w coś                         |
+| 1299 | basieren auf (+ Dat.)       | to be based on            | opierać się na czymś                     |
+| 1300 | sich handeln um (+ Akk.)    | to be about / to concern  | chodzić o coś (es handelt sich um)       |
 
 ***
+
 
 ## Field 3.4 — Cloud Storage & BigQuery.
 
@@ -3080,42 +3806,36 @@ when access patterns are unpredictable.
 | Unpredictable access frequency  | Autoclass                   |
 | Premature object deletion       | Early deletion charges      |
 
-> Key exam takeaway: Memorize the sequence Standard -> Nearline -> Coldline -> Archive and the corresponding minimum 
+> Key exam takeaway: Memorize the sequence Standard -> Nearline -> Coldline -> Archive and the corresponding minimum
 storage durations: 0 -> 30 -> 90 -> 365 days. All four provide online, low-latency object access.
 
-***
+## TOP 1301–1320
 
-## TOP 726–750
-
-| Nr  | Niemiecki       | Angielski                  | Polski                                |
-|-----|-----------------|----------------------------|---------------------------------------|
-| 726 | das Internet    | internet                   | internet                              |
-| 727 | die Webseite    | web page                   | strona internetowa                    |
-| 728 | das Netzwerk    | network                    | sieć                                  |
-| 729 | die Verbindung  | connection                 | połączenie                            |
-| 730 | das WLAN        | Wi-Fi / wireless network   | Wi-Fi / sieć bezprzewodowa            |
-| 731 | das Passwort    | password                   | hasło                                 |
-| 732 | der Benutzer    | user                       | użytkownik                            |
-| 733 | das Konto       | account                    | konto                                 |
-| 734 | die Einstellung | setting / attitude         | ustawienie / nastawienie              |
-| 735 | die Nachricht   | message / news             | wiadomość                             |
-| 736 | die E-Mail      | email                      | e-mail                                |
-| 737 | der Anhang      | attachment / appendix      | załącznik / aneks                     |
-| 738 | der Link        | link                       | odnośnik / link                       |
-| 739 | speichern       | to save / to store         | zapisywać / przechowywać              |
-| 740 | löschen         | to delete / to erase       | usuwać / kasować                      |
-| 741 | herunterladen   | to download                | pobierać                              |
-| 742 | hochladen       | to upload                  | przesyłać na serwer                   |
-| 743 | installieren    | to install                 | instalować                            |
-| 744 | aktualisieren   | to update                  | aktualizować                          |
-| 745 | kopieren        | to copy                    | kopiować                              |
-| 746 | einfügen        | to insert / to paste       | wstawiać / wklejać                    |
-| 747 | klicken         | to click                   | klikać                                |
-| 748 | sich anmelden   | to log in / to register    | logować się / rejestrować się         |
-| 749 | sich abmelden   | to log out / to deregister | wylogowywać się / wyrejestrowywać się |
-| 750 | verbinden       | to connect                 | łączyć                                |
+| Nr   | Niemiecki       | Angielski                          | Polski                |
+|------|-----------------|------------------------------------|-----------------------|
+| 1301 | die Bank        | bank                               | bank                  |
+| 1302 | das Bankkonto   | bank account                       | konto bankowe         |
+| 1303 | das Girokonto   | current account / checking account | rachunek bieżący      |
+| 1304 | das Sparkonto   | savings account                    | konto oszczędnościowe |
+| 1305 | der Kontostand  | account balance                    | saldo konta           |
+| 1306 | die Kontonummer | account number                     | numer konta           |
+| 1307 | die Überweisung | bank transfer                      | przelew bankowy       |
+| 1308 | die Einzahlung  | deposit                            | wpłata                |
+| 1309 | die Auszahlung  | withdrawal / payout                | wypłata               |
+| 1310 | der Geldautomat | ATM / cash machine                 | bankomat              |
+| 1311 | die Kreditkarte | credit card                        | karta kredytowa       |
+| 1312 | die Debitkarte  | debit card                         | karta debetowa        |
+| 1313 | die Währung     | currency                           | waluta                |
+| 1314 | der Wechselkurs | exchange rate                      | kurs wymiany walut    |
+| 1315 | die Gebühr      | fee / charge                       | opłata / prowizja     |
+| 1316 | der Kredit      | loan / credit                      | kredyt                |
+| 1317 | das Darlehen    | loan                               | pożyczka              |
+| 1318 | die Hypothek    | mortgage                           | hipoteka              |
+| 1319 | der Zins        | interest                           | odsetki               |
+| 1320 | der Zinssatz    | interest rate                      | stopa procentowa      |
 
 ***
+
 
 **67. What are signed URLs in Cloud Storage, and how would you use them in a Java application?**
 
@@ -3163,39 +3883,33 @@ the application backend.
 > Key exam takeaway: Signed URLs delegate temporary, operation-specific access to Cloud Storage objects without distributing
 Google Cloud credentials ot making the bucket public.
 
-***
+## TOP 1321–1340
 
-## TOP 751–775
-
-| Nr  | Niemiecki        | Angielski                       | Polski                   |
-|-----|------------------|---------------------------------|--------------------------|
-| 751 | die Schule       | school                          | szkoła                   |
-| 752 | die Universität  | university                      | uniwersytet              |
-| 753 | der Kindergarten | kindergarten                    | przedszkole              |
-| 754 | der Lehrer       | teacher                         | nauczyciel               |
-| 755 | die Lehrerin     | female teacher                  | nauczycielka             |
-| 756 | der Schüler      | pupil / school student          | uczeń                    |
-| 757 | der Student      | university student              | student                  |
-| 758 | der Unterricht   | lesson / instruction            | lekcja / zajęcia         |
-| 759 | die Klasse       | class                           | klasa                    |
-| 760 | der Kurs         | course                          | kurs                     |
-| 761 | das Fach         | subject / field                 | przedmiot / dziedzina    |
-| 762 | die Prüfung      | exam / examination              | egzamin                  |
-| 763 | die Note         | grade / mark                    | ocena                    |
-| 764 | das Zeugnis      | school report / certificate     | świadectwo               |
-| 765 | die Ausbildung   | vocational training / education | kształcenie zawodowe     |
-| 766 | das Studium      | university studies              | studia                   |
-| 767 | die Bildung      | education                       | edukacja / wykształcenie |
-| 768 | das Wissen       | knowledge                       | wiedza                   |
-| 769 | die Wissenschaft | science                         | nauka                    |
-| 770 | die Forschung    | research                        | badania naukowe          |
-| 771 | das Buch         | book                            | książka                  |
-| 772 | das Heft         | notebook / exercise book        | zeszyt                   |
-| 773 | der Stift        | pen / pencil                    | długopis / ołówek        |
-| 774 | die Bibliothek   | library                         | biblioteka               |
-| 775 | die Hausaufgabe  | homework assignment             | zadanie domowe           |
+| Nr   | Niemiecki       | Angielski              | Polski                        |
+|------|-----------------|------------------------|-------------------------------|
+| 1321 | die Rate        | installment            | rata                          |
+| 1322 | die Schuld      | debt / guilt           | dług / wina                   |
+| 1323 | der Schuldner   | debtor                 | dłużnik                       |
+| 1324 | der Gläubiger   | creditor               | wierzyciel                    |
+| 1325 | die Rückzahlung | repayment              | spłata / zwrot                |
+| 1326 | das Einkommen   | income                 | dochód                        |
+| 1327 | die Einnahme    | revenue / receipt      | wpływ / przychód              |
+| 1328 | die Ausgabe     | expenditure / expense  | wydatek                       |
+| 1329 | die Kosten      | costs                  | koszty                        |
+| 1330 | das Budget      | budget                 | budżet                        |
+| 1331 | das Vermögen    | wealth / assets        | majątek                       |
+| 1332 | das Kapital     | capital                | kapitał                       |
+| 1333 | die Ersparnisse | savings                | oszczędności                  |
+| 1334 | der Gewinn      | profit                 | zysk                          |
+| 1335 | der Verlust     | loss                   | strata                        |
+| 1336 | der Umsatz      | turnover / revenue     | obrót / przychód ze sprzedaży |
+| 1337 | der Ertrag      | return / yield         | dochód / uzysk                |
+| 1338 | die Rendite     | rate of return / yield | stopa zwrotu / rentowność     |
+| 1339 | die Marge       | margin                 | marża                         |
+| 1340 | die Bilanz      | balance sheet          | bilans                        |
 
 ***
+
 
 **68. How would you securely implement direct file uploads from a web client to Cloud Storage?**
 
@@ -3207,10 +3921,10 @@ using a service account with least-privilege permissions.
 The web client would then upload the file directly to a private Cloud Storage bucket without transferring the file through
 the backend or requiring Google Cloud credentials.
 
-I would configure appropriate CORS rules, restrict the URL expiration time, and use keyless signing through the IAM 
+I would configure appropriate CORS rules, restrict the URL expiration time, and use keyless signing through the IAM
 Credentials API.
 
-After the upload, I would trigger an event-driven validation process to verify the file before making it available to 
+After the upload, I would trigger an event-driven validation process to verify the file before making it available to
 other users.
 
 For large files, I would consider resumable uploads to improve reliability.
@@ -3218,39 +3932,33 @@ For large files, I would consider resumable uploads to improve reliability.
 > Key exam takeaway: Signed PUT URLs solve temporary upload authorization, but they do not solve file validation. A secure
 direct upload architecture combines signed URLs, least-privilege IAM, private buckets, CORS and event-driven.
 
-***
+## TOP 1341–1360
 
-## TOP 776–800
-
-| Nr  | Niemiecki       | Angielski              | Polski                   |
-|-----|-----------------|------------------------|--------------------------|
-| 776 | die Sprache     | language               | język                    |
-| 777 | das Wort        | word                   | słowo                    |
-| 778 | der Satz        | sentence               | zdanie                   |
-| 779 | der Text        | text                   | tekst                    |
-| 780 | der Buchstabe   | letter                 | litera                   |
-| 781 | die Zahl        | number                 | liczba                   |
-| 782 | die Nummer      | number                 | numer                    |
-| 783 | die Bedeutung   | meaning / significance | znaczenie                |
-| 784 | die Übersetzung | translation            | tłumaczenie              |
-| 785 | die Aussprache  | pronunciation          | wymowa                   |
-| 786 | die Grammatik   | grammar                | gramatyka                |
-| 787 | das Wörterbuch  | dictionary             | słownik                  |
-| 788 | das Gespräch    | conversation           | rozmowa                  |
-| 789 | die Information | information            | informacja               |
-| 790 | die Antwort     | answer                 | odpowiedź                |
-| 791 | das Beispiel    | example                | przykład                 |
-| 792 | übersetzen      | to translate           | tłumaczyć                |
-| 793 | wiederholen     | to repeat              | powtarzać                |
-| 794 | üben            | to practice            | ćwiczyć                  |
-| 795 | studieren       | to study at university | studiować                |
-| 796 | unterrichten    | to teach               | nauczać                  |
-| 797 | bestehen        | to pass / to exist     | zdawać egzamin / istnieć |
-| 798 | buchstabieren   | to spell               | literować                |
-| 799 | beschreiben     | to describe            | opisywać                 |
-| 800 | diskutieren     | to discuss             | dyskutować               |
+| Nr   | Niemiecki                | Angielski                            | Polski                                   |
+|------|--------------------------|--------------------------------------|------------------------------------------|
+| 1341 | die Buchhaltung          | accounting / bookkeeping             | księgowość                               |
+| 1342 | die Liquidität           | liquidity                            | płynność finansowa                       |
+| 1343 | die Finanzierung         | financing                            | finansowanie                             |
+| 1344 | die Zahlung              | payment                              | płatność                                 |
+| 1345 | die Anzahlung            | down payment / deposit               | zaliczka / wpłata początkowa             |
+| 1346 | die Quittung             | receipt                              | pokwitowanie                             |
+| 1347 | der Beleg                | receipt / supporting document        | dowód księgowy / dokument potwierdzający |
+| 1348 | die Forderung            | receivable / claim                   | należność / roszczenie                   |
+| 1349 | die Verbindlichkeit      | liability / obligation               | zobowiązanie                             |
+| 1350 | die Insolvenz            | insolvency                           | niewypłacalność                          |
+| 1351 | die Wirtschaft           | economy                              | gospodarka                               |
+| 1352 | die Volkswirtschaft      | national economy                     | gospodarka narodowa                      |
+| 1353 | die Konjunktur           | economic conditions / business cycle | koniunktura gospodarcza                  |
+| 1354 | die Rezession            | recession                            | recesja                                  |
+| 1355 | die Inflation            | inflation                            | inflacja                                 |
+| 1356 | die Deflation            | deflation                            | deflacja                                 |
+| 1357 | das Wirtschaftswachstum  | economic growth                      | wzrost gospodarczy                       |
+| 1358 | das Bruttoinlandsprodukt | gross domestic product (GDP)         | produkt krajowy brutto (PKB)             |
+| 1359 | die Nachfrage            | demand                               | popyt                                    |
+| 1360 | die Kaufkraft            | purchasing power                     | siła nabywcza                            |
 
 ***
+
 
 **69. How would you design a pipeline that ingests application events into BigQuery for analytics?**
 
@@ -3259,7 +3967,7 @@ I would design an asynchronous, event-driven pipeline using Pub/Sub and BigQuery
 The Java application would publish structured events to a Pub/Sub topic, allowing event producers and consumers to scale
 independently.
 
-If not complex transformations were required, I would use a direct BigQuery subscription to minimize operational overhead. 
+If not complex transformations were required, I would use a direct BigQuery subscription to minimize operational overhead.
 Otherwise, I would use Dataflow to validate, transform, enrich and aggregate events before writing them into BigQuery.
 
 I would partition BigQuery tables by event timestamp and cluster them by frequently queried fields to optimize query
@@ -3290,43 +3998,37 @@ Finally, I would configure least-privilege IAM permissions and monitor the pipel
 > Key exam takeaway: Start with the simplest managed architecture that satisfies the requirements. Use Pub/Sub -> BigQuery
 for straightforward ingestion, and Pub/Sub -> Dataflow -> BigQuery when stream processing is required.
 
-***
+## TOP 1361–1380
 
-## TOP 801–825 - rozszerzone słownictwo A2–B1
-
-| Nr  | Niemiecki     | Angielski                   | Polski                          |
-|-----|---------------|-----------------------------|---------------------------------|
-| 801 | erreichen     | to reach / to achieve       | osiągać / docierać              |
-| 802 | erwarten      | to expect                   | oczekiwać / spodziewać się      |
-| 803 | erlauben      | to allow / to permit        | pozwalać / zezwalać             |
-| 804 | verbieten     | to forbid / to prohibit     | zabraniać                       |
-| 805 | empfehlen     | to recommend                | polecać / rekomendować          |
-| 806 | anbieten      | to offer                    | oferować                        |
-| 807 | ablehnen      | to reject / to decline      | odrzucać / odmawiać             |
-| 808 | akzeptieren   | to accept                   | akceptować                      |
-| 809 | zustimmen     | to agree                    | zgadzać się                     |
-| 810 | widersprechen | to disagree / to contradict | nie zgadzać się / zaprzeczać    |
-| 811 | versprechen   | to promise                  | obiecywać                       |
-| 812 | vermeiden     | to avoid                    | unikać                          |
-| 813 | verhindern    | to prevent                  | zapobiegać / uniemożliwiać      |
-| 814 | unterstützen  | to support                  | wspierać                        |
-| 815 | entwickeln    | to develop                  | rozwijać / opracowywać          |
-| 816 | entstehen     | to arise / to emerge        | powstawać                       |
-| 817 | entdecken     | to discover                 | odkrywać                        |
-| 818 | erkennen      | to recognize / to realize   | rozpoznawać / uświadamiać sobie |
-| 819 | vergleichen   | to compare                  | porównywać                      |
-| 820 | unterscheiden | to distinguish              | rozróżniać                      |
-| 821 | beweisen      | to prove                    | udowadniać                      |
-| 822 | bestätigen    | to confirm                  | potwierdzać                     |
-| 823 | behaupten     | to claim / to assert        | twierdzić / utrzymywać          |
-| 824 | vermuten      | to assume / to suspect      | przypuszczać / podejrzewać      |
-| 825 | bezweifeln    | to doubt                    | wątpić w coś                    |
+| Nr   | Niemiecki                | Angielski                        | Polski                  |
+|------|--------------------------|----------------------------------|-------------------------|
+| 1361 | der Konsum               | consumption                      | konsumpcja              |
+| 1362 | die Produktion           | production                       | produkcja               |
+| 1363 | der Handel               | trade / commerce                 | handel                  |
+| 1364 | der Export               | export                           | eksport                 |
+| 1365 | der Import               | import                           | import                  |
+| 1366 | die Arbeitslosigkeit     | unemployment                     | bezrobocie              |
+| 1367 | der Arbeitsmarkt         | labor market                     | rynek pracy             |
+| 1368 | die Steuer               | tax                              | podatek                 |
+| 1369 | die Einkommensteuer      | income tax                       | podatek dochodowy       |
+| 1370 | die Mehrwertsteuer       | value-added tax (VAT)            | podatek VAT             |
+| 1371 | die Steuererklärung      | tax return                       | deklaracja podatkowa    |
+| 1372 | das Finanzamt            | tax office                       | urząd skarbowy          |
+| 1373 | der Steuerzahler         | taxpayer                         | podatnik                |
+| 1374 | die Versicherung         | insurance                        | ubezpieczenie           |
+| 1375 | der Versicherungsbeitrag | insurance contribution / premium | składka ubezpieczeniowa |
+| 1376 | die Investition          | investment                       | inwestycja              |
+| 1377 | der Anleger              | investor                         | inwestor                |
+| 1378 | die Aktie                | share / stock                    | akcja                   |
+| 1379 | die Anleihe              | bond                             | obligacja               |
+| 1380 | das Wertpapier           | security                         | papier wartościowy      |
 
 ***
+
 
 **70. What is the difference between streaming data into BigQuery and batch-loading data?**
 
-Streaming ingestion involves continuously ingesting an unbounded sequence of records into BigQuery, making data available 
+Streaming ingestion involves continuously ingesting an unbounded sequence of records into BigQuery, making data available
 for near-real-time analytics.
 
 It can be implemented using the BigQuery Storage Write API, Pub/Sub BigQuery subscriptions, or Dataflow pipelines.
@@ -3342,43 +4044,37 @@ or historical data imports.
 I would choose between these approaches based on data freshness requirements, ingestion costs, reliability and operational
 complexity.
 
-> Key exam takeaway: Use streaming when the business requires fresh data within seconds. Use batch loading when delayed 
+> Key exam takeaway: Use streaming when the business requires fresh data within seconds. Use batch loading when delayed
 availability is acceptable and cost optimization is important. Do not introduce Dataflow or continuous processing unless
 the requirements justify it.
 
-***
+## TOP 1381–1400
 
-## TOP 826–850
-
-| Nr  | Niemiecki          | Angielski                         | Polski                             |
-|-----|--------------------|-----------------------------------|------------------------------------|
-| 826 | sich entscheiden   | to make a decision                | decydować się                      |
-| 827 | sich interessieren | to be interested                  | interesować się                    |
-| 828 | sich beschäftigen  | to occupy oneself / to deal with  | zajmować się                       |
-| 829 | sich kümmern       | to take care of                   | troszczyć się / zajmować się       |
-| 830 | sich bemühen       | to make an effort                 | starać się                         |
-| 831 | sich konzentrieren | to concentrate                    | koncentrować się                   |
-| 832 | sich gewöhnen      | to get used to                    | przyzwyczajać się                  |
-| 833 | sich vorstellen    | to imagine / to introduce oneself | wyobrażać sobie / przedstawiać się |
-| 834 | sich entschuldigen | to apologize                      | przepraszać                        |
-| 835 | sich beschweren    | to complain                       | skarżyć się                        |
-| 836 | sich unterhalten   | to have a conversation            | rozmawiać                          |
-| 837 | sich verhalten     | to behave                         | zachowywać się                     |
-| 838 | sich beeilen       | to hurry                          | spieszyć się                       |
-| 839 | sich verspäten     | to be late                        | spóźniać się                       |
-| 840 | sich wundern über  | to be surprised at                | dziwić się czemuś                  |
-| 841 | teilnehmen         | to participate                    | uczestniczyć                       |
-| 842 | stattfinden        | to take place                     | odbywać się                        |
-| 843 | fortsetzen         | to continue                       | kontynuować                        |
-| 844 | abschließen        | to complete / to lock             | kończyć / zamykać na klucz         |
-| 845 | fehlen             | to be missing / to lack           | brakować                           |
-| 846 | gehören            | to belong                         | należeć                            |
-| 847 | enthalten          | to contain                        | zawierać                           |
-| 848 | bedeuten           | to mean                           | oznaczać                           |
-| 849 | funktionieren      | to function / to work             | funkcjonować / działać             |
-| 850 | abhängen           | to depend                         | zależeć                            |
+| Nr   | Niemiecki                  | Angielski                        | Polski                             |
+|------|----------------------------|----------------------------------|------------------------------------|
+| 1381 | die Börse                  | stock exchange                   | giełda                             |
+| 1382 | der Aktienkurs             | share price / stock price        | kurs akcji                         |
+| 1383 | die Dividende              | dividend                         | dywidenda                          |
+| 1384 | der Investmentfonds        | investment fund                  | fundusz inwestycyjny               |
+| 1385 | der Indexfonds             | index fund                       | fundusz indeksowy                  |
+| 1386 | der börsengehandelte Fonds | exchange-traded fund (ETF)       | fundusz notowany na giełdzie (ETF) |
+| 1387 | das Portfolio              | portfolio                        | portfel inwestycyjny               |
+| 1388 | das Wertpapierdepot        | securities account               | rachunek maklerski                 |
+| 1389 | der Rohstoff               | commodity / raw material         | surowiec                           |
+| 1390 | die Kryptowährung          | cryptocurrency                   | kryptowaluta                       |
+| 1391 | die Volatilität            | volatility                       | zmienność                          |
+| 1392 | die Diversifikation        | diversification                  | dywersyfikacja                     |
+| 1393 | überweisen                 | to transfer money                | przelewać pieniądze                |
+| 1394 | einzahlen                  | to deposit / to pay in           | wpłacać                            |
+| 1395 | abheben                    | to withdraw money / to take off  | wypłacać pieniądze / startować     |
+| 1396 | zurückzahlen               | to repay                         | spłacać / zwracać pieniądze        |
+| 1397 | anlegen                    | to invest money                  | lokować pieniądze / inwestować     |
+| 1398 | finanzieren                | to finance                       | finansować                         |
+| 1399 | besteuern                  | to tax                           | opodatkowywać                      |
+| 1400 | kalkulieren                | to calculate / to estimate costs | kalkulować / szacować koszty       |
 
 ***
+
 
 ## Field 3.5 — Follow-up Challenges.
 
@@ -3396,7 +4092,7 @@ receiving confirmation.
 
 If publishing fails, the event remains in the outbox and can be retried.
 
-Since duplicate publications are still possible, I would assign a unique identifier to each event and implement idempotent 
+Since duplicate publications are still possible, I would assign a unique identifier to each event and implement idempotent
 consumers.
 
 This approach ensures reliable event publication and eventual consistency without requiring distributed transactions between
@@ -3420,39 +4116,33 @@ Cloud SQL and Pub/Sub.
 prevent duplicate business effects. Together, they enable reliable event-driven architectures without distributed ACID
 transactions across independent services.
 
-***
+## TOP 1401–1420
 
-## TOP 851–875
-
-| Nr  | Niemiecki      | Angielski                   | Polski                        |
-|-----|----------------|-----------------------------|-------------------------------|
-| 851 | obwohl         | although / even though      | chociaż / mimo że             |
-| 852 | während        | while / during              | podczas gdy / podczas         |
-| 853 | bevor          | before                      | zanim                         |
-| 854 | nachdem        | after                       | po tym jak                    |
-| 855 | sobald         | as soon as                  | jak tylko                     |
-| 856 | solange        | as long as                  | dopóki / tak długo jak        |
-| 857 | falls          | if / in case                | jeśli / w przypadku gdy       |
-| 858 | damit          | so that / with it           | żeby / aby / tym              |
-| 859 | dass           | that                        | że                            |
-| 860 | ob             | whether / if                | czy                           |
-| 861 | sondern        | but rather                  | lecz / tylko                  |
-| 862 | denn           | because / for               | ponieważ / bowiem             |
-| 863 | außerdem       | furthermore / besides       | ponadto / poza tym            |
-| 864 | jedoch         | however                     | jednak                        |
-| 865 | allerdings     | however / admittedly        | jednak / wprawdzie            |
-| 866 | deswegen       | therefore / for that reason | dlatego / z tego powodu       |
-| 867 | dadurch        | thereby / as a result       | przez to / dzięki temu        |
-| 868 | sonst          | otherwise / else            | w przeciwnym razie / poza tym |
-| 869 | entweder       | either                      | albo                          |
-| 870 | weder          | neither                     | ani                           |
-| 871 | sowohl         | both                        | zarówno                       |
-| 872 | ebenso         | likewise / equally          | tak samo / również            |
-| 873 | immerhin       | at least / after all        | przynajmniej / mimo wszystko  |
-| 874 | wahrscheinlich | probably                    | prawdopodobnie                |
-| 875 | tatsächlich    | actually / in fact          | rzeczywiście / faktycznie     |
+| Nr   | Niemiecki             | Angielski                    | Polski                                 |
+|------|-----------------------|------------------------------|----------------------------------------|
+| 1401 | der Arbeitgeber       | employer                     | pracodawca                             |
+| 1402 | der Arbeitnehmer      | employee                     | pracownik                              |
+| 1403 | der Angestellte       | employee / salaried employee | pracownik etatowy                      |
+| 1404 | die Führungskraft     | manager / executive          | kadra kierownicza / osoba zarządzająca |
+| 1405 | der Geschäftsführer   | managing director            | dyrektor zarządzający                  |
+| 1406 | der Vorgesetzte       | supervisor / superior        | przełożony                             |
+| 1407 | der Unternehmer       | entrepreneur                 | przedsiębiorca                         |
+| 1408 | der Geschäftspartner  | business partner             | partner biznesowy                      |
+| 1409 | der Lieferant         | supplier                     | dostawca                               |
+| 1410 | der Auftraggeber      | client / contracting party   | zleceniodawca                          |
+| 1411 | der Auftragnehmer     | contractor                   | zleceniobiorca / wykonawca             |
+| 1412 | die Abteilung         | department                   | dział                                  |
+| 1413 | die Niederlassung     | branch office                | oddział / filia                        |
+| 1414 | der Standort          | location / business site     | lokalizacja / siedziba                 |
+| 1415 | die Belegschaft       | workforce / staff            | załoga / ogół pracowników              |
+| 1416 | das Personal          | personnel / staff            | personel                               |
+| 1417 | die Personalabteilung | human resources department   | dział kadr / dział HR                  |
+| 1418 | die Geschäftsleitung  | executive management         | kierownictwo przedsiębiorstwa          |
+| 1419 | der Vorstand          | executive board              | zarząd                                 |
+| 1420 | der Aufsichtsrat      | supervisory board            | rada nadzorcza                         |
 
 ***
+
 
 **72. A Java application performs frequent queries against a large Firestore collection and experiences increasing latency
 and cost. How would you investigate and optimize it?**
@@ -3493,39 +4183,33 @@ Finally, I would measure latency and billing metrics before and after the change
 > Key exam takeaway: In Firestore, optimize the amount of work performed by each query rather than trying to scale individual
 database instances. Focus on document reads, index selectivity, pagination and access patterns.
 
-***
+## TOP 1421–1440
 
-## TOP 876–900
-
-| Nr  | Niemiecki           | Angielski                 | Polski                      |
-|-----|---------------------|---------------------------|-----------------------------|
-| 876 | die Möglichkeit     | possibility / opportunity | możliwość                   |
-| 877 | die Entscheidung    | decision                  | decyzja                     |
-| 878 | der Grund           | reason / basis            | powód / podstawa            |
-| 879 | die Ursache         | cause                     | przyczyna                   |
-| 880 | die Folge           | consequence / sequence    | skutek / następstwo         |
-| 881 | das Ergebnis        | result                    | wynik / rezultat            |
-| 882 | der Unterschied     | difference                | różnica                     |
-| 883 | der Vorteil         | advantage / benefit       | zaleta / korzyść            |
-| 884 | der Nachteil        | disadvantage / drawback   | wada / minus                |
-| 885 | die Veränderung     | change                    | zmiana                      |
-| 886 | die Entwicklung     | development               | rozwój                      |
-| 887 | der Fortschritt     | progress                  | postęp                      |
-| 888 | die Zukunft         | future                    | przyszłość                  |
-| 889 | die Vergangenheit   | past                      | przeszłość                  |
-| 890 | die Gegenwart       | present                   | teraźniejszość              |
-| 891 | die Verantwortung   | responsibility            | odpowiedzialność            |
-| 892 | die Freiheit        | freedom                   | wolność                     |
-| 893 | die Sicherheit      | safety / security         | bezpieczeństwo              |
-| 894 | die Wahrheit        | truth                     | prawda                      |
-| 895 | die Lüge            | lie                       | kłamstwo                    |
-| 896 | die Beziehung       | relationship / relation   | relacja / związek           |
-| 897 | die Gesellschaft    | society / company         | społeczeństwo / towarzystwo |
-| 898 | die Situation       | situation                 | sytuacja                    |
-| 899 | die Bedingung       | condition                 | warunek                     |
-| 900 | die Herausforderung | challenge                 | wyzwanie                    |
+| Nr   | Niemiecki                | Angielski                                   | Polski                          |
+|------|--------------------------|---------------------------------------------|---------------------------------|
+| 1421 | die Hierarchie           | hierarchy                                   | hierarchia                      |
+| 1422 | die Organisation         | organization                                | organizacja                     |
+| 1423 | die Unternehmensstruktur | corporate structure                         | struktura przedsiębiorstwa      |
+| 1424 | die Unternehmenskultur   | corporate culture                           | kultura organizacyjna           |
+| 1425 | die Branche              | industry / business sector                  | branża / sektor gospodarki      |
+| 1426 | die Karriere             | career                                      | kariera                         |
+| 1427 | die Stelle               | position / job                              | stanowisko / posada             |
+| 1428 | die Stellenanzeige       | job advertisement                           | ogłoszenie o pracę              |
+| 1429 | die Bewerbung            | job application                             | aplikacja / podanie o pracę     |
+| 1430 | der Bewerber             | applicant / candidate                       | kandydat                        |
+| 1431 | der Lebenslauf           | CV / résumé                                 | życiorys zawodowy / CV          |
+| 1432 | das Anschreiben          | cover letter                                | list motywacyjny                |
+| 1433 | das Vorstellungsgespräch | job interview                               | rozmowa kwalifikacyjna          |
+| 1434 | die Qualifikation        | qualification                               | kwalifikacja                    |
+| 1435 | die Berufserfahrung      | professional experience                     | doświadczenie zawodowe          |
+| 1436 | die Weiterbildung        | further training / professional development | dokształcanie / rozwój zawodowy |
+| 1437 | die Fortbildung          | advanced professional training              | doskonalenie zawodowe           |
+| 1438 | das Praktikum            | internship                                  | praktyka / staż                 |
+| 1439 | die Probezeit            | probationary period                         | okres próbny                    |
+| 1440 | der Arbeitsvertrag       | employment contract                         | umowa o pracę                   |
 
 ***
+
 
 **73. A company needs a globally distributed transactional database with strong consistency. How would you evaluate
 Spanner against alternative solutions?**
@@ -3575,39 +4259,33 @@ distributed transactions and strong consistency is much stronger justification.
 > Key exam takeaway: Choose Spanner when you need relational database semantics, horizontal scalability and globally distributed
 strong consistency simultaneously.
 
-***
+## TOP 1441–1460
 
-## TOP 901–925 - rozszerzone słownictwo B1.
-
-| Nr  | Niemiecki       | Angielski                           | Polski                         |
-|-----|-----------------|-------------------------------------|--------------------------------|
-| 901 | benötigen       | to require / to need                | potrzebować / wymagać          |
-| 902 | schaffen        | to manage / to create               | dawać radę / tworzyć           |
-| 903 | versuchen       | to try / to attempt                 | próbować / usiłować            |
-| 904 | anbieten        | to offer                            | oferować                       |
-| 905 | auswählen       | to select / to choose               | wybierać / selekcjonować       |
-| 906 | anwenden        | to apply / to use                   | stosować                       |
-| 907 | durchführen     | to carry out / to conduct           | przeprowadzać / realizować     |
-| 908 | umsetzen        | to implement / to put into practice | wdrażać / realizować           |
-| 909 | ermöglichen     | to enable / to make possible        | umożliwiać                     |
-| 910 | gewährleisten   | to ensure / to guarantee            | zapewniać / gwarantować        |
-| 911 | berücksichtigen | to consider / to take into account  | uwzględniać / brać pod uwagę   |
-| 912 | beurteilen      | to assess / to judge                | oceniać / osądzać              |
-| 913 | bewerten        | to evaluate / to rate               | oceniać / wartościować         |
-| 914 | beeinflussen    | to influence                        | wpływać na                     |
-| 915 | überzeugen      | to convince / to persuade           | przekonywać                    |
-| 916 | lösen           | to solve / to loosen                | rozwiązywać / poluzowywać      |
-| 917 | ersetzen        | to replace                          | zastępować                     |
-| 918 | ergänzen        | to supplement / to complete         | uzupełniać                     |
-| 919 | reduzieren      | to reduce                           | redukować / zmniejszać         |
-| 920 | erhöhen         | to increase / to raise              | zwiększać / podwyższać         |
-| 921 | sinken          | to decrease / to sink               | spadać / tonąć                 |
-| 922 | steigen         | to rise / to climb                  | wzrastać / wspinać się         |
-| 923 | sich ergeben    | to result / to arise                | wynikać / pojawiać się         |
-| 924 | beitragen       | to contribute                       | przyczyniać się / wnosić wkład |
-| 925 | verfügen        | to have at one's disposal           | dysponować                     |
+| Nr   | Niemiecki               | Angielski                        | Polski                                    |
+|------|-------------------------|----------------------------------|-------------------------------------------|
+| 1441 | die Vollzeit            | full-time employment             | pełny etat                                |
+| 1442 | die Teilzeit            | part-time employment             | niepełny etat                             |
+| 1443 | die Überstunde          | overtime hour                    | nadgodzina                                |
+| 1444 | die Beförderung         | promotion                        | awans                                     |
+| 1445 | die Gehaltserhöhung     | salary increase / pay rise       | podwyżka wynagrodzenia                    |
+| 1446 | die Kündigung           | termination / resignation notice | wypowiedzenie                             |
+| 1447 | die Kündigungsfrist     | notice period                    | okres wypowiedzenia                       |
+| 1448 | die Entlassung          | dismissal / layoff               | zwolnienie z pracy                        |
+| 1449 | die Rente               | pension                          | emerytura / renta                         |
+| 1450 | die Work-Life-Balance   | work-life balance                | równowaga między pracą a życiem prywatnym |
+| 1451 | die Strategie           | strategy                         | strategia                                 |
+| 1452 | das Geschäftsmodell     | business model                   | model biznesowy                           |
+| 1453 | der Geschäftsplan       | business plan                    | biznesplan                                |
+| 1454 | die Unternehmensführung | corporate management             | zarządzanie przedsiębiorstwem             |
+| 1455 | das Management          | management                       | zarządzanie / kierownictwo                |
+| 1456 | die Planung             | planning                         | planowanie                                |
+| 1457 | die Umsetzung           | implementation                   | wdrożenie / realizacja                    |
+| 1458 | die Priorität           | priority                         | priorytet                                 |
+| 1459 | die Ressource           | resource                         | zasób                                     |
+| 1460 | die Kapazität           | capacity                         | zdolność produkcyjna / pojemność          |
 
 ***
+
 
 **74. Your Cloud Run application reads large files from Cloud Storage. How would you optimize memory usage, latency,
 and network traffic?**
@@ -3642,42 +4320,36 @@ For large asynchronous processing workloads, I would consider Cloud Run jobs or 
 | Long-running processing       | Cloud Run jobs                |
 | Distributed data processing   | Dataflow                      |
 
-> Key exam takeaway: Streaming optimizes memory usage, range requests optimize transferred data, regional colocation 
+> Key exam takeaway: Streaming optimizes memory usage, range requests optimize transferred data, regional colocation
 optimizes network latency, and concurrency configuration protects Cloud Run instances from memory exhaustion.
 
-***
+## TOP 1461–1480
 
-## TOP 926–950
-
-| Nr  | Niemiecki      | Angielski                   | Polski                        |
-|-----|----------------|-----------------------------|-------------------------------|
-| 926 | zuverlässig    | reliable                    | niezawodny / godny zaufania   |
-| 927 | verantwortlich | responsible                 | odpowiedzialny                |
-| 928 | selbstständig  | independent / self-employed | samodzielny / samozatrudniony |
-| 929 | unabhängig     | independent                 | niezależny                    |
-| 930 | abhängig       | dependent                   | zależny                       |
-| 931 | erfolgreich    | successful                  | odnoszący sukcesy             |
-| 932 | erfahren       | experienced                 | doświadczony                  |
-| 933 | geeignet       | suitable                    | odpowiedni / nadający się     |
-| 934 | verfügbar      | available                   | dostępny                      |
-| 935 | erforderlich   | required / necessary        | wymagany / niezbędny          |
-| 936 | ausreichend    | sufficient                  | wystarczający                 |
-| 937 | wesentlich     | essential / substantial     | istotny / zasadniczy          |
-| 938 | entscheidend   | crucial / decisive          | kluczowy / decydujący         |
-| 939 | sinnvoll       | meaningful / sensible       | sensowny / rozsądny           |
-| 940 | deutlich       | clear / distinct            | wyraźny / jednoznaczny        |
-| 941 | ausführlich    | detailed / comprehensive    | szczegółowy / obszerny        |
-| 942 | vollständig    | complete                    | kompletny / pełny             |
-| 943 | teilweise      | partly / partially          | częściowo                     |
-| 944 | gemeinsam      | joint / together            | wspólny / wspólnie            |
-| 945 | persönlich     | personal / personally       | osobisty / osobiście          |
-| 946 | öffentlich     | public / publicly           | publiczny / publicznie        |
-| 947 | privat         | private                     | prywatny                      |
-| 948 | freiwillig     | voluntary / voluntarily     | dobrowolny / dobrowolnie      |
-| 949 | flexibel       | flexible                    | elastyczny                    |
-| 950 | bewusst        | conscious / deliberate      | świadomy / świadomie          |
+| Nr   | Niemiecki                | Angielski                | Polski                           |
+|------|--------------------------|--------------------------|----------------------------------|
+| 1461 | der Prozess              | process                  | proces                           |
+| 1462 | der Arbeitsablauf        | workflow                 | przebieg pracy                   |
+| 1463 | die Effizienz            | efficiency               | efektywność                      |
+| 1464 | die Produktivität        | productivity             | produktywność                    |
+| 1465 | die Kennzahl             | key figure / metric      | wskaźnik                         |
+| 1466 | der Meilenstein          | milestone                | kamień milowy                    |
+| 1467 | die Frist                | deadline / time limit    | termin / okres                   |
+| 1468 | die Zielsetzung          | objective / goal setting | wyznaczanie celów / założony cel |
+| 1469 | die Innovation           | innovation               | innowacja                        |
+| 1470 | die Optimierung          | optimization             | optymalizacja                    |
+| 1471 | die Digitalisierung      | digitalization           | cyfryzacja                       |
+| 1472 | die Automatisierung      | automation               | automatyzacja                    |
+| 1473 | die Nachhaltigkeit       | sustainability           | zrównoważony rozwój              |
+| 1474 | die Wettbewerbsfähigkeit | competitiveness          | konkurencyjność                  |
+| 1475 | die Wertschöpfung        | value creation           | tworzenie wartości               |
+| 1476 | die Verhandlung          | negotiation              | negocjacje                       |
+| 1477 | der Kompromiss           | compromise               | kompromis                        |
+| 1478 | die Präsentation         | presentation             | prezentacja                      |
+| 1479 | das Protokoll            | minutes / record         | protokół                         |
+| 1480 | die Tagesordnung         | agenda                   | porządek obrad                   |
 
 ***
+
 
 **75. An application writes operational data to Cloud SQL and analytical events to BigQuery. How would you design the
 integration to avoid affecting transactional performance?**
@@ -3698,39 +4370,33 @@ For observability data, I could use OpenTelemetry, Cloud Logging and a BigQuery 
 This architecture would allow transactional and analytical workloads to scale independently, minimize transactional latency
 and isolate analytical processing failures from the operational application.
 
-***
+## TOP 1481–1500
 
-## TOP 951–975
-
-| Nr  | Niemiecki       | Angielski                    | Polski                           |
-|-----|-----------------|------------------------------|----------------------------------|
-| 951 | eigentlich      | actually / really            | właściwie / tak naprawdę         |
-| 952 | jedenfalls      | in any case                  | w każdym razie                   |
-| 953 | grundsätzlich   | in principle / fundamentally | zasadniczo / co do zasady        |
-| 954 | normalerweise   | normally / usually           | zazwyczaj / normalnie            |
-| 955 | beispielsweise  | for example                  | na przykład                      |
-| 956 | beziehungsweise | respectively / or rather     | odpowiednio / względnie          |
-| 957 | insbesondere    | especially / in particular   | w szczególności                  |
-| 958 | mindestens      | at least                     | co najmniej                      |
-| 959 | höchstens       | at most                      | najwyżej / maksymalnie           |
-| 960 | ungefähr        | approximately / about        | około / mniej więcej             |
-| 961 | insgesamt       | overall / in total           | ogółem / łącznie                 |
-| 962 | hauptsächlich   | mainly / primarily           | głównie / przede wszystkim       |
-| 963 | lediglich       | merely / only                | jedynie / wyłącznie              |
-| 964 | unbedingt       | absolutely / without fail    | koniecznie / bezwzględnie        |
-| 965 | offenbar        | apparently / evidently       | najwyraźniej / widocznie         |
-| 966 | vermutlich      | presumably / probably        | przypuszczalnie                  |
-| 967 | inzwischen      | meanwhile / by now           | w międzyczasie / tymczasem       |
-| 968 | mittlerweile    | by now / meanwhile           | do tej pory / w międzyczasie     |
-| 969 | bisher          | so far / until now           | dotychczas / do tej pory         |
-| 970 | künftig         | in the future / henceforth   | w przyszłości / odtąd            |
-| 971 | kürzlich        | recently                     | niedawno                         |
-| 972 | regelmäßig      | regularly                    | regularnie                       |
-| 973 | gelegentlich    | occasionally                 | sporadycznie / od czasu do czasu |
-| 974 | plötzlich       | suddenly                     | nagle                            |
-| 975 | schließlich     | finally / after all          | w końcu / ostatecznie / przecież |
+| Nr   | Niemiecki               | Angielski                      | Polski                                |
+|------|-------------------------|--------------------------------|---------------------------------------|
+| 1481 | die Rückmeldung         | feedback / response            | informacja zwrotna / odpowiedź        |
+| 1482 | die Anfrage             | inquiry / request              | zapytanie                             |
+| 1483 | der Auftrag             | order / assignment             | zlecenie / zamówienie                 |
+| 1484 | die Lieferung           | delivery                       | dostawa                               |
+| 1485 | die Dienstleistung      | service                        | usługa                                |
+| 1486 | das Produkt             | product                        | produkt                               |
+| 1487 | die Zielgruppe          | target audience / target group | grupa docelowa                        |
+| 1488 | die Kundenzufriedenheit | customer satisfaction          | zadowolenie klientów                  |
+| 1489 | der Vertrieb            | sales / distribution           | sprzedaż / dystrybucja                |
+| 1490 | die Werbung             | advertising                    | reklama                               |
+| 1491 | das Marketing           | marketing                      | marketing                             |
+| 1492 | die Marke               | brand                          | marka                                 |
+| 1493 | der Marktanteil         | market share                   | udział w rynku                        |
+| 1494 | die Konkurrenz          | competition / competitors      | konkurencja                           |
+| 1495 | leiten                  | to lead / to manage            | kierować / zarządzać                  |
+| 1496 | delegieren              | to delegate                    | delegować                             |
+| 1497 | koordinieren            | to coordinate                  | koordynować                           |
+| 1498 | beauftragen             | to commission / to assign      | zlecać / powierzać                    |
+| 1499 | kündigen                | to resign / to terminate       | wypowiadać umowę / rezygnować z pracy |
+| 1500 | gründen                 | to establish / to found        | zakładać / tworzyć                    |
 
 ***
+
 
 # Week 4 — Event-Driven Systems & Distributed Processing.
 
@@ -3773,45 +4439,39 @@ Since duplicate deliveries are possible, consumers should implement idempotent m
 > Key exam takeaway: A topic defines where messages are published, a subscription defines an independent delivery stream,
 and a subscriber processes and acknowledges messages.
 
-***
+## TOP 1501–1520
 
-## TOP 976–1000
-
-| Nr   | Niemiecki               | Angielski                   | Polski                        |
-|------|-------------------------|-----------------------------|-------------------------------|
-| 976  | die Voraussetzung       | prerequisite / requirement  | warunek wstępny               |
-| 977  | die Anforderung         | requirement / demand        | wymaganie                     |
-| 978  | die Fähigkeit           | ability / skill             | umiejętność / zdolność        |
-| 979  | die Kenntnis            | knowledge / familiarity     | znajomość / wiedza            |
-| 980  | die Maßnahme            | measure / action            | środek / działanie            |
-| 981  | der Zweck               | purpose                     | cel / przeznaczenie           |
-| 982  | der Bedarf              | need / demand               | zapotrzebowanie / potrzeba    |
-| 983  | der Aufwand             | effort / expenditure        | nakład pracy / nakład środków |
-| 984  | der Nutzen              | benefit / utility           | korzyść / pożytek             |
-| 985  | der Wert                | value                       | wartość                       |
-| 986  | die Qualität            | quality                     | jakość                        |
-| 987  | die Leistung            | performance / achievement   | wydajność / osiągnięcie       |
-| 988  | die Verbesserung        | improvement                 | poprawa / ulepszenie          |
-| 989  | die Unterstützung       | support / assistance        | wsparcie / pomoc              |
-| 990  | die Zusammenarbeit      | cooperation / collaboration | współpraca                    |
-| 991  | die Vereinbarung        | agreement / arrangement     | porozumienie / ustalenie      |
-| 992  | die Zustimmung          | consent / approval          | zgoda / akceptacja            |
-| 993  | der Vorschlag           | suggestion / proposal       | propozycja / sugestia         |
-| 994  | die Empfehlung          | recommendation              | rekomendacja / zalecenie      |
-| 995  | die Gelegenheit         | opportunity / occasion      | okazja / sposobność           |
-| 996  | das Verhalten           | behavior                    | zachowanie                    |
-| 997  | der Einfluss            | influence                   | wpływ                         |
-| 998  | das Risiko              | risk                        | ryzyko                        |
-| 999  | die Chance              | chance / opportunity        | szansa                        |
-| 1000 | die Zukunftsperspektive | future prospects            | perspektywa na przyszłość     |
+| Nr   | Niemiecki               | Angielski            | Polski                                 |
+|------|-------------------------|----------------------|----------------------------------------|
+| 1501 | die Informatik          | computer science     | informatyka                            |
+| 1502 | die Programmierung      | programming          | programowanie                          |
+| 1503 | der Programmierer       | programmer           | programista                            |
+| 1504 | der Softwareentwickler  | software developer   | programista / deweloper oprogramowania |
+| 1505 | die Softwareentwicklung | software development | rozwój oprogramowania                  |
+| 1506 | die Programmiersprache  | programming language | język programowania                    |
+| 1507 | der Quellcode           | source code          | kod źródłowy                           |
+| 1508 | der Algorithmus         | algorithm            | algorytm                               |
+| 1509 | die Variable            | variable             | zmienna                                |
+| 1510 | die Konstante           | constant             | stała                                  |
+| 1511 | die Funktion            | function             | funkcja                                |
+| 1512 | die Methode             | method               | metoda                                 |
+| 1513 | das Objekt              | object               | obiekt                                 |
+| 1514 | die Schnittstelle       | interface            | interfejs                              |
+| 1515 | der Parameter           | parameter            | parametr                               |
+| 1516 | das Argument            | argument             | argument                               |
+| 1517 | die Schleife            | loop                 | pętla                                  |
+| 1518 | der Datentyp            | data type            | typ danych                             |
+| 1519 | die Datenstruktur       | data structure       | struktura danych                       |
+| 1520 | die Ausnahme            | exception            | wyjątek                                |
 
 ***
+
 
 **77. What are the differences between push and pull subscriptions? When would you choose each?**
 
 Push and pull subscriptions differ in how Pub/Sub delivers messages to subscribers.
 
-In a pull subscription, the subscriber initiates communication with Pub/Sub and controls message consumption, concurrency, 
+In a pull subscription, the subscriber initiates communication with Pub/Sub and controls message consumption, concurrency,
 flow control and acknowledgements.
 
 In a push subscription, Pub/Sub indicates delivery by sending HTTPS requests to a configured endpoint. The subscriber
@@ -3841,41 +4501,35 @@ Both subscription types provide at-least-once delivery by default, so consumers 
 | Duplicate business operations | Idempotency          |
 
 > Key exam takeaway: Publishers are independent of subscription delivery mechanisms. Pull is subscriber-driven, whereas
-push us Pub/Sub-driven. Choose push for serverless simplicity and pull for greater control over message processing. 
+push us Pub/Sub-driven. Choose push for serverless simplicity and pull for greater control over message processing.
+
+## TOP 1521–1540
+
+| Nr   | Niemiecki            | Angielski                  | Polski                    |
+|------|----------------------|----------------------------|---------------------------|
+| 1521 | die Fehlermeldung    | error message              | komunikat o błędzie       |
+| 1522 | die Syntax           | syntax                     | składnia                  |
+| 1523 | der Compiler         | compiler                   | kompilator                |
+| 1524 | der Interpreter      | interpreter                | interpreter               |
+| 1525 | die Laufzeitumgebung | runtime environment        | środowisko uruchomieniowe |
+| 1526 | das Betriebssystem   | operating system           | system operacyjny         |
+| 1527 | der Prozessor        | processor                  | procesor                  |
+| 1528 | der Arbeitsspeicher  | random-access memory (RAM) | pamięć operacyjna (RAM)   |
+| 1529 | die Festplatte       | hard drive                 | dysk twardy               |
+| 1530 | der Speicherplatz    | storage space              | przestrzeń dyskowa        |
+| 1531 | der Server           | server                     | serwer                    |
+| 1532 | der Client           | client                     | klient                    |
+| 1533 | die Datenbank        | database                   | baza danych               |
+| 1534 | die Tabelle          | table                      | tabela                    |
+| 1535 | die Spalte           | column                     | kolumna                   |
+| 1536 | die Zeile            | row / line                 | wiersz / linia            |
+| 1537 | der Datensatz        | record / data set          | rekord / zbiór danych     |
+| 1538 | die Abfrage          | query                      | zapytanie                 |
+| 1539 | der Primärschlüssel  | primary key                | klucz główny              |
+| 1540 | der Fremdschlüssel   | foreign key                | klucz obcy                |
 
 ***
 
-## TOP 1001–1025
-
-| Nr   | Niemiecki  | Angielski  | Polski         |
-|------|------------|------------|----------------|
-| 1001 | null       | zero       | zero           |
-| 1002 | eins       | one        | jeden          |
-| 1003 | zwei       | two        | dwa            |
-| 1004 | drei       | three      | trzy           |
-| 1005 | vier       | four       | cztery         |
-| 1006 | fünf       | five       | pięć           |
-| 1007 | sechs      | six        | sześć          |
-| 1008 | sieben     | seven      | siedem         |
-| 1009 | acht       | eight      | osiem          |
-| 1010 | neun       | nine       | dziewięć       |
-| 1011 | zehn       | ten        | dziesięć       |
-| 1012 | elf        | eleven     | jedenaście     |
-| 1013 | zwölf      | twelve     | dwanaście      |
-| 1014 | dreizehn   | thirteen   | trzynaście     |
-| 1015 | vierzehn   | fourteen   | czternaście    |
-| 1016 | fünfzehn   | fifteen    | piętnaście     |
-| 1017 | sechzehn   | sixteen    | szesnaście     |
-| 1018 | siebzehn   | seventeen  | siedemnaście   |
-| 1019 | achtzehn   | eighteen   | osiemnaście    |
-| 1020 | neunzehn   | nineteen   | dziewiętnaście |
-| 1021 | zwanzig    | twenty     | dwadzieścia    |
-| 1022 | dreißig    | thirty     | trzydzieści    |
-| 1023 | fünfzig    | fifty      | pięćdziesiąt   |
-| 1024 | hundert    | hundred    | sto            |
-| 1025 | tausend    | thousand   | tysiąc         |
-
-***
 
 **78. What are the delivery guarantees of Pub/Sub, and how should they influence consumer design?**
 
@@ -3910,39 +4564,33 @@ necessarily guarantee exactly-once business processing.
 > Key exam takeaway: Design for at-least-once delivery and effectively-once business processing. Exactly-once delivery is
 useful messaging feature, but it is not a replacement for application-level idempotency.
 
-***
+## TOP 1541–1560
 
-## TOP 1026–1050
-
-| Nr   | Niemiecki      | Angielski      | Polski           |
-|------|----------------|----------------|------------------|
-| 1026 | der Montag     | Monday         | poniedziałek     |
-| 1027 | der Dienstag   | Tuesday        | wtorek           |
-| 1028 | der Mittwoch   | Wednesday      | środa            |
-| 1029 | der Donnerstag | Thursday       | czwartek         |
-| 1030 | der Freitag    | Friday         | piątek           |
-| 1031 | der Samstag    | Saturday       | sobota           |
-| 1032 | der Sonntag    | Sunday         | niedziela        |
-| 1033 | der Januar     | January        | styczeń          |
-| 1034 | der Februar    | February       | luty             |
-| 1035 | der März       | March          | marzec           |
-| 1036 | der April      | April          | kwiecień         |
-| 1037 | der Mai        | May            | maj              |
-| 1038 | der Juni       | June           | czerwiec         |
-| 1039 | der Juli       | July           | lipiec           |
-| 1040 | der August     | August         | sierpień         |
-| 1041 | der September  | September      | wrzesień         |
-| 1042 | der Oktober    | October        | październik      |
-| 1043 | der November   | November       | listopad         |
-| 1044 | der Dezember   | December       | grudzień         |
-| 1045 | die Woche      | week           | tydzień          |
-| 1046 | der Monat      | month          | miesiąc          |
-| 1047 | das Jahr       | year           | rok              |
-| 1048 | das Wochenende | weekend        | weekend          |
-| 1049 | der Feiertag   | public holiday | dzień świąteczny |
-| 1050 | der Kalender   | calendar       | kalendarz        |
+| Nr   | Niemiecki             | Angielski              | Polski                          |
+|------|-----------------------|------------------------|---------------------------------|
+| 1541 | die Transaktion       | transaction            | transakcja                      |
+| 1542 | die Datenverarbeitung | data processing        | przetwarzanie danych            |
+| 1543 | die Datensicherung    | data backup            | tworzenie kopii zapasowych      |
+| 1544 | die Wiederherstellung | recovery / restoration | odzyskiwanie / przywracanie     |
+| 1545 | das Dateisystem       | file system            | system plików                   |
+| 1546 | das Verzeichnis       | directory              | katalog                         |
+| 1547 | der Dateipfad         | file path              | ścieżka do pliku                |
+| 1548 | die Dateierweiterung  | file extension         | rozszerzenie pliku              |
+| 1549 | die Befehlszeile      | command line           | wiersz poleceń                  |
+| 1550 | der Befehl            | command                | polecenie                       |
+| 1551 | die IP-Adresse        | IP address             | adres IP                        |
+| 1552 | der Router            | router                 | router                          |
+| 1553 | die Bandbreite        | bandwidth              | przepustowość / szerokość pasma |
+| 1554 | die Latenz            | latency                | opóźnienie                      |
+| 1555 | die Datenübertragung  | data transmission      | transmisja danych               |
+| 1556 | das Netzwerkprotokoll | network protocol       | protokół sieciowy               |
+| 1557 | die Domäne            | domain                 | domena                          |
+| 1558 | der Browser           | browser                | przeglądarka internetowa        |
+| 1559 | die Cloud             | cloud                  | chmura obliczeniowa             |
+| 1560 | das Rechenzentrum     | data center            | centrum danych                  |
 
 ***
+
 
 **79. How do acknowledgment deadlines and message redelivery work in Pub/Sub?**
 
@@ -3951,10 +4599,10 @@ The acknowledgement deadline defines how long Pub/Sub waits for a subscriber to 
 If the subscriber successfully processes the message, it sends an acknowledgment. If the acknowledgment deadline expires
 or the subscriber negatively acknowledges the message, Pub/Sub can redeliver it.
 
-Since Pub/Sub cannot determine whether the business operation succeeded or the acknowledgment was lost, consumers should 
+Since Pub/Sub cannot determine whether the business operation succeeded or the acknowledgment was lost, consumers should
 implement idempotent processing.
 
-For long-running operations, pull subscribers can extend acknowledgment deadlines using lease management. The high-level 
+For long-running operations, pull subscribers can extend acknowledgment deadlines using lease management. The high-level
 Java client provides automatic deadline extensions.
 
 I would acknowledge messages only after successful business processing and configure exponential backoff and a dead-letter
@@ -3978,43 +4626,37 @@ topic to handle repeated processing failures.
 > Key exam takeaway: An acknowledgment deadline is a delivery lease, not a business transaction timeout. Extending the
 lease reduces unnecessary redeliveries, but only idempotent consumer design protects against duplicate business operations.
 
-***
+## TOP 1561–1580
 
-## TOP 1051–1075
-
-| Nr   | Niemiecki       | Angielski                         | Polski                   |
-|------|-----------------|-----------------------------------|--------------------------|
-| 1051 | die Sekunde     | second                            | sekunda                  |
-| 1052 | die Minute      | minute                            | minuta                   |
-| 1053 | die Stunde      | hour                              | godzina                  |
-| 1054 | die Uhr         | clock / watch                     | zegar / zegarek          |
-| 1055 | der Morgen      | morning                           | poranek                  |
-| 1056 | der Vormittag   | morning / before noon             | przedpołudnie            |
-| 1057 | der Mittag      | noon / midday                     | południe                 |
-| 1058 | der Nachmittag  | afternoon                         | popołudnie               |
-| 1059 | der Abend       | evening                           | wieczór                  |
-| 1060 | die Mitternacht | midnight                          | północ                   |
-| 1061 | das Datum       | date                              | data                     |
-| 1062 | der Moment      | moment                            | chwila / moment          |
-| 1063 | die Dauer       | duration                          | czas trwania             |
-| 1064 | täglich         | daily                             | codziennie               |
-| 1065 | wöchentlich     | weekly                            | co tydzień               |
-| 1066 | monatlich       | monthly                           | co miesiąc               |
-| 1067 | jährlich        | annually / yearly                 | corocznie / co roku      |
-| 1068 | pünktlich       | punctual / on time                | punktualny / punktualnie |
-| 1069 | rechtzeitig     | in time / timely                  | w porę / na czas         |
-| 1070 | vorgestern      | the day before yesterday          | przedwczoraj             |
-| 1071 | übermorgen      | the day after tomorrow            | pojutrze                 |
-| 1072 | morgens         | in the morning                    | rano / rankami           |
-| 1073 | abends          | in the evening                    | wieczorem / wieczorami   |
-| 1074 | unterwegs       | on the way / on the move          | w drodze                 |
-| 1075 | gleichzeitig    | simultaneously / at the same time | jednocześnie             |
+| Nr   | Niemiecki                | Angielski                    | Polski                     |
+|------|--------------------------|------------------------------|----------------------------|
+| 1561 | die Infrastruktur        | infrastructure               | infrastruktura             |
+| 1562 | die Virtualisierung      | virtualization               | wirtualizacja              |
+| 1563 | der Container            | container                    | kontener                   |
+| 1564 | die Skalierbarkeit       | scalability                  | skalowalność               |
+| 1565 | die Verfügbarkeit        | availability                 | dostępność                 |
+| 1566 | die Ausfallsicherheit    | fault tolerance / resilience | odporność na awarie        |
+| 1567 | die Cybersicherheit      | cybersecurity                | cyberbezpieczeństwo        |
+| 1568 | die Verschlüsselung      | encryption                   | szyfrowanie                |
+| 1569 | die Authentifizierung    | authentication               | uwierzytelnianie           |
+| 1570 | die Autorisierung        | authorization                | autoryzacja                |
+| 1571 | die Zugriffsberechtigung | access permission            | uprawnienie dostępu        |
+| 1572 | die Firewall             | firewall                     | zapora sieciowa            |
+| 1573 | die Schwachstelle        | vulnerability / weakness     | podatność / słaby punkt    |
+| 1574 | die Schadsoftware        | malware                      | złośliwe oprogramowanie    |
+| 1575 | der Datenschutz          | data protection              | ochrona danych             |
+| 1576 | die Versionsverwaltung   | version control              | kontrola wersji            |
+| 1577 | das Repository           | repository                   | repozytorium               |
+| 1578 | der Zweig                | branch                       | gałąź                      |
+| 1579 | die Entwicklungsumgebung | development environment      | środowisko programistyczne |
+| 1580 | die Bereitstellung       | deployment / provisioning    | wdrożenie / udostępnianie  |
 
 ***
+
 
 **80. What is the difference between message retention and subscription retention?**
 
-Message retention determines how long Pub/Sub retains published messages. By default, a subscription retains unacknowledged 
+Message retention determines how long Pub/Sub retains published messages. By default, a subscription retains unacknowledged
 messages for seven days,with a configurable retention period of up to 31 days.
 
 Pub/Sub also supports topic-level message retention and retention of acknowledged messages, allowing historical messages
@@ -4044,45 +4686,39 @@ and consider disabling subscription expiration.
 | Historical event replay         | Seek                   |
 | Poison messages                 | Dead-letter topic      |
 
-***
+## TOP 1581–1600
 
-## TOP 1076–1100
-
-| Nr   | Niemiecki  | Angielski                | Polski                 |
-|------|------------|--------------------------|------------------------|
-| 1076 | weiß       | white                    | biały                  |
-| 1077 | schwarz    | black                    | czarny                 |
-| 1078 | rot        | red                      | czerwony               |
-| 1079 | blau       | blue                     | niebieski              |
-| 1080 | grün       | green                    | zielony                |
-| 1081 | gelb       | yellow                   | żółty                  |
-| 1082 | braun      | brown                    | brązowy                |
-| 1083 | grau       | gray / grey              | szary                  |
-| 1084 | orange     | orange                   | pomarańczowy           |
-| 1085 | rosa       | pink                     | różowy                 |
-| 1086 | lila       | purple                   | fioletowy              |
-| 1087 | bunt       | colorful / multicolored  | kolorowy / wielobarwny |
-| 1088 | mein       | my                       | mój                    |
-| 1089 | dein       | your (informal singular) | twój                   |
-| 1090 | unser      | our                      | nasz                   |
-| 1091 | euer       | your (informal plural)   | wasz                   |
-| 1092 | jemand     | someone / somebody       | ktoś                   |
-| 1093 | niemand    | nobody / no one          | nikt                   |
-| 1094 | etwas      | something                | coś                    |
-| 1095 | nichts     | nothing                  | nic                    |
-| 1096 | alles      | everything               | wszystko               |
-| 1097 | jeder      | everyone / each          | każdy                  |
-| 1098 | beide      | both                     | obaj / obie / oba      |
-| 1099 | selbst     | oneself / even           | sam / nawet            |
-| 1100 | allein     | alone                    | sam / samotnie         |
+| Nr   | Niemiecki                  | Angielski                    | Polski                     |
+|------|----------------------------|------------------------------|----------------------------|
+| 1581 | die Wartung                | maintenance                  | utrzymanie / konserwacja   |
+| 1582 | die Fehlerbehebung         | troubleshooting / bug fixing | usuwanie błędów            |
+| 1583 | der Komponententest        | component test               | test komponentu            |
+| 1584 | der Integrationstest       | integration test             | test integracyjny          |
+| 1585 | die Dokumentation          | documentation                | dokumentacja               |
+| 1586 | die künstliche Intelligenz | artificial intelligence (AI) | sztuczna inteligencja (AI) |
+| 1587 | das maschinelle Lernen     | machine learning (ML)        | uczenie maszynowe (ML)     |
+| 1588 | das neuronale Netz         | neural network               | sieć neuronowa             |
+| 1589 | das Sprachmodell           | language model               | model językowy             |
+| 1590 | die Trainingsdaten         | training data                | dane treningowe            |
+| 1591 | die Vorhersage             | prediction / forecast        | predykcja / przewidywanie  |
+| 1592 | die Mustererkennung        | pattern recognition          | rozpoznawanie wzorców      |
+| 1593 | die Datenanalyse           | data analysis                | analiza danych             |
+| 1594 | programmieren              | to program / to code         | programować                |
+| 1595 | kompilieren                | to compile                   | kompilować                 |
+| 1596 | ausführen                  | to execute / to run          | wykonywać / uruchamiać     |
+| 1597 | implementieren             | to implement                 | implementować / wdrażać    |
+| 1598 | konfigurieren              | to configure                 | konfigurować               |
+| 1599 | verschlüsseln              | to encrypt                   | szyfrować                  |
+| 1600 | automatisieren             | to automate                  | automatyzować              |
 
 ***
+
 
 ## Field 4.2 — Reliability & Failure Handling.
 
 **81. How would you implement retries with exponential backoff for a Pub/Sub consumer?**
 
-I would configure the Pub/Sub subscription with an exponential backoff retry policy and appropriate minimum and maximum 
+I would configure the Pub/Sub subscription with an exponential backoff retry policy and appropriate minimum and maximum
 retry delays.
 
 For application-level retries, I would introduce jitter to prevent synchronized retry attempts.
@@ -4104,39 +4740,33 @@ requirements.
 | Duplicate processing         | Idempotency                  |
 | Excessive retry attempts     | Retry amplification          |
 
-***
+## TOP 1601–1620
 
-## TOP 1101–1125
-
-| Nr   | Niemiecki     | Angielski                   | Polski                       |
-|------|---------------|-----------------------------|------------------------------|
-| 1101 | anfangen      | to start / to begin         | zaczynać                     |
-| 1102 | aufmachen     | to open                     | otwierać                     |
-| 1103 | zumachen      | to close                    | zamykać                      |
-| 1104 | anmachen      | to turn on                  | włączać                      |
-| 1105 | ausmachen     | to turn off / to arrange    | wyłączać / ustalać           |
-| 1106 | einschalten   | to switch on                | włączać                      |
-| 1107 | ausschalten   | to switch off               | wyłączać                     |
-| 1108 | mitkommen     | to come along               | iść / jechać z kimś          |
-| 1109 | mitbringen    | to bring along              | przynosić ze sobą            |
-| 1110 | mitnehmen     | to take along               | zabierać ze sobą             |
-| 1111 | mitmachen     | to join in / to participate | przyłączać się / brać udział |
-| 1112 | zurückkommen  | to come back                | wracać                       |
-| 1113 | zurückgehen   | to go back                  | wracać / cofać się           |
-| 1114 | zurückfahren  | to drive back               | wracać pojazdem              |
-| 1115 | zurückgeben   | to give back / to return    | oddawać / zwracać            |
-| 1116 | zurückbringen | to bring back               | przynosić z powrotem         |
-| 1117 | zurückrufen   | to call back                | oddzwaniać                   |
-| 1118 | weggehen      | to go away / to leave       | odchodzić / wychodzić        |
-| 1119 | wegfahren     | to drive away / to leave    | odjeżdżać / wyjeżdżać        |
-| 1120 | wegwerfen     | to throw away               | wyrzucać                     |
-| 1121 | weglaufen     | to run away                 | uciekać                      |
-| 1122 | wegnehmen     | to take away                | zabierać / odbierać          |
-| 1123 | losgehen      | to set off / to start       | wyruszać / zaczynać się      |
-| 1124 | losfahren     | to set off by vehicle       | ruszać pojazdem              |
-| 1125 | loslassen     | to let go / to release      | puszczać / uwalniać          |
+| Nr   | Niemiecki         | Angielski               | Polski                   |
+|------|-------------------|-------------------------|--------------------------|
+| 1601 | das Recht         | law / right             | prawo / uprawnienie      |
+| 1602 | das Gesetz        | law / statute           | ustawa / prawo           |
+| 1603 | die Verfassung    | constitution            | konstytucja              |
+| 1604 | die Vorschrift    | regulation / rule       | przepis                  |
+| 1605 | die Verordnung    | ordinance / regulation  | rozporządzenie           |
+| 1606 | die Regel         | rule                    | reguła / zasada          |
+| 1607 | die Pflicht       | duty / obligation       | obowiązek                |
+| 1608 | die Gerechtigkeit | justice / fairness      | sprawiedliwość           |
+| 1609 | das Gericht       | court                   | sąd                      |
+| 1610 | der Richter       | judge                   | sędzia                   |
+| 1611 | der Rechtsanwalt  | lawyer / attorney       | adwokat / prawnik        |
+| 1612 | der Staatsanwalt  | public prosecutor       | prokurator               |
+| 1613 | der Zeuge         | witness                 | świadek                  |
+| 1614 | der Angeklagte    | defendant / accused     | oskarżony                |
+| 1615 | das Urteil        | judgment / verdict      | wyrok                    |
+| 1616 | die Klage         | lawsuit / legal action  | pozew / skarga           |
+| 1617 | der Beweis        | evidence / proof        | dowód                    |
+| 1618 | das Verfahren     | procedure / proceedings | procedura / postępowanie |
+| 1619 | die Straftat      | criminal offense        | przestępstwo             |
+| 1620 | die Strafe        | punishment / penalty    | kara                     |
 
 ***
+
 
 **82. What is a dead-letter topic, and when should it be used?**
 
@@ -4157,39 +4787,33 @@ after the underlying issue has been resolved.
 | Dead-letter forwarding               | Pub/Sub service agent IAM    |
 | Duplicate processing during recovery | Idempotency                  |
 
-***
+## TOP 1621–1640
 
-## TOP 1126–1150
-
-| Nr   | Niemiecki    | Angielski                           | Polski                      |
-|------|--------------|-------------------------------------|-----------------------------|
-| 1126 | aufpassen    | to pay attention / to watch out     | uważać / pilnować           |
-| 1127 | aufschreiben | to write down                       | zapisywać                   |
-| 1128 | aufheben     | to pick up / to keep                | podnosić / zachowywać       |
-| 1129 | aufbauen     | to build up / to assemble           | budować / montować          |
-| 1130 | abbauen      | to dismantle / to reduce            | demontować / redukować      |
-| 1131 | aufstellen   | to set up / to put up               | ustawiać / stawiać          |
-| 1132 | aufteilen    | to divide up                        | dzielić / rozdzielać        |
-| 1133 | aufladen     | to charge / to load                 | ładować / naładowywać       |
-| 1134 | aufgeben     | to give up / to hand in             | poddawać się / nadawać      |
-| 1135 | aufnehmen    | to record / to take in              | nagrywać / przyjmować       |
-| 1136 | auffallen    | to stand out / to attract attention | rzucać się w oczy           |
-| 1137 | auffüllen    | to refill / to top up               | uzupełniać / napełniać      |
-| 1138 | ausfüllen    | to fill in / to fill out            | wypełniać                   |
-| 1139 | auspacken    | to unpack                           | rozpakowywać                |
-| 1140 | einpacken    | to pack / to wrap                   | pakować / zawijać           |
-| 1141 | ausgeben     | to spend / to issue                 | wydawać                     |
-| 1142 | ausleihen    | to borrow / to lend                 | pożyczać / wypożyczać       |
-| 1143 | ausdrucken   | to print out                        | drukować                    |
-| 1144 | ausschneiden | to cut out                          | wycinać                     |
-| 1145 | aussehen     | to look / to appear                 | wyglądać                    |
-| 1146 | ausgehen     | to go out / to run out              | wychodzić / kończyć się     |
-| 1147 | ausfallen    | to be canceled / to fail            | nie odbyć się / ulec awarii |
-| 1148 | ausreichen   | to be sufficient                    | wystarczać                  |
-| 1149 | aussprechen  | to pronounce / to express           | wymawiać / wypowiadać       |
-| 1150 | ausprobieren | to try out / to test                | wypróbowywać / testować     |
+| Nr   | Niemiecki            | Angielski                    | Polski                          |
+|------|----------------------|------------------------------|---------------------------------|
+| 1621 | das Verbrechen       | crime                        | zbrodnia / poważne przestępstwo |
+| 1622 | der Diebstahl        | theft                        | kradzież                        |
+| 1623 | der Betrug           | fraud                        | oszustwo                        |
+| 1624 | die Haftung          | liability                    | odpowiedzialność prawna         |
+| 1625 | das Eigentum         | property / ownership         | własność                        |
+| 1626 | die Verwaltung       | administration               | administracja                   |
+| 1627 | die Behörde          | public authority             | urząd / organ administracji     |
+| 1628 | das Amt              | office / public office       | urząd / stanowisko urzędowe     |
+| 1629 | der Beamte           | civil servant                | urzędnik państwowy              |
+| 1630 | das Rathaus          | town hall / city hall        | ratusz                          |
+| 1631 | die Gemeinde         | municipality / community     | gmina / wspólnota               |
+| 1632 | das Bürgeramt        | citizens' services office    | urząd obsługi obywateli         |
+| 1633 | das Standesamt       | registry office              | urząd stanu cywilnego           |
+| 1634 | die Ausländerbehörde | immigration office           | urząd do spraw cudzoziemców     |
+| 1635 | der Antrag           | application / formal request | wniosek                         |
+| 1636 | das Formular         | form                         | formularz                       |
+| 1637 | die Unterschrift     | signature                    | podpis                          |
+| 1638 | der Stempel          | stamp                        | pieczęć / stempel               |
+| 1639 | die Bescheinigung    | certificate / confirmation   | zaświadczenie                   |
+| 1640 | die Genehmigung      | approval / permit            | zezwolenie / pozwolenie         |
 
 ***
+
 
 **83. How would you implement an idempotent Pub/Sub consumer using Spring Boot and Cloud SQL?**
 
@@ -4214,39 +4838,33 @@ Duplicate events would be skipped, and messages would be acknowledged only after
 
 > Key exam takeaway: An idempotency key identifies duplicates; an atomic database transition prevents their effects.
 
-***
+## TOP 1641–1660
 
-## TOP 1151–1175
-
-| Nr   | Niemiecki   | Angielski                    | Polski                                   |
-|------|-------------|------------------------------|------------------------------------------|
-| 1151 | einziehen   | to move in                   | wprowadzać się                           |
-| 1152 | ausziehen   | to move out / to take off    | wyprowadzać się / zdejmować              |
-| 1153 | einrichten  | to furnish / to set up       | urządzać / konfigurować                  |
-| 1154 | einstellen  | to adjust / to hire          | ustawiać / zatrudniać                    |
-| 1155 | einschätzen | to assess / to estimate      | oceniać / szacować                       |
-| 1156 | eintragen   | to enter / to register       | wpisywać / rejestrować                   |
-| 1157 | einreichen  | to submit                    | składać / przedkładać                    |
-| 1158 | einführen   | to introduce / to import     | wprowadzać / importować                  |
-| 1159 | einhalten   | to comply with / to observe  | przestrzegać / dotrzymywać               |
-| 1160 | einnehmen   | to take / to occupy          | przyjmować / zajmować                    |
-| 1161 | einfallen   | to occur to someone          | przychodzić komuś do głowy               |
-| 1162 | eingeben    | to enter / to input          | wprowadzać dane / wpisywać               |
-| 1163 | einbauen    | to install / to build in     | montować / wbudowywać                    |
-| 1164 | einteilen   | to divide / to allocate      | dzielić / przydzielać                    |
-| 1165 | einsehen    | to realize / to inspect      | zdawać sobie sprawę / przeglądać         |
-| 1166 | abgeben     | to hand in / to hand over    | oddawać / przekazywać                    |
-| 1167 | absagen     | to cancel                    | odwoływać                                |
-| 1168 | zusagen     | to accept / to promise       | przyjmować zaproszenie / obiecywać       |
-| 1169 | abschicken  | to send off / to dispatch    | wysyłać                                  |
-| 1170 | abnehmen    | to lose weight / to decrease | chudnąć / zmniejszać się                 |
-| 1171 | zunehmen    | to gain weight / to increase | przybierać na wadze / wzrastać           |
-| 1172 | abwaschen   | to wash up                   | zmywać naczynia                          |
-| 1173 | ablaufen    | to expire / to proceed       | wygasać / przebiegać                     |
-| 1174 | abwarten    | to wait and see              | wyczekiwać / poczekać na rozwój wydarzeń |
-| 1175 | abstellen   | to put down / to switch off  | odstawiać / wyłączać                     |
+| Nr   | Niemiecki               | Angielski                           | Polski                                  |
+|------|-------------------------|-------------------------------------|-----------------------------------------|
+| 1641 | die Erlaubnis           | permission                          | pozwolenie                              |
+| 1642 | der Nachweis            | proof / supporting evidence         | potwierdzenie / dokument poświadczający |
+| 1643 | die Urkunde             | official certificate / deed         | akt / dokument urzędowy                 |
+| 1644 | der Personalausweis     | identity card                       | dowód osobisty                          |
+| 1645 | der Reisepass           | passport                            | paszport                                |
+| 1646 | der Führerschein        | driving license                     | prawo jazdy                             |
+| 1647 | die Staatsangehörigkeit | nationality / citizenship           | obywatelstwo                            |
+| 1648 | der Wohnsitz            | place of residence                  | miejsce zamieszkania                    |
+| 1649 | die Meldebescheinigung  | residence registration certificate  | zaświadczenie o zameldowaniu            |
+| 1650 | der Aufenthaltstitel    | residence permit / residence status | tytuł pobytowy / zezwolenie na pobyt    |
+| 1651 | der Staat               | state                               | państwo                                 |
+| 1652 | die Regierung           | government                          | rząd                                    |
+| 1653 | das Parlament           | parliament                          | parlament                               |
+| 1654 | der Bundestag           | German federal parliament           | niemiecki parlament federalny           |
+| 1655 | der Bundesrat           | Federal Council                     | Rada Federalna Niemiec                  |
+| 1656 | das Bundesland          | federal state                       | kraj związkowy / land                   |
+| 1657 | das Ministerium         | ministry                            | ministerstwo                            |
+| 1658 | der Minister            | minister                            | minister                                |
+| 1659 | der Bundeskanzler       | federal chancellor                  | kanclerz federalny                      |
+| 1660 | der Präsident           | president                           | prezydent / przewodniczący              |
 
 ***
+
 
 **84. What happens when a Pub/Sub subscriber processes a message successfully but crashes before acknowledging it?**
 
@@ -4256,7 +4874,7 @@ the acknowledgment deadline expires.
 To prevent duplicate business operations, I would implement an idempotent consumer using a stable event ID and a processed
 event table.
 
-The event registration and business operation should be committed atomically. Upon redelivery, the consumer detects the 
+The event registration and business operation should be committed atomically. Upon redelivery, the consumer detects the
 duplicate, skips processing and acknowledges the message.
 
 | Exam keyword               | Think of                    |
@@ -4271,39 +4889,33 @@ duplicate, skips processing and acknowledges the message.
 | External payment API       | Provider idempotency key    |
 | Exactly-once delivery      | Not exactly-once processing |
 
-***
+## TOP 1661–1680
 
-## TOP 1176–1200
-
-| Nr   | Niemiecki        | Angielski                     | Polski                           |
-|------|------------------|-------------------------------|----------------------------------|
-| 1176 | ansehen          | to look at / to watch         | oglądać / przyglądać się         |
-| 1177 | anhören          | to listen to                  | słuchać / wysłuchiwać            |
-| 1178 | ansprechen       | to address / to approach      | zagadywać / poruszać temat       |
-| 1179 | annehmen         | to accept / to assume         | przyjmować / zakładać            |
-| 1180 | angeben          | to state / to show off        | podawać / przechwalać się        |
-| 1181 | anziehen         | to put on / to attract        | zakładać / przyciągać            |
-| 1182 | anhalten         | to stop / to continue         | zatrzymywać się / utrzymywać się |
-| 1183 | anpassen         | to adapt / to adjust          | dostosowywać / dopasowywać       |
-| 1184 | anschließen      | to connect                    | podłączać / przyłączać           |
-| 1185 | anschauen        | to look at / to watch         | oglądać / patrzeć na             |
-| 1186 | nachfragen       | to inquire / to ask again     | dopytywać                        |
-| 1187 | nachdenken       | to think about / to reflect   | zastanawiać się / rozmyślać      |
-| 1188 | nachschlagen     | to look up                    | sprawdzać w słowniku lub źródle  |
-| 1189 | nachholen        | to catch up / to make up for  | nadrabiać                        |
-| 1190 | nachprüfen       | to verify / to double-check   | weryfikować / sprawdzać ponownie |
-| 1191 | vorlesen         | to read aloud                 | czytać na głos                   |
-| 1192 | vorzeigen        | to show / to present          | okazywać / przedstawiać          |
-| 1193 | vorhaben         | to intend / to plan           | zamierzać / mieć w planach       |
-| 1194 | vorschlagen      | to suggest / to propose       | proponować / sugerować           |
-| 1195 | vorkommen        | to occur / to happen          | występować / zdarzać się         |
-| 1196 | weitergehen      | to go on / to continue        | iść dalej / trwać dalej          |
-| 1197 | weitermachen     | to carry on / to continue     | kontynuować / robić dalej        |
-| 1198 | weitergeben      | to pass on / to forward       | przekazywać dalej                |
-| 1199 | zusammenarbeiten | to cooperate / to collaborate | współpracować                    |
-| 1200 | zusammenfassen   | to summarize                  | podsumowywać / streszczać        |
+| Nr   | Niemiecki              | Angielski               | Polski                                |
+|------|------------------------|-------------------------|---------------------------------------|
+| 1661 | der Bürgermeister      | mayor                   | burmistrz / prezydent miasta          |
+| 1662 | der Abgeordnete        | member of parliament    | poseł / deputowany                    |
+| 1663 | die Partei             | political party         | partia polityczna                     |
+| 1664 | die Opposition         | opposition              | opozycja                              |
+| 1665 | die Koalition          | coalition               | koalicja                              |
+| 1666 | die Demokratie         | democracy               | demokracja                            |
+| 1667 | die Politik            | politics / policy       | polityka                              |
+| 1668 | die Wahl               | election / choice       | wybory / wybór                        |
+| 1669 | die Stimme             | vote / voice            | głos                                  |
+| 1670 | die Mehrheit           | majority                | większość                             |
+| 1671 | die Minderheit         | minority                | mniejszość                            |
+| 1672 | die Abstimmung         | vote / voting           | głosowanie                            |
+| 1673 | die Reform             | reform                  | reforma                               |
+| 1674 | die Menschenrechte     | human rights            | prawa człowieka                       |
+| 1675 | die Gleichberechtigung | equal rights            | równouprawnienie                      |
+| 1676 | die Bevölkerung        | population              | ludność / populacja                   |
+| 1677 | der Bürger             | citizen                 | obywatel                              |
+| 1678 | der Einwohner          | resident / inhabitant   | mieszkaniec                           |
+| 1679 | die Gemeinschaft       | community               | wspólnota / społeczność               |
+| 1680 | die Öffentlichkeit     | public / general public | opinia publiczna / ogół społeczeństwa |
 
 ***
+
 
 **85. How would you detect and handle poison messages without blocking normal processing?**
 
@@ -4326,39 +4938,33 @@ Failed messages could then be investigated and reprocessed after the underlying 
 | Recovery after bug fix     | Republishing                  |
 | Safe reprocessing          | Idempotency                   |
 
-***
+## TOP 1681–1700
 
-## TOP 1201–1225
-
-| Nr   | Niemiecki                       | Angielski                  | Polski                            |
-|------|---------------------------------|----------------------------|-----------------------------------|
-| 1201 | sich bedanken bei (+ Dat.)      | to thank someone           | dziękować komuś                   |
-| 1202 | sich bedanken für (+ Akk.)      | to be thankful for         | dziękować za coś                  |
-| 1203 | sich verabschieden von (+ Dat.) | to say goodbye to          | żegnać się z kimś                 |
-| 1204 | sich vorstellen bei (+ Dat.)    | to introduce oneself to    | przedstawiać się komuś            |
-| 1205 | sich bewerben um (+ Akk.)       | to apply for               | ubiegać się o coś                 |
-| 1206 | sich bewerben bei (+ Dat.)      | to apply to a company      | aplikować do firmy                |
-| 1207 | sich erkundigen nach (+ Dat.)   | to inquire about           | dowiadywać się o coś              |
-| 1208 | sich informieren über (+ Akk.)  | to get information about   | zasięgać informacji o czymś       |
-| 1209 | sich einigen auf (+ Akk.)       | to agree on                | uzgadniać coś                     |
-| 1210 | sich einigen mit (+ Dat.)       | to reach an agreement with | porozumiewać się z kimś           |
-| 1211 | sich streiten mit (+ Dat.)      | to argue with              | kłócić się z kimś                 |
-| 1212 | sich streiten um (+ Akk.)       | to argue over              | kłócić się o coś                  |
-| 1213 | sich verlieben in (+ Akk.)      | to fall in love with       | zakochiwać się w kimś             |
-| 1214 | sich trennen von (+ Dat.)       | to separate from           | rozstawać się z kimś              |
-| 1215 | sich treffen mit (+ Dat.)       | to meet with               | spotykać się z kimś               |
-| 1216 | sich verabreden mit (+ Dat.)    | to arrange to meet with    | umawiać się z kimś                |
-| 1217 | sich unterhalten über (+ Akk.)  | to talk about              | rozmawiać o czymś                 |
-| 1218 | sich austauschen mit (+ Dat.)   | to exchange ideas with     | wymieniać się informacjami z kimś |
-| 1219 | sich entschließen zu (+ Dat.)   | to resolve to              | decydować się na coś              |
-| 1220 | sich entschuldigen für (+ Akk.) | to apologize for           | przepraszać za coś                |
-| 1221 | sich schämen für (+ Akk.)       | to be ashamed of           | wstydzić się czegoś               |
-| 1222 | sich fürchten vor (+ Dat.)      | to be afraid of            | bać się czegoś                    |
-| 1223 | sich sorgen um (+ Akk.)         | to worry about             | martwić się o kogoś / coś         |
-| 1224 | sich sehnen nach (+ Dat.)       | to long for                | tęsknić za czymś / kimś           |
-| 1225 | sich verlassen auf (+ Akk.)     | to rely on                 | polegać na kimś / czymś           |
+| Nr   | Niemiecki                | Angielski                           | Polski                          |
+|------|--------------------------|-------------------------------------|---------------------------------|
+| 1681 | die Integration          | integration                         | integracja                      |
+| 1682 | die Migration            | migration                           | migracja                        |
+| 1683 | die Einwanderung         | immigration                         | imigracja                       |
+| 1684 | die Auswanderung         | emigration                          | emigracja                       |
+| 1685 | der Flüchtling           | refugee                             | uchodźca                        |
+| 1686 | die Armut                | poverty                             | ubóstwo / bieda                 |
+| 1687 | die Ungleichheit         | inequality                          | nierówność                      |
+| 1688 | die Diskriminierung      | discrimination                      | dyskryminacja                   |
+| 1689 | die Toleranz             | tolerance                           | tolerancja                      |
+| 1690 | die Solidarität          | solidarity                          | solidarność                     |
+| 1691 | das Ehrenamt             | voluntary position / volunteer work | funkcja społeczna / wolontariat |
+| 1692 | die Spende               | donation                            | darowizna / datek               |
+| 1693 | die Polizei              | police                              | policja                         |
+| 1694 | die Feuerwehr            | fire brigade / fire department      | straż pożarna                   |
+| 1695 | genehmigen               | to approve / to authorize           | zatwierdzać / zezwalać          |
+| 1696 | unterschreiben           | to sign                             | podpisywać                      |
+| 1697 | beglaubigen              | to certify / to authenticate        | uwierzytelniać / poświadczać    |
+| 1698 | verurteilen              | to convict / to condemn             | skazywać / potępiać             |
+| 1699 | verstoßen gegen (+ Akk.) | to violate / to infringe            | naruszać / łamać przepisy       |
+| 1700 | gewährleisten            | to ensure / to guarantee            | zapewniać / gwarantować         |
 
 ***
+
 
 ## Field 4.3 — Ordering, Throughput & Scaling.
 
@@ -4368,7 +4974,7 @@ Pub/Sub supports message ordering through ordering keys. Messages published with
 are delivered in the order Pub/Sub receives them when message is enabled on the subscription.
 
 Ordering is not guaranteed across different keys. It introduces throughput limitations, potential head-of-line blocking
-and reduced parallelism. Therefore, I would enable ordering only when required by business logic. 
+and reduced parallelism. Therefore, I would enable ordering only when required by business logic.
 
 | Exam keyword                              | Think of                       |
 |-------------------------------------------|--------------------------------|
@@ -4385,39 +4991,33 @@ and reduced parallelism. Therefore, I would enable ordering only when required b
 
 > Key exam takeaway: Enable ordering at the business entity level, not globally, to preserve parallelism and scalability.
 
-***
+## TOP 1701–1720
 
-## TOP 1226–1250
-
-| Nr   | Niemiecki                        | Angielski                    | Polski                                     |
-|------|----------------------------------|------------------------------|--------------------------------------------|
-| 1226 | sich anpassen an (+ Akk.)        | to adapt to                  | dostosowywać się do czegoś                 |
-| 1227 | sich vorbereiten auf (+ Akk.)    | to prepare for               | przygotowywać się do czegoś                |
-| 1228 | sich konzentrieren auf (+ Akk.)  | to focus on                  | koncentrować się na czymś                  |
-| 1229 | sich spezialisieren auf (+ Akk.) | to specialize in             | specjalizować się w czymś                  |
-| 1230 | sich gewöhnen an (+ Akk.)        | to get used to               | przyzwyczajać się do czegoś                |
-| 1231 | sich bemühen um (+ Akk.)         | to make an effort to obtain  | starać się o coś                           |
-| 1232 | sich kümmern um (+ Akk.)         | to take care of              | zajmować się kimś / czymś                  |
-| 1233 | sich beschäftigen mit (+ Dat.)   | to deal with                 | zajmować się czymś                         |
-| 1234 | sich beteiligen an (+ Dat.)      | to take part in              | brać udział w czymś                        |
-| 1235 | sich engagieren für (+ Akk.)     | to be committed to           | angażować się na rzecz czegoś              |
-| 1236 | sich einsetzen für (+ Akk.)      | to advocate for / to support | działać na rzecz czegoś                    |
-| 1237 | sich entscheiden für (+ Akk.)    | to decide in favor of        | decydować się na coś                       |
-| 1238 | sich entscheiden gegen (+ Akk.)  | to decide against            | decydować się przeciwko czemuś             |
-| 1239 | sich interessieren für (+ Akk.)  | to be interested in          | interesować się czymś                      |
-| 1240 | sich beziehen auf (+ Akk.)       | to refer to                  | odnosić się do czegoś                      |
-| 1241 | sich beschränken auf (+ Akk.)    | to limit oneself to          | ograniczać się do czegoś                   |
-| 1242 | sich orientieren an (+ Dat.)     | to use as a guide            | kierować się czymś / wzorować się na czymś |
-| 1243 | sich richten nach (+ Dat.)       | to follow / to be guided by  | stosować się do czegoś                     |
-| 1244 | sich unterscheiden von (+ Dat.)  | to differ from               | różnić się od czegoś                       |
-| 1245 | sich eignen für (+ Akk.)         | to be suitable for           | nadawać się do czegoś                      |
-| 1246 | sich lohnen                      | to be worthwhile             | opłacać się / być wartym zachodu           |
-| 1247 | sich verbessern                  | to improve                   | poprawiać się                              |
-| 1248 | sich verschlechtern              | to deteriorate               | pogarszać się                              |
-| 1249 | sich entwickeln                  | to develop                   | rozwijać się                               |
-| 1250 | sich verändern                   | to change                    | zmieniać się                               |
+| Nr   | Niemiecki            | Angielski                  | Polski                |
+|------|----------------------|----------------------------|-----------------------|
+| 1701 | die Kultur           | culture                    | kultura               |
+| 1702 | die Kunst            | art                        | sztuka                |
+| 1703 | der Künstler         | artist                     | artysta               |
+| 1704 | das Kunstwerk        | work of art                | dzieło sztuki         |
+| 1705 | das Museum           | museum                     | muzeum                |
+| 1706 | die Galerie          | gallery                    | galeria               |
+| 1707 | die Ausstellung      | exhibition                 | wystawa               |
+| 1708 | das Gemälde          | painting                   | obraz / malowidło     |
+| 1709 | die Zeichnung        | drawing                    | rysunek               |
+| 1710 | die Skulptur         | sculpture                  | rzeźba                |
+| 1711 | die Architektur      | architecture               | architektura          |
+| 1712 | das Denkmal          | monument / memorial        | pomnik / zabytek      |
+| 1713 | die Sehenswürdigkeit | tourist attraction / sight | atrakcja turystyczna  |
+| 1714 | die Geschichte       | history / story            | historia / opowieść   |
+| 1715 | die Tradition        | tradition                  | tradycja              |
+| 1716 | der Brauch           | custom                     | zwyczaj / obyczaj     |
+| 1717 | das Kulturerbe       | cultural heritage          | dziedzictwo kulturowe |
+| 1718 | die Epoche           | era / epoch                | epoka                 |
+| 1719 | der Stil             | style                      | styl                  |
+| 1720 | die Kreativität      | creativity                 | kreatywność           |
 
 ***
+
 
 **87. How would you scale a Java Pub/Sub consumer to process millions of messages per day?**
 
@@ -4449,39 +5049,33 @@ sufficient capacity. Consumers should also support idempotent processing.
 | Duplicate processing              | Idempotency         |
 | Partition and offset management   | Kafka, not Pub/Sub  |
 
-***
+## TOP 1721–1740
 
-## TOP 1251–1275
-
-| Nr   | Niemiecki                | Angielski                      | Polski                         |
-|------|--------------------------|--------------------------------|--------------------------------|
-| 1251 | warten auf (+ Akk.)      | to wait for                    | czekać na kogoś / coś          |
-| 1252 | hoffen auf (+ Akk.)      | to hope for                    | mieć nadzieję na coś           |
-| 1253 | denken an (+ Akk.)       | to think of                    | myśleć o kimś / czymś          |
-| 1254 | nachdenken über (+ Akk.) | to think about / to reflect on | zastanawiać się nad czymś      |
-| 1255 | glauben an (+ Akk.)      | to believe in                  | wierzyć w coś / kogoś          |
-| 1256 | träumen von (+ Dat.)     | to dream of / about            | marzyć o czymś / śnić o czymś  |
-| 1257 | sprechen mit (+ Dat.)    | to speak with                  | rozmawiać z kimś               |
-| 1258 | sprechen über (+ Akk.)   | to speak about                 | rozmawiać o czymś              |
-| 1259 | erzählen von (+ Dat.)    | to tell about                  | opowiadać o czymś              |
-| 1260 | berichten über (+ Akk.)  | to report on                   | relacjonować coś               |
-| 1261 | fragen nach (+ Dat.)     | to ask about / for             | pytać o coś                    |
-| 1262 | bitten um (+ Akk.)       | to ask for / to request        | prosić o coś                   |
-| 1263 | antworten auf (+ Akk.)   | to respond to                  | odpowiadać na coś              |
-| 1264 | reagieren auf (+ Akk.)   | to react to                    | reagować na coś                |
-| 1265 | achten auf (+ Akk.)      | to pay attention to            | zwracać uwagę na coś           |
-| 1266 | aufpassen auf (+ Akk.)   | to look after / to watch       | uważać na coś / pilnować kogoś |
-| 1267 | verzichten auf (+ Akk.)  | to do without / to give up     | rezygnować z czegoś            |
-| 1268 | bestehen auf (+ Dat.)    | to insist on                   | nalegać na coś                 |
-| 1269 | bestehen aus (+ Dat.)    | to consist of                  | składać się z czegoś           |
-| 1270 | abhängen von (+ Dat.)    | to depend on                   | zależeć od czegoś              |
-| 1271 | gehören zu (+ Dat.)      | to belong to                   | należeć do czegoś              |
-| 1272 | passen zu (+ Dat.)       | to match / to suit             | pasować do czegoś              |
-| 1273 | führen zu (+ Dat.)       | to lead to                     | prowadzić do czegoś            |
-| 1274 | beitragen zu (+ Dat.)    | to contribute to               | przyczyniać się do czegoś      |
-| 1275 | verfügen über (+ Akk.)   | to have at one's disposal      | dysponować czymś               |
+| Nr   | Niemiecki       | Angielski             | Polski                    |
+|------|-----------------|-----------------------|---------------------------|
+| 1721 | die Fantasie    | imagination / fantasy | wyobraźnia / fantazja     |
+| 1722 | die Inspiration | inspiration           | inspiracja                |
+| 1723 | malen           | to paint              | malować                   |
+| 1724 | zeichnen        | to draw               | rysować                   |
+| 1725 | gestalten       | to design / to shape  | projektować / kształtować |
+| 1726 | die Musik       | music                 | muzyka                    |
+| 1727 | das Lied        | song                  | piosenka / pieśń          |
+| 1728 | die Melodie     | melody                | melodia                   |
+| 1729 | der Rhythmus    | rhythm                | rytm                      |
+| 1730 | der Ton         | tone / sound          | ton / dźwięk              |
+| 1731 | der Klang       | sound / resonance     | brzmienie                 |
+| 1732 | das Instrument  | instrument            | instrument                |
+| 1733 | die Gitarre     | guitar                | gitara                    |
+| 1734 | das Klavier     | piano                 | fortepian / pianino       |
+| 1735 | die Geige       | violin                | skrzypce                  |
+| 1736 | das Schlagzeug  | drum kit / drums      | perkusja                  |
+| 1737 | der Sänger      | singer                | piosenkarz / wokalista    |
+| 1738 | der Musiker     | musician              | muzyk                     |
+| 1739 | der Komponist   | composer              | kompozytor                |
+| 1740 | das Orchester   | orchestra             | orkiestra                 |
 
 ***
+
 
 **88. What is backpressure, and how can it be managed in an event-driven application?**
 
@@ -4490,8 +5084,8 @@ Backpressure is a mechanism that regulates message consumption when incoming tra
 In Pub/Sub, I would implement backpressure using subscriber flow control, bounded processing concurrency and backlog-based
 autoscaling.
 
-Unprocessed messages remain buffered in Pub/Sub within the retention period. I would also use circuit breakers and 
-exponential backoff to protect unhealthy downstream dependency. 
+Unprocessed messages remain buffered in Pub/Sub within the retention period. I would also use circuit breakers and
+exponential backoff to protect unhealthy downstream dependency.
 
 | Exam keyword                     | Think of                          |
 |----------------------------------|-----------------------------------|
@@ -4507,43 +5101,37 @@ exponential backoff to protect unhealthy downstream dependency.
 
 > Key exam takeaway: Backpressure protects consumers from overload, but it does not solve a sustained throughput mismatch.
 
-***
+## TOP 1741–1760
 
-## TOP 1276–1300
-
-| Nr   | Niemiecki                   | Angielski                 | Polski                                   |
-|------|-----------------------------|---------------------------|------------------------------------------|
-| 1276 | teilnehmen an (+ Dat.)      | to participate in         | uczestniczyć w czymś                     |
-| 1277 | arbeiten an (+ Dat.)        | to work on                | pracować nad czymś                       |
-| 1278 | arbeiten für (+ Akk.)       | to work for               | pracować dla kogoś                       |
-| 1279 | beginnen mit (+ Dat.)       | to begin with             | zaczynać od czegoś                       |
-| 1280 | aufhören mit (+ Dat.)       | to stop doing             | przestawać coś robić                     |
-| 1281 | rechnen mit (+ Dat.)        | to expect / to count on   | liczyć się z czymś / spodziewać się      |
-| 1282 | kämpfen für (+ Akk.)        | to fight for              | walczyć o coś / w obronie czegoś         |
-| 1283 | kämpfen gegen (+ Akk.)      | to fight against          | walczyć przeciwko czemuś                 |
-| 1284 | kämpfen um (+ Akk.)         | to struggle for           | walczyć o zdobycie czegoś                |
-| 1285 | leiden an (+ Dat.)          | to suffer from an illness | cierpieć na chorobę                      |
-| 1286 | leiden unter (+ Dat.)       | to suffer from            | cierpieć z powodu czegoś                 |
-| 1287 | warnen vor (+ Dat.)         | to warn against           | ostrzegać przed czymś                    |
-| 1288 | schützen vor (+ Dat.)       | to protect against        | chronić przed czymś                      |
-| 1289 | hindern an (+ Dat.)         | to prevent from           | przeszkadzać w czymś / uniemożliwiać coś |
-| 1290 | überzeugen von (+ Dat.)     | to convince of            | przekonywać do czegoś                    |
-| 1291 | zweifeln an (+ Dat.)        | to doubt                  | wątpić w coś                             |
-| 1292 | vertrauen auf (+ Akk.)      | to trust / to rely on     | ufać / polegać na czymś                  |
-| 1293 | protestieren gegen (+ Akk.) | to protest against        | protestować przeciwko czemuś             |
-| 1294 | abstimmen über (+ Akk.)     | to vote on                | głosować nad czymś                       |
-| 1295 | diskutieren über (+ Akk.)   | to discuss                | dyskutować o czymś                       |
-| 1296 | verhandeln mit (+ Dat.)     | to negotiate with         | negocjować z kimś                        |
-| 1297 | profitieren von (+ Dat.)    | to benefit from           | korzystać z czegoś                       |
-| 1298 | investieren in (+ Akk.)     | to invest in              | inwestować w coś                         |
-| 1299 | basieren auf (+ Dat.)       | to be based on            | opierać się na czymś                     |
-| 1300 | sich handeln um (+ Akk.)    | to be about / to concern  | chodzić o coś (es handelt sich um)       |
+| Nr   | Niemiecki          | Angielski                | Polski             |
+|------|--------------------|--------------------------|--------------------|
+| 1741 | der Chor           | choir                    | chór               |
+| 1742 | die Band           | band                     | zespół muzyczny    |
+| 1743 | das Konzert        | concert                  | koncert            |
+| 1744 | das Festival       | festival                 | festiwal           |
+| 1745 | die Bühne          | stage                    | scena              |
+| 1746 | das Publikum       | audience                 | publiczność        |
+| 1747 | der Auftritt       | performance / appearance | występ             |
+| 1748 | der Applaus        | applause                 | oklaski            |
+| 1749 | singen             | to sing                  | śpiewać            |
+| 1750 | komponieren        | to compose               | komponować         |
+| 1751 | das Kino           | cinema / movie theater   | kino               |
+| 1752 | der Film           | film / movie             | film               |
+| 1753 | die Serie          | series                   | serial / seria     |
+| 1754 | die Folgeepisode   | subsequent episode       | kolejny odcinek    |
+| 1755 | die Staffel        | season                   | sezon serialu      |
+| 1756 | der Schauspieler   | actor                    | aktor              |
+| 1757 | die Schauspielerin | actress                  | aktorka            |
+| 1758 | der Regisseur      | director                 | reżyser            |
+| 1759 | das Drehbuch       | screenplay / script      | scenariusz filmowy |
+| 1760 | die Handlung       | plot / action            | fabuła / akcja     |
 
 ***
+
 
 **89. How would you monitor subscription backlog and processing latency?**
 
-I would use Cloud Monitoring to track subscription backlog size, the oldest unacknowledged message age, acknowledgment 
+I would use Cloud Monitoring to track subscription backlog size, the oldest unacknowledged message age, acknowledgment
 throughput and expired acknowledgment deadlines.
 
 I would configure alerts based on processing latency requirements and use backlog metrics to drive consumer autoscaling.
@@ -4587,50 +5175,44 @@ Additionally, I would instrument the Java application to measure actual message 
 > Key exam takeaway: Monitor both backlog size and message age. Backlog size indicates workload accumulation, while message
 age indicates how long messages have remained unprocessed.
 
-***
+## TOP 1761–1780
 
-## TOP 1301–1325
-
-| Nr   | Niemiecki       | Angielski                          | Polski                |
-|------|-----------------|------------------------------------|-----------------------|
-| 1301 | die Bank        | bank                               | bank                  |
-| 1302 | das Bankkonto   | bank account                       | konto bankowe         |
-| 1303 | das Girokonto   | current account / checking account | rachunek bieżący      |
-| 1304 | das Sparkonto   | savings account                    | konto oszczędnościowe |
-| 1305 | der Kontostand  | account balance                    | saldo konta           |
-| 1306 | die Kontonummer | account number                     | numer konta           |
-| 1307 | die Überweisung | bank transfer                      | przelew bankowy       |
-| 1308 | die Einzahlung  | deposit                            | wpłata                |
-| 1309 | die Auszahlung  | withdrawal / payout                | wypłata               |
-| 1310 | der Geldautomat | ATM / cash machine                 | bankomat              |
-| 1311 | die Kreditkarte | credit card                        | karta kredytowa       |
-| 1312 | die Debitkarte  | debit card                         | karta debetowa        |
-| 1313 | die Währung     | currency                           | waluta                |
-| 1314 | der Wechselkurs | exchange rate                      | kurs wymiany walut    |
-| 1315 | die Gebühr      | fee / charge                       | opłata / prowizja     |
-| 1316 | der Kredit      | loan / credit                      | kredyt                |
-| 1317 | das Darlehen    | loan                               | pożyczka              |
-| 1318 | die Hypothek    | mortgage                           | hipoteka              |
-| 1319 | der Zins        | interest                           | odsetki               |
-| 1320 | der Zinssatz    | interest rate                      | stopa procentowa      |
-| 1321 | die Rate        | installment                        | rata                  |
-| 1322 | die Schuld      | debt / guilt                       | dług / wina           |
-| 1323 | der Schuldner   | debtor                             | dłużnik               |
-| 1324 | der Gläubiger   | creditor                           | wierzyciel            |
-| 1325 | die Rückzahlung | repayment                          | spłata / zwrot        |
+| Nr   | Niemiecki            | Angielski                 | Polski                    |
+|------|----------------------|---------------------------|---------------------------|
+| 1761 | die Szene            | scene                     | scena                     |
+| 1762 | die Rolle            | role                      | rola                      |
+| 1763 | die Hauptfigur       | main character            | główna postać             |
+| 1764 | die Komödie          | comedy                    | komedia                   |
+| 1765 | das Drama            | drama                     | dramat                    |
+| 1766 | der Krimi            | crime story / crime film  | kryminał                  |
+| 1767 | der Dokumentarfilm   | documentary film          | film dokumentalny         |
+| 1768 | der Zeichentrickfilm | animated cartoon          | film rysunkowy            |
+| 1769 | der Untertitel       | subtitle                  | napis / napis dialogowy   |
+| 1770 | die Synchronisation  | dubbing / synchronization | dubbing / synchronizacja  |
+| 1771 | die Premiere         | premiere                  | premiera                  |
+| 1772 | die Vorstellung      | performance / screening   | przedstawienie / seans    |
+| 1773 | das Theater          | theater                   | teatr                     |
+| 1774 | die Eintrittskarte   | admission ticket          | bilet wstępu              |
+| 1775 | auftreten            | to perform / to appear    | występować / pojawiać się |
+| 1776 | die Literatur        | literature                | literatura                |
+| 1777 | der Schriftsteller   | writer / author           | pisarz                    |
+| 1778 | der Autor            | author                    | autor                     |
+| 1779 | der Roman            | novel                     | powieść                   |
+| 1780 | das Gedicht          | poem                      | wiersz                    |
 
 ***
 
-**90. What is the difference between at-least-once delivery and exactly-once delivery, and what are the practical limitations 
+
+**90. What is the difference between at-least-once delivery and exactly-once delivery, and what are the practical limitations
 of exactly-once processing?**
 
 Pub/Sub provides at-least-once delivery by default, meaning messages may be delivered multiple times.
 
-Exactly-once delivery is available for pull subscriptions and prevents redelivery after successful acknowledgment within 
+Exactly-once delivery is available for pull subscriptions and prevents redelivery after successful acknowledgment within
 a region.
 
-However, exactly-once delivery does not guarantee exactly-once business processing. I would implement consumer idempotency, 
-persistent deduplication and atomic database transactions to prevent duplicate business operations.  
+However, exactly-once delivery does not guarantee exactly-once business processing. I would implement consumer idempotency,
+persistent deduplication and atomic database transactions to prevent duplicate business operations.
 
 **Key exam cheat sheet**
 
@@ -4649,39 +5231,33 @@ persistent deduplication and atomic database transactions to prevent duplicate b
 
 > Key exam takeaway: Exactly-once delivery != exactly-once processing.
 
-***
+## TOP 1781–1800
 
-## TOP 1326–1350
-
-| Nr   | Niemiecki           | Angielski                     | Polski                                   |
-|------|---------------------|-------------------------------|------------------------------------------|
-| 1326 | das Einkommen       | income                        | dochód                                   |
-| 1327 | die Einnahme        | revenue / receipt             | wpływ / przychód                         |
-| 1328 | die Ausgabe         | expenditure / expense         | wydatek                                  |
-| 1329 | die Kosten          | costs                         | koszty                                   |
-| 1330 | das Budget          | budget                        | budżet                                   |
-| 1331 | das Vermögen        | wealth / assets               | majątek                                  |
-| 1332 | das Kapital         | capital                       | kapitał                                  |
-| 1333 | die Ersparnisse     | savings                       | oszczędności                             |
-| 1334 | der Gewinn          | profit                        | zysk                                     |
-| 1335 | der Verlust         | loss                          | strata                                   |
-| 1336 | der Umsatz          | turnover / revenue            | obrót / przychód ze sprzedaży            |
-| 1337 | der Ertrag          | return / yield                | dochód / uzysk                           |
-| 1338 | die Rendite         | rate of return / yield        | stopa zwrotu / rentowność                |
-| 1339 | die Marge           | margin                        | marża                                    |
-| 1340 | die Bilanz          | balance sheet                 | bilans                                   |
-| 1341 | die Buchhaltung     | accounting / bookkeeping      | księgowość                               |
-| 1342 | die Liquidität      | liquidity                     | płynność finansowa                       |
-| 1343 | die Finanzierung    | financing                     | finansowanie                             |
-| 1344 | die Zahlung         | payment                       | płatność                                 |
-| 1345 | die Anzahlung       | down payment / deposit        | zaliczka / wpłata początkowa             |
-| 1346 | die Quittung        | receipt                       | pokwitowanie                             |
-| 1347 | der Beleg           | receipt / supporting document | dowód księgowy / dokument potwierdzający |
-| 1348 | die Forderung       | receivable / claim            | należność / roszczenie                   |
-| 1349 | die Verbindlichkeit | liability / obligation        | zobowiązanie                             |
-| 1350 | die Insolvenz       | insolvency                    | niewypłacalność                          |
+| Nr   | Niemiecki            | Angielski                    | Polski                  |
+|------|----------------------|------------------------------|-------------------------|
+| 1781 | das Märchen          | fairy tale                   | baśń / bajka            |
+| 1782 | das Kapitel          | chapter                      | rozdział                |
+| 1783 | der Verlag           | publishing house             | wydawnictwo             |
+| 1784 | die Veröffentlichung | publication / release        | publikacja / wydanie    |
+| 1785 | die Zeitung          | newspaper                    | gazeta                  |
+| 1786 | die Zeitschrift      | magazine / journal           | czasopismo              |
+| 1787 | der Artikel          | article                      | artykuł                 |
+| 1788 | die Überschrift      | headline / heading           | nagłówek                |
+| 1789 | der Journalist       | journalist                   | dziennikarz             |
+| 1790 | der Bericht          | report                       | raport / relacja        |
+| 1791 | das Interview        | interview                    | wywiad                  |
+| 1792 | die Presse           | press                        | prasa                   |
+| 1793 | die Medien           | media                        | media                   |
+| 1794 | das Fernsehen        | television                   | telewizja               |
+| 1795 | das Radio            | radio                        | radio                   |
+| 1796 | die Sendung          | broadcast / show             | audycja / program       |
+| 1797 | die Unterhaltung     | entertainment / conversation | rozrywka / rozmowa      |
+| 1798 | die Freizeit         | leisure / free time          | czas wolny              |
+| 1799 | das Hobby            | hobby                        | hobby / zainteresowanie |
+| 1800 | veröffentlichen      | to publish / to release      | publikować / wydawać    |
 
 ***
+
 
 **91. When would you choose Cloud Tasks instead of Pub/Sub?**
 
@@ -4713,46 +5289,40 @@ Both services are fully managed and require idempotent processing.
 > Key exam takeaway: Cloud Tasks is for executing commands; Pub/Sub is for distributing events. Choose based on communication
 semantics, not infrastructure complexity.
 
-***
+## TOP 1801–1820
 
-## TOP 1351–1375
-
-| Nr   | Niemiecki                | Angielski                            | Polski                       |
-|------|--------------------------|--------------------------------------|------------------------------|
-| 1351 | die Wirtschaft           | economy                              | gospodarka                   |
-| 1352 | die Volkswirtschaft      | national economy                     | gospodarka narodowa          |
-| 1353 | die Konjunktur           | economic conditions / business cycle | koniunktura gospodarcza      |
-| 1354 | die Rezession            | recession                            | recesja                      |
-| 1355 | die Inflation            | inflation                            | inflacja                     |
-| 1356 | die Deflation            | deflation                            | deflacja                     |
-| 1357 | das Wirtschaftswachstum  | economic growth                      | wzrost gospodarczy           |
-| 1358 | das Bruttoinlandsprodukt | gross domestic product (GDP)         | produkt krajowy brutto (PKB) |
-| 1359 | die Nachfrage            | demand                               | popyt                        |
-| 1360 | die Kaufkraft            | purchasing power                     | siła nabywcza                |
-| 1361 | der Konsum               | consumption                          | konsumpcja                   |
-| 1362 | die Produktion           | production                           | produkcja                    |
-| 1363 | der Handel               | trade / commerce                     | handel                       |
-| 1364 | der Export               | export                               | eksport                      |
-| 1365 | der Import               | import                               | import                       |
-| 1366 | die Arbeitslosigkeit     | unemployment                         | bezrobocie                   |
-| 1367 | der Arbeitsmarkt         | labor market                         | rynek pracy                  |
-| 1368 | die Steuer               | tax                                  | podatek                      |
-| 1369 | die Einkommensteuer      | income tax                           | podatek dochodowy            |
-| 1370 | die Mehrwertsteuer       | value-added tax (VAT)                | podatek VAT                  |
-| 1371 | die Steuererklärung      | tax return                           | deklaracja podatkowa         |
-| 1372 | das Finanzamt            | tax office                           | urząd skarbowy               |
-| 1373 | der Steuerzahler         | taxpayer                             | podatnik                     |
-| 1374 | die Versicherung         | insurance                            | ubezpieczenie                |
-| 1375 | der Versicherungsbeitrag | insurance contribution / premium     | składka ubezpieczeniowa      |
+| Nr   | Niemiecki              | Angielski                         | Polski                                      |
+|------|------------------------|-----------------------------------|---------------------------------------------|
+| 1801 | berücksichtigen lassen | to allow to be taken into account | pozwalać na uwzględnienie                   |
+| 1802 | begründen              | to justify / to give reasons      | uzasadniać                                  |
+| 1803 | erläutern              | to explain / to elaborate         | objaśniać / wyjaśniać szczegółowo           |
+| 1804 | verdeutlichen          | to clarify / to illustrate        | unaoczniać / wyjaśniać                      |
+| 1805 | betonen                | to emphasize                      | podkreślać                                  |
+| 1806 | hervorheben            | to highlight / to emphasize       | uwydatniać / wyróżniać                      |
+| 1807 | erwähnen               | to mention                        | wspominać                                   |
+| 1808 | hinweisen              | to point out / to indicate        | wskazywać / zwracać uwagę                   |
+| 1809 | feststellen            | to establish / to determine       | stwierdzać / ustalać                        |
+| 1810 | feststellen lassen     | to have something determined      | zlecać ustalenie czegoś                     |
+| 1811 | nachweisen             | to demonstrate / to prove         | wykazywać / udowadniać                      |
+| 1812 | widerlegen             | to refute / to disprove           | obalać / podważać                           |
+| 1813 | hinterfragen           | to question critically            | kwestionować / poddawać krytycznej analizie |
+| 1814 | bezwecken              | to aim at / to intend             | mieć na celu                                |
+| 1815 | befürworten            | to support / to advocate          | popierać / opowiadać się za                 |
+| 1816 | einwenden              | to object / to raise an objection | zgłaszać zastrzeżenie                       |
+| 1817 | einräumen              | to concede / to admit             | przyznawać / dopuszczać                     |
+| 1818 | zugeben                | to admit / to acknowledge         | przyznawać się / przyznawać                 |
+| 1819 | bestreiten             | to deny / to dispute              | zaprzeczać / kwestionować                   |
+| 1820 | voraussetzen           | to presuppose / to require        | zakładać / wymagać                          |
 
 ***
+
 
 **92. What is Eventarc, and how does it simplify event routing?**
 
-Eventarc is a fully managed event routing service that connects event producers to destinations such as Cloud Run and 
+Eventarc is a fully managed event routing service that connects event producers to destinations such as Cloud Run and
 Workflows.
 
-It simplifies event-driven architectures by providing managed event delivery, filtering, authentication and standardized 
+It simplifies event-driven architectures by providing managed event delivery, filtering, authentication and standardized
 CloudEvents without requiring custom integration infrastructure.
 
 **Key exam cheat sheet**
@@ -4772,39 +5342,33 @@ CloudEvents without requiring custom integration infrastructure.
 > Key exam takeaway: Pub/Sub distributes messages; Eventarc connects event sources to destinations through managed triggers
 and routing.
 
-***
+## TOP 1821–1840
 
-## TOP 1376–1400
-
-| Nr   | Niemiecki                  | Angielski                        | Polski                             |
-|------|----------------------------|----------------------------------|------------------------------------|
-| 1376 | die Investition            | investment                       | inwestycja                         |
-| 1377 | der Anleger                | investor                         | inwestor                           |
-| 1378 | die Aktie                  | share / stock                    | akcja                              |
-| 1379 | die Anleihe                | bond                             | obligacja                          |
-| 1380 | das Wertpapier             | security                         | papier wartościowy                 |
-| 1381 | die Börse                  | stock exchange                   | giełda                             |
-| 1382 | der Aktienkurs             | share price / stock price        | kurs akcji                         |
-| 1383 | die Dividende              | dividend                         | dywidenda                          |
-| 1384 | der Investmentfonds        | investment fund                  | fundusz inwestycyjny               |
-| 1385 | der Indexfonds             | index fund                       | fundusz indeksowy                  |
-| 1386 | der börsengehandelte Fonds | exchange-traded fund (ETF)       | fundusz notowany na giełdzie (ETF) |
-| 1387 | das Portfolio              | portfolio                        | portfel inwestycyjny               |
-| 1388 | das Wertpapierdepot        | securities account               | rachunek maklerski                 |
-| 1389 | der Rohstoff               | commodity / raw material         | surowiec                           |
-| 1390 | die Kryptowährung          | cryptocurrency                   | kryptowaluta                       |
-| 1391 | die Volatilität            | volatility                       | zmienność                          |
-| 1392 | die Diversifikation        | diversification                  | dywersyfikacja                     |
-| 1393 | überweisen                 | to transfer money                | przelewać pieniądze                |
-| 1394 | einzahlen                  | to deposit / to pay in           | wpłacać                            |
-| 1395 | abheben                    | to withdraw money / to take off  | wypłacać pieniądze / startować     |
-| 1396 | zurückzahlen               | to repay                         | spłacać / zwracać pieniądze        |
-| 1397 | anlegen                    | to invest money                  | lokować pieniądze / inwestować     |
-| 1398 | finanzieren                | to finance                       | finansować                         |
-| 1399 | besteuern                  | to tax                           | opodatkowywać                      |
-| 1400 | kalkulieren                | to calculate / to estimate costs | kalkulować / szacować koszty       |
+| Nr   | Niemiecki     | Angielski                    | Polski                                 |
+|------|---------------|------------------------------|----------------------------------------|
+| 1821 | folgern       | to infer / to conclude       | wnioskować                             |
+| 1822 | ableiten      | to derive / to deduce        | wyprowadzać / wnioskować               |
+| 1823 | einschließen  | to include / to enclose      | obejmować / zawierać                   |
+| 1824 | ausschließen  | to exclude / to rule out     | wykluczać                              |
+| 1825 | rechtfertigen | to justify                   | usprawiedliwiać / uzasadniać           |
+| 1826 | bewältigen    | to cope with / to overcome   | radzić sobie z / przezwyciężać         |
+| 1827 | überwinden    | to overcome                  | pokonywać / przezwyciężać              |
+| 1828 | meistern      | to master / to cope with     | opanowywać / radzić sobie              |
+| 1829 | anstreben     | to strive for / to pursue    | dążyć do czegoś                        |
+| 1830 | erzielen      | to achieve / to obtain       | osiągać / uzyskiwać                    |
+| 1831 | fördern       | to promote / to foster       | wspierać / wspomagać rozwój            |
+| 1832 | fordern       | to demand / to challenge     | żądać / stawiać wymagania              |
+| 1833 | auffordern    | to request / to urge         | wzywać / nakłaniać                     |
+| 1834 | vermitteln    | to convey / to mediate       | przekazywać / pośredniczyć             |
+| 1835 | erwerben      | to acquire / to obtain       | nabywać / zdobywać                     |
+| 1836 | aneignen      | to acquire / to appropriate  | przyswajać sobie / przywłaszczać sobie |
+| 1837 | erweitern     | to expand / to extend        | rozszerzać / poszerzać                 |
+| 1838 | vertiefen     | to deepen                    | pogłębiać                              |
+| 1839 | verstärken    | to strengthen / to intensify | wzmacniać / nasilać                    |
+| 1840 | verringern    | to decrease / to reduce      | zmniejszać                             |
 
 ***
+
 
 **93. What is the purpose of Google Cloud Workflows, and how does it differ from application-level orchestration?**
 
@@ -4826,41 +5390,35 @@ Business logic remains within individual services, while Workflows coordinates t
 | Continuous integration               | Cloud Build  |
 | Continuous delivery                  | Cloud Deploy |
 
-> Key exam takeaway: Workflows coordinates services, Pub/Sub distributes events, and Eventarc routes events. 
+> Key exam takeaway: Workflows coordinates services, Pub/Sub distributes events, and Eventarc routes events.
+
+## TOP 1841–1860
+
+| Nr   | Niemiecki            | Angielski                           | Polski                                |
+|------|----------------------|-------------------------------------|---------------------------------------|
+| 1841 | beschleunigen        | to accelerate                       | przyspieszać                          |
+| 1842 | verzögern            | to delay                            | opóźniać                              |
+| 1843 | beeinträchtigen      | to impair / to adversely affect     | pogarszać / negatywnie wpływać        |
+| 1844 | gefährden            | to endanger / to jeopardize         | zagrażać / narażać                    |
+| 1845 | gewährleisten lassen | to have something ensured           | zlecać zapewnienie czegoś             |
+| 1846 | sicherstellen        | to ensure / to make sure            | zapewniać / upewniać się              |
+| 1847 | bewahren             | to preserve / to retain             | zachowywać / chronić                  |
+| 1848 | beseitigen           | to eliminate / to remove            | usuwać / eliminować                   |
+| 1849 | verzichten müssen    | to have to do without               | musieć z czegoś zrezygnować           |
+| 1850 | veranlassen          | to arrange / to cause / to initiate | zarządzać / powodować / inicjować     |
+| 1851 | anspruchsvoll        | demanding / sophisticated           | wymagający / ambitny                  |
+| 1852 | herausfordernd       | challenging                         | stanowiący wyzwanie                   |
+| 1853 | umfangreich          | extensive / comprehensive           | obszerny / rozległy                   |
+| 1854 | vielfältig           | diverse / varied                    | różnorodny                            |
+| 1855 | vielseitig           | versatile / multifaceted            | wszechstronny / wielostronny          |
+| 1856 | komplex              | complex                             | złożony / skomplikowany               |
+| 1857 | kompliziert          | complicated                         | skomplikowany                         |
+| 1858 | eindeutig            | unambiguous / clear                 | jednoznaczny                          |
+| 1859 | mehrdeutig           | ambiguous                           | wieloznaczny / niejednoznaczny        |
+| 1860 | nachvollziehbar      | comprehensible / understandable     | zrozumiały / możliwy do prześledzenia |
 
 ***
 
-## TOP 1401–1425
-
-| Nr   | Niemiecki                | Angielski                    | Polski                                 |
-|------|--------------------------|------------------------------|----------------------------------------|
-| 1401 | der Arbeitgeber          | employer                     | pracodawca                             |
-| 1402 | der Arbeitnehmer         | employee                     | pracownik                              |
-| 1403 | der Angestellte          | employee / salaried employee | pracownik etatowy                      |
-| 1404 | die Führungskraft        | manager / executive          | kadra kierownicza / osoba zarządzająca |
-| 1405 | der Geschäftsführer      | managing director            | dyrektor zarządzający                  |
-| 1406 | der Vorgesetzte          | supervisor / superior        | przełożony                             |
-| 1407 | der Unternehmer          | entrepreneur                 | przedsiębiorca                         |
-| 1408 | der Geschäftspartner     | business partner             | partner biznesowy                      |
-| 1409 | der Lieferant            | supplier                     | dostawca                               |
-| 1410 | der Auftraggeber         | client / contracting party   | zleceniodawca                          |
-| 1411 | der Auftragnehmer        | contractor                   | zleceniobiorca / wykonawca             |
-| 1412 | die Abteilung            | department                   | dział                                  |
-| 1413 | die Niederlassung        | branch office                | oddział / filia                        |
-| 1414 | der Standort             | location / business site     | lokalizacja / siedziba                 |
-| 1415 | die Belegschaft          | workforce / staff            | załoga / ogół pracowników              |
-| 1416 | das Personal             | personnel / staff            | personel                               |
-| 1417 | die Personalabteilung    | human resources department   | dział kadr / dział HR                  |
-| 1418 | die Geschäftsleitung     | executive management         | kierownictwo przedsiębiorstwa          |
-| 1419 | der Vorstand             | executive board              | zarząd                                 |
-| 1420 | der Aufsichtsrat         | supervisory board            | rada nadzorcza                         |
-| 1421 | die Hierarchie           | hierarchy                    | hierarchia                             |
-| 1422 | die Organisation         | organization                 | organizacja                            |
-| 1423 | die Unternehmensstruktur | corporate structure          | struktura przedsiębiorstwa             |
-| 1424 | die Unternehmenskultur   | corporate culture            | kultura organizacyjna                  |
-| 1425 | die Branche              | industry / business sector   | branża / sektor gospodarki             |
-
-***
 
 **94. How would you implement delayed processing or scheduled retries using Cloud Tasks?**
 
@@ -4886,39 +5444,33 @@ The target Cloud Run endpoint should implement idempotent processing because Clo
 
 > Key exam takeaway: Scheduling is configured per task, whereas retry behavior is configured per queue.
 
-***
+## TOP 1861–1880
 
-## TOP 1426–1450
-
-| Nr   | Niemiecki                | Angielski                                   | Polski                                    |
-|------|--------------------------|---------------------------------------------|-------------------------------------------|
-| 1426 | die Karriere             | career                                      | kariera                                   |
-| 1427 | die Stelle               | position / job                              | stanowisko / posada                       |
-| 1428 | die Stellenanzeige       | job advertisement                           | ogłoszenie o pracę                        |
-| 1429 | die Bewerbung            | job application                             | aplikacja / podanie o pracę               |
-| 1430 | der Bewerber             | applicant / candidate                       | kandydat                                  |
-| 1431 | der Lebenslauf           | CV / résumé                                 | życiorys zawodowy / CV                    |
-| 1432 | das Anschreiben          | cover letter                                | list motywacyjny                          |
-| 1433 | das Vorstellungsgespräch | job interview                               | rozmowa kwalifikacyjna                    |
-| 1434 | die Qualifikation        | qualification                               | kwalifikacja                              |
-| 1435 | die Berufserfahrung      | professional experience                     | doświadczenie zawodowe                    |
-| 1436 | die Weiterbildung        | further training / professional development | dokształcanie / rozwój zawodowy           |
-| 1437 | die Fortbildung          | advanced professional training              | doskonalenie zawodowe                     |
-| 1438 | das Praktikum            | internship                                  | praktyka / staż                           |
-| 1439 | die Probezeit            | probationary period                         | okres próbny                              |
-| 1440 | der Arbeitsvertrag       | employment contract                         | umowa o pracę                             |
-| 1441 | die Vollzeit             | full-time employment                        | pełny etat                                |
-| 1442 | die Teilzeit             | part-time employment                        | niepełny etat                             |
-| 1443 | die Überstunde           | overtime hour                               | nadgodzina                                |
-| 1444 | die Beförderung          | promotion                                   | awans                                     |
-| 1445 | die Gehaltserhöhung      | salary increase / pay rise                  | podwyżka wynagrodzenia                    |
-| 1446 | die Kündigung            | termination / resignation notice            | wypowiedzenie                             |
-| 1447 | die Kündigungsfrist      | notice period                               | okres wypowiedzenia                       |
-| 1448 | die Entlassung           | dismissal / layoff                          | zwolnienie z pracy                        |
-| 1449 | die Rente                | pension                                     | emerytura / renta                         |
-| 1450 | die Work-Life-Balance    | work-life balance                           | równowaga między pracą a życiem prywatnym |
+| Nr   | Niemiecki         | Angielski                       | Polski                            |
+|------|-------------------|---------------------------------|-----------------------------------|
+| 1861 | überzeugend       | convincing / persuasive         | przekonujący                      |
+| 1862 | glaubwürdig       | credible / trustworthy          | wiarygodny                        |
+| 1863 | fragwürdig        | questionable / dubious          | wątpliwy / budzący zastrzeżenia   |
+| 1864 | widersprüchlich   | contradictory / inconsistent    | sprzeczny / niespójny             |
+| 1865 | zutreffend        | accurate / applicable           | trafny / zgodny z prawdą          |
+| 1866 | angemessen        | appropriate / adequate          | odpowiedni / stosowny             |
+| 1867 | unangemessen      | inappropriate / inadequate      | nieodpowiedni / niestosowny       |
+| 1868 | erforderlich sein | to be required                  | być wymaganym                     |
+| 1869 | unvermeidlich     | inevitable / unavoidable        | nieunikniony                      |
+| 1870 | außergewöhnlich   | exceptional / extraordinary     | wyjątkowy / niezwykły             |
+| 1871 | bemerkenswert     | remarkable / noteworthy         | godny uwagi                       |
+| 1872 | erheblich         | considerable / substantial      | znaczny / istotny                 |
+| 1873 | geringfügig       | minor / negligible              | nieznaczny / niewielki            |
+| 1874 | ausschlaggebend   | decisive / determining          | rozstrzygający / decydujący       |
+| 1875 | maßgeblich        | authoritative / crucial         | miarodajny / kluczowy             |
+| 1876 | dementsprechend   | accordingly                     | odpowiednio / stosownie do tego   |
+| 1877 | demzufolge        | consequently / therefore        | w konsekwencji / w związku z tym  |
+| 1878 | folglich          | consequently / hence            | w konsekwencji / zatem            |
+| 1879 | somit             | thus / therefore                | tym samym / zatem                 |
+| 1880 | infolgedessen     | as a consequence / consequently | wskutek tego / w następstwie tego |
 
 ***
+
 
 **95. What are the differences between orchestration and choreography in distributed systems?**
 
@@ -4941,39 +5493,33 @@ In Google Cloud, I would use Workflows for orchestration and Pub/Sub or Eventarc
 | Distributed business transaction  | Saga Pattern             |
 | Undo completed business operation | Compensating transaction |
 
-***
+## TOP 1881–1900
 
-## TOP 1451–1475
-
-| Nr   | Niemiecki                | Angielski                | Polski                           |
-|------|--------------------------|--------------------------|----------------------------------|
-| 1451 | die Strategie            | strategy                 | strategia                        |
-| 1452 | das Geschäftsmodell      | business model           | model biznesowy                  |
-| 1453 | der Geschäftsplan        | business plan            | biznesplan                       |
-| 1454 | die Unternehmensführung  | corporate management     | zarządzanie przedsiębiorstwem    |
-| 1455 | das Management           | management               | zarządzanie / kierownictwo       |
-| 1456 | die Planung              | planning                 | planowanie                       |
-| 1457 | die Umsetzung            | implementation           | wdrożenie / realizacja           |
-| 1458 | die Priorität            | priority                 | priorytet                        |
-| 1459 | die Ressource            | resource                 | zasób                            |
-| 1460 | die Kapazität            | capacity                 | zdolność produkcyjna / pojemność |
-| 1461 | der Prozess              | process                  | proces                           |
-| 1462 | der Arbeitsablauf        | workflow                 | przebieg pracy                   |
-| 1463 | die Effizienz            | efficiency               | efektywność                      |
-| 1464 | die Produktivität        | productivity             | produktywność                    |
-| 1465 | die Kennzahl             | key figure / metric      | wskaźnik                         |
-| 1466 | der Meilenstein          | milestone                | kamień milowy                    |
-| 1467 | die Frist                | deadline / time limit    | termin / okres                   |
-| 1468 | die Zielsetzung          | objective / goal setting | wyznaczanie celów / założony cel |
-| 1469 | die Innovation           | innovation               | innowacja                        |
-| 1470 | die Optimierung          | optimization             | optymalizacja                    |
-| 1471 | die Digitalisierung      | digitalization           | cyfryzacja                       |
-| 1472 | die Automatisierung      | automation               | automatyzacja                    |
-| 1473 | die Nachhaltigkeit       | sustainability           | zrównoważony rozwój              |
-| 1474 | die Wettbewerbsfähigkeit | competitiveness          | konkurencyjność                  |
-| 1475 | die Wertschöpfung        | value creation           | tworzenie wartości               |
+| Nr   | Niemiecki      | Angielski                       | Polski                                    |
+|------|----------------|---------------------------------|-------------------------------------------|
+| 1881 | demnach        | accordingly / therefore         | zatem / według tego                       |
+| 1882 | hingegen       | by contrast / whereas           | natomiast / w przeciwieństwie do tego     |
+| 1883 | dennoch        | nevertheless / nonetheless      | niemniej jednak / mimo to                 |
+| 1884 | vielmehr       | rather / instead                | raczej / wręcz przeciwnie                 |
+| 1885 | andernfalls    | otherwise                       | w przeciwnym razie                        |
+| 1886 | andernorts     | elsewhere                       | gdzie indziej                             |
+| 1887 | diesbezüglich  | in this regard                  | w tym zakresie / w tej kwestii            |
+| 1888 | insofern       | insofar / to that extent        | o tyle / w tym zakresie                   |
+| 1889 | inwiefern      | to what extent / in what way    | w jakim stopniu / pod jakim względem      |
+| 1890 | gegebenenfalls | if necessary / where applicable | w razie potrzeby / ewentualnie            |
+| 1891 | gegebenenorts  | at the given location           | w danym miejscu                           |
+| 1892 | keineswegs     | by no means                     | bynajmniej / w żadnym wypadku             |
+| 1893 | durchaus       | quite / certainly / indeed      | jak najbardziej / całkiem                 |
+| 1894 | zweifellos     | undoubtedly                     | niewątpliwie / bez wątpienia              |
+| 1895 | offensichtlich | obviously / evidently           | oczywiście / ewidentnie                   |
+| 1896 | ausdrücklich   | explicitly / expressly          | wyraźnie / jednoznacznie                  |
+| 1897 | ausschließlich | exclusively / solely            | wyłącznie                                 |
+| 1898 | überwiegend    | predominantly / mostly          | przeważnie / w większości                 |
+| 1899 | zunehmend      | increasingly                    | coraz bardziej / w coraz większym stopniu |
+| 1900 | langfristig    | long-term / in the long run     | długoterminowy / długofalowo              |
 
 ***
+
 
 ## Field 4.5 — Follow-up Challenges.
 
@@ -5006,41 +5552,35 @@ to prevent duplicate charges during retries and application failures.
 > Key exam takeaway: Database-level deduplication protects local transactional operations. External side effects require
 additional idempotency guarantees ar the external system level.
 
-***
+## TOP 1901–1920
 
-## TOP 1476–1500
-
-| Nr   | Niemiecki               | Angielski                      | Polski                                |
-|------|-------------------------|--------------------------------|---------------------------------------|
-| 1476 | die Verhandlung         | negotiation                    | negocjacje                            |
-| 1477 | der Kompromiss          | compromise                     | kompromis                             |
-| 1478 | die Präsentation        | presentation                   | prezentacja                           |
-| 1479 | das Protokoll           | minutes / record               | protokół                              |
-| 1480 | die Tagesordnung        | agenda                         | porządek obrad                        |
-| 1481 | die Rückmeldung         | feedback / response            | informacja zwrotna / odpowiedź        |
-| 1482 | die Anfrage             | inquiry / request              | zapytanie                             |
-| 1483 | der Auftrag             | order / assignment             | zlecenie / zamówienie                 |
-| 1484 | die Lieferung           | delivery                       | dostawa                               |
-| 1485 | die Dienstleistung      | service                        | usługa                                |
-| 1486 | das Produkt             | product                        | produkt                               |
-| 1487 | die Zielgruppe          | target audience / target group | grupa docelowa                        |
-| 1488 | die Kundenzufriedenheit | customer satisfaction          | zadowolenie klientów                  |
-| 1489 | der Vertrieb            | sales / distribution           | sprzedaż / dystrybucja                |
-| 1490 | die Werbung             | advertising                    | reklama                               |
-| 1491 | das Marketing           | marketing                      | marketing                             |
-| 1492 | die Marke               | brand                          | marka                                 |
-| 1493 | der Marktanteil         | market share                   | udział w rynku                        |
-| 1494 | die Konkurrenz          | competition / competitors      | konkurencja                           |
-| 1495 | leiten                  | to lead / to manage            | kierować / zarządzać                  |
-| 1496 | delegieren              | to delegate                    | delegować                             |
-| 1497 | koordinieren            | to coordinate                  | koordynować                           |
-| 1498 | beauftragen             | to commission / to assign      | zlecać / powierzać                    |
-| 1499 | kündigen                | to resign / to terminate       | wypowiadać umowę / rezygnować z pracy |
-| 1500 | gründen                 | to establish / to found        | zakładać / tworzyć                    |
+| Nr   | Niemiecki           | Angielski                     | Polski                          |
+|------|---------------------|-------------------------------|---------------------------------|
+| 1901 | auf jeden Fall      | definitely / in any case      | w każdym razie / zdecydowanie   |
+| 1902 | auf keinen Fall     | under no circumstances        | w żadnym wypadku                |
+| 1903 | im Grunde genommen  | basically / fundamentally     | w gruncie rzeczy                |
+| 1904 | im Allgemeinen      | generally / in general        | ogólnie rzecz biorąc            |
+| 1905 | in der Regel        | as a rule / usually           | z reguły                        |
+| 1906 | in der Tat          | indeed / in fact              | rzeczywiście / istotnie         |
+| 1907 | im Prinzip          | in principle                  | w zasadzie                      |
+| 1908 | im Voraus           | in advance                    | z wyprzedzeniem / z góry        |
+| 1909 | im Nachhinein       | in hindsight / afterwards     | po fakcie / z perspektywy czasu |
+| 1910 | im Laufe der Zeit   | over time                     | z biegiem czasu                 |
+| 1911 | von Zeit zu Zeit    | from time to time             | od czasu do czasu               |
+| 1912 | ab und zu           | now and then                  | od czasu do czasu               |
+| 1913 | nach wie vor        | still / as before             | nadal / w dalszym ciągu         |
+| 1914 | hin und wieder      | every now and then            | co jakiś czas                   |
+| 1915 | früher oder später  | sooner or later               | prędzej czy później             |
+| 1916 | früher als erwartet | earlier than expected         | wcześniej niż oczekiwano        |
+| 1917 | nach und nach       | gradually / little by little  | stopniowo / krok po kroku       |
+| 1918 | Schritt für Schritt | step by step                  | krok po kroku                   |
+| 1919 | Tag für Tag         | day after day                 | dzień po dniu                   |
+| 1920 | auf Dauer           | in the long run / permanently | na dłuższą metę / na stałe      |
 
 ***
 
-**97. A subscriber receives messages out of order, causing inconsistent customer account balances. 
+
+**97. A subscriber receives messages out of order, causing inconsistent customer account balances.
 How would you redesign the processing logic?**
 
 I would enable Pub/Sub message ordering and use the customer account ID as the ordering key to preserve per-account
@@ -5069,41 +5609,35 @@ I would acknowledge messages only after successful processing or durable storage
 > Key exam takeaway: Message ordering, transactional consistency and distributed transaction management are three different
 problems requiring different mechanisms.
 
+## TOP 1921–1940
+
+| Nr   | Niemiecki            | Angielski                              | Polski                                  |
+|------|----------------------|----------------------------------------|-----------------------------------------|
+| 1921 | vor allem            | above all / especially                 | przede wszystkim                        |
+| 1922 | unter anderem        | among other things                     | między innymi                           |
+| 1923 | unter Umständen      | possibly / under certain circumstances | w pewnych okolicznościach               |
+| 1924 | je nach              | depending on                           | w zależności od                         |
+| 1925 | so gut wie           | practically / almost                   | praktycznie / niemal                    |
+| 1926 | keine Ahnung haben   | to have no idea                        | nie mieć pojęcia                        |
+| 1927 | Bescheid wissen      | to be informed / to know               | wiedzieć / być poinformowanym           |
+| 1928 | Bescheid geben       | to let someone know                    | dawać znać                              |
+| 1929 | recht haben          | to be right                            | mieć rację                              |
+| 1930 | unrecht haben        | to be wrong                            | nie mieć racji                          |
+| 1931 | Glück haben          | to be lucky                            | mieć szczęście                          |
+| 1932 | Pech haben           | to be unlucky                          | mieć pecha                              |
+| 1933 | Lust auf etwas haben | to feel like something                 | mieć na coś ochotę                      |
+| 1934 | es eilig haben       | to be in a hurry                       | spieszyć się                            |
+| 1935 | es satt haben        | to be fed up                           | mieć czegoś dość                        |
+| 1936 | sich Zeit nehmen     | to take one's time                     | poświęcić sobie czas / nie spieszyć się |
+| 1937 | sich Mühe geben      | to make an effort                      | starać się / przykładać się             |
+| 1938 | sich Sorgen machen   | to worry                               | martwić się                             |
+| 1939 | sich Gedanken machen | to think something over                | zastanawiać się / rozmyślać             |
+| 1940 | sich etwas merken    | to remember something                  | zapamiętywać coś                        |
+
 *** 
 
-## TOP 1501–1525
 
-| Nr   | Niemiecki               | Angielski            | Polski                                 |
-|------|-------------------------|----------------------|----------------------------------------|
-| 1501 | die Informatik          | computer science     | informatyka                            |
-| 1502 | die Programmierung      | programming          | programowanie                          |
-| 1503 | der Programmierer       | programmer           | programista                            |
-| 1504 | der Softwareentwickler  | software developer   | programista / deweloper oprogramowania |
-| 1505 | die Softwareentwicklung | software development | rozwój oprogramowania                  |
-| 1506 | die Programmiersprache  | programming language | język programowania                    |
-| 1507 | der Quellcode           | source code          | kod źródłowy                           |
-| 1508 | der Algorithmus         | algorithm            | algorytm                               |
-| 1509 | die Variable            | variable             | zmienna                                |
-| 1510 | die Konstante           | constant             | stała                                  |
-| 1511 | die Funktion            | function             | funkcja                                |
-| 1512 | die Methode             | method               | metoda                                 |
-| 1513 | das Objekt              | object               | obiekt                                 |
-| 1514 | die Schnittstelle       | interface            | interfejs                              |
-| 1515 | der Parameter           | parameter            | parametr                               |
-| 1516 | das Argument            | argument             | argument                               |
-| 1517 | die Schleife            | loop                 | pętla                                  |
-| 1518 | der Datentyp            | data type            | typ danych                             |
-| 1519 | die Datenstruktur       | data structure       | struktura danych                       |
-| 1520 | die Ausnahme            | exception            | wyjątek                                |
-| 1521 | die Fehlermeldung       | error message        | komunikat o błędzie                    |
-| 1522 | die Syntax              | syntax               | składnia                               |
-| 1523 | der Compiler            | compiler             | kompilator                             |
-| 1524 | der Interpreter         | interpreter          | interpreter                            |
-| 1525 | die Laufzeitumgebung    | runtime environment  | środowisko uruchomieniowe              |
-
-***
-
-**98. A Pub/Sub subscription accumulates millions of unacknowledged messages after a downstream database outage. 
+**98. A Pub/Sub subscription accumulates millions of unacknowledged messages after a downstream database outage.
 How would you recover safely?**
 
 I would first verify that the downstream database has recovered and determine its sustainable processing capacity.
@@ -5136,39 +5670,33 @@ I would monitor both subscription backlog and database health to adjust processi
 > Key exam takeaway: The objective is not to process the backlog as quickly as possible, but as quickly as the downstream
 infrastructure can safely sustain.
 
-***
+## TOP 1941–1960
 
-## TOP 1526–1550
-
-| Nr   | Niemiecki             | Angielski                  | Polski                      |
-|------|-----------------------|----------------------------|-----------------------------|
-| 1526 | das Betriebssystem    | operating system           | system operacyjny           |
-| 1527 | der Prozessor         | processor                  | procesor                    |
-| 1528 | der Arbeitsspeicher   | random-access memory (RAM) | pamięć operacyjna (RAM)     |
-| 1529 | die Festplatte        | hard drive                 | dysk twardy                 |
-| 1530 | der Speicherplatz     | storage space              | przestrzeń dyskowa          |
-| 1531 | der Server            | server                     | serwer                      |
-| 1532 | der Client            | client                     | klient                      |
-| 1533 | die Datenbank         | database                   | baza danych                 |
-| 1534 | die Tabelle           | table                      | tabela                      |
-| 1535 | die Spalte            | column                     | kolumna                     |
-| 1536 | die Zeile             | row / line                 | wiersz / linia              |
-| 1537 | der Datensatz         | record / data set          | rekord / zbiór danych       |
-| 1538 | die Abfrage           | query                      | zapytanie                   |
-| 1539 | der Primärschlüssel   | primary key                | klucz główny                |
-| 1540 | der Fremdschlüssel    | foreign key                | klucz obcy                  |
-| 1541 | die Transaktion       | transaction                | transakcja                  |
-| 1542 | die Datenverarbeitung | data processing            | przetwarzanie danych        |
-| 1543 | die Datensicherung    | data backup                | tworzenie kopii zapasowych  |
-| 1544 | die Wiederherstellung | recovery / restoration     | odzyskiwanie / przywracanie |
-| 1545 | das Dateisystem       | file system                | system plików               |
-| 1546 | das Verzeichnis       | directory                  | katalog                     |
-| 1547 | der Dateipfad         | file path                  | ścieżka do pliku            |
-| 1548 | die Dateierweiterung  | file extension             | rozszerzenie pliku          |
-| 1549 | die Befehlszeile      | command line               | wiersz poleceń              |
-| 1550 | der Befehl            | command                    | polecenie                   |
+| Nr   | Niemiecki                     | Angielski                         | Polski                              |
+|------|-------------------------------|-----------------------------------|-------------------------------------|
+| 1941 | sich etwas vornehmen          | to intend to do something         | postanawiać coś zrobić              |
+| 1942 | sich etwas überlegen          | to think something over           | przemyśleć coś                      |
+| 1943 | in Ordnung sein               | to be all right                   | być w porządku                      |
+| 1944 | außer Betrieb sein            | to be out of order                | być nieczynnym / niesprawnym        |
+| 1945 | zur Verfügung stehen          | to be available                   | być do dyspozycji                   |
+| 1946 | zur Verfügung stellen         | to make available                 | udostępniać / oddawać do dyspozycji |
+| 1947 | in der Lage sein              | to be able to                     | być w stanie                        |
+| 1948 | infrage kommen                | to be an option                   | wchodzić w grę                      |
+| 1949 | eine Rolle spielen            | to play a role / to matter        | odgrywać rolę / mieć znaczenie      |
+| 1950 | Wert auf etwas legen          | to attach importance to something | przywiązywać do czegoś wagę         |
+| 1951 | die Nase voll haben           | to be fed up                      | mieć czegoś po dziurki w nosie      |
+| 1952 | die Daumen drücken            | to keep one's fingers crossed     | trzymać kciuki                      |
+| 1953 | den Kopf verlieren            | to lose one's head                | stracić głowę / panowanie nad sobą  |
+| 1954 | einen kühlen Kopf bewahren    | to keep a cool head               | zachować zimną krew                 |
+| 1955 | etwas im Kopf haben           | to have something in mind         | mieć coś w głowie                   |
+| 1956 | auf dem Schlauch stehen       | to be unable to understand        | nie móc czegoś pojąć                |
+| 1957 | nur Bahnhof verstehen         | to understand nothing at all      | kompletnie nic nie rozumieć         |
+| 1958 | Tomaten auf den Augen haben   | to fail to see the obvious        | nie dostrzegać oczywistych rzeczy   |
+| 1959 | um den heißen Brei herumreden | to beat around the bush           | owijać w bawełnę                    |
+| 1960 | ins Schwarze treffen          | to hit the nail on the head       | trafić w sedno                      |
 
 ***
+
 
 **99. You need to coordinate payment, inventory reservation, and shipment creation across three microservices.
 Would you use a saga, Workflows, or another approach? Explain your decision.**
@@ -5197,44 +5725,38 @@ This approach provides eventual consistency without requiring distributed databa
 | Failed compensation                        | Retry and reconciliation |
 | Consistency across microservices           | Eventual consistency     | 
 
-> Key exam takeaway: Saga is an architectural pattern, Workflows is an orchestration service, and Transactional Outbox 
+> Key exam takeaway: Saga is an architectural pattern, Workflows is an orchestration service, and Transactional Outbox
 is a reliability pattern. They are complementary solutions, not mutually exclusive alternatives.
 
-***
+## TOP 1961–1980
 
-## TOP 1551–1575
-
-| Nr   | Niemiecki                | Angielski                    | Polski                          |
-|------|--------------------------|------------------------------|---------------------------------|
-| 1551 | die IP-Adresse           | IP address                   | adres IP                        |
-| 1552 | der Router               | router                       | router                          |
-| 1553 | die Bandbreite           | bandwidth                    | przepustowość / szerokość pasma |
-| 1554 | die Latenz               | latency                      | opóźnienie                      |
-| 1555 | die Datenübertragung     | data transmission            | transmisja danych               |
-| 1556 | das Netzwerkprotokoll    | network protocol             | protokół sieciowy               |
-| 1557 | die Domäne               | domain                       | domena                          |
-| 1558 | der Browser              | browser                      | przeglądarka internetowa        |
-| 1559 | die Cloud                | cloud                        | chmura obliczeniowa             |
-| 1560 | das Rechenzentrum        | data center                  | centrum danych                  |
-| 1561 | die Infrastruktur        | infrastructure               | infrastruktura                  |
-| 1562 | die Virtualisierung      | virtualization               | wirtualizacja                   |
-| 1563 | der Container            | container                    | kontener                        |
-| 1564 | die Skalierbarkeit       | scalability                  | skalowalność                    |
-| 1565 | die Verfügbarkeit        | availability                 | dostępność                      |
-| 1566 | die Ausfallsicherheit    | fault tolerance / resilience | odporność na awarie             |
-| 1567 | die Cybersicherheit      | cybersecurity                | cyberbezpieczeństwo             |
-| 1568 | die Verschlüsselung      | encryption                   | szyfrowanie                     |
-| 1569 | die Authentifizierung    | authentication               | uwierzytelnianie                |
-| 1570 | die Autorisierung        | authorization                | autoryzacja                     |
-| 1571 | die Zugriffsberechtigung | access permission            | uprawnienie dostępu             |
-| 1572 | die Firewall             | firewall                     | zapora sieciowa                 |
-| 1573 | die Schwachstelle        | vulnerability / weakness     | podatność / słaby punkt         |
-| 1574 | die Schadsoftware        | malware                      | złośliwe oprogramowanie         |
-| 1575 | der Datenschutz          | data protection              | ochrona danych                  |
+| Nr   | Niemiecki                              | Angielski                            | Polski                                          |
+|------|----------------------------------------|--------------------------------------|-------------------------------------------------|
+| 1961 | den Nagel auf den Kopf treffen         | to hit the nail on the head          | trafić w sedno                                  |
+| 1962 | aus einer Mücke einen Elefanten machen | to make a mountain out of a molehill | robić z igły widły                              |
+| 1963 | zwei Fliegen mit einer Klappe schlagen | to kill two birds with one stone     | upiec dwie pieczenie na jednym ogniu            |
+| 1964 | die Katze aus dem Sack lassen          | to let the cat out of the bag        | wyjawić tajemnicę                               |
+| 1965 | die Katze im Sack kaufen               | to buy a pig in a poke               | kupować kota w worku                            |
+| 1966 | den Faden verlieren                    | to lose one's train of thought       | zgubić wątek                                    |
+| 1967 | auf dem Holzweg sein                   | to be on the wrong track             | być w błędzie / iść złym tropem                 |
+| 1968 | über den eigenen Schatten springen     | to overcome one's inhibitions        | przełamać własne opory                          |
+| 1969 | ins kalte Wasser springen              | to jump in at the deep end           | rzucić się na głęboką wodę                      |
+| 1970 | am Ball bleiben                        | to keep at it / to stay on the ball  | nie odpuszczać / wytrwale działać               |
+| 1971 | die Ärmel hochkrempeln                 | to roll up one's sleeves             | zakasać rękawy                                  |
+| 1972 | alles unter einen Hut bringen          | to juggle everything                 | pogodzić wszystko ze sobą                       |
+| 1973 | jemandem unter die Arme greifen        | to lend someone a helping hand       | wyciągnąć do kogoś pomocną dłoń                 |
+| 1974 | auf eigenen Beinen stehen              | to stand on one's own two feet       | stać na własnych nogach                         |
+| 1975 | den Wald vor lauter Bäumen nicht sehen | to miss the forest for the trees     | nie dostrzegać całości przez nadmiar szczegółów |
+| 1976 | meiner Meinung nach                    | in my opinion                        | moim zdaniem                                    |
+| 1977 | meines Erachtens                       | in my view                           | według mnie / moim zdaniem                      |
+| 1978 | aus meiner Sicht                       | from my perspective                  | z mojego punktu widzenia                        |
+| 1979 | soweit ich weiß                        | as far as I know                     | o ile wiem                                      |
+| 1980 | soweit ich mich erinnere               | as far as I remember                 | o ile pamiętam                                  |
 
 ***
 
-**100. A Cloud Run service processes Pub/Sub push requests but frequently exceeds its request timeout. 
+
+**100. A Cloud Run service processes Pub/Sub push requests but frequently exceeds its request timeout.
 How would you redesign the workload?**
 
 I would first investigate the processing bottleneck using Cloud Monitoring and Cloud Trace.
@@ -5298,39 +5820,33 @@ execution ius an architectural solution.
 | Poison messages                          | Dead-letter topic         |
 | Long-running asynchronous computation    | Cloud Run Jobs            |
 
-***
+## TOP 1981–2000
 
-## TOP 1576–1600
-
-| Nr   | Niemiecki                  | Angielski                    | Polski                     |
-|------|----------------------------|------------------------------|----------------------------|
-| 1576 | die Versionsverwaltung     | version control              | kontrola wersji            |
-| 1577 | das Repository             | repository                   | repozytorium               |
-| 1578 | der Zweig                  | branch                       | gałąź                      |
-| 1579 | die Entwicklungsumgebung   | development environment      | środowisko programistyczne |
-| 1580 | die Bereitstellung         | deployment / provisioning    | wdrożenie / udostępnianie  |
-| 1581 | die Wartung                | maintenance                  | utrzymanie / konserwacja   |
-| 1582 | die Fehlerbehebung         | troubleshooting / bug fixing | usuwanie błędów            |
-| 1583 | der Komponententest        | component test               | test komponentu            |
-| 1584 | der Integrationstest       | integration test             | test integracyjny          |
-| 1585 | die Dokumentation          | documentation                | dokumentacja               |
-| 1586 | die künstliche Intelligenz | artificial intelligence (AI) | sztuczna inteligencja (AI) |
-| 1587 | das maschinelle Lernen     | machine learning (ML)        | uczenie maszynowe (ML)     |
-| 1588 | das neuronale Netz         | neural network               | sieć neuronowa             |
-| 1589 | das Sprachmodell           | language model               | model językowy             |
-| 1590 | die Trainingsdaten         | training data                | dane treningowe            |
-| 1591 | die Vorhersage             | prediction / forecast        | predykcja / przewidywanie  |
-| 1592 | die Mustererkennung        | pattern recognition          | rozpoznawanie wzorców      |
-| 1593 | die Datenanalyse           | data analysis                | analiza danych             |
-| 1594 | programmieren              | to program / to code         | programować                |
-| 1595 | kompilieren                | to compile                   | kompilować                 |
-| 1596 | ausführen                  | to execute / to run          | wykonywać / uruchamiać     |
-| 1597 | implementieren             | to implement                 | implementować / wdrażać    |
-| 1598 | konfigurieren              | to configure                 | konfigurować               |
-| 1599 | verschlüsseln              | to encrypt                   | szyfrować                  |
-| 1600 | automatisieren             | to automate                  | automatyzować              |
+| Nr   | Niemiecki                    | Angielski                            | Polski                                 |
+|------|------------------------------|--------------------------------------|----------------------------------------|
+| 1981 | ehrlich gesagt               | frankly speaking / honestly          | szczerze mówiąc                        |
+| 1982 | genau genommen               | strictly speaking                    | ściśle rzecz biorąc                    |
+| 1983 | anders ausgedrückt           | in other words                       | inaczej mówiąc                         |
+| 1984 | kurz gesagt                  | in short                             | krótko mówiąc                          |
+| 1985 | mit anderen Worten           | in other words                       | innymi słowy                           |
+| 1986 | was mich betrifft            | as far as I am concerned             | jeśli o mnie chodzi                    |
+| 1987 | was das angeht               | as far as that is concerned          | jeśli o to chodzi                      |
+| 1988 | es kommt darauf an           | it depends                           | to zależy                              |
+| 1989 | es geht darum, dass ...      | the point is that ...                | chodzi o to, że ...                    |
+| 1990 | davon ausgehen, dass ...     | to assume that ...                   | zakładać, że ...                       |
+| 1991 | den Eindruck haben, dass ... | to have the impression that ...      | mieć wrażenie, że ...                  |
+| 1992 | der Ansicht sein, dass ...   | to be of the opinion that ...        | być zdania, że ...                     |
+| 1993 | etwas in Betracht ziehen     | to take something into consideration | brać coś pod uwagę                     |
+| 1994 | etwas in Kauf nehmen         | to accept an undesirable consequence | godzić się na niepożądane konsekwencje |
+| 1995 | etwas zur Kenntnis nehmen    | to take note of something            | przyjmować coś do wiadomości           |
+| 1996 | etwas in Anspruch nehmen     | to make use of something             | korzystać z czegoś                     |
+| 1997 | etwas zum Ausdruck bringen   | to express something                 | wyrażać coś                            |
+| 1998 | etwas in die Tat umsetzen    | to put something into practice       | wcielać coś w życie                    |
+| 1999 | den Überblick behalten       | to keep track of things              | zachowywać orientację w sytuacji       |
+| 2000 | Übung macht den Meister      | practice makes perfect               | praktyka czyni mistrza                 |
 
 ***
+
 
 # Week 5 — CI/CD, Containers & Deployment Strategies
 
@@ -5371,39 +5887,33 @@ images to Artifact Registry.
 > Key exam takeaway: Containerizing an application for Cloud Run requires optimizing both the container image and the
 application runtime.
 
-***
+## TOP 2001–2020
 
-## TOP 1601–1625
-
-| Nr   | Niemiecki         | Angielski               | Polski                          |
-|------|-------------------|-------------------------|---------------------------------|
-| 1601 | das Recht         | law / right             | prawo / uprawnienie             |
-| 1602 | das Gesetz        | law / statute           | ustawa / prawo                  |
-| 1603 | die Verfassung    | constitution            | konstytucja                     |
-| 1604 | die Vorschrift    | regulation / rule       | przepis                         |
-| 1605 | die Verordnung    | ordinance / regulation  | rozporządzenie                  |
-| 1606 | die Regel         | rule                    | reguła / zasada                 |
-| 1607 | die Pflicht       | duty / obligation       | obowiązek                       |
-| 1608 | die Gerechtigkeit | justice / fairness      | sprawiedliwość                  |
-| 1609 | das Gericht       | court                   | sąd                             |
-| 1610 | der Richter       | judge                   | sędzia                          |
-| 1611 | der Rechtsanwalt  | lawyer / attorney       | adwokat / prawnik               |
-| 1612 | der Staatsanwalt  | public prosecutor       | prokurator                      |
-| 1613 | der Zeuge         | witness                 | świadek                         |
-| 1614 | der Angeklagte    | defendant / accused     | oskarżony                       |
-| 1615 | das Urteil        | judgment / verdict      | wyrok                           |
-| 1616 | die Klage         | lawsuit / legal action  | pozew / skarga                  |
-| 1617 | der Beweis        | evidence / proof        | dowód                           |
-| 1618 | das Verfahren     | procedure / proceedings | procedura / postępowanie        |
-| 1619 | die Straftat      | criminal offense        | przestępstwo                    |
-| 1620 | die Strafe        | punishment / penalty    | kara                            |
-| 1621 | das Verbrechen    | crime                   | zbrodnia / poważne przestępstwo |
-| 1622 | der Diebstahl     | theft                   | kradzież                        |
-| 1623 | der Betrug        | fraud                   | oszustwo                        |
-| 1624 | die Haftung       | liability               | odpowiedzialność prawna         |
-| 1625 | das Eigentum      | property / ownership    | własność                        |
+| Nr   | Niemiecki        | Angielski                         | Polski                    |
+|------|------------------|-----------------------------------|---------------------------|
+| 2001 | der Haushalt     | household                         | gospodarstwo domowe       |
+| 2002 | die Einrichtung  | furnishings / interior furnishing | wyposażenie / umeblowanie |
+| 2003 | die Möbel        | furniture                         | meble                     |
+| 2004 | der Sessel       | armchair                          | fotel                     |
+| 2005 | das Regal        | shelf / shelving unit             | półka / regał             |
+| 2006 | die Kommode      | chest of drawers                  | komoda                    |
+| 2007 | die Schublade    | drawer                            | szuflada                  |
+| 2008 | der Schreibtisch | desk                              | biurko                    |
+| 2009 | der Nachttisch   | bedside table                     | stolik nocny              |
+| 2010 | der Spiegel      | mirror                            | lustro                    |
+| 2011 | der Teppich      | carpet / rug                      | dywan                     |
+| 2012 | der Vorhang      | curtain                           | zasłona                   |
+| 2013 | das Rollo        | roller blind                      | roleta                    |
+| 2014 | das Kissen       | pillow / cushion                  | poduszka                  |
+| 2015 | die Bettwäsche   | bed linen                         | pościel                   |
+| 2016 | das Bettlaken    | bed sheet                         | prześcieradło             |
+| 2017 | die Bettdecke    | duvet / blanket                   | kołdra                    |
+| 2018 | die Matratze     | mattress                          | materac                   |
+| 2019 | der Kleiderbügel | clothes hanger                    | wieszak na ubrania        |
+| 2020 | die Garderobe    | coat rack / cloakroom             | wieszak / garderoba       |
 
 ***
+
 
 **102. What is a multi-stage Docker build, and why is it useful for Java applications?**
 
@@ -5433,39 +5943,33 @@ This reduces container image size, improves security and eliminates unnecessary 
 
 > Key exam takeaway: Multi-stage builds optimize the final image; layer caching optimizes the build process.
 
-***
+## TOP 2021–2040
 
-## TOP 1626–1650
-
-| Nr   | Niemiecki               | Angielski                           | Polski                                  |
-|------|-------------------------|-------------------------------------|-----------------------------------------|
-| 1626 | die Verwaltung          | administration                      | administracja                           |
-| 1627 | die Behörde             | public authority                    | urząd / organ administracji             |
-| 1628 | das Amt                 | office / public office              | urząd / stanowisko urzędowe             |
-| 1629 | der Beamte              | civil servant                       | urzędnik państwowy                      |
-| 1630 | das Rathaus             | town hall / city hall               | ratusz                                  |
-| 1631 | die Gemeinde            | municipality / community            | gmina / wspólnota                       |
-| 1632 | das Bürgeramt           | citizens' services office           | urząd obsługi obywateli                 |
-| 1633 | das Standesamt          | registry office                     | urząd stanu cywilnego                   |
-| 1634 | die Ausländerbehörde    | immigration office                  | urząd do spraw cudzoziemców             |
-| 1635 | der Antrag              | application / formal request        | wniosek                                 |
-| 1636 | das Formular            | form                                | formularz                               |
-| 1637 | die Unterschrift        | signature                           | podpis                                  |
-| 1638 | der Stempel             | stamp                               | pieczęć / stempel                       |
-| 1639 | die Bescheinigung       | certificate / confirmation          | zaświadczenie                           |
-| 1640 | die Genehmigung         | approval / permit                   | zezwolenie / pozwolenie                 |
-| 1641 | die Erlaubnis           | permission                          | pozwolenie                              |
-| 1642 | der Nachweis            | proof / supporting evidence         | potwierdzenie / dokument poświadczający |
-| 1643 | die Urkunde             | official certificate / deed         | akt / dokument urzędowy                 |
-| 1644 | der Personalausweis     | identity card                       | dowód osobisty                          |
-| 1645 | der Reisepass           | passport                            | paszport                                |
-| 1646 | der Führerschein        | driving license                     | prawo jazdy                             |
-| 1647 | die Staatsangehörigkeit | nationality / citizenship           | obywatelstwo                            |
-| 1648 | der Wohnsitz            | place of residence                  | miejsce zamieszkania                    |
-| 1649 | die Meldebescheinigung  | residence registration certificate  | zaświadczenie o zameldowaniu            |
-| 1650 | der Aufenthaltstitel    | residence permit / residence status | tytuł pobytowy / zezwolenie na pobyt    |
+| Nr   | Niemiecki          | Angielski                | Polski                           |
+|------|--------------------|--------------------------|----------------------------------|
+| 2021 | die Heizung        | heating / heating system | ogrzewanie                       |
+| 2022 | der Heizkörper     | radiator                 | grzejnik                         |
+| 2023 | die Klimaanlage    | air conditioning         | klimatyzacja                     |
+| 2024 | der Ventilator     | fan                      | wentylator                       |
+| 2025 | die Beleuchtung    | lighting                 | oświetlenie                      |
+| 2026 | das Haushaltsgerät | household appliance      | urządzenie gospodarstwa domowego |
+| 2027 | der Geschirrspüler | dishwasher               | zmywarka                         |
+| 2028 | der Herd           | stove / cooker           | kuchenka                         |
+| 2029 | der Backofen       | oven                     | piekarnik                        |
+| 2030 | die Mikrowelle     | microwave                | mikrofalówka                     |
+| 2031 | der Wasserkocher   | electric kettle          | czajnik elektryczny              |
+| 2032 | die Kaffeemaschine | coffee machine           | ekspres do kawy                  |
+| 2033 | der Toaster        | toaster                  | toster                           |
+| 2034 | das Gefrierfach    | freezer compartment      | komora zamrażarki                |
+| 2035 | die Gefriertruhe   | chest freezer            | zamrażarka skrzyniowa            |
+| 2036 | der Staubsauger    | vacuum cleaner           | odkurzacz                        |
+| 2037 | das Bügeleisen     | iron                     | żelazko                          |
+| 2038 | das Bügelbrett     | ironing board            | deska do prasowania              |
+| 2039 | der Wäschetrockner | tumble dryer             | suszarka bębnowa                 |
+| 2040 | der Wäscheständer  | drying rack              | suszarka na pranie               |
 
 ***
+
 
 **103. How would you optimize the size, startup time, and security of a Java container image?**
 
@@ -5478,7 +5982,7 @@ and Cloud Run startup CPU boost.
 For security, I would run the container as a non-root user, regularly update dependencies, scan images using Artifact
 Analysis and enforce deployment policies using Binary Authorization.
 
-Additionally, I would use dedicated service accounts with least-privilege IAM permissions and externalize sensitive 
+Additionally, I would use dedicated service accounts with least-privilege IAM permissions and externalize sensitive
 configuration using Secret Manager.
 
 **Key exam cheat sheet**
@@ -5505,39 +6009,33 @@ configuration using Secret Manager.
 > Key exam takeaway: Image size, build speed, runtime memory, startup latency and security are separate optimization areas.
 Improving one does not necessarily improve the others.
 
-***
+## TOP 2041–2060
 
-## TOP 1651–1675
-
-| Nr   | Niemiecki              | Angielski                 | Polski                        |
-|------|------------------------|---------------------------|-------------------------------|
-| 1651 | der Staat              | state                     | państwo                       |
-| 1652 | die Regierung          | government                | rząd                          |
-| 1653 | das Parlament          | parliament                | parlament                     |
-| 1654 | der Bundestag          | German federal parliament | niemiecki parlament federalny |
-| 1655 | der Bundesrat          | Federal Council           | Rada Federalna Niemiec        |
-| 1656 | das Bundesland         | federal state             | kraj związkowy / land         |
-| 1657 | das Ministerium        | ministry                  | ministerstwo                  |
-| 1658 | der Minister           | minister                  | minister                      |
-| 1659 | der Bundeskanzler      | federal chancellor        | kanclerz federalny            |
-| 1660 | der Präsident          | president                 | prezydent / przewodniczący    |
-| 1661 | der Bürgermeister      | mayor                     | burmistrz / prezydent miasta  |
-| 1662 | der Abgeordnete        | member of parliament      | poseł / deputowany            |
-| 1663 | die Partei             | political party           | partia polityczna             |
-| 1664 | die Opposition         | opposition                | opozycja                      |
-| 1665 | die Koalition          | coalition                 | koalicja                      |
-| 1666 | die Demokratie         | democracy                 | demokracja                    |
-| 1667 | die Politik            | politics / policy         | polityka                      |
-| 1668 | die Wahl               | election / choice         | wybory / wybór                |
-| 1669 | die Stimme             | vote / voice              | głos                          |
-| 1670 | die Mehrheit           | majority                  | większość                     |
-| 1671 | die Minderheit         | minority                  | mniejszość                    |
-| 1672 | die Abstimmung         | vote / voting             | głosowanie                    |
-| 1673 | die Reform             | reform                    | reforma                       |
-| 1674 | die Menschenrechte     | human rights              | prawa człowieka               |
-| 1675 | die Gleichberechtigung | equal rights              | równouprawnienie              |
+| Nr   | Niemiecki            | Angielski            | Polski                   |
+|------|----------------------|----------------------|--------------------------|
+| 2041 | der Föhn             | hair dryer           | suszarka do włosów       |
+| 2042 | die Badewanne        | bathtub              | wanna                    |
+| 2043 | die Dusche           | shower               | prysznic                 |
+| 2044 | das Waschbecken      | washbasin / sink     | umywalka                 |
+| 2045 | der Wasserhahn       | tap / faucet         | kran                     |
+| 2046 | der Abfluss          | drain                | odpływ                   |
+| 2047 | das Handtuch         | towel                | ręcznik                  |
+| 2048 | die Seife            | soap                 | mydło                    |
+| 2049 | die Zahnbürste       | toothbrush           | szczoteczka do zębów     |
+| 2050 | die Zahnpasta        | toothpaste           | pasta do zębów           |
+| 2051 | die Hausarbeit       | housework            | prace domowe             |
+| 2052 | die Reinigung        | cleaning             | czyszczenie / sprzątanie |
+| 2053 | das Reinigungsmittel | cleaning product     | środek czyszczący        |
+| 2054 | das Waschmittel      | laundry detergent    | środek do prania         |
+| 2055 | das Spülmittel       | dishwashing liquid   | płyn do mycia naczyń     |
+| 2056 | der Weichspüler      | fabric softener      | płyn do płukania tkanin  |
+| 2057 | der Schwamm          | sponge               | gąbka                    |
+| 2058 | der Lappen           | cleaning cloth / rag | ścierka / szmatka        |
+| 2059 | der Besen            | broom                | miotła                   |
+| 2060 | der Wischmopp        | mop                  | mop                      |
 
 ***
+
 
 **104. What is the difference between building container images with Docker and Google Cloud Buildpacks?**
 
@@ -5548,10 +6046,10 @@ Google Cloud Buildpacks automatically detect the application language and build 
 container image without requiring a Dockerfile.
 
 Google Cloud Buildpacks automatically detect the application language and build requirements and produce a runnable OCI
-container image without requiring a Dockerfile. 
+container image without requiring a Dockerfile.
 
-I would choose Buildpacks for standardized applications to reduce maintenance effort and Dockerfiles when custom build 
-requirements or fine-grained container optimization are necessary. 
+I would choose Buildpacks for standardized applications to reduce maintenance effort and Dockerfiles when custom build
+requirements or fine-grained container optimization are necessary.
 
 **Key exam cheat sheet**
 
@@ -5573,41 +6071,35 @@ requirements or fine-grained container optimization are necessary.
 > Key exam takeaway: Buildpacks simplify and standardize container construction, while Dockerfiles provide greater flexibility
 and control. Both produce container images that can be deployed to Cloud Run.
 
-***
+## TOP 2061–2080
 
-## TOP 1676–1700
-
-| Nr   | Niemiecki                | Angielski                           | Polski                                |
-|------|--------------------------|-------------------------------------|---------------------------------------|
-| 1676 | die Bevölkerung          | population                          | ludność / populacja                   |
-| 1677 | der Bürger               | citizen                             | obywatel                              |
-| 1678 | der Einwohner            | resident / inhabitant               | mieszkaniec                           |
-| 1679 | die Gemeinschaft         | community                           | wspólnota / społeczność               |
-| 1680 | die Öffentlichkeit       | public / general public             | opinia publiczna / ogół społeczeństwa |
-| 1681 | die Integration          | integration                         | integracja                            |
-| 1682 | die Migration            | migration                           | migracja                              |
-| 1683 | die Einwanderung         | immigration                         | imigracja                             |
-| 1684 | die Auswanderung         | emigration                          | emigracja                             |
-| 1685 | der Flüchtling           | refugee                             | uchodźca                              |
-| 1686 | die Armut                | poverty                             | ubóstwo / bieda                       |
-| 1687 | die Ungleichheit         | inequality                          | nierówność                            |
-| 1688 | die Diskriminierung      | discrimination                      | dyskryminacja                         |
-| 1689 | die Toleranz             | tolerance                           | tolerancja                            |
-| 1690 | die Solidarität          | solidarity                          | solidarność                           |
-| 1691 | das Ehrenamt             | voluntary position / volunteer work | funkcja społeczna / wolontariat       |
-| 1692 | die Spende               | donation                            | darowizna / datek                     |
-| 1693 | die Polizei              | police                              | policja                               |
-| 1694 | die Feuerwehr            | fire brigade / fire department      | straż pożarna                         |
-| 1695 | genehmigen               | to approve / to authorize           | zatwierdzać / zezwalać                |
-| 1696 | unterschreiben           | to sign                             | podpisywać                            |
-| 1697 | beglaubigen              | to certify / to authenticate        | uwierzytelniać / poświadczać          |
-| 1698 | verurteilen              | to convict / to condemn             | skazywać / potępiać                   |
-| 1699 | verstoßen gegen (+ Akk.) | to violate / to infringe            | naruszać / łamać przepisy             |
-| 1700 | gewährleisten            | to ensure / to guarantee            | zapewniać / gwarantować               |
+| Nr   | Niemiecki           | Angielski               | Polski                |
+|------|---------------------|-------------------------|-----------------------|
+| 2061 | der Eimer           | bucket                  | wiadro                |
+| 2062 | die Kehrschaufel    | dustpan                 | szufelka              |
+| 2063 | der Mülleimer       | rubbish bin / trash can | kosz na śmieci        |
+| 2064 | der Müllbeutel      | rubbish bag / trash bag | worek na śmieci       |
+| 2065 | der Staub           | dust                    | kurz                  |
+| 2066 | der Schmutz         | dirt                    | brud                  |
+| 2067 | der Fleck           | stain / spot            | plama                 |
+| 2068 | die Wäsche          | laundry                 | pranie / bielizna     |
+| 2069 | das Geschirr        | dishes / crockery       | naczynia              |
+| 2070 | staubsaugen         | to vacuum               | odkurzać              |
+| 2071 | fegen               | to sweep                | zamiatać              |
+| 2072 | wischen             | to wipe / to mop        | wycierać / myć mopem  |
+| 2073 | bügeln              | to iron                 | prasować              |
+| 2074 | trocknen            | to dry                  | suszyć / schnąć       |
+| 2075 | lüften              | to ventilate / to air   | wietrzyć              |
+| 2076 | das Werkzeug        | tool                    | narzędzie             |
+| 2077 | der Hammer          | hammer                  | młotek                |
+| 2078 | der Schraubendreher | screwdriver             | śrubokręt             |
+| 2079 | die Zange           | pliers                  | szczypce / kombinerki |
+| 2080 | die Bohrmaschine    | drill                   | wiertarka             |
 
 ***
 
-**105. How would you configure JVM memory limits and garbage collection for a Java application running in a 
+
+**105. How would you configure JVM memory limits and garbage collection for a Java application running in a
 memory-constrained container?**
 
 I would configure JVM heap limits using `-Xms` and `-Xmx` or container-aware percentage-based options such as `MaxRAMPercentage`.
@@ -5651,39 +6143,33 @@ Finally, I would validate the configuration through load testing, GC analysis an
 | Container security            | Non-root user, vulnerability scanning |
 | Trusted deployment            | Binary Authorization                  |
 
-***
+## TOP 2081–2100
 
-## TOP 1701–1725
-
-| Nr   | Niemiecki            | Angielski                  | Polski                    |
-|------|----------------------|----------------------------|---------------------------|
-| 1701 | die Kultur           | culture                    | kultura                   |
-| 1702 | die Kunst            | art                        | sztuka                    |
-| 1703 | der Künstler         | artist                     | artysta                   |
-| 1704 | das Kunstwerk        | work of art                | dzieło sztuki             |
-| 1705 | das Museum           | museum                     | muzeum                    |
-| 1706 | die Galerie          | gallery                    | galeria                   |
-| 1707 | die Ausstellung      | exhibition                 | wystawa                   |
-| 1708 | das Gemälde          | painting                   | obraz / malowidło         |
-| 1709 | die Zeichnung        | drawing                    | rysunek                   |
-| 1710 | die Skulptur         | sculpture                  | rzeźba                    |
-| 1711 | die Architektur      | architecture               | architektura              |
-| 1712 | das Denkmal          | monument / memorial        | pomnik / zabytek          |
-| 1713 | die Sehenswürdigkeit | tourist attraction / sight | atrakcja turystyczna      |
-| 1714 | die Geschichte       | history / story            | historia / opowieść       |
-| 1715 | die Tradition        | tradition                  | tradycja                  |
-| 1716 | der Brauch           | custom                     | zwyczaj / obyczaj         |
-| 1717 | das Kulturerbe       | cultural heritage          | dziedzictwo kulturowe     |
-| 1718 | die Epoche           | era / epoch                | epoka                     |
-| 1719 | der Stil             | style                      | styl                      |
-| 1720 | die Kreativität      | creativity                 | kreatywność               |
-| 1721 | die Fantasie         | imagination / fantasy      | wyobraźnia / fantazja     |
-| 1722 | die Inspiration      | inspiration                | inspiracja                |
-| 1723 | malen                | to paint                   | malować                   |
-| 1724 | zeichnen             | to draw                    | rysować                   |
-| 1725 | gestalten            | to design / to shape       | projektować / kształtować |
+| Nr   | Niemiecki         | Angielski                | Polski                  |
+|------|-------------------|--------------------------|-------------------------|
+| 2081 | der Akkuschrauber | cordless screwdriver     | wkrętarka akumulatorowa |
+| 2082 | die Säge          | saw                      | piła                    |
+| 2083 | die Schraube      | screw                    | śruba / wkręt           |
+| 2084 | der Nagel         | nail                     | gwóźdź                  |
+| 2085 | der Dübel         | wall plug / anchor       | kołek rozporowy         |
+| 2086 | das Maßband       | measuring tape           | taśma miernicza         |
+| 2087 | die Wasserwaage   | spirit level             | poziomica               |
+| 2088 | die Leiter        | ladder                   | drabina                 |
+| 2089 | der Klebstoff     | adhesive / glue          | klej                    |
+| 2090 | das Klebeband     | adhesive tape            | taśma klejąca           |
+| 2091 | der Pinsel        | paintbrush               | pędzel                  |
+| 2092 | die Farbrolle     | paint roller             | wałek malarski          |
+| 2093 | die Tapete        | wallpaper                | tapeta                  |
+| 2094 | die Fliese        | tile                     | płytka / kafelek        |
+| 2095 | die Renovierung   | renovation               | remont / renowacja      |
+| 2096 | renovieren        | to renovate              | remontować / odnawiać   |
+| 2097 | bohren            | to drill                 | wiercić                 |
+| 2098 | schrauben         | to screw                 | przykręcać / wkręcać    |
+| 2099 | kleben            | to glue / to stick       | kleić / przyklejać      |
+| 2100 | montieren         | to assemble / to install | montować                |
 
 ***
+
 
 **106. What is Cloud Build, and how does it fit into a CI/CD pipeline?**
 
@@ -5692,7 +6178,7 @@ defined in YAML or JSON.
 
 It can automatically compile applications, execute tests, build container images and publish artifacts to Artifact Registry.
 
-Cloud Build integrates with source code repositories through build triggers and can deploy applications directly or 
+Cloud Build integrates with source code repositories through build triggers and can deploy applications directly or
 integrate with Cloud Deploy for managed continuous delivery.
 
 **Key exam cheat sheet**
@@ -5717,39 +6203,33 @@ integrate with Cloud Deploy for managed continuous delivery.
 
 > Key exam takeaways: Cloud Build is a general-purpose CI/CD automation service, not just a Docker image builder.
 
-***
+## TOP 2101–2120
 
-## TOP 1726–1750
-
-| Nr   | Niemiecki      | Angielski                | Polski                 |
-|------|----------------|--------------------------|------------------------|
-| 1726 | die Musik      | music                    | muzyka                 |
-| 1727 | das Lied       | song                     | piosenka / pieśń       |
-| 1728 | die Melodie    | melody                   | melodia                |
-| 1729 | der Rhythmus   | rhythm                   | rytm                   |
-| 1730 | der Ton        | tone / sound             | ton / dźwięk           |
-| 1731 | der Klang      | sound / resonance        | brzmienie              |
-| 1732 | das Instrument | instrument               | instrument             |
-| 1733 | die Gitarre    | guitar                   | gitara                 |
-| 1734 | das Klavier    | piano                    | fortepian / pianino    |
-| 1735 | die Geige      | violin                   | skrzypce               |
-| 1736 | das Schlagzeug | drum kit / drums         | perkusja               |
-| 1737 | der Sänger     | singer                   | piosenkarz / wokalista |
-| 1738 | der Musiker    | musician                 | muzyk                  |
-| 1739 | der Komponist  | composer                 | kompozytor             |
-| 1740 | das Orchester  | orchestra                | orkiestra              |
-| 1741 | der Chor       | choir                    | chór                   |
-| 1742 | die Band       | band                     | zespół muzyczny        |
-| 1743 | das Konzert    | concert                  | koncert                |
-| 1744 | das Festival   | festival                 | festiwal               |
-| 1745 | die Bühne      | stage                    | scena                  |
-| 1746 | das Publikum   | audience                 | publiczność            |
-| 1747 | der Auftritt   | performance / appearance | występ                 |
-| 1748 | der Applaus    | applause                 | oklaski                |
-| 1749 | singen         | to sing                  | śpiewać                |
-| 1750 | komponieren    | to compose               | komponować             |
+| Nr   | Niemiecki        | Angielski                | Polski               |
+|------|------------------|--------------------------|----------------------|
+| 2101 | das Lebensmittel | food product / foodstuff | artykuł spożywczy    |
+| 2102 | die Zutat        | ingredient               | składnik             |
+| 2103 | die Ernährung    | nutrition / diet         | odżywianie           |
+| 2104 | das Mehl         | flour                    | mąka                 |
+| 2105 | der Zucker       | sugar                    | cukier               |
+| 2106 | das Salz         | salt                     | sól                  |
+| 2107 | das Öl           | oil                      | olej                 |
+| 2108 | das Olivenöl     | olive oil                | oliwa z oliwek       |
+| 2109 | der Essig        | vinegar                  | ocet                 |
+| 2110 | der Honig        | honey                    | miód                 |
+| 2111 | die Sahne        | cream                    | śmietana / śmietanka |
+| 2112 | der Joghurt      | yogurt                   | jogurt               |
+| 2113 | der Quark        | quark / curd cheese      | twaróg               |
+| 2114 | die Hefe         | yeast                    | drożdże              |
+| 2115 | das Backpulver   | baking powder            | proszek do pieczenia |
+| 2116 | die Haferflocken | rolled oats              | płatki owsiane       |
+| 2117 | die Nudeln       | pasta / noodles          | makaron              |
+| 2118 | die Marmelade    | jam / marmalade          | dżem / marmolada     |
+| 2119 | die Wurst        | sausage                  | kiełbasa / wędlina   |
+| 2120 | der Schinken     | ham                      | szynka               |
 
 ***
+
 
 **107. How would you design a Cloud Build pipeline for a Spring Boot application deployed to Cloud Run?**
 
@@ -5782,42 +6262,36 @@ image to production using Cloud Deploy, with appropriate approval and rollback m
 
 > Memory phrase: Trigger, build, test, package, scan, deploy, verify, clean up and promote.
 
-> Key exam takeaway: Build once, test the actual artifact and promote the same immutable image across environments. 
+> Key exam takeaway: Build once, test the actual artifact and promote the same immutable image across environments.
 Never build an already validated artifact for production.
 
-***
+## TOP 2121–2140
 
-## TOP 1751–1775
-
-| Nr   | Niemiecki            | Angielski                 | Polski                    |
-|------|----------------------|---------------------------|---------------------------|
-| 1751 | das Kino             | cinema / movie theater    | kino                      |
-| 1752 | der Film             | film / movie              | film                      |
-| 1753 | die Serie            | series                    | serial / seria            |
-| 1754 | die Folgeepisode     | subsequent episode        | kolejny odcinek           |
-| 1755 | die Staffel          | season                    | sezon serialu             |
-| 1756 | der Schauspieler     | actor                     | aktor                     |
-| 1757 | die Schauspielerin   | actress                   | aktorka                   |
-| 1758 | der Regisseur        | director                  | reżyser                   |
-| 1759 | das Drehbuch         | screenplay / script       | scenariusz filmowy        |
-| 1760 | die Handlung         | plot / action             | fabuła / akcja            |
-| 1761 | die Szene            | scene                     | scena                     |
-| 1762 | die Rolle            | role                      | rola                      |
-| 1763 | die Hauptfigur       | main character            | główna postać             |
-| 1764 | die Komödie          | comedy                    | komedia                   |
-| 1765 | das Drama            | drama                     | dramat                    |
-| 1766 | der Krimi            | crime story / crime film  | kryminał                  |
-| 1767 | der Dokumentarfilm   | documentary film          | film dokumentalny         |
-| 1768 | der Zeichentrickfilm | animated cartoon          | film rysunkowy            |
-| 1769 | der Untertitel       | subtitle                  | napis / napis dialogowy   |
-| 1770 | die Synchronisation  | dubbing / synchronization | dubbing / synchronizacja  |
-| 1771 | die Premiere         | premiere                  | premiera                  |
-| 1772 | die Vorstellung      | performance / screening   | przedstawienie / seans    |
-| 1773 | das Theater          | theater                   | teatr                     |
-| 1774 | die Eintrittskarte   | admission ticket          | bilet wstępu              |
-| 1775 | auftreten            | to perform / to appear    | występować / pojawiać się |
+| Nr   | Niemiecki       | Angielski            | Polski          |
+|------|-----------------|----------------------|-----------------|
+| 2121 | die Tomate      | tomato               | pomidor         |
+| 2122 | die Gurke       | cucumber             | ogórek          |
+| 2123 | die Karotte     | carrot               | marchew         |
+| 2124 | die Zwiebel     | onion                | cebula          |
+| 2125 | der Knoblauch   | garlic               | czosnek         |
+| 2126 | die Paprika     | bell pepper          | papryka         |
+| 2127 | der Kohl        | cabbage              | kapusta         |
+| 2128 | der Blumenkohl  | cauliflower          | kalafior        |
+| 2129 | der Brokkoli    | broccoli             | brokuł          |
+| 2130 | der Spinat      | spinach              | szpinak         |
+| 2131 | die Zucchini    | zucchini / courgette | cukinia         |
+| 2132 | die Aubergine   | eggplant / aubergine | bakłażan        |
+| 2133 | die Erbse       | pea                  | groch / groszek |
+| 2134 | die Bohne       | bean                 | fasola          |
+| 2135 | die Linse       | lentil               | soczewica       |
+| 2136 | die Kichererbse | chickpea             | ciecierzyca     |
+| 2137 | der Mais        | corn / maize         | kukurydza       |
+| 2138 | der Kürbis      | pumpkin / squash     | dynia           |
+| 2139 | der Sellerie    | celery / celeriac    | seler           |
+| 2140 | die Rote Bete   | beetroot             | burak ćwikłowy  |
 
 ***
+
 
 **108. What is Artifact Registry, and how would you securely manage container images?**
 
@@ -5853,39 +6327,33 @@ Additionally, I would configure cleanup policies to remove obsolete artifacts wh
 > Key exam takeaway: Artifact Registry stores artifacts, Artifact Analysis detects vulnerabilities, and Binary Authorization
 enforces deployment trust.
 
-***
+## TOP 2141–2160
 
-## TOP 1776–1800
-
-| Nr   | Niemiecki            | Angielski                    | Polski                  |
-|------|----------------------|------------------------------|-------------------------|
-| 1776 | die Literatur        | literature                   | literatura              |
-| 1777 | der Schriftsteller   | writer / author              | pisarz                  |
-| 1778 | der Autor            | author                       | autor                   |
-| 1779 | der Roman            | novel                        | powieść                 |
-| 1780 | das Gedicht          | poem                         | wiersz                  |
-| 1781 | das Märchen          | fairy tale                   | baśń / bajka            |
-| 1782 | das Kapitel          | chapter                      | rozdział                |
-| 1783 | der Verlag           | publishing house             | wydawnictwo             |
-| 1784 | die Veröffentlichung | publication / release        | publikacja / wydanie    |
-| 1785 | die Zeitung          | newspaper                    | gazeta                  |
-| 1786 | die Zeitschrift      | magazine / journal           | czasopismo              |
-| 1787 | der Artikel          | article                      | artykuł                 |
-| 1788 | die Überschrift      | headline / heading           | nagłówek                |
-| 1789 | der Journalist       | journalist                   | dziennikarz             |
-| 1790 | der Bericht          | report                       | raport / relacja        |
-| 1791 | das Interview        | interview                    | wywiad                  |
-| 1792 | die Presse           | press                        | prasa                   |
-| 1793 | die Medien           | media                        | media                   |
-| 1794 | das Fernsehen        | television                   | telewizja               |
-| 1795 | das Radio            | radio                        | radio                   |
-| 1796 | die Sendung          | broadcast / show             | audycja / program       |
-| 1797 | die Unterhaltung     | entertainment / conversation | rozrywka / rozmowa      |
-| 1798 | die Freizeit         | leisure / free time          | czas wolny              |
-| 1799 | das Hobby            | hobby                        | hobby / zainteresowanie |
-| 1800 | veröffentlichen      | to publish / to release      | publikować / wydawać    |
+| Nr   | Niemiecki        | Angielski            | Polski             |
+|------|------------------|----------------------|--------------------|
+| 2141 | die Birne        | pear                 | gruszka            |
+| 2142 | die Banane       | banana               | banan              |
+| 2143 | die Orange       | orange               | pomarańcza         |
+| 2144 | die Zitrone      | lemon                | cytryna            |
+| 2145 | die Limette      | lime                 | limonka            |
+| 2146 | die Erdbeere     | strawberry           | truskawka          |
+| 2147 | die Himbeere     | raspberry            | malina             |
+| 2148 | die Heidelbeere  | blueberry / bilberry | borówka / jagoda   |
+| 2149 | die Brombeere    | blackberry           | jeżyna             |
+| 2150 | die Kirsche      | cherry               | wiśnia / czereśnia |
+| 2151 | die Pflaume      | plum                 | śliwka             |
+| 2152 | der Pfirsich     | peach                | brzoskwinia        |
+| 2153 | die Aprikose     | apricot              | morela             |
+| 2154 | die Weintraube   | grape                | winogrono          |
+| 2155 | die Wassermelone | watermelon           | arbuz              |
+| 2156 | die Ananas       | pineapple            | ananas             |
+| 2157 | die Mango        | mango                | mango              |
+| 2158 | die Avocado      | avocado              | awokado            |
+| 2159 | die Walnuss      | walnut               | orzech włoski      |
+| 2160 | die Mandel       | almond               | migdał             |
 
 ***
+
 
 **109. How would you implement dependency caching and build optimization in Cloud Build?***
 
@@ -5920,45 +6388,39 @@ I would promote previously validated container images across environments withou
 > Key exam takeaway: Cloud Build is ephemeral. Caching across separate builds requires an explicitly configured persistent
 cache.
 
-***
+## TOP 2161–2180
 
-## TOP 1801–1825
-
-| Nr   | Niemiecki              | Angielski                         | Polski                                      |
-|------|------------------------|-----------------------------------|---------------------------------------------|
-| 1801 | berücksichtigen lassen | to allow to be taken into account | pozwalać na uwzględnienie                   |
-| 1802 | begründen              | to justify / to give reasons      | uzasadniać                                  |
-| 1803 | erläutern              | to explain / to elaborate         | objaśniać / wyjaśniać szczegółowo           |
-| 1804 | verdeutlichen          | to clarify / to illustrate        | unaoczniać / wyjaśniać                      |
-| 1805 | betonen                | to emphasize                      | podkreślać                                  |
-| 1806 | hervorheben            | to highlight / to emphasize       | uwydatniać / wyróżniać                      |
-| 1807 | erwähnen               | to mention                        | wspominać                                   |
-| 1808 | hinweisen              | to point out / to indicate        | wskazywać / zwracać uwagę                   |
-| 1809 | feststellen            | to establish / to determine       | stwierdzać / ustalać                        |
-| 1810 | feststellen lassen     | to have something determined      | zlecać ustalenie czegoś                     |
-| 1811 | nachweisen             | to demonstrate / to prove         | wykazywać / udowadniać                      |
-| 1812 | widerlegen             | to refute / to disprove           | obalać / podważać                           |
-| 1813 | hinterfragen           | to question critically            | kwestionować / poddawać krytycznej analizie |
-| 1814 | bezwecken              | to aim at / to intend             | mieć na celu                                |
-| 1815 | befürworten            | to support / to advocate          | popierać / opowiadać się za                 |
-| 1816 | einwenden              | to object / to raise an objection | zgłaszać zastrzeżenie                       |
-| 1817 | einräumen              | to concede / to admit             | przyznawać / dopuszczać                     |
-| 1818 | zugeben                | to admit / to acknowledge         | przyznawać się / przyznawać                 |
-| 1819 | bestreiten             | to deny / to dispute              | zaprzeczać / kwestionować                   |
-| 1820 | voraussetzen           | to presuppose / to require        | zakładać / wymagać                          |
-| 1821 | folgern                | to infer / to conclude            | wnioskować                                  |
-| 1822 | ableiten               | to derive / to deduce             | wyprowadzać / wnioskować                    |
-| 1823 | einschließen           | to include / to enclose           | obejmować / zawierać                        |
-| 1824 | ausschließen           | to exclude / to rule out          | wykluczać                                   |
-| 1825 | rechtfertigen          | to justify                        | usprawiedliwiać / uzasadniać                |
+| Nr   | Niemiecki        | Angielski         | Polski                        |
+|------|------------------|-------------------|-------------------------------|
+| 2161 | das Gewürz       | spice / seasoning | przyprawa                     |
+| 2162 | das Kraut        | herb              | zioło                         |
+| 2163 | der Pfeffer      | pepper            | pieprz                        |
+| 2164 | der Zimt         | cinnamon          | cynamon                       |
+| 2165 | der Ingwer       | ginger            | imbir                         |
+| 2166 | die Kurkuma      | turmeric          | kurkuma                       |
+| 2167 | der Kreuzkümmel  | cumin             | kmin rzymski                  |
+| 2168 | der Kümmel       | caraway           | kminek                        |
+| 2169 | das Basilikum    | basil             | bazylia                       |
+| 2170 | die Petersilie   | parsley           | pietruszka / natka pietruszki |
+| 2171 | der Dill         | dill              | koperek                       |
+| 2172 | der Rosmarin     | rosemary          | rozmaryn                      |
+| 2173 | der Thymian      | thyme             | tymianek                      |
+| 2174 | der Oregano      | oregano           | oregano                       |
+| 2175 | die Minze        | mint              | mięta                         |
+| 2176 | die Vanille      | vanilla           | wanilia                       |
+| 2177 | die Muskatnuss   | nutmeg            | gałka muszkatołowa            |
+| 2178 | das Lorbeerblatt | bay leaf          | liść laurowy                  |
+| 2179 | der Senf         | mustard           | musztarda                     |
+| 2180 | die Soße         | sauce / gravy     | sos                           |
 
 ***
+
 
 **110. How would you prevent vulnerable or unapproved container images from being deployed to production?**
 
 I would implement a secure CI/CD pipeline using Cloud Build, Artifact Registry and Artifact Analysis.
 
-The pipeline would scan container images, execute automated tests and create trusted attestations only after all required 
+The pipeline would scan container images, execute automated tests and create trusted attestations only after all required
 quality gates passed.
 
 I would configure Binary Authorization to prevent deployments of images without the required attestations.
@@ -5983,7 +6445,7 @@ with mandatory production approval.
 
 > Memory phrase: Scan, test, attest, approve and enforce.
 
-> Key exam takeaway: Artifact Analysis detects, Cloud Deploy approves, Binary Authorization enforces.  
+> Key exam takeaway: Artifact Analysis detects, Cloud Deploy approves, Binary Authorization enforces.
 
 **Field 5.2 master cheat sheet**
 
@@ -6003,39 +6465,33 @@ with mandatory production approval.
 > Master memory phrase: Cloud Build builds, Artifact Registry stores, Artifact Analysis scans, Binary Authorization protects,
 Cloud Deploy delivers.
 
-***
+## TOP 2181–2200
 
-## TOP 1826–1850
-
-| Nr   | Niemiecki            | Angielski                           | Polski                                 |
-|------|----------------------|-------------------------------------|----------------------------------------|
-| 1826 | bewältigen           | to cope with / to overcome          | radzić sobie z / przezwyciężać         |
-| 1827 | überwinden           | to overcome                         | pokonywać / przezwyciężać              |
-| 1828 | meistern             | to master / to cope with            | opanowywać / radzić sobie              |
-| 1829 | anstreben            | to strive for / to pursue           | dążyć do czegoś                        |
-| 1830 | erzielen             | to achieve / to obtain              | osiągać / uzyskiwać                    |
-| 1831 | fördern              | to promote / to foster              | wspierać / wspomagać rozwój            |
-| 1832 | fordern              | to demand / to challenge            | żądać / stawiać wymagania              |
-| 1833 | auffordern           | to request / to urge                | wzywać / nakłaniać                     |
-| 1834 | vermitteln           | to convey / to mediate              | przekazywać / pośredniczyć             |
-| 1835 | erwerben             | to acquire / to obtain              | nabywać / zdobywać                     |
-| 1836 | aneignen             | to acquire / to appropriate         | przyswajać sobie / przywłaszczać sobie |
-| 1837 | erweitern            | to expand / to extend               | rozszerzać / poszerzać                 |
-| 1838 | vertiefen            | to deepen                           | pogłębiać                              |
-| 1839 | verstärken           | to strengthen / to intensify        | wzmacniać / nasilać                    |
-| 1840 | verringern           | to decrease / to reduce             | zmniejszać                             |
-| 1841 | beschleunigen        | to accelerate                       | przyspieszać                           |
-| 1842 | verzögern            | to delay                            | opóźniać                               |
-| 1843 | beeinträchtigen      | to impair / to adversely affect     | pogarszać / negatywnie wpływać         |
-| 1844 | gefährden            | to endanger / to jeopardize         | zagrażać / narażać                     |
-| 1845 | gewährleisten lassen | to have something ensured           | zlecać zapewnienie czegoś              |
-| 1846 | sicherstellen        | to ensure / to make sure            | zapewniać / upewniać się               |
-| 1847 | bewahren             | to preserve / to retain             | zachowywać / chronić                   |
-| 1848 | beseitigen           | to eliminate / to remove            | usuwać / eliminować                    |
-| 1849 | verzichten müssen    | to have to do without               | musieć z czegoś zrezygnować            |
-| 1850 | veranlassen          | to arrange / to cause / to initiate | zarządzać / powodować / inicjować      |
+| Nr   | Niemiecki         | Angielski                  | Polski             |
+|------|-------------------|----------------------------|--------------------|
+| 2181 | der Topf          | pot / saucepan             | garnek             |
+| 2182 | die Pfanne        | frying pan                 | patelnia           |
+| 2183 | das Schneidebrett | cutting board              | deska do krojenia  |
+| 2184 | das Messer        | knife                      | nóż                |
+| 2185 | die Gabel         | fork                       | widelec            |
+| 2186 | der Löffel        | spoon                      | łyżka              |
+| 2187 | das Sieb          | sieve / strainer           | sitko / cedzak     |
+| 2188 | die Schüssel      | bowl                       | miska              |
+| 2189 | der Schneebesen   | whisk                      | trzepaczka         |
+| 2190 | die Reibe         | grater                     | tarka              |
+| 2191 | schneiden         | to cut / to slice          | kroić / ciąć       |
+| 2192 | schälen           | to peel                    | obierać            |
+| 2193 | hacken            | to chop                    | siekać             |
+| 2194 | rühren            | to stir                    | mieszać            |
+| 2195 | kneten            | to knead                   | zagniatać          |
+| 2196 | würzen            | to season                  | przyprawiać        |
+| 2197 | braten            | to fry / to roast          | smażyć / piec      |
+| 2198 | backen            | to bake                    | piec               |
+| 2199 | dünsten           | to cook gently / to braise | dusić              |
+| 2200 | servieren         | to serve                   | podawać / serwować |
 
 ***
+
 
 **111. What is the difference between rolling, blue-green, and canary deployments?**
 
@@ -6067,39 +6523,33 @@ it based on monitoring and validation results.
 > Key exam takeaway: Rolling controls instance replacement, blue-green controls environment switching, and canary controls
 risk through progressive user exposure.
 
-***
+## TOP 2201–2220
 
-## TOP 1851–1875
-
-| Nr   | Niemiecki         | Angielski                       | Polski                                |
-|------|-------------------|---------------------------------|---------------------------------------|
-| 1851 | anspruchsvoll     | demanding / sophisticated       | wymagający / ambitny                  |
-| 1852 | herausfordernd    | challenging                     | stanowiący wyzwanie                   |
-| 1853 | umfangreich       | extensive / comprehensive       | obszerny / rozległy                   |
-| 1854 | vielfältig        | diverse / varied                | różnorodny                            |
-| 1855 | vielseitig        | versatile / multifaceted        | wszechstronny / wielostronny          |
-| 1856 | komplex           | complex                         | złożony / skomplikowany               |
-| 1857 | kompliziert       | complicated                     | skomplikowany                         |
-| 1858 | eindeutig         | unambiguous / clear             | jednoznaczny                          |
-| 1859 | mehrdeutig        | ambiguous                       | wieloznaczny / niejednoznaczny        |
-| 1860 | nachvollziehbar   | comprehensible / understandable | zrozumiały / możliwy do prześledzenia |
-| 1861 | überzeugend       | convincing / persuasive         | przekonujący                          |
-| 1862 | glaubwürdig       | credible / trustworthy          | wiarygodny                            |
-| 1863 | fragwürdig        | questionable / dubious          | wątpliwy / budzący zastrzeżenia       |
-| 1864 | widersprüchlich   | contradictory / inconsistent    | sprzeczny / niespójny                 |
-| 1865 | zutreffend        | accurate / applicable           | trafny / zgodny z prawdą              |
-| 1866 | angemessen        | appropriate / adequate          | odpowiedni / stosowny                 |
-| 1867 | unangemessen      | inappropriate / inadequate      | nieodpowiedni / niestosowny           |
-| 1868 | erforderlich sein | to be required                  | być wymaganym                         |
-| 1869 | unvermeidlich     | inevitable / unavoidable        | nieunikniony                          |
-| 1870 | außergewöhnlich   | exceptional / extraordinary     | wyjątkowy / niezwykły                 |
-| 1871 | bemerkenswert     | remarkable / noteworthy         | godny uwagi                           |
-| 1872 | erheblich         | considerable / substantial      | znaczny / istotny                     |
-| 1873 | geringfügig       | minor / negligible              | nieznaczny / niewielki                |
-| 1874 | ausschlaggebend   | decisive / determining          | rozstrzygający / decydujący           |
-| 1875 | maßgeblich        | authoritative / crucial         | miarodajny / kluczowy                 |
+| Nr   | Niemiecki              | Angielski                | Polski                  |
+|------|------------------------|--------------------------|-------------------------|
+| 2201 | das Fahrzeug           | vehicle                  | pojazd                  |
+| 2202 | der Personenkraftwagen | passenger car            | samochód osobowy        |
+| 2203 | der Lastkraftwagen     | truck / lorry            | samochód ciężarowy      |
+| 2204 | das Motorrad           | motorcycle               | motocykl                |
+| 2205 | der Lieferwagen        | delivery van             | samochód dostawczy      |
+| 2206 | der Anhänger           | trailer                  | przyczepa               |
+| 2207 | der Wohnwagen          | caravan / travel trailer | przyczepa kempingowa    |
+| 2208 | das Wohnmobil          | motorhome                | kamper                  |
+| 2209 | der Motor              | engine / motor           | silnik                  |
+| 2210 | das Getriebe           | gearbox / transmission   | skrzynia biegów         |
+| 2211 | die Kupplung           | clutch                   | sprzęgło                |
+| 2212 | die Bremse             | brake                    | hamulec                 |
+| 2213 | das Gaspedal           | accelerator pedal        | pedał gazu              |
+| 2214 | das Lenkrad            | steering wheel           | kierownica              |
+| 2215 | der Reifen             | tire / tyre              | opona                   |
+| 2216 | die Felge              | wheel rim                | felga                   |
+| 2217 | die Motorhaube         | hood / bonnet            | maska samochodu         |
+| 2218 | der Kofferraum         | trunk / boot             | bagażnik                |
+| 2219 | die Windschutzscheibe  | windshield / windscreen  | przednia szyba          |
+| 2220 | der Scheibenwischer    | windshield wiper         | wycieraczka samochodowa |
 
 ***
+
 
 **112. How does traffic splitting work in Cloud Run?**
 
@@ -6132,39 +6582,33 @@ This mechanism enables canary deployments, blue-green deployments and fast rollb
 > Key exam takeaway: Cloud Run splits traffic between revisions, not instances. Traffic allocation and instance autoscaling
 are separate mechanisms.
 
-***
+## TOP 2221–2240
 
-## TOP 1876–1900
-
-| Nr   | Niemiecki       | Angielski                       | Polski                                    |
-|------|-----------------|---------------------------------|-------------------------------------------|
-| 1876 | dementsprechend | accordingly                     | odpowiednio / stosownie do tego           |
-| 1877 | demzufolge      | consequently / therefore        | w konsekwencji / w związku z tym          |
-| 1878 | folglich        | consequently / hence            | w konsekwencji / zatem                    |
-| 1879 | somit           | thus / therefore                | tym samym / zatem                         |
-| 1880 | infolgedessen   | as a consequence / consequently | wskutek tego / w następstwie tego         |
-| 1881 | demnach         | accordingly / therefore         | zatem / według tego                       |
-| 1882 | hingegen        | by contrast / whereas           | natomiast / w przeciwieństwie do tego     |
-| 1883 | dennoch         | nevertheless / nonetheless      | niemniej jednak / mimo to                 |
-| 1884 | vielmehr        | rather / instead                | raczej / wręcz przeciwnie                 |
-| 1885 | andernfalls     | otherwise                       | w przeciwnym razie                        |
-| 1886 | andernorts      | elsewhere                       | gdzie indziej                             |
-| 1887 | diesbezüglich   | in this regard                  | w tym zakresie / w tej kwestii            |
-| 1888 | insofern        | insofar / to that extent        | o tyle / w tym zakresie                   |
-| 1889 | inwiefern       | to what extent / in what way    | w jakim stopniu / pod jakim względem      |
-| 1890 | gegebenenfalls  | if necessary / where applicable | w razie potrzeby / ewentualnie            |
-| 1891 | gegebenenorts   | at the given location           | w danym miejscu                           |
-| 1892 | keineswegs      | by no means                     | bynajmniej / w żadnym wypadku             |
-| 1893 | durchaus        | quite / certainly / indeed      | jak najbardziej / całkiem                 |
-| 1894 | zweifellos      | undoubtedly                     | niewątpliwie / bez wątpienia              |
-| 1895 | offensichtlich  | obviously / evidently           | oczywiście / ewidentnie                   |
-| 1896 | ausdrücklich    | explicitly / expressly          | wyraźnie / jednoznacznie                  |
-| 1897 | ausschließlich  | exclusively / solely            | wyłącznie                                 |
-| 1898 | überwiegend     | predominantly / mostly          | przeważnie / w większości                 |
-| 1899 | zunehmend       | increasingly                    | coraz bardziej / w coraz większym stopniu |
-| 1900 | langfristig     | long-term / in the long run     | długoterminowy / długofalowo              |
+| Nr   | Niemiecki               | Angielski                    | Polski                              |
+|------|-------------------------|------------------------------|-------------------------------------|
+| 2221 | der Scheinwerfer        | headlight                    | reflektor                           |
+| 2222 | der Blinker             | turn signal / indicator      | kierunkowskaz                       |
+| 2223 | der Rückspiegel         | rearview mirror              | lusterko wsteczne                   |
+| 2224 | der Seitenspiegel       | side mirror                  | lusterko boczne                     |
+| 2225 | der Sicherheitsgurt     | seat belt                    | pas bezpieczeństwa                  |
+| 2226 | die Handbremse          | handbrake / parking brake    | hamulec ręczny                      |
+| 2227 | der Auspuff             | exhaust pipe                 | rura wydechowa                      |
+| 2228 | der Kraftstoff          | fuel                         | paliwo                              |
+| 2229 | das Benzin              | petrol / gasoline            | benzyna                             |
+| 2230 | der Diesel              | diesel fuel                  | olej napędowy                       |
+| 2231 | der Tank                | fuel tank                    | zbiornik paliwa                     |
+| 2232 | die Tankstelle          | petrol station / gas station | stacja paliw                        |
+| 2233 | die Reichweite          | range                        | zasięg                              |
+| 2234 | der Kraftstoffverbrauch | fuel consumption             | zużycie paliwa / spalanie           |
+| 2235 | der Kilometerstand      | mileage / odometer reading   | przebieg pojazdu                    |
+| 2236 | das Ersatzteil          | spare part                   | część zamienna                      |
+| 2237 | die Werkstatt           | repair shop / workshop       | warsztat                            |
+| 2238 | die Panne               | breakdown                    | awaria pojazdu                      |
+| 2239 | die Hauptuntersuchung   | periodic vehicle inspection  | okresowe badanie techniczne pojazdu |
+| 2240 | das Kennzeichen         | license plate / number plate | tablica rejestracyjna               |
 
 ***
+
 
 **113. How would you implement a canary deployment for a Java REST API?**
 
@@ -6197,46 +6641,40 @@ If validation fails, I would stop the rollout and redirect traffic to the previo
 > Key exam takeaway: Canary deployment is not simply a gradual deployment. It is a metrics-driven, progressive delivery
 strategy designed to minimize the blast radius of application defects.
 
-***
+## TOP 2241–2260
 
-## TOP 1901–1925
-
-| Nr   | Niemiecki           | Angielski                              | Polski                          |
-|------|---------------------|----------------------------------------|---------------------------------|
-| 1901 | auf jeden Fall      | definitely / in any case               | w każdym razie / zdecydowanie   |
-| 1902 | auf keinen Fall     | under no circumstances                 | w żadnym wypadku                |
-| 1903 | im Grunde genommen  | basically / fundamentally              | w gruncie rzeczy                |
-| 1904 | im Allgemeinen      | generally / in general                 | ogólnie rzecz biorąc            |
-| 1905 | in der Regel        | as a rule / usually                    | z reguły                        |
-| 1906 | in der Tat          | indeed / in fact                       | rzeczywiście / istotnie         |
-| 1907 | im Prinzip          | in principle                           | w zasadzie                      |
-| 1908 | im Voraus           | in advance                             | z wyprzedzeniem / z góry        |
-| 1909 | im Nachhinein       | in hindsight / afterwards              | po fakcie / z perspektywy czasu |
-| 1910 | im Laufe der Zeit   | over time                              | z biegiem czasu                 |
-| 1911 | von Zeit zu Zeit    | from time to time                      | od czasu do czasu               |
-| 1912 | ab und zu           | now and then                           | od czasu do czasu               |
-| 1913 | nach wie vor        | still / as before                      | nadal / w dalszym ciągu         |
-| 1914 | hin und wieder      | every now and then                     | co jakiś czas                   |
-| 1915 | früher oder später  | sooner or later                        | prędzej czy później             |
-| 1916 | früher als erwartet | earlier than expected                  | wcześniej niż oczekiwano        |
-| 1917 | nach und nach       | gradually / little by little           | stopniowo / krok po kroku       |
-| 1918 | Schritt für Schritt | step by step                           | krok po kroku                   |
-| 1919 | Tag für Tag         | day after day                          | dzień po dniu                   |
-| 1920 | auf Dauer           | in the long run / permanently          | na dłuższą metę / na stałe      |
-| 1921 | vor allem           | above all / especially                 | przede wszystkim                |
-| 1922 | unter anderem       | among other things                     | między innymi                   |
-| 1923 | unter Umständen     | possibly / under certain circumstances | w pewnych okolicznościach       |
-| 1924 | je nach             | depending on                           | w zależności od                 |
-| 1925 | so gut wie          | practically / almost                   | praktycznie / niemal            |
+| Nr   | Niemiecki                      | Angielski                     | Polski                       |
+|------|--------------------------------|-------------------------------|------------------------------|
+| 2241 | der Verkehr                    | traffic                       | ruch drogowy                 |
+| 2242 | der Straßenverkehr             | road traffic                  | ruch uliczny / drogowy       |
+| 2243 | die Autobahn                   | motorway / highway            | autostrada                   |
+| 2244 | die Landstraße                 | country road                  | droga pozamiejska            |
+| 2245 | die Fahrbahn                   | carriageway / roadway         | jezdnia                      |
+| 2246 | der Fahrstreifen               | traffic lane                  | pas ruchu                    |
+| 2247 | die Kreuzung                   | intersection / crossroads     | skrzyżowanie                 |
+| 2248 | der Kreisverkehr               | roundabout                    | rondo                        |
+| 2249 | die Ampel                      | traffic light                 | sygnalizacja świetlna        |
+| 2250 | das Verkehrsschild             | traffic sign                  | znak drogowy                 |
+| 2251 | der Zebrastreifen              | zebra crossing                | przejście dla pieszych       |
+| 2252 | der Gehweg                     | sidewalk / pavement           | chodnik                      |
+| 2253 | der Radweg                     | cycle path / bike lane        | droga rowerowa               |
+| 2254 | die Vorfahrt                   | right of way                  | pierwszeństwo przejazdu      |
+| 2255 | die Geschwindigkeitsbegrenzung | speed limit                   | ograniczenie prędkości       |
+| 2256 | der Stau                       | traffic jam                   | korek drogowy                |
+| 2257 | die Umleitung                  | detour / diversion            | objazd                       |
+| 2258 | die Baustelle                  | construction site / roadworks | plac budowy / roboty drogowe |
+| 2259 | die Ausfahrt                   | exit                          | zjazd / wyjazd               |
+| 2260 | die Maut                       | road toll                     | opłata drogowa               |
 
 ***
+
 
 **114. What is the difference between rolling back application code and rolling back a database schema?**
 
 Application rollback restores a previous application version, for example by redirecting Cloud Run traffic to an earlier
 revision.
 
-Database schema rollback is more complex because it affects persistent data and may require reversing migrations or 
+Database schema rollback is more complex because it affects persistent data and may require reversing migrations or
 restoring backups, potentially causing data loss.
 
 I would use backward-compatible migrations and the Expand and Contract pattern to ensure both application versions can
@@ -6263,39 +6701,33 @@ rollbacks.
 > Key exam takeaway: Application rollback is a deployment operation, whereas database rollback is a state recovery operation.
 Design database migrations so that rolling back application code does not require rolling back the database.
 
-***
+## TOP 2261–2280
 
-## TOP 1926–1950
-
-| Nr   | Niemiecki             | Angielski                         | Polski                                  |
-|------|-----------------------|-----------------------------------|-----------------------------------------|
-| 1926 | keine Ahnung haben    | to have no idea                   | nie mieć pojęcia                        |
-| 1927 | Bescheid wissen       | to be informed / to know          | wiedzieć / być poinformowanym           |
-| 1928 | Bescheid geben        | to let someone know               | dawać znać                              |
-| 1929 | recht haben           | to be right                       | mieć rację                              |
-| 1930 | unrecht haben         | to be wrong                       | nie mieć racji                          |
-| 1931 | Glück haben           | to be lucky                       | mieć szczęście                          |
-| 1932 | Pech haben            | to be unlucky                     | mieć pecha                              |
-| 1933 | Lust auf etwas haben  | to feel like something            | mieć na coś ochotę                      |
-| 1934 | es eilig haben        | to be in a hurry                  | spieszyć się                            |
-| 1935 | es satt haben         | to be fed up                      | mieć czegoś dość                        |
-| 1936 | sich Zeit nehmen      | to take one's time                | poświęcić sobie czas / nie spieszyć się |
-| 1937 | sich Mühe geben       | to make an effort                 | starać się / przykładać się             |
-| 1938 | sich Sorgen machen    | to worry                          | martwić się                             |
-| 1939 | sich Gedanken machen  | to think something over           | zastanawiać się / rozmyślać             |
-| 1940 | sich etwas merken     | to remember something             | zapamiętywać coś                        |
-| 1941 | sich etwas vornehmen  | to intend to do something         | postanawiać coś zrobić                  |
-| 1942 | sich etwas überlegen  | to think something over           | przemyśleć coś                          |
-| 1943 | in Ordnung sein       | to be all right                   | być w porządku                          |
-| 1944 | außer Betrieb sein    | to be out of order                | być nieczynnym / niesprawnym            |
-| 1945 | zur Verfügung stehen  | to be available                   | być do dyspozycji                       |
-| 1946 | zur Verfügung stellen | to make available                 | udostępniać / oddawać do dyspozycji     |
-| 1947 | in der Lage sein      | to be able to                     | być w stanie                            |
-| 1948 | infrage kommen        | to be an option                   | wchodzić w grę                          |
-| 1949 | eine Rolle spielen    | to play a role / to matter        | odgrywać rolę / mieć znaczenie          |
-| 1950 | Wert auf etwas legen  | to attach importance to something | przywiązywać do czegoś wagę             |
+| Nr   | Niemiecki          | Angielski                       | Polski                 |
+|------|--------------------|---------------------------------|------------------------|
+| 2261 | das Verkehrsmittel | means of transport              | środek transportu      |
+| 2262 | der Nahverkehr     | local transport                 | transport lokalny      |
+| 2263 | der Fernverkehr    | long-distance transport         | transport dalekobieżny |
+| 2264 | die Straßenbahn    | tram / streetcar                | tramwaj                |
+| 2265 | die Fähre          | ferry                           | prom                   |
+| 2266 | das Schiff         | ship                            | statek                 |
+| 2267 | der Hafen          | port / harbor                   | port                   |
+| 2268 | der Bahnsteig      | railway platform                | peron                  |
+| 2269 | das Gleis          | railway track                   | tor kolejowy           |
+| 2270 | der Fahrplan       | timetable / schedule            | rozkład jazdy          |
+| 2271 | die Verspätung     | delay                           | opóźnienie             |
+| 2272 | die Abfahrt        | departure                       | odjazd                 |
+| 2273 | die Ankunft        | arrival                         | przyjazd / przybycie   |
+| 2274 | der Abflug         | flight departure                | odlot                  |
+| 2275 | die Landung        | landing                         | lądowanie              |
+| 2276 | das Handgepäck     | hand luggage / carry-on luggage | bagaż podręczny        |
+| 2277 | das Aufgabegepäck  | checked baggage                 | bagaż rejestrowany     |
+| 2278 | die Bordkarte      | boarding pass                   | karta pokładowa        |
+| 2279 | die Gepäckausgabe  | baggage claim                   | odbiór bagażu          |
+| 2280 | der Zoll           | customs / customs duty          | urząd celny / cło      |
 
 ***
+
 
 **115. How would you design a deployment process that minimizes downtime and protects against breaking changes?**
 
@@ -6307,8 +6739,8 @@ database schemas, REST APIs and event schemas.
 I would gradually increase production traffic to the new revision based on predefined quality gates, while monitoring
 application and business metrics.
 
-If validation fails, I would roll back to the previous stable revision. Additionally, I would use feature flags to decouple 
-functionality releases from application deployments. 
+If validation fails, I would roll back to the previous stable revision. Additionally, I would use feature flags to decouple
+functionality releases from application deployments.
 
 **Key exam cheat sheet**
 
@@ -6328,42 +6760,36 @@ functionality releases from application deployments.
 
 > Memory phrase: Test contracts, preserve compatibility, deploy gradually, monitor continuously and roll back safely.
 
-> Key exam takeaway: Canary deployment limits the impact of breaking changes. Backward compatibility and automated testing 
+> Key exam takeaway: Canary deployment limits the impact of breaking changes. Backward compatibility and automated testing
 help prevent them.
 
-***
+## TOP 2281–2300
 
-## TOP 1951–1975
-
-| Nr   | Niemiecki                              | Angielski                            | Polski                                          |
-|------|----------------------------------------|--------------------------------------|-------------------------------------------------|
-| 1951 | die Nase voll haben                    | to be fed up                         | mieć czegoś po dziurki w nosie                  |
-| 1952 | die Daumen drücken                     | to keep one's fingers crossed        | trzymać kciuki                                  |
-| 1953 | den Kopf verlieren                     | to lose one's head                   | stracić głowę / panowanie nad sobą              |
-| 1954 | einen kühlen Kopf bewahren             | to keep a cool head                  | zachować zimną krew                             |
-| 1955 | etwas im Kopf haben                    | to have something in mind            | mieć coś w głowie                               |
-| 1956 | auf dem Schlauch stehen                | to be unable to understand           | nie móc czegoś pojąć                            |
-| 1957 | nur Bahnhof verstehen                  | to understand nothing at all         | kompletnie nic nie rozumieć                     |
-| 1958 | Tomaten auf den Augen haben            | to fail to see the obvious           | nie dostrzegać oczywistych rzeczy               |
-| 1959 | um den heißen Brei herumreden          | to beat around the bush              | owijać w bawełnę                                |
-| 1960 | ins Schwarze treffen                   | to hit the nail on the head          | trafić w sedno                                  |
-| 1961 | den Nagel auf den Kopf treffen         | to hit the nail on the head          | trafić w sedno                                  |
-| 1962 | aus einer Mücke einen Elefanten machen | to make a mountain out of a molehill | robić z igły widły                              |
-| 1963 | zwei Fliegen mit einer Klappe schlagen | to kill two birds with one stone     | upiec dwie pieczenie na jednym ogniu            |
-| 1964 | die Katze aus dem Sack lassen          | to let the cat out of the bag        | wyjawić tajemnicę                               |
-| 1965 | die Katze im Sack kaufen               | to buy a pig in a poke               | kupować kota w worku                            |
-| 1966 | den Faden verlieren                    | to lose one's train of thought       | zgubić wątek                                    |
-| 1967 | auf dem Holzweg sein                   | to be on the wrong track             | być w błędzie / iść złym tropem                 |
-| 1968 | über den eigenen Schatten springen     | to overcome one's inhibitions        | przełamać własne opory                          |
-| 1969 | ins kalte Wasser springen              | to jump in at the deep end           | rzucić się na głęboką wodę                      |
-| 1970 | am Ball bleiben                        | to keep at it / to stay on the ball  | nie odpuszczać / wytrwale działać               |
-| 1971 | die Ärmel hochkrempeln                 | to roll up one's sleeves             | zakasać rękawy                                  |
-| 1972 | alles unter einen Hut bringen          | to juggle everything                 | pogodzić wszystko ze sobą                       |
-| 1973 | jemandem unter die Arme greifen        | to lend someone a helping hand       | wyciągnąć do kogoś pomocną dłoń                 |
-| 1974 | auf eigenen Beinen stehen              | to stand on one's own two feet       | stać na własnych nogach                         |
-| 1975 | den Wald vor lauter Bäumen nicht sehen | to miss the forest for the trees     | nie dostrzegać całości przez nadmiar szczegółów |
+| Nr   | Niemiecki              | Angielski                    | Polski                    |
+|------|------------------------|------------------------------|---------------------------|
+| 2281 | die Logistik           | logistics                    | logistyka                 |
+| 2282 | der Transport          | transport / transportation   | transport                 |
+| 2283 | die Fracht             | freight / cargo              | ładunek / fracht          |
+| 2284 | die Spedition          | freight forwarding company   | firma spedycyjna          |
+| 2285 | das Lager              | warehouse / storage facility | magazyn                   |
+| 2286 | der Lagerbestand       | inventory / stock            | stan magazynowy           |
+| 2287 | die Lieferkette        | supply chain                 | łańcuch dostaw            |
+| 2288 | der Versand            | shipping / dispatch          | wysyłka                   |
+| 2289 | die Zustellung         | delivery                     | doręczenie                |
+| 2290 | die Sendungsverfolgung | shipment tracking            | śledzenie przesyłki       |
+| 2291 | der Lieferschein       | delivery note                | dokument dostawy          |
+| 2292 | die Lieferfrist        | delivery deadline            | termin dostawy            |
+| 2293 | tanken                 | to refuel                    | tankować                  |
+| 2294 | bremsen                | to brake                     | hamować                   |
+| 2295 | überholen              | to overtake / to pass        | wyprzedzać                |
+| 2296 | ausweichen             | to avoid / to swerve         | omijać / wykonywać unik   |
+| 2297 | abschleppen            | to tow                       | holować                   |
+| 2298 | befördern              | to transport / to convey     | przewozić / transportować |
+| 2299 | verladen               | to load cargo                | załadowywać ładunek       |
+| 2300 | zustellen              | to deliver                   | doręczać                  |
 
 ***
+
 
 **116. What types of automated tests would you include in a CI/CD pipeline for a Spring Boot microservice?**
 
@@ -6372,7 +6798,7 @@ I would implement a layered testing strategy including unit, integration, contra
 Additionally, I would include performance and resilience testing, static code analysis, dependency vulnerability scanning
 and container image scanning.
 
-I would execute fast tests early in Cloud Build and more expensive tests against deployed test environments. 
+I would execute fast tests early in Cloud Build and more expensive tests against deployed test environments.
 
 Finally, I would use Cloud Deploy verification jobs and Cloud Monitoring metrics as production deployment quality gates.
 
@@ -6398,42 +6824,11 @@ Finally, I would use Cloud Deploy verification jobs and Cloud Monitoring metrics
 
 > Memory phrase: Test logic, integration, contracts, workflows, performance and security before promoting to production.
 
-> Key exam takeaway: A mature CI/CD pipeline balances fast developer feedback with comprehensive production validation. 
+> Key exam takeaway: A mature CI/CD pipeline balances fast developer feedback with comprehensive production validation.
 Detect defects early, but verify the actual deployed application before releasing it to users.
 
 ***
 
-## TOP 1976–2000
-
-| Nr   | Niemiecki                    | Angielski                            | Polski                                 |
-|------|------------------------------|--------------------------------------|----------------------------------------|
-| 1976 | meiner Meinung nach          | in my opinion                        | moim zdaniem                           |
-| 1977 | meines Erachtens             | in my view                           | według mnie / moim zdaniem             |
-| 1978 | aus meiner Sicht             | from my perspective                  | z mojego punktu widzenia               |
-| 1979 | soweit ich weiß              | as far as I know                     | o ile wiem                             |
-| 1980 | soweit ich mich erinnere     | as far as I remember                 | o ile pamiętam                         |
-| 1981 | ehrlich gesagt               | frankly speaking / honestly          | szczerze mówiąc                        |
-| 1982 | genau genommen               | strictly speaking                    | ściśle rzecz biorąc                    |
-| 1983 | anders ausgedrückt           | in other words                       | inaczej mówiąc                         |
-| 1984 | kurz gesagt                  | in short                             | krótko mówiąc                          |
-| 1985 | mit anderen Worten           | in other words                       | innymi słowy                           |
-| 1986 | was mich betrifft            | as far as I am concerned             | jeśli o mnie chodzi                    |
-| 1987 | was das angeht               | as far as that is concerned          | jeśli o to chodzi                      |
-| 1988 | es kommt darauf an           | it depends                           | to zależy                              |
-| 1989 | es geht darum, dass ...      | the point is that ...                | chodzi o to, że ...                    |
-| 1990 | davon ausgehen, dass ...     | to assume that ...                   | zakładać, że ...                       |
-| 1991 | den Eindruck haben, dass ... | to have the impression that ...      | mieć wrażenie, że ...                  |
-| 1992 | der Ansicht sein, dass ...   | to be of the opinion that ...        | być zdania, że ...                     |
-| 1993 | etwas in Betracht ziehen     | to take something into consideration | brać coś pod uwagę                     |
-| 1994 | etwas in Kauf nehmen         | to accept an undesirable consequence | godzić się na niepożądane konsekwencje |
-| 1995 | etwas zur Kenntnis nehmen    | to take note of something            | przyjmować coś do wiadomości           |
-| 1996 | etwas in Anspruch nehmen     | to make use of something             | korzystać z czegoś                     |
-| 1997 | etwas zum Ausdruck bringen   | to express something                 | wyrażać coś                            |
-| 1998 | etwas in die Tat umsetzen    | to put something into practice       | wcielać coś w życie                    |
-| 1999 | den Überblick behalten       | to keep track of things              | zachowywać orientację w sytuacji       |
-| 2000 | Übung macht den Meister      | practice makes perfect               | praktyka czyni mistrza                 |
-
-***
 
 **117. How would you test integration with Pub/Sub, Cloud SQL, and Cloud Storage?**
 
@@ -6471,37 +6866,6 @@ security and managed-service behavior. Both are complementary.
 
 ***
 
-## TOP 2001–2025
-
-| Nr   | Niemiecki        | Angielski                         | Polski                    |
-|------|------------------|-----------------------------------|---------------------------|
-| 2001 | der Haushalt     | household                         | gospodarstwo domowe       |
-| 2002 | die Einrichtung  | furnishings / interior furnishing | wyposażenie / umeblowanie |
-| 2003 | die Möbel        | furniture                         | meble                     |
-| 2004 | der Sessel       | armchair                          | fotel                     |
-| 2005 | das Regal        | shelf / shelving unit             | półka / regał             |
-| 2006 | die Kommode      | chest of drawers                  | komoda                    |
-| 2007 | die Schublade    | drawer                            | szuflada                  |
-| 2008 | der Schreibtisch | desk                              | biurko                    |
-| 2009 | der Nachttisch   | bedside table                     | stolik nocny              |
-| 2010 | der Spiegel      | mirror                            | lustro                    |
-| 2011 | der Teppich      | carpet / rug                      | dywan                     |
-| 2012 | der Vorhang      | curtain                           | zasłona                   |
-| 2013 | das Rollo        | roller blind                      | roleta                    |
-| 2014 | das Kissen       | pillow / cushion                  | poduszka                  |
-| 2015 | die Bettwäsche   | bed linen                         | pościel                   |
-| 2016 | das Bettlaken    | bed sheet                         | prześcieradło             |
-| 2017 | die Bettdecke    | duvet / blanket                   | kołdra                    |
-| 2018 | die Matratze     | mattress                          | materac                   |
-| 2019 | der Kleiderbügel | clothes hanger                    | wieszak na ubrania        |
-| 2020 | die Garderobe    | coat rack / cloakroom             | wieszak / garderoba       |
-| 2021 | die Heizung      | heating / heating system          | ogrzewanie                |
-| 2022 | der Heizkörper   | radiator                          | grzejnik                  |
-| 2023 | die Klimaanlage  | air conditioning                  | klimatyzacja              |
-| 2024 | der Ventilator   | fan                               | wentylator                |
-| 2025 | die Beleuchtung  | lighting                          | oświetlenie               |
-
-***
 
 **118. How would you manage configuration differences between development, staging, and production?**
 
@@ -6535,41 +6899,10 @@ Finally, I would promote the same immutable container image across all environme
 
 > Memory phrase: Build once, configure externally, isolate environments and protect secrets.
 
-> Key exam takeaway: Application code should remain identical across environments. 
+> Key exam takeaway: Application code should remain identical across environments.
 
 ***
 
-## TOP 2026–2050
-
-| Nr   | Niemiecki          | Angielski           | Polski                           |
-|------|--------------------|---------------------|----------------------------------|
-| 2026 | das Haushaltsgerät | household appliance | urządzenie gospodarstwa domowego |
-| 2027 | der Geschirrspüler | dishwasher          | zmywarka                         |
-| 2028 | der Herd           | stove / cooker      | kuchenka                         |
-| 2029 | der Backofen       | oven                | piekarnik                        |
-| 2030 | die Mikrowelle     | microwave           | mikrofalówka                     |
-| 2031 | der Wasserkocher   | electric kettle     | czajnik elektryczny              |
-| 2032 | die Kaffeemaschine | coffee machine      | ekspres do kawy                  |
-| 2033 | der Toaster        | toaster             | toster                           |
-| 2034 | das Gefrierfach    | freezer compartment | komora zamrażarki                |
-| 2035 | die Gefriertruhe   | chest freezer       | zamrażarka skrzyniowa            |
-| 2036 | der Staubsauger    | vacuum cleaner      | odkurzacz                        |
-| 2037 | das Bügeleisen     | iron                | żelazko                          |
-| 2038 | das Bügelbrett     | ironing board       | deska do prasowania              |
-| 2039 | der Wäschetrockner | tumble dryer        | suszarka bębnowa                 |
-| 2040 | der Wäscheständer  | drying rack         | suszarka na pranie               |
-| 2041 | der Föhn           | hair dryer          | suszarka do włosów               |
-| 2042 | die Badewanne      | bathtub             | wanna                            |
-| 2043 | die Dusche         | shower              | prysznic                         |
-| 2044 | das Waschbecken    | washbasin / sink    | umywalka                         |
-| 2045 | der Wasserhahn     | tap / faucet        | kran                             |
-| 2046 | der Abfluss        | drain               | odpływ                           |
-| 2047 | das Handtuch       | towel               | ręcznik                          |
-| 2048 | die Seife          | soap                | mydło                            |
-| 2049 | die Zahnbürste     | toothbrush          | szczoteczka do zębów             |
-| 2050 | die Zahnpasta      | toothpaste          | pasta do zębów                   |
-
-***
 
 **119. What is the role of infrastructure as code, and how would you use Terraform to provision Google Cloud resources?**
 
@@ -6578,7 +6911,7 @@ Infrastructure as Code enables declarative, reproducible and version controlled 
 I would use Terraform with the Google Cloud provider to provision resources such as Cloud Run services, Pub/Sub topics,
 Cloud SQL databases and IAM permissions.
 
-I would use reusable modules and environment-specific variables, store Terraform state securely in Cloud Storage and 
+I would use reusable modules and environment-specific variables, store Terraform state securely in Cloud Storage and
 integrate validation, planning and approved infrastructure changes into a Cloud Build pipeline.
 
 **Terraform workflow**
@@ -6619,41 +6952,10 @@ declared configuration, Terraform state and actual cloud resources.
 
 ***
 
-## TOP 2051–2075
-
-| Nr   | Niemiecki            | Angielski               | Polski                   |
-|------|----------------------|-------------------------|--------------------------|
-| 2051 | die Hausarbeit       | housework               | prace domowe             |
-| 2052 | die Reinigung        | cleaning                | czyszczenie / sprzątanie |
-| 2053 | das Reinigungsmittel | cleaning product        | środek czyszczący        |
-| 2054 | das Waschmittel      | laundry detergent       | środek do prania         |
-| 2055 | das Spülmittel       | dishwashing liquid      | płyn do mycia naczyń     |
-| 2056 | der Weichspüler      | fabric softener         | płyn do płukania tkanin  |
-| 2057 | der Schwamm          | sponge                  | gąbka                    |
-| 2058 | der Lappen           | cleaning cloth / rag    | ścierka / szmatka        |
-| 2059 | der Besen            | broom                   | miotła                   |
-| 2060 | der Wischmopp        | mop                     | mop                      |
-| 2061 | der Eimer            | bucket                  | wiadro                   |
-| 2062 | die Kehrschaufel     | dustpan                 | szufelka                 |
-| 2063 | der Mülleimer        | rubbish bin / trash can | kosz na śmieci           |
-| 2064 | der Müllbeutel       | rubbish bag / trash bag | worek na śmieci          |
-| 2065 | der Staub            | dust                    | kurz                     |
-| 2066 | der Schmutz          | dirt                    | brud                     |
-| 2067 | der Fleck            | stain / spot            | plama                    |
-| 2068 | die Wäsche           | laundry                 | pranie / bielizna        |
-| 2069 | das Geschirr         | dishes / crockery       | naczynia                 |
-| 2070 | staubsaugen          | to vacuum               | odkurzać                 |
-| 2071 | fegen                | to sweep                | zamiatać                 |
-| 2072 | wischen              | to wipe / to mop        | wycierać / myć mopem     |
-| 2073 | bügeln               | to iron                 | prasować                 |
-| 2074 | trocknen             | to dry                  | suszyć / schnąć          |
-| 2075 | lüften               | to ventilate / to air   | wietrzyć                 |
-
-***
 
 **120. How would you implement deployment approvals and prevent unauthorized production releases?**
 
-I would configure Cloud Deploy with mandatory production target approvals and implement separation of duties using IAM. 
+I would configure Cloud Deploy with mandatory production target approvals and implement separation of duties using IAM.
 
 Only authorized approvers would be permitted to approve production rollouts, while dedicated deployment service accounts
 would execute deployments.
@@ -6696,37 +6998,6 @@ which images can be deployed.
 
 ***
 
-## TOP 2076–2100
-
-| Nr   | Niemiecki           | Angielski                | Polski                  |
-|------|---------------------|--------------------------|-------------------------|
-| 2076 | das Werkzeug        | tool                     | narzędzie               |
-| 2077 | der Hammer          | hammer                   | młotek                  |
-| 2078 | der Schraubendreher | screwdriver              | śrubokręt               |
-| 2079 | die Zange           | pliers                   | szczypce / kombinerki   |
-| 2080 | die Bohrmaschine    | drill                    | wiertarka               |
-| 2081 | der Akkuschrauber   | cordless screwdriver     | wkrętarka akumulatorowa |
-| 2082 | die Säge            | saw                      | piła                    |
-| 2083 | die Schraube        | screw                    | śruba / wkręt           |
-| 2084 | der Nagel           | nail                     | gwóźdź                  |
-| 2085 | der Dübel           | wall plug / anchor       | kołek rozporowy         |
-| 2086 | das Maßband         | measuring tape           | taśma miernicza         |
-| 2087 | die Wasserwaage     | spirit level             | poziomica               |
-| 2088 | die Leiter          | ladder                   | drabina                 |
-| 2089 | der Klebstoff       | adhesive / glue          | klej                    |
-| 2090 | das Klebeband       | adhesive tape            | taśma klejąca           |
-| 2091 | der Pinsel          | paintbrush               | pędzel                  |
-| 2092 | die Farbrolle       | paint roller             | wałek malarski          |
-| 2093 | die Tapete          | wallpaper                | tapeta                  |
-| 2094 | die Fliese          | tile                     | płytka / kafelek        |
-| 2095 | die Renovierung     | renovation               | remont / renowacja      |
-| 2096 | renovieren          | to renovate              | remontować / odnawiać   |
-| 2097 | bohren              | to drill                 | wiercić                 |
-| 2098 | schrauben           | to screw                 | przykręcać / wkręcać    |
-| 2099 | kleben              | to glue / to stick       | kleić / przyklejać      |
-| 2100 | montieren           | to assemble / to install | montować                |
-
-***
 
 ## Field 5.5 — Follow-up Challenges.
 
@@ -6734,7 +7005,7 @@ which images can be deployed.
 
 I would investigate Cloud Build step execution times and logs to identify bottlenecks.
 
-I would optimize dependency downloads using persistent Maven caching, reuse Docker layers through Artifact Registry and 
+I would optimize dependency downloads using persistent Maven caching, reuse Docker layers through Artifact Registry and
 parallelize independent build steps using `waitFor`.
 
 For CPU-intensive compilation, I would benchmark higher-CPU build machines.
@@ -6767,34 +7038,8 @@ beneficial; eliminating necessary validation is not.
 
 ***
 
-## TOP 2101–2120
 
-| Nr   | Niemiecki        | Angielski                | Polski               |
-|------|------------------|--------------------------|----------------------|
-| 2101 | das Lebensmittel | food product / foodstuff | artykuł spożywczy    |
-| 2102 | die Zutat        | ingredient               | składnik             |
-| 2103 | die Ernährung    | nutrition / diet         | odżywianie           |
-| 2104 | das Mehl         | flour                    | mąka                 |
-| 2105 | der Zucker       | sugar                    | cukier               |
-| 2106 | das Salz         | salt                     | sól                  |
-| 2107 | das Öl           | oil                      | olej                 |
-| 2108 | das Olivenöl     | olive oil                | oliwa z oliwek       |
-| 2109 | der Essig        | vinegar                  | ocet                 |
-| 2110 | der Honig        | honey                    | miód                 |
-| 2111 | die Sahne        | cream                    | śmietana / śmietanka |
-| 2112 | der Joghurt      | yogurt                   | jogurt               |
-| 2113 | der Quark        | quark / curd cheese      | twaróg               |
-| 2114 | die Hefe         | yeast                    | drożdże              |
-| 2115 | das Backpulver   | baking powder            | proszek do pieczenia |
-| 2116 | die Haferflocken | rolled oats              | płatki owsiane       |
-| 2117 | die Nudeln       | pasta / noodles          | makaron              |
-| 2118 | die Marmelade    | jam / marmalade          | dżem / marmolada     |
-| 2119 | die Wurst        | sausage                  | kiełbasa / wędlina   |
-| 2120 | der Schinken     | ham                      | szynka               |
-
-***
-
-**122. A new Cloud Run revision starts successfully but returns HTTP 500 errors for 20% of requests. How would you detect 
+**122. A new Cloud Run revision starts successfully but returns HTTP 500 errors for 20% of requests. How would you detect
 the problem and roll back safely?**
 
 I would detect the increased HTTP 500 error rate using Cloud Monitoring alerts and compare metrics between Cloud Run revisions.
@@ -6830,32 +7075,6 @@ revision receiving only a small percentage of production traffic.
 
 ***
 
-## TOP 2121–2140
-
-| Nr   | Niemiecki       | Angielski            | Polski          |
-|------|-----------------|----------------------|-----------------|
-| 2121 | die Tomate      | tomato               | pomidor         |
-| 2122 | die Gurke       | cucumber             | ogórek          |
-| 2123 | die Karotte     | carrot               | marchew         |
-| 2124 | die Zwiebel     | onion                | cebula          |
-| 2125 | der Knoblauch   | garlic               | czosnek         |
-| 2126 | die Paprika     | bell pepper          | papryka         |
-| 2127 | der Kohl        | cabbage              | kapusta         |
-| 2128 | der Blumenkohl  | cauliflower          | kalafior        |
-| 2129 | der Brokkoli    | broccoli             | brokuł          |
-| 2130 | der Spinat      | spinach              | szpinak         |
-| 2131 | die Zucchini    | zucchini / courgette | cukinia         |
-| 2132 | die Aubergine   | eggplant / aubergine | bakłażan        |
-| 2133 | die Erbse       | pea                  | groch / groszek |
-| 2134 | die Bohne       | bean                 | fasola          |
-| 2135 | die Linse       | lentil               | soczewica       |
-| 2136 | die Kichererbse | chickpea             | ciecierzyca     |
-| 2137 | der Mais        | corn / maize         | kukurydza       |
-| 2138 | der Kürbis      | pumpkin / squash     | dynia           |
-| 2139 | der Sellerie    | celery / celeriac    | seler           |
-| 2140 | die Rote Bete   | beetroot             | burak ćwikłowy  |
-
-***
 
 **123. Your application requires a database schema change that is incompatible with the previous version.
 How would you plan a zero-downtime deployment?**
@@ -6883,39 +7102,13 @@ elements once rollback is no longer required.
 | Destructive schema changes           | Contract phase                  |
 | Database disaster recovery           | Backups and PITR                |
 
-> Memory phrase: Expand, synchronize, backfill, deploy, verify and contract. 
+> Memory phrase: Expand, synchronize, backfill, deploy, verify and contract.
 
 > Key exam takeaway: Liquibase is the migration tool. Expand and Contract is the zero-downtime deployment strategy.
 You need both a migration mechanism and a compatibility strategy.
 
 ***
 
-## TOP 2141–2160
-
-| Nr   | Niemiecki        | Angielski            | Polski             |
-|------|------------------|----------------------|--------------------|
-| 2141 | die Birne        | pear                 | gruszka            |
-| 2142 | die Banane       | banana               | banan              |
-| 2143 | die Orange       | orange               | pomarańcza         |
-| 2144 | die Zitrone      | lemon                | cytryna            |
-| 2145 | die Limette      | lime                 | limonka            |
-| 2146 | die Erdbeere     | strawberry           | truskawka          |
-| 2147 | die Himbeere     | raspberry            | malina             |
-| 2148 | die Heidelbeere  | blueberry / bilberry | borówka / jagoda   |
-| 2149 | die Brombeere    | blackberry           | jeżyna             |
-| 2150 | die Kirsche      | cherry               | wiśnia / czereśnia |
-| 2151 | die Pflaume      | plum                 | śliwka             |
-| 2152 | der Pfirsich     | peach                | brzoskwinia        |
-| 2153 | die Aprikose     | apricot              | morela             |
-| 2154 | die Weintraube   | grape                | winogrono          |
-| 2155 | die Wassermelone | watermelon           | arbuz              |
-| 2156 | die Ananas       | pineapple            | ananas             |
-| 2157 | die Mango        | mango                | mango              |
-| 2158 | die Avocado      | avocado              | awokado            |
-| 2159 | die Walnuss      | walnut               | orzech włoski      |
-| 2160 | die Mandel       | almond               | migdał             |
-
-***
 
 **124. A production container image contains a critical security vulnerability. How would you identify affected
 deployments and remediate the issue?**
@@ -6952,42 +7145,16 @@ I would enforce Binary Authorization policies to prevent unauthorized or unappro
 
 ***
 
-## TOP 2161–2180
-
-| Nr   | Niemiecki        | Angielski         | Polski                        |
-|------|------------------|-------------------|-------------------------------|
-| 2161 | das Gewürz       | spice / seasoning | przyprawa                     |
-| 2162 | das Kraut        | herb              | zioło                         |
-| 2163 | der Pfeffer      | pepper            | pieprz                        |
-| 2164 | der Zimt         | cinnamon          | cynamon                       |
-| 2165 | der Ingwer       | ginger            | imbir                         |
-| 2166 | die Kurkuma      | turmeric          | kurkuma                       |
-| 2167 | der Kreuzkümmel  | cumin             | kmin rzymski                  |
-| 2168 | der Kümmel       | caraway           | kminek                        |
-| 2169 | das Basilikum    | basil             | bazylia                       |
-| 2170 | die Petersilie   | parsley           | pietruszka / natka pietruszki |
-| 2171 | der Dill         | dill              | koperek                       |
-| 2172 | der Rosmarin     | rosemary          | rozmaryn                      |
-| 2173 | der Thymian      | thyme             | tymianek                      |
-| 2174 | der Oregano      | oregano           | oregano                       |
-| 2175 | die Minze        | mint              | mięta                         |
-| 2176 | die Vanille      | vanilla           | wanilia                       |
-| 2177 | die Muskatnuss   | nutmeg            | gałka muszkatołowa            |
-| 2178 | das Lorbeerblatt | bay leaf          | liść laurowy                  |
-| 2179 | der Senf         | mustard           | musztarda                     |
-| 2180 | die Soße         | sauce / gravy     | sos                           |
-
-***
 
 **125. Your team manages 30 microservices with independent release schedules. How would you design a scalable CI/CD
 strategy that supports consistent standards without tightly coupling deployments?**
 
-I would implement independent Cloud Build triggers and Cloud Deploy delivery pipelines for each microservice while 
+I would implement independent Cloud Build triggers and Cloud Deploy delivery pipelines for each microservice while
 maintaining reusable, version-controlled CI/CD templates.
 
 Each service would build, test and publish immutable container images to Artifact Registry independently.
 
-I would enforce consistent security and quality standards using Artifact Analysis, Binary Authorization and production 
+I would enforce consistent security and quality standards using Artifact Analysis, Binary Authorization and production
 approval gates.
 
 Backward-compatible APIs, event schemas and consumer-driven contract testing would allow services to evolve independently.
@@ -7030,32 +7197,6 @@ and roll back safely.
 
 ***
 
-## TOP 2181–2200
-
-| Nr   | Niemiecki         | Angielski                  | Polski             |
-|------|-------------------|----------------------------|--------------------|
-| 2181 | der Topf          | pot / saucepan             | garnek             |
-| 2182 | die Pfanne        | frying pan                 | patelnia           |
-| 2183 | das Schneidebrett | cutting board              | deska do krojenia  |
-| 2184 | das Messer        | knife                      | nóż                |
-| 2185 | die Gabel         | fork                       | widelec            |
-| 2186 | der Löffel        | spoon                      | łyżka              |
-| 2187 | das Sieb          | sieve / strainer           | sitko / cedzak     |
-| 2188 | die Schüssel      | bowl                       | miska              |
-| 2189 | der Schneebesen   | whisk                      | trzepaczka         |
-| 2190 | die Reibe         | grater                     | tarka              |
-| 2191 | schneiden         | to cut / to slice          | kroić / ciąć       |
-| 2192 | schälen           | to peel                    | obierać            |
-| 2193 | hacken            | to chop                    | siekać             |
-| 2194 | rühren            | to stir                    | mieszać            |
-| 2195 | kneten            | to knead                   | zagniatać          |
-| 2196 | würzen            | to season                  | przyprawiać        |
-| 2197 | braten            | to fry / to roast          | smażyć / piec      |
-| 2198 | backen            | to bake                    | piec               |
-| 2199 | dünsten           | to cook gently / to braise | dusić              |
-| 2200 | servieren         | to serve                   | podawać / serwować |
-
-***
 
 # Week 6 — Observability, Performance & Reliability.
 
@@ -7069,7 +7210,7 @@ Logs represent individual timestamped events containing detailed information abo
 
 Metrics are numerical measurements collected over time and used for monitoring, alerting and performance analysis.
 
-Traces represent the execution path of individual requests across distributed components, using spans to identify 
+Traces represent the execution path of individual requests across distributed components, using spans to identify
 latency and dependencies.
 
 In Google Cloud, I would use Cloud Logging, Cloud Monitoring and Cloud Trace, combined with OpenTelemetry instrumentation
@@ -7099,32 +7240,6 @@ all three to understand system behavior and investigate production failures.
 
 ***
 
-## TOP 2201–2220
-
-| Nr   | Niemiecki              | Angielski                | Polski                  |
-|------|------------------------|--------------------------|-------------------------|
-| 2201 | das Fahrzeug           | vehicle                  | pojazd                  |
-| 2202 | der Personenkraftwagen | passenger car            | samochód osobowy        |
-| 2203 | der Lastkraftwagen     | truck / lorry            | samochód ciężarowy      |
-| 2204 | das Motorrad           | motorcycle               | motocykl                |
-| 2205 | der Lieferwagen        | delivery van             | samochód dostawczy      |
-| 2206 | der Anhänger           | trailer                  | przyczepa               |
-| 2207 | der Wohnwagen          | caravan / travel trailer | przyczepa kempingowa    |
-| 2208 | das Wohnmobil          | motorhome                | kamper                  |
-| 2209 | der Motor              | engine / motor           | silnik                  |
-| 2210 | das Getriebe           | gearbox / transmission   | skrzynia biegów         |
-| 2211 | die Kupplung           | clutch                   | sprzęgło                |
-| 2212 | die Bremse             | brake                    | hamulec                 |
-| 2213 | das Gaspedal           | accelerator pedal        | pedał gazu              |
-| 2214 | das Lenkrad            | steering wheel           | kierownica              |
-| 2215 | der Reifen             | tire / tyre              | opona                   |
-| 2216 | die Felge              | wheel rim                | felga                   |
-| 2217 | die Motorhaube         | hood / bonnet            | maska samochodu         |
-| 2218 | der Kofferraum         | trunk / boot             | bagażnik                |
-| 2219 | die Windschutzscheibe  | windshield / windscreen  | przednia szyba          |
-| 2220 | der Scheibenwischer    | windshield wiper         | wycieraczka samochodowa |
-
-***
 
 **127. How would you implement structured JSON logging in a Spring Boot application running on Cloud Run?**
 
@@ -7132,10 +7247,10 @@ I would use SLF4J with Logback and configure structured JSON logging in Spring B
 
 I would include contextual fields such as severity, operation name, business identifiers and trace information.
 
-The application would write JSON logs to standard output, allowing Cloud Run to automatically collect and forward them 
+The application would write JSON logs to standard output, allowing Cloud Run to automatically collect and forward them
 to Cloud Logging.
 
-This enables structured filtering, log-based metrics, alerting and distributed trace correlation without installing 
+This enables structured filtering, log-based metrics, alerting and distributed trace correlation without installing
 additional logging agents.
 
 **Key exam cheat sheet**
@@ -7163,32 +7278,6 @@ storage and querying.
 
 ***
 
-## TOP 2221–2240
-
-| Nr   | Niemiecki               | Angielski                    | Polski                              |
-|------|-------------------------|------------------------------|-------------------------------------|
-| 2221 | der Scheinwerfer        | headlight                    | reflektor                           |
-| 2222 | der Blinker             | turn signal / indicator      | kierunkowskaz                       |
-| 2223 | der Rückspiegel         | rearview mirror              | lusterko wsteczne                   |
-| 2224 | der Seitenspiegel       | side mirror                  | lusterko boczne                     |
-| 2225 | der Sicherheitsgurt     | seat belt                    | pas bezpieczeństwa                  |
-| 2226 | die Handbremse          | handbrake / parking brake    | hamulec ręczny                      |
-| 2227 | der Auspuff             | exhaust pipe                 | rura wydechowa                      |
-| 2228 | der Kraftstoff          | fuel                         | paliwo                              |
-| 2229 | das Benzin              | petrol / gasoline            | benzyna                             |
-| 2230 | der Diesel              | diesel fuel                  | olej napędowy                       |
-| 2231 | der Tank                | fuel tank                    | zbiornik paliwa                     |
-| 2232 | die Tankstelle          | petrol station / gas station | stacja paliw                        |
-| 2233 | die Reichweite          | range                        | zasięg                              |
-| 2234 | der Kraftstoffverbrauch | fuel consumption             | zużycie paliwa / spalanie           |
-| 2235 | der Kilometerstand      | mileage / odometer reading   | przebieg pojazdu                    |
-| 2236 | das Ersatzteil          | spare part                   | część zamienna                      |
-| 2237 | die Werkstatt           | repair shop / workshop       | warsztat                            |
-| 2238 | die Panne               | breakdown                    | awaria pojazdu                      |
-| 2239 | die Hauptuntersuchung   | periodic vehicle inspection  | okresowe badanie techniczne pojazdu |
-| 2240 | das Kennzeichen         | license plate / number plate | tablica rejestracyjna               |
-
-***
 
 **128. How would you correlate logs across multiple microservices processing the same request?**
 
@@ -7223,32 +7312,6 @@ asynchronous communication boundaries enables distributed observability.
 
 ***
 
-## TOP 2241–2260
-
-| Nr   | Niemiecki                      | Angielski                     | Polski                       |
-|------|--------------------------------|-------------------------------|------------------------------|
-| 2241 | der Verkehr                    | traffic                       | ruch drogowy                 |
-| 2242 | der Straßenverkehr             | road traffic                  | ruch uliczny / drogowy       |
-| 2243 | die Autobahn                   | motorway / highway            | autostrada                   |
-| 2244 | die Landstraße                 | country road                  | droga pozamiejska            |
-| 2245 | die Fahrbahn                   | carriageway / roadway         | jezdnia                      |
-| 2246 | der Fahrstreifen               | traffic lane                  | pas ruchu                    |
-| 2247 | die Kreuzung                   | intersection / crossroads     | skrzyżowanie                 |
-| 2248 | der Kreisverkehr               | roundabout                    | rondo                        |
-| 2249 | die Ampel                      | traffic light                 | sygnalizacja świetlna        |
-| 2250 | das Verkehrsschild             | traffic sign                  | znak drogowy                 |
-| 2251 | der Zebrastreifen              | zebra crossing                | przejście dla pieszych       |
-| 2252 | der Gehweg                     | sidewalk / pavement           | chodnik                      |
-| 2253 | der Radweg                     | cycle path / bike lane        | droga rowerowa               |
-| 2254 | die Vorfahrt                   | right of way                  | pierwszeństwo przejazdu      |
-| 2255 | die Geschwindigkeitsbegrenzung | speed limit                   | ograniczenie prędkości       |
-| 2256 | der Stau                       | traffic jam                   | korek drogowy                |
-| 2257 | die Umleitung                  | detour / diversion            | objazd                       |
-| 2258 | die Baustelle                  | construction site / roadworks | plac budowy / roboty drogowe |
-| 2259 | die Ausfahrt                   | exit                          | zjazd / wyjazd               |
-| 2260 | die Maut                       | road toll                     | opłata drogowa               |
-
-***
 
 **129. What are log-based metrics, and when would you use them?**
 
@@ -7257,7 +7320,7 @@ Log-based metrics are numerical measurements generated from logs entries matchin
 I would use counter metrics to count application errors or business events and distribution metrics to analyze numerical
 values extracted from structured logs.
 
-These metrics can be integrated with Cloud Monitoring to create dashboards and alerting policies. They are particularly 
+These metrics can be integrated with Cloud Monitoring to create dashboards and alerting policies. They are particularly
 useful when the required information is already available in logs but no corresponding native metric exists.
 
 **Key exam cheat sheet**
@@ -7319,32 +7382,6 @@ is healthy from an operational perspective.
 
 ***
 
-## TOP 2261–2280
-
-| Nr   | Niemiecki          | Angielski                       | Polski                 |
-|------|--------------------|---------------------------------|------------------------|
-| 2261 | das Verkehrsmittel | means of transport              | środek transportu      |
-| 2262 | der Nahverkehr     | local transport                 | transport lokalny      |
-| 2263 | der Fernverkehr    | long-distance transport         | transport dalekobieżny |
-| 2264 | die Straßenbahn    | tram / streetcar                | tramwaj                |
-| 2265 | die Fähre          | ferry                           | prom                   |
-| 2266 | das Schiff         | ship                            | statek                 |
-| 2267 | der Hafen          | port / harbor                   | port                   |
-| 2268 | der Bahnsteig      | railway platform                | peron                  |
-| 2269 | das Gleis          | railway track                   | tor kolejowy           |
-| 2270 | der Fahrplan       | timetable / schedule            | rozkład jazdy          |
-| 2271 | die Verspätung     | delay                           | opóźnienie             |
-| 2272 | die Abfahrt        | departure                       | odjazd                 |
-| 2273 | die Ankunft        | arrival                         | przyjazd / przybycie   |
-| 2274 | der Abflug         | flight departure                | odlot                  |
-| 2275 | die Landung        | landing                         | lądowanie              |
-| 2276 | das Handgepäck     | hand luggage / carry-on luggage | bagaż podręczny        |
-| 2277 | das Aufgabegepäck  | checked baggage                 | bagaż rejestrowany     |
-| 2278 | die Bordkarte      | boarding pass                   | karta pokładowa        |
-| 2279 | die Gepäckausgabe  | baggage claim                   | odbiór bagażu          |
-| 2280 | der Zoll           | customs / customs duty          | urząd celny / cło      |
-
-***
 
 ## Field 6.2 — Distributed Tracing & OpenTelemetry.
 
@@ -7385,38 +7422,12 @@ multiple spans for HTTP calls, database queries and internal processing.
 
 ***
 
-## TOP 2281–2300
-
-| Nr   | Niemiecki              | Angielski                    | Polski                    |
-|------|------------------------|------------------------------|---------------------------|
-| 2281 | die Logistik           | logistics                    | logistyka                 |
-| 2282 | der Transport          | transport / transportation   | transport                 |
-| 2283 | die Fracht             | freight / cargo              | ładunek / fracht          |
-| 2284 | die Spedition          | freight forwarding company   | firma spedycyjna          |
-| 2285 | das Lager              | warehouse / storage facility | magazyn                   |
-| 2286 | der Lagerbestand       | inventory / stock            | stan magazynowy           |
-| 2287 | die Lieferkette        | supply chain                 | łańcuch dostaw            |
-| 2288 | der Versand            | shipping / dispatch          | wysyłka                   |
-| 2289 | die Zustellung         | delivery                     | doręczenie                |
-| 2290 | die Sendungsverfolgung | shipment tracking            | śledzenie przesyłki       |
-| 2291 | der Lieferschein       | delivery note                | dokument dostawy          |
-| 2292 | die Lieferfrist        | delivery deadline            | termin dostawy            |
-| 2293 | tanken                 | to refuel                    | tankować                  |
-| 2294 | bremsen                | to brake                     | hamować                   |
-| 2295 | überholen              | to overtake / to pass        | wyprzedzać                |
-| 2296 | ausweichen             | to avoid / to swerve         | omijać / wykonywać unik   |
-| 2297 | abschleppen            | to tow                       | holować                   |
-| 2298 | befördern              | to transport / to convey     | przewozić / transportować |
-| 2299 | verladen               | to load cargo                | załadowywać ładunek       |
-| 2300 | zustellen              | to deliver                   | doręczać                  |
-
-***
 
 **132. How would you integrate OpenTelemetry with a Spring Boot application?**
 
 I would integrate OpenTelemetry with Spring Boot using Actuator, Micrometer Tracing and the OpenTelemetry bridge.
 
-I would configure automatic instrumentation, W3C Trace Context propagation, sampling and OTLP export to an 
+I would configure automatic instrumentation, W3C Trace Context propagation, sampling and OTLP export to an
 OpenTelemetry Collector.
 
 The Collector would process and export telemetry to Google Cloud observability services, including Cloud Trace and
@@ -7444,7 +7455,7 @@ Alternatively, I could use the OpenTelemetry Java Agent to instrument existing a
 > Memory phrase: Instrument, propagate, sample, collect, export and visualize.
 
 > Key exam takeaway: Micrometer provides the Spring Boot observability abstraction, OpenTelemetry provides standardized
-instrumentation and telemetry transport, and Google Cloud provides the observability backends. 
+instrumentation and telemetry transport, and Google Cloud provides the observability backends.
 
 ***
 
@@ -7528,7 +7539,7 @@ end-to-end latency.
 
 I would investigate network, calls, database queries, connection pool waiting, cold starts and request queueing.
 
-I would correlate traces with Cloud Monitoring metrics and Cloud Logging entries. If significant latency remains 
+I would correlate traces with Cloud Monitoring metrics and Cloud Logging entries. If significant latency remains
 unexplained, I would add OpenTelemetry instrumentation around previously uninstrumented operations.
 
 Finally, I would optimize the identified bottleneck and verify improvements using p95 and p99 latency measurements.
@@ -7565,11 +7576,11 @@ bottlenecks.
 
 An SLI is a quantitative measurement of service reliability, such as availability or request latency.
 
-An SLO defines the target value of an SLI over a specified measurement period. 
+An SLO defines the target value of an SLI over a specified measurement period.
 
 An SLI is a formal agreement defining service commitments and the consequences of failing to meet them.
 
-I would use Cloud Monitoring to track SLIs, evaluate SLO complaince and monitor error-budget consumption. 
+I would use Cloud Monitoring to track SLIs, evaluate SLO complaince and monitor error-budget consumption.
 
 **Key exam cheat sheet**
 
@@ -7600,7 +7611,7 @@ I would define user-centric SLIs based on request availability, latency and resp
 For each SLI, I would establish a measurable SLO over a defined measurement window, such as 99.99% successful requests
 and 99% of request completing within 300 milliseconds over 30 days.
 
-I would maintain an internal SLO stricter than the contractual SLA, provided the additional reliability is economically 
+I would maintain an internal SLO stricter than the contractual SLA, provided the additional reliability is economically
 justified.
 
 Finally, I would use Cloud Monitoring to track SLO compliance and configure error-budget burn-rate alerts.
@@ -7665,6 +7676,189 @@ error-budget policy.
 ***
 
 **139. How would you design alerts that detect real user-impacting problems while minimizing alert fatigue?**
+
+I would design alerts around user-centric SLIs, such as availability, request latency and successful business operations.
+
+I would implement SLO-based multi-window burn-rate alerting to detect significant reliability degradation while avoiding
+notifications caused by temporary fluctuations.
+
+I would classify alerts by severity, route critical incidents to on-call engineers and create tickets for non-urgent problems.
+
+Additionally, I would configure appropriate observation windows, notification deduplication where supported, maintenance
+snoozes and actionable troubleshooting runbooks.
+
+**Key exam cheat sheet**
+
+| Exam keyword                     | Think of               |
+|----------------------------------|------------------------|
+| Excessive notifications          | Alert fatigue          |
+| Customer-facing problems         | Symptom-based alerting |
+| Temporary metric fluctuations    | Retest window          |
+| Reliability degradation          | SLO-based alerting     |
+| Rapid error-budget consumption   | Burn-rate alerts       |
+| Balance sensitivity and noise    | Multi-window alerting  |
+| Critical incident                | On-call paging         |
+| Non-urgent degradation           | Engineering ticket     |
+| Planned maintenance              | Snooze                 |
+| Repeated notifications           | Deduplication          |
+| Incident resolution instructions | Runbook                |
+| Google Cloud alerting            | Cloud Monitoring       |
+
+> Memory phrase: Alert on symptoms, filter noise, monitor burn rate and page only when action is required.
+
+> Key exam takeaway: Every paging alert should be actionable, urgent and associated with actual or imminent reliability
+degradation.
+
+***
+
+**140. What is the difference between availability, reliability, and resilience?**
+
+Availability describes whether a system is accessible and operational when required.
+
+Reliability describes its ability to perform intended functions correctly and consistently over time.
+
+Resilience describes its ability to withstand disruptions, maintain acceptable functionality and recover from failures.
+
+I would improve availability through redundancy, reliability through transactional consistency and idempotency, and
+resilience through fault-tolerant architecture, retries and graceful degradation.
+
+**Key exam cheat sheet**
+
+| Exam keyword                         | Think of             |
+|--------------------------------------|----------------------|
+| System accessible                    | Availability         |
+| Consistent and correct execution     | Reliability          |
+| Withstand and recover from failures  | Resilience           |
+| Redundant infrastructure             | High availability    |
+| Duplicate processing prevention      | Idempotency          |
+| Temporary dependency failure         | Circuit breaker      |
+| Partial functionality during failure | Graceful degradation |
+| Asynchronous failure isolation       | Pub/Sub              |
+| Recovery time objective              | RTO                  |
+| Acceptable data loss                 | RPO                  |
+| Testing failure scenarios            | Chaos engineering    |
+
+> Memory phrase: Availability means accessible, reliability means correct, resilience means withstand and recover.
+
+> Field 6.3 master memory phrase: Measure customer experience, define reliability objectives, manage error budgets, alert
+on symptoms and design for failure.
+
+***
+
+## Field 6.4 — Performance & Cost Optimization.
+
+**141. How would you investigate high CPU utilization in a Java application running on Cloud Run?**
+
+I would start by analysing Cloud Monitoring metrics and correlating CPU utilization with request throughput, latency,
+concurrency and garbage collection activity.
+
+I would then use Java Flight Recorder or a CPU profiler to identify computationally expensive methods and CPU-intensive
+threads.
+
+Based on the findings, I would optimize application code, JVM configuration or Cloud Run resource allocation and concurrency
+settings.
+
+Finally, I would perform load testing to verify performance improvements and resource efficiency. 
+
+**Key exam cheat sheet**
+
+| Exam keyword                         | Think of              |
+|--------------------------------------|-----------------------|
+| Infrastructure CPU utilization       | Cloud Monitoring      |
+| CPU-intensive methods                | CPU profiler          |
+| Continuous Java diagnostics          | Java Flight Recorder  |
+| Busy threads                         | `top -H`              |
+| Thread stack traces                  | `jstack`              |
+| Heap memory investigation            | `jmap`                |
+| JVM diagnostic commands              | `jcmd`                |
+| Excessive object allocation          | Allocation profiling  |
+| Garbage collection overhead          | GC metrics and JFR    |
+| Single-threaded CPU bottleneck       | vCPU hotspots         |
+| Serverless scaling configuration     | Cloud Run concurrency |
+| Performance improvement verification | Load Testing          |
+
+> Memory phrase: Monitor the CPU, profile the methods, indentify the bottleneck, optimize and benchmark.
+
+> Key exam takeaway: Cloud Monitoring identifies resource saturation, Cloud Trace identifies slow operations, and CPU
+profiling identifies expensive code.
+
+***
+
+**142. How would you diagnose memory leaks and excessive garbage collection in a containerized JVM?**
+
+I would monitor JVM heap utilization, allocation rates, garbage collection pauses and container memory consumption
+using Cloud Monitoring and Micrometer.
+
+I would collect heap dumps using `jcmd` or `jmap` and analyze retained objects using Eclipse MAT. Additionally, I would
+use Java Flight Recorder to identify excessive allocation and garbage collection overhead.
+
+I would distinguish Java heap exhaustion from container-level memory exhaustion and ensure sufficient memory headroom
+from native JVM components.
+
+**Key exam cheat sheet**
+
+| Exam keyword                 | Think of                     |
+|------------------------------|------------------------------|
+| Heap memory snapshot         | `jmap` / `jcmd`              |
+| Heap dump analysis           | Eclipse MAT                  |
+| Retained objects             | Dominator tree               |
+| Object retention references  | Paths to GC roots            |
+| Allocation hotspots          | JFR                          |
+| Increasing post-GC baseline  | Potential memory leak        |
+| Frequent GC, stable baseline | Allocation pressure          |
+| Automatic OOM heap dump      | `HeapDumpOnOutOfMemoryError` |
+| Garbage collection logging   | `-Xlog:gc*`                  |
+| Native memory investigation  | Native Memory Tracking       |
+| Container memory exhaustion  | OOM termination              | 
+| JVM memory headroom          | MaxRAMPercentage             |
+| JVM application metrics      | Micrometer                   |
+| Infrastructure metrics       | Cloud Monitoring             |
+
+> Memory phrase: Monitor the heap, inspect retained objects, profile allocations and reserve native memory headroom.
+
+> Key exam takeaway: Container memory consumption is not equivalent to JVM heap consumption. Increasing the maximum heap
+size can actually make container-level memory exhaustion worse.
+
+***
+
+**143. How do Cloud Run concurrency, CPU allocation, minimum instances, and maximum instances affect performance and cost?**
+
+Cloud Run concurrency controls how many simultaneous requests an instance can process. Higher concurrency can improve
+resource utilization and reduce costs, particularly for I/O-bound workloads.
+
+CPU allocation affects computational capacity, while the billing mode determines CPU availability outside request processing.
+
+Minimum instances reduce cold-start latency but introduce idle costs. Maximum instances limit horizontal scaling and help
+protect downstream dependencies.
+
+I would use load testing and Cloud Monitoring to optimize these parameters based on latency, throughput, resource utilization
+and cost.
+
+**Key exam cheat sheet**
+
+| Exam keyword                       | Think of                      |
+|------------------------------------|-------------------------------|
+| Simultaneous requests per instance | Concurrency                   |
+| I/O-bound workload                 | Higher concurrency            |
+| CPU-bound workload                 | Lower concurrency or more CPU |
+| Single-threaded bottleneck         | vCPU hotspots                 |
+| Background processing              | Instance-based billing        |
+| Reduce cold starts                 | Minimum instances             |
+| Scale to zero                      | Minimum instances = 0         |
+| Protect downstream dependencies    | Maximum instances             |
+| Database connection exhaustion     | Instances * pool size         |
+| resource right-sizing              | Load testing                  |
+| Performance and cost analysis      | Cloud Monitoring              |
+
+> Memory phrase: Concurrency shares, CPU computes, minimum instances stay warm, maximum instances limit scaling.
+
+> Key exam takeaway: Optimize Cloud Run configuration for the entire distributed system, not just the application container.
+Higher concurrency and more instances do not automatically improve performance.
+
+***
+
+**144. How would you optimize the cost of a high-throughput Pub/Sub processing system?**
+
 
 
 
