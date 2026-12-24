@@ -6829,6 +6829,33 @@ Detect defects early, but verify the actual deployed application before releasin
 
 ***
 
+## TOP 2301–2320
+
+| Nr   | Niemiecki              | Angielski     | Polski              |
+|------|------------------------|---------------|---------------------|
+| 2301 | die Anatomie           | anatomy       | anatomia            |
+| 2302 | das Organ              | organ         | narząd              |
+| 2303 | das Gehirn             | brain         | mózg                |
+| 2304 | die Lunge              | lung          | płuco               |
+| 2305 | die Leber              | liver         | wątroba             |
+| 2306 | die Niere              | kidney        | nerka               |
+| 2307 | der Magen              | stomach       | żołądek             |
+| 2308 | der Darm               | intestine     | jelito              |
+| 2309 | die Bauchspeicheldrüse | pancreas      | trzustka            |
+| 2310 | die Schilddrüse        | thyroid gland | tarczyca            |
+| 2311 | die Milz               | spleen        | śledziona           |
+| 2312 | die Blase              | bladder       | pęcherz moczowy     |
+| 2313 | die Wirbelsäule        | spine         | kręgosłup           |
+| 2314 | das Gelenk             | joint         | staw                |
+| 2315 | die Sehne              | tendon        | ścięgno             |
+| 2316 | der Nerv               | nerve         | nerw                |
+| 2317 | das Gewebe             | tissue        | tkanka              |
+| 2318 | die Zelle              | cell          | komórka             |
+| 2319 | das Blutgefäß          | blood vessel  | naczynie krwionośne |
+| 2320 | das Immunsystem        | immune system | układ odpornościowy |
+
+***
+
 
 **117. How would you test integration with Pub/Sub, Cloud SQL, and Cloud Storage?**
 
@@ -6866,6 +6893,33 @@ security and managed-service behavior. Both are complementary.
 
 ***
 
+## TOP 2321–2340
+
+| Nr   | Niemiecki             | Angielski                        | Polski                           |
+|------|-----------------------|----------------------------------|----------------------------------|
+| 2321 | das Symptom           | symptom                          | objaw                            |
+| 2322 | die Beschwerde        | complaint / ailment              | dolegliwość                      |
+| 2323 | die Entzündung        | inflammation                     | stan zapalny                     |
+| 2324 | die Infektion         | infection                        | infekcja / zakażenie             |
+| 2325 | der Krankheitserreger | pathogen                         | patogen / czynnik chorobotwórczy |
+| 2326 | das Bakterium         | bacterium                        | bakteria                         |
+| 2327 | das Virus             | virus                            | wirus                            |
+| 2328 | die Übelkeit          | nausea                           | nudności                         |
+| 2329 | das Erbrechen         | vomiting                         | wymioty                          |
+| 2330 | der Durchfall         | diarrhea                         | biegunka                         |
+| 2331 | die Verstopfung       | constipation                     | zaparcie                         |
+| 2332 | der Schwindel         | dizziness / vertigo              | zawroty głowy                    |
+| 2333 | die Atemnot           | shortness of breath              | duszność                         |
+| 2334 | die Schwellung        | swelling                         | obrzęk                           |
+| 2335 | der Hautausschlag     | skin rash                        | wysypka skórna                   |
+| 2336 | die Prellung          | bruise / contusion               | stłuczenie                       |
+| 2337 | die Verstauchung      | sprain                           | skręcenie stawu                  |
+| 2338 | der Knochenbruch      | bone fracture                    | złamanie kości                   |
+| 2339 | die Blutung           | bleeding / hemorrhage            | krwawienie / krwotok             |
+| 2340 | die Ohnmacht          | fainting / loss of consciousness | omdlenie / utrata przytomności   |
+
+***
+
 
 **118. How would you manage configuration differences between development, staging, and production?**
 
@@ -6900,6 +6954,33 @@ Finally, I would promote the same immutable container image across all environme
 > Memory phrase: Build once, configure externally, isolate environments and protect secrets.
 
 > Key exam takeaway: Application code should remain identical across environments.
+
+***
+
+## TOP 2341–2360
+
+| Nr   | Niemiecki                    | Angielski                            | Polski                             |
+|------|------------------------------|--------------------------------------|------------------------------------|
+| 2341 | die Diagnose                 | diagnosis                            | diagnoza                           |
+| 2342 | die Diagnostik               | diagnostic procedures                | diagnostyka                        |
+| 2343 | der Befund                   | medical finding / examination result | wynik badania / ustalenie medyczne |
+| 2344 | die Anamnese                 | medical history                      | wywiad medyczny                    |
+| 2345 | die Vorsorgeuntersuchung     | preventive medical examination       | badanie profilaktyczne             |
+| 2346 | die Blutuntersuchung         | blood test                           | badanie krwi                       |
+| 2347 | die Blutprobe                | blood sample                         | próbka krwi                        |
+| 2348 | der Blutdruck                | blood pressure                       | ciśnienie krwi                     |
+| 2349 | der Puls                     | pulse                                | tętno                              |
+| 2350 | der Blutzucker               | blood sugar                          | poziom cukru we krwi               |
+| 2351 | der Cholesterinspiegel       | cholesterol level                    | poziom cholesterolu                |
+| 2352 | der Ultraschall              | ultrasound                           | ultrasonografia / USG              |
+| 2353 | die Röntgenaufnahme          | X-ray image                          | zdjęcie rentgenowskie              |
+| 2354 | die Computertomografie       | computed tomography                  | tomografia komputerowa             |
+| 2355 | die Magnetresonanztomografie | magnetic resonance imaging           | rezonans magnetyczny               |
+| 2356 | das Elektrokardiogramm       | electrocardiogram                    | elektrokardiogram / EKG            |
+| 2357 | die Überweisung zum Facharzt | referral to a specialist             | skierowanie do lekarza specjalisty |
+| 2358 | der Facharzt                 | medical specialist                   | lekarz specjalista                 |
+| 2359 | die Notaufnahme              | emergency department                 | szpitalny oddział ratunkowy        |
+| 2360 | der Rettungsdienst           | emergency medical service            | ratownictwo medyczne               |
 
 ***
 
@@ -6952,6 +7033,33 @@ declared configuration, Terraform state and actual cloud resources.
 
 ***
 
+## TOP 2361–2380
+
+| Nr   | Niemiecki          | Angielski                       | Polski                         |
+|------|--------------------|---------------------------------|--------------------------------|
+| 2361 | die Therapie       | therapy / treatment             | terapia / leczenie             |
+| 2362 | der Eingriff       | medical / surgical intervention | zabieg medyczny / chirurgiczny |
+| 2363 | die Narkose        | general anesthesia              | znieczulenie ogólne / narkoza  |
+| 2364 | die Betäubung      | anesthesia / numbing            | znieczulenie                   |
+| 2365 | die Impfung        | vaccination                     | szczepienie                    |
+| 2366 | der Impfstoff      | vaccine                         | szczepionka                    |
+| 2367 | das Antibiotikum   | antibiotic                      | antybiotyk                     |
+| 2368 | das Schmerzmittel  | painkiller                      | środek przeciwbólowy           |
+| 2369 | die Salbe          | ointment                        | maść                           |
+| 2370 | der Verband        | bandage / dressing              | bandaż / opatrunek             |
+| 2371 | das Pflaster       | adhesive bandage / plaster      | plaster opatrunkowy            |
+| 2372 | die Dosierung      | dosage                          | dawkowanie                     |
+| 2373 | die Nebenwirkung   | side effect                     | działanie niepożądane          |
+| 2374 | der Wirkstoff      | active ingredient               | substancja czynna              |
+| 2375 | die Genesung       | recovery                        | powrót do zdrowia              |
+| 2376 | die Rehabilitation | rehabilitation                  | rehabilitacja                  |
+| 2377 | die Physiotherapie | physiotherapy                   | fizjoterapia                   |
+| 2378 | verschreiben       | to prescribe                    | przepisywać lek                |
+| 2379 | impfen             | to vaccinate                    | szczepić                       |
+| 2380 | sich anstecken     | to become infected              | zarazić się                    |
+
+***
+
 
 **120. How would you implement deployment approvals and prevent unauthorized production releases?**
 
@@ -6998,6 +7106,33 @@ which images can be deployed.
 
 ***
 
+## TOP 2381–2400
+
+| Nr   | Niemiecki                 | Angielski                                | Polski                                |
+|------|---------------------------|------------------------------------------|---------------------------------------|
+| 2381 | die Psychologie           | psychology                               | psychologia                           |
+| 2382 | die Psychiatrie           | psychiatry                               | psychiatria                           |
+| 2383 | die Psyche                | psyche                                   | psychika                              |
+| 2384 | die psychische Gesundheit | mental health                            | zdrowie psychiczne                    |
+| 2385 | die Depression            | depression                               | depresja                              |
+| 2386 | die Angststörung          | anxiety disorder                         | zaburzenie lękowe                     |
+| 2387 | die Panikattacke          | panic attack                             | atak paniki                           |
+| 2388 | die Schlafstörung         | sleep disorder                           | zaburzenie snu                        |
+| 2389 | die Sucht                 | addiction                                | uzależnienie                          |
+| 2390 | der Stress                | stress                                   | stres                                 |
+| 2391 | die Überforderung         | excessive demands / feeling overwhelmed  | przeciążenie / poczucie przytłoczenia |
+| 2392 | die Erschöpfung           | exhaustion                               | wyczerpanie                           |
+| 2393 | die Belastbarkeit         | resilience / ability to cope with stress | odporność na obciążenia               |
+| 2394 | das Selbstbewusstsein     | self-confidence                          | pewność siebie                        |
+| 2395 | das Selbstwertgefühl      | self-esteem                              | poczucie własnej wartości             |
+| 2396 | die Wahrnehmung           | perception                               | postrzeganie / percepcja              |
+| 2397 | das Gedächtnis            | memory                                   | pamięć                                |
+| 2398 | das Bewusstsein           | consciousness / awareness                | świadomość                            |
+| 2399 | die Achtsamkeit           | mindfulness                              | uważność                              |
+| 2400 | die Psychotherapie        | psychotherapy                            | psychoterapia                         |
+
+***
+
 
 ## Field 5.5 — Follow-up Challenges.
 
@@ -7038,6 +7173,33 @@ beneficial; eliminating necessary validation is not.
 
 ***
 
+## TOP 2401–2420
+
+| Nr   | Niemiecki              | Angielski   | Polski             |
+|------|------------------------|-------------|--------------------|
+| 2401 | die Mathematik         | mathematics | matematyka         |
+| 2402 | die Physik             | physics     | fizyka             |
+| 2403 | die Chemie             | chemistry   | chemia             |
+| 2404 | die Biologie           | biology     | biologia           |
+| 2405 | die Geometrie          | geometry    | geometria          |
+| 2406 | die Algebra            | algebra     | algebra            |
+| 2407 | die Statistik          | statistics  | statystyka         |
+| 2408 | die Wahrscheinlichkeit | probability | prawdopodobieństwo |
+| 2409 | die Gleichung          | equation    | równanie           |
+| 2410 | die Ungleichung        | inequality  | nierówność         |
+| 2411 | die Formel             | formula     | wzór               |
+| 2412 | die Berechnung         | calculation | obliczenie         |
+| 2413 | die Summe              | sum         | suma               |
+| 2414 | die Differenz          | difference  | różnica            |
+| 2415 | der Quotient           | quotient    | iloraz             |
+| 2416 | der Bruch              | fraction    | ułamek             |
+| 2417 | die Potenz             | power       | potęga             |
+| 2418 | der Durchschnitt       | average     | średnia            |
+| 2419 | die Abweichung         | deviation   | odchylenie         |
+| 2420 | der Mittelwert         | mean value  | wartość średnia    |
+
+***
+
 
 **122. A new Cloud Run revision starts successfully but returns HTTP 500 errors for 20% of requests. How would you detect
 the problem and roll back safely?**
@@ -7075,6 +7237,33 @@ revision receiving only a small percentage of production traffic.
 
 ***
 
+## TOP 2421–2440
+
+| Nr   | Niemiecki           | Angielski         | Polski                      |
+|------|---------------------|-------------------|-----------------------------|
+| 2421 | die Materie         | matter            | materia                     |
+| 2422 | das Atom            | atom              | atom                        |
+| 2423 | das Molekül         | molecule          | cząsteczka                  |
+| 2424 | das Elektron        | electron          | elektron                    |
+| 2425 | das Proton          | proton            | proton                      |
+| 2426 | das Neutron         | neutron           | neutron                     |
+| 2427 | die Masse           | mass              | masa                        |
+| 2428 | das Volumen         | volume            | objętość                    |
+| 2429 | die Dichte          | density           | gęstość                     |
+| 2430 | der Druck           | pressure          | ciśnienie / nacisk          |
+| 2431 | die Geschwindigkeit | speed / velocity  | prędkość                    |
+| 2432 | die Beschleunigung  | acceleration      | przyspieszenie              |
+| 2433 | die Schwerkraft     | gravity           | siła ciężkości / grawitacja |
+| 2434 | die Reibung         | friction          | tarcie                      |
+| 2435 | der Widerstand      | resistance        | opór                        |
+| 2436 | die Spannung        | voltage / tension | napięcie                    |
+| 2437 | die Stromstärke     | electric current  | natężenie prądu             |
+| 2438 | die Frequenz        | frequency         | częstotliwość               |
+| 2439 | die Wellenlänge     | wavelength        | długość fali                |
+| 2440 | die Strahlung       | radiation         | promieniowanie              |
+
+***
+
 
 **123. Your application requires a database schema change that is incompatible with the previous version.
 How would you plan a zero-downtime deployment?**
@@ -7106,6 +7295,33 @@ elements once rollback is no longer required.
 
 > Key exam takeaway: Liquibase is the migration tool. Expand and Contract is the zero-downtime deployment strategy.
 You need both a migration mechanism and a compatibility strategy.
+
+***
+
+## TOP 2441–2460
+
+| Nr   | Niemiecki              | Angielski            | Polski                  |
+|------|------------------------|----------------------|-------------------------|
+| 2441 | der Stoff              | substance / material | substancja / materiał   |
+| 2442 | das Element            | element              | pierwiastek / element   |
+| 2443 | die Substanz           | substance            | substancja              |
+| 2444 | das Gemisch            | mixture              | mieszanina              |
+| 2445 | die Flüssigkeit        | liquid               | ciecz                   |
+| 2446 | das Gas                | gas                  | gaz                     |
+| 2447 | der Feststoff          | solid substance      | ciało stałe             |
+| 2448 | der Aggregatzustand    | state of matter      | stan skupienia          |
+| 2449 | die Säure              | acid                 | kwas                    |
+| 2450 | die Base               | base                 | zasada chemiczna        |
+| 2451 | der Sauerstoff         | oxygen               | tlen                    |
+| 2452 | der Wasserstoff        | hydrogen             | wodór                   |
+| 2453 | der Stickstoff         | nitrogen             | azot                    |
+| 2454 | der Kohlenstoff        | carbon               | węgiel                  |
+| 2455 | das Kohlendioxid       | carbon dioxide       | dwutlenek węgla         |
+| 2456 | die chemische Reaktion | chemical reaction    | reakcja chemiczna       |
+| 2457 | die Konzentration      | concentration        | stężenie / koncentracja |
+| 2458 | die Oxidation          | oxidation            | utlenianie              |
+| 2459 | der Schmelzpunkt       | melting point        | temperatura topnienia   |
+| 2460 | der Siedepunkt         | boiling point        | temperatura wrzenia     |
 
 ***
 
@@ -7142,6 +7358,33 @@ I would enforce Binary Authorization policies to prevent unauthorized or unappro
 > Memory phrase: Scan, identify, assess, patch, rebuild, attest, deploy and enforce.
 
 > Key exam takeaway: Artifact Analysis detects. Binary Authorization enforces. Cloud Build rebuilds. Cloud Deploy delivers.
+
+***
+
+## TOP 2461–2480
+
+| Nr   | Niemiecki                   | Angielski              | Polski                                 |
+|------|-----------------------------|------------------------|----------------------------------------|
+| 2461 | die Ingenieurwissenschaften | engineering sciences   | nauki inżynieryjne                     |
+| 2462 | der Ingenieur               | engineer               | inżynier                               |
+| 2463 | der Maschinenbau            | mechanical engineering | budowa maszyn / inżynieria mechaniczna |
+| 2464 | die Elektrotechnik          | electrical engineering | elektrotechnika                        |
+| 2465 | die Elektronik              | electronics            | elektronika                            |
+| 2466 | die Mechanik                | mechanics              | mechanika                              |
+| 2467 | die Mechatronik             | mechatronics           | mechatronika                           |
+| 2468 | die Robotik                 | robotics               | robotyka                               |
+| 2469 | die Konstruktion            | design / construction  | konstrukcja / projektowanie            |
+| 2470 | das Bauteil                 | component              | element konstrukcyjny / podzespół      |
+| 2471 | die Baugruppe               | assembly / subassembly | zespół konstrukcyjny / podzespół       |
+| 2472 | der Werkstoff               | engineering material   | materiał konstrukcyjny                 |
+| 2473 | die Legierung               | alloy                  | stop metali                            |
+| 2474 | der Prototyp                | prototype              | prototyp                               |
+| 2475 | der Sensor                  | sensor                 | czujnik                                |
+| 2476 | der Schaltkreis             | electrical circuit     | obwód elektryczny                      |
+| 2477 | der Halbleiter              | semiconductor          | półprzewodnik                          |
+| 2478 | die Leiterplatte            | printed circuit board  | płytka drukowana                       |
+| 2479 | die Steuerung               | control system         | sterowanie / układ sterowania          |
+| 2480 | die Fertigung               | manufacturing          | wytwarzanie / produkcja                |
 
 ***
 
@@ -7197,6 +7440,33 @@ and roll back safely.
 
 ***
 
+## TOP 2481–2500
+
+| Nr   | Niemiecki              | Angielski                    | Polski                        |
+|------|------------------------|------------------------------|-------------------------------|
+| 2481 | die Hypothese          | hypothesis                   | hipoteza                      |
+| 2482 | die Theorie            | theory                       | teoria                        |
+| 2483 | das Experiment         | experiment                   | eksperyment                   |
+| 2484 | das Labor              | laboratory                   | laboratorium                  |
+| 2485 | die Beobachtung        | observation                  | obserwacja                    |
+| 2486 | die Messung            | measurement                  | pomiar                        |
+| 2487 | die Stichprobe         | sample                       | próba statystyczna            |
+| 2488 | die Erhebung           | survey / data collection     | badanie / zbieranie danych    |
+| 2489 | die Auswertung         | evaluation / analysis        | analiza wyników               |
+| 2490 | die Erkenntnis         | insight / finding            | ustalenie / wniosek poznawczy |
+| 2491 | die Korrelation        | correlation                  | korelacja                     |
+| 2492 | die Kausalität         | causality                    | przyczynowość                 |
+| 2493 | die Genauigkeit        | accuracy                     | dokładność                    |
+| 2494 | die Präzision          | precision                    | precyzja                      |
+| 2495 | die Reproduzierbarkeit | reproducibility              | odtwarzalność                 |
+| 2496 | erforschen             | to research / to investigate | badać naukowo                 |
+| 2497 | analysieren            | to analyze                   | analizować                    |
+| 2498 | berechnen              | to calculate                 | obliczać                      |
+| 2499 | simulieren             | to simulate                  | symulować                     |
+| 2500 | kalibrieren            | to calibrate                 | kalibrować                    |
+
+***
+
 
 # Week 6 — Observability, Performance & Reliability.
 
@@ -7240,6 +7510,33 @@ all three to understand system behavior and investigate production failures.
 
 ***
 
+## TOP 2501–2520
+
+| Nr   | Niemiecki             | Angielski             | Polski                       |
+|------|-----------------------|-----------------------|------------------------------|
+| 2501 | die Ökologie          | ecology               | ekologia                     |
+| 2502 | das Ökosystem         | ecosystem             | ekosystem                    |
+| 2503 | die Artenvielfalt     | species diversity     | różnorodność gatunkowa       |
+| 2504 | die Biodiversität     | biodiversity          | różnorodność biologiczna     |
+| 2505 | der Lebensraum        | habitat               | siedlisko / środowisko życia |
+| 2506 | die Tierart           | animal species        | gatunek zwierzęcia           |
+| 2507 | die Pflanzenart       | plant species         | gatunek rośliny              |
+| 2508 | die Population        | population            | populacja                    |
+| 2509 | die Nahrungskette     | food chain            | łańcuch pokarmowy            |
+| 2510 | das Gleichgewicht     | balance / equilibrium | równowaga                    |
+| 2511 | die Evolution         | evolution             | ewolucja                     |
+| 2512 | die Anpassung         | adaptation            | przystosowanie / adaptacja   |
+| 2513 | die Fortpflanzung     | reproduction          | rozmnażanie                  |
+| 2514 | die Bestäubung        | pollination           | zapylanie                    |
+| 2515 | das Artensterben      | species extinction    | wymieranie gatunków          |
+| 2516 | das Naturschutzgebiet | nature reserve        | rezerwat przyrody            |
+| 2517 | der Nationalpark      | national park         | park narodowy                |
+| 2518 | der Regenwald         | rainforest            | las deszczowy                |
+| 2519 | das Feuchtgebiet      | wetland               | obszar podmokły              |
+| 2520 | das Korallenriff      | coral reef            | rafa koralowa                |
+
+***
+
 
 **127. How would you implement structured JSON logging in a Spring Boot application running on Cloud Run?**
 
@@ -7278,6 +7575,33 @@ storage and querying.
 
 ***
 
+## TOP 2521–2540
+
+| Nr   | Niemiecki                | Angielski             | Polski                        |
+|------|--------------------------|-----------------------|-------------------------------|
+| 2521 | der Klimawandel          | climate change        | zmiana klimatu                |
+| 2522 | die Erderwärmung         | global warming        | globalne ocieplenie           |
+| 2523 | der Treibhauseffekt      | greenhouse effect     | efekt cieplarniany            |
+| 2524 | das Treibhausgas         | greenhouse gas        | gaz cieplarniany              |
+| 2525 | die Atmosphäre           | atmosphere            | atmosfera                     |
+| 2526 | die Ozonschicht          | ozone layer           | warstwa ozonowa               |
+| 2527 | die Emission             | emission              | emisja                        |
+| 2528 | der CO₂-Ausstoß          | CO₂ emissions         | emisja dwutlenku węgla        |
+| 2529 | der CO₂-Fußabdruck       | carbon footprint      | ślad węglowy                  |
+| 2530 | die Klimaneutralität     | climate neutrality    | neutralność klimatyczna       |
+| 2531 | die Dürre                | drought               | susza                         |
+| 2532 | die Hitzewelle           | heatwave              | fala upałów                   |
+| 2533 | die Überschwemmung       | flood                 | powódź / zalanie              |
+| 2534 | das Hochwasser           | high water / flooding | wezbranie wód / powódź        |
+| 2535 | der Meeresspiegel        | sea level             | poziom morza                  |
+| 2536 | der Gletscher            | glacier               | lodowiec                      |
+| 2537 | der Niederschlag         | precipitation         | opad atmosferyczny            |
+| 2538 | die Bodenerosion         | soil erosion          | erozja gleby                  |
+| 2539 | die Naturkatastrophe     | natural disaster      | klęska żywiołowa              |
+| 2540 | das Extremwetterereignis | extreme weather event | ekstremalne zjawisko pogodowe |
+
+***
+
 
 **128. How would you correlate logs across multiple microservices processing the same request?**
 
@@ -7309,6 +7633,33 @@ distributed traces in Cloud Trace.
 
 > Key exam takeaway: Generating a Trace ID is only the first step. Propagating it consistently across synchronous and
 asynchronous communication boundaries enables distributed observability.
+
+***
+
+## TOP 2541–2560
+
+| Nr   | Niemiecki               | Angielski             | Polski                     |
+|------|-------------------------|-----------------------|----------------------------|
+| 2541 | die erneuerbare Energie | renewable energy      | energia odnawialna         |
+| 2542 | die Solarenergie        | solar energy          | energia słoneczna          |
+| 2543 | die Windenergie         | wind energy           | energia wiatrowa           |
+| 2544 | die Wasserkraft         | hydropower            | energia wodna              |
+| 2545 | die Geothermie          | geothermal energy     | energia geotermalna        |
+| 2546 | die Biomasse            | biomass               | biomasa                    |
+| 2547 | das Biogas              | biogas                | biogaz                     |
+| 2548 | die Kernenergie         | nuclear energy        | energia jądrowa            |
+| 2549 | der fossile Brennstoff  | fossil fuel           | paliwo kopalne             |
+| 2550 | das Erdöl               | crude oil / petroleum | ropa naftowa               |
+| 2551 | das Erdgas              | natural gas           | gaz ziemny                 |
+| 2552 | die Kohle               | coal                  | węgiel                     |
+| 2553 | das Kraftwerk           | power plant           | elektrownia                |
+| 2554 | die Windkraftanlage     | wind turbine          | turbina wiatrowa           |
+| 2555 | die Photovoltaikanlage  | photovoltaic system   | instalacja fotowoltaiczna  |
+| 2556 | die Wärmepumpe          | heat pump             | pompa ciepła               |
+| 2557 | der Energiespeicher     | energy storage system | magazyn energii            |
+| 2558 | die Energieeffizienz    | energy efficiency     | efektywność energetyczna   |
+| 2559 | die Energieversorgung   | energy supply         | zaopatrzenie w energię     |
+| 2560 | die Energiewende        | energy transition     | transformacja energetyczna |
 
 ***
 
@@ -7346,6 +7697,34 @@ custom instrumentation when neither provides the required measurements.
 
 ***
 
+## TOP 2561–2580
+
+| Nr   | Niemiecki                 | Angielski                        | Polski                                  |
+|------|---------------------------|----------------------------------|-----------------------------------------|
+| 2561 | der Umweltschutz          | environmental protection         | ochrona środowiska                      |
+| 2562 | die Umweltverschmutzung   | environmental pollution          | zanieczyszczenie środowiska             |
+| 2563 | die Luftverschmutzung     | air pollution                    | zanieczyszczenie powietrza              |
+| 2564 | die Wasserverschmutzung   | water pollution                  | zanieczyszczenie wody                   |
+| 2565 | die Lärmbelastung         | noise pollution / noise exposure | uciążliwość hałasu / narażenie na hałas |
+| 2566 | der Feinstaub             | particulate matter               | pył zawieszony                          |
+| 2567 | der Schadstoff            | pollutant / harmful substance    | substancja szkodliwa / zanieczyszczenie |
+| 2568 | das Abwasser              | wastewater / sewage              | ścieki                                  |
+| 2569 | die Kläranlage            | wastewater treatment plant       | oczyszczalnia ścieków                   |
+| 2570 | das Grundwasser           | groundwater                      | wody gruntowe                           |
+| 2571 | das Trinkwasser           | drinking water                   | woda pitna                              |
+| 2572 | die Abholzung             | deforestation                    | wylesianie / wycinka lasów              |
+| 2573 | die Aufforstung           | afforestation / reforestation    | zalesianie                              |
+| 2574 | der Naturschutz           | nature conservation              | ochrona przyrody                        |
+| 2575 | der Artenschutz           | species conservation             | ochrona gatunkowa                       |
+| 2576 | der Klimaschutz           | climate protection               | ochrona klimatu                         |
+| 2577 | die Renaturierung         | ecological restoration           | renaturyzacja                           |
+| 2578 | die Bodenversiegelung     | soil sealing                     | uszczelnianie powierzchni gleby         |
+| 2579 | die Ressourcenknappheit   | resource scarcity                | niedobór zasobów                        |
+| 2580 | die Umweltverträglichkeit | environmental compatibility      | przyjazność dla środowiska              |
+
+***
+
+
 **130. How would you design dashboards to monitor the health of a production Java application?**
 
 I would design Cloud Monitoring dashboards around the four golden signals: latency, traffic, errors and saturation.
@@ -7379,6 +7758,33 @@ as an optional visualization platform.
 is healthy from an operational perspective.
 
 > Field 6.1 master memory phrase: Metrics detect, traces locate, logs explain, dashboards visualize and alerts notify.
+
+***
+
+## TOP 2581–2600
+
+| Nr   | Niemiecki               | Angielski                    | Polski                           |
+|------|-------------------------|------------------------------|----------------------------------|
+| 2581 | die Abfallwirtschaft    | waste management             | gospodarka odpadami              |
+| 2582 | die Mülltrennung        | waste separation             | segregacja śmieci                |
+| 2583 | die Müllabfuhr          | garbage collection           | wywóz śmieci                     |
+| 2584 | die Mülldeponie         | landfill                     | składowisko odpadów              |
+| 2585 | die Müllverbrennung     | waste incineration           | spalanie odpadów                 |
+| 2586 | das Recycling           | recycling                    | recykling                        |
+| 2587 | die Wiederverwendung    | reuse                        | ponowne wykorzystanie            |
+| 2588 | die Kreislaufwirtschaft | circular economy             | gospodarka o obiegu zamkniętym   |
+| 2589 | der Restmüll            | residual waste               | odpady zmieszane                 |
+| 2590 | der Biomüll             | organic waste                | bioodpady                        |
+| 2591 | der Sondermüll          | hazardous / special waste    | odpady niebezpieczne / specjalne |
+| 2592 | der Elektroschrott      | electronic waste             | elektrośmieci                    |
+| 2593 | das Mikroplastik        | microplastics                | mikroplastik                     |
+| 2594 | die Verpackung          | packaging                    | opakowanie                       |
+| 2595 | das Pfand               | deposit / refundable deposit | kaucja                           |
+| 2596 | entsorgen               | to dispose of                | usuwać / pozbywać się odpadów    |
+| 2597 | recyceln                | to recycle                   | poddawać recyklingowi            |
+| 2598 | kompostieren            | to compost                   | kompostować                      |
+| 2599 | wiederverwenden         | to reuse                     | wykorzystywać ponownie           |
+| 2600 | umweltfreundlich        | environmentally friendly     | przyjazny dla środowiska         |
 
 ***
 
@@ -7859,9 +8265,287 @@ Higher concurrency and more instances do not automatically improve performance.
 
 **144. How would you optimize the cost of a high-throughput Pub/Sub processing system?**
 
+I would optimize Pub/Sub costs by batching messages, minimizing payload sizes, configuring appropriate retention periods
+and removing unnecessary subscriptions.
 
+I would dynamically scale consumer instances based on backlog, processing throughput and latency requirements.
 
+Additionally, I would configure subscriber flow control, implement idempotent processing and minimize unnecessary
+cross-region data transfers.
 
+I would use Cloud Monitoring and Cloud Billing reports to evaluate processing efficiency and identify costs drivers.
+
+**Key exam cheat sheet**
+
+| Exam keyword                   | Think of                   |
+|--------------------------------|----------------------------|
+| Kafka partitions               | Not exposed in Pub/Sub     |
+| Parallel message processing    | Shared subscription        |
+| Reduce publishing overhead     | Message batching           |
+| Small-message billing overhead | 1,000-byte request minimum |
+| Reduce idle infrastructure     | Customer autoscaling       |
+| Prevent consumer overload      | Flow control               |
+| Unnecessary message storage    | Retention configuration    |
+| Unnecessary message processing | Subscription filtering     |
+| Duplicate processing costs     | Idempotency                |
+| Network transfer costs         | Regional colocation        |
+| Consumer scaling indicators    | Backlog and message age    |
+| Cost analysis                  | Cloud Billing reports      |
+
+> Memory phrase: Batch messages, minimize payloads, scale customers, control retention and avoid unnecessary processing.
+
+> Key exam takeaway: Pub/Sub manages message distribution internally. Unlike Kafka, consumer scaling is not constrained 
+by a developer-configured partition count. Optimize based on workload, throughput, latency and downstream capacity.
+
+***
+
+**145. How would you compare the operational and infrastructure costs of running a Java workload on Cloud Run versus GKE?**
+
+Cloud Run generally provides lower operational costs because Google manages infrastructure provisioning, scaling and
+maintenance.
+
+GKE introduces additional operational complexity but provides greater infrastructure control and can offer lower
+infrastructure costs for sustained, predictable workloads through efficient resource utilization.
+
+I would also consider GKE Autopilot as an intermediate option.
+
+I would compare total cost of ownership, including compute, networking, idle resources, engineering effort and reliability 
+requirements, before selecting a platform.
+
+**Key exam cheat sheet**
+
+| Exam keyword                                  | Think of                |
+|-----------------------------------------------|-------------------------|
+| Minimal operational overhead                  | Cloud Run               |
+| Maximum infrastructure control                | GKE Standard            |
+| Managed Kubernetes infrastructure             | GKE Autopilot           |
+| Intermittent workloads                        | Cloud Run               |
+| Sustained predictable workloads               | Potential GKE advantage |
+| Eliminate idle compute                        | Scale to zero           |
+| Efficient node utilization                    | Pod bin packing         |
+| Predictable long-term usage                   | Committed use discounts |
+| Interruption-tolerant workloads               | Spot VMs                |
+| Engineering and maintenance effort            | Operational costs       |
+| Combined infrastructure and operational costs | TCO                     |
+| Actual spending analysis                      | Cloud billing reports   |
+
+> Memory phrase: Cloud Run minimizes operations, GKE maximizes control, workload determines cost.
+
+> Key exam takeaway: Cloud Run is generally operationally simpler, but the cheapest infrastructure depends on workload
+characteristics.
+
+> Field 6.4 master memory phrase: Measure before optimizing, profile before scaling, right-size resources and evaluate
+total cost.
+
+***
+
+## Field 6.5 — Follow-up Challenges.
+
+**146. A Cloud Run API has a p95 latency of 200 ms under normal traffic, but latency increases to 4 seconds during 
+traffic spikes. How would you investigate the issue?**
+
+I would correlate traffic spikes with request latency, instance count, startup latency, concurrency and resource utilization
+using Cloud Monitoring.
+
+I would use Cloud Trace to identify slow operations and investigate downstream dependencies, particularly database connection 
+pools and external APIs.
+
+Based on the identified bottleneck, I would adjust Cloud Run scaling parameters, optimize database access or introduce
+caching.
+
+Finally, I would reproduce the traffic spike through load testing and verify that p95 latency remains within the defined SLO. 
+
+**Key exam cheat sheet**
+
+| Exam keyword                     | Think of              |
+|----------------------------------|-----------------------|
+| Latency during traffic spikes    | Resource saturation   |
+| Distributed bottleneck           | Cloud Trace           |
+| Correlate infrastructure metrics | Cloud Monitoring      |
+| Slow autoscaling                 | Startup latency       |
+| Reduce cold starts               | Minimum instances     |
+| Instance overload                | Concurrency           |
+| Database connection exhaustion   | Instances * pool size |
+| Slow database queries            | Query insights        |
+| Low CPU, high latency            | I/O waiting           |
+| Reproduce production traffic     | Load testing          |
+| Verify reliability improvement   | Latency SLO           |
+
+> Memory phrase: Correlate traffic, trace latency, identify saturation, protect dependencies and validate under load.
+
+> Key exam takeaway: Scaling the application does not automatically scale its dependencies. Identify the actual bottleneck
+before increasing infrastructure capacity.
+
+***
+
+**147. Your monitoring dashboard shows normal CPU and memory usage, but customers report frequent timeouts.
+What other signals would you examine?**
+
+I would investigate end-to-end latency, request error rates, thread pool saturation, connection pool utilization and
+request queue sizes.
+
+I would use Clou Trace to identify slow downstream dependencies and Cloud Logging to examine timeout exceptions.
+
+Additionally, I would analyze thread dumps and Java Flight Recorder data to identify blocked threads, synchronization 
+issues and I/O waiting.
+
+Normal CPU and memory utilization may indicate that the application is waiting for resources rather than performing
+computationally intensive operations.
+
+**Key exam cheat sheet**
+
+| Exam keyword                     | Think of                                                  |
+|----------------------------------|-----------------------------------------------------------|
+| Normal CPU but frequent timeouts | Resource waiting                                          |
+| User-facing health indicator     | Four Golder Signal (Latency, Traffic, Errors, Saturation) |
+| Database connection waiting      | HikariCP metrics                                          |
+| Thread pool exhaustion           | Executor saturation                                       |
+| Blocked threads                  | `jstack`                                                  |
+| Thread contention                | JFR                                                       |
+| Slow downstream dependencies     | Cloud Trace                                               |
+| Timeout exceptions               | Cloud Logging                                             |
+| Slow database operations         | Query Insights                                            |
+| Request queueing                 | Concurrency and saturation                                |
+| Rare slow requests               | p95/p99 latency                                           |
+
+> Memory phrase: Low CPU does not mean healthy - inspect waiting, connection, queues and dependencies.
+
+> Key exam takeaway: Resource saturation can occur anywhere in the processing chain, even when CPU and memory utilization
+remain low.
+
+***
+
+**148. A Pub/Sub consumer occasionally processes the same message multiple times, but application logs do not clearly show why.
+How would you improve observability?**
+
+I would implement structured logging containing the Pub/Sub message ID, business event ID, trace ID, processing duration
+and acknowledgment status.
+
+I would monitor expired acknowledgment deadlines, subscription backlog and processing failures using Cloud Monitoring. 
+
+Additionally, I would use OpenTelemetry and Cloud Trace to investigate processing delays and downstream dependencies.
+
+I would distinguish message redelivery from duplicate publication and implement idempotent processing to prevent duplicate
+business operations.
+
+**Key exam cheat sheet**
+
+| Exam keyword                        | Think of                      |
+|-------------------------------------|-------------------------------|
+| Default Pub/Sub delivery guarantee  | At-least-once                 |
+| Processing exceeds delivery lease   | ACK deadline expiration       |
+| Extended acknowledgment deadline    | Lease management              |
+| Identify broker-level redelivery    | Message ID                    |
+| Identify duplicate business events  | Business event ID             |
+| Correlate processing operations     | Trace ID                      |
+| Searchable diagnostic information   | Structured JSON logging       |
+| Expired acknowledgments             | `expired_ack_deadlines_count` |
+| Custom duplicate processing metrics | Micrometer                    |
+| Excessive metric label cardinality  | Avoid unique IDa as labels    |
+| Prevent duplicate business effects  | Idempotency                   |
+| Atomic duplicate detection          | Transactional Inbox Pattern   |
+
+> Memory phrase: Log the identity, trace the processing, monitor the acknowledgment, detect the duplicate.
+
+> Key exam takeaway: Observability explains why duplicates occur; idempotency ensures that duplicates do not compromise
+business correctness.
+
+***
+
+**149. A production deployment causes a gradual increase in JVM heap usage until instances are terminated.
+How would you diagnose and resolve the problem?**
+
+I would correlate increasing heap utilization with the new deployment using Cloud Monitoring and JVM metrics.
+
+To stabilize production, I would roll back to the previous stable revision.
+
+I would collect heap dumps and analyze retained objects, dominator trees and GC roots using Eclipse MAT. I would also use
+JFR to investigate excessive allocation.
+
+After identifying the memory leak, I would perform endurance testing and gradually redeploy the corrected version while
+monitoring post-GC heap utilization.
+
+**Key exam cheat sheet**
+
+| Exam keyword                    | Think of                        |
+|---------------------------------|---------------------------------|
+| Memory growth after deployment  | Revision-level metrics          |
+| Production stabilization        | Revision rollback               |
+| Increasing post-GC heap         | Potential memory leak           |
+| Heap dumps collection           | `jcmd` / `jmap`                 |
+| Retained object analysis        | Eclipse MAT                     |
+| Object retention hierarchy      | Dominator tree                  |
+| Why objects cannot be collected | Paths to GC roots               |
+| Unbounded cache                 | Caffeine with eviction policies |
+| Unclosed resources              | Try-with-resources              |
+| Allocation profiling            | JFR                             |
+| Container memory exhaustion     | OOM termination                 |
+| Detect gradual memory growth    | Endurance / soak testing        |
+| Safe publication redeployment   | Canary deployment               |
+
+> Memory phrase: Stabilize production, capture the heap, find retained objects, fix references and verify over time. 
+
+> Key exam takeaway: Increasing heap size may postpone memory exhaustion, but it does not resolve a memory leak.
+
+***
+
+**150. Your team has an availability SLO of 99.9%, but recent incidents have consumed most of the error budget.
+How would you adjust release and operational practices?**
+
+I would restrict nonessential feature releases and prioritize reliability, performance and critical security improvements.
+
+I would conduct blameless incident postmortems to identify root causes and implement corrective actions.
+
+Additionally, I would introduce stricter deployment verification, canary releases and error-budget burn-rate alerts using
+Cloud Monitoring.
+
+Normal release practices would resume once the service satisfies the recovery criteria defined in our error-budget policy.
+
+**Key exam cheat sheet**
+
+| Exam keyword | Think of |
+|---|---|
+| Nearly exhausted error budget | Restrict risky releases |
+| Exhausted error budget | Prioritize reliability |
+| Critical security vulnerability | Controlled exception |
+| Incident root cause | Blameless postmortem | 
+| Rapid reliability deterioration | Burn-rate alert |
+| Safe publication changes | Canary deployment |
+| Deployment approval gates | Cloud Deploy |
+| Reliability compliance | Cloud Monitoring |
+| Resume normal releases | Error-budget policy |
+
+> Memory phrase: When the budget runs low, slow feature releases, fix reliability and resume when recovery criteria are met.
+
+**Week 6 master cheat sheet**
+
+| Exam keyword                   | Think of                     |
+|--------------------------------|------------------------------|
+| What happened?                 | Cloud Logging                |
+| How often does it happen?      | Cloud Monitoring             |
+| Where is the latency?          | Cloud Trace                  |
+| Which code consumes CPU?       | CPU profiling                |
+| Which objects retain memory?   | Eclipse MAT                  |
+| Vendor-neutral instrumentation | OpenTelemetry                |
+| Java application metrics       | Micrometer                   |
+| Actual reliability             | SLI                          |
+| Target reliability             | SLO                          |
+| Contractual commitment         | SLA                          |
+| Permitted failures             | Error budget                 |
+| Urgent reliability degradation | Burn rate                    |
+| Performance without high CPU   | I/O waiting and contention   |
+| Reduce infrastructure costs    | Right-sizing and autoscaling |
+
+> Week 6 master memory phrase: Metrics detect, traces locate, logs explain, profilers identify, SLOs guide and error
+budgets control releases.
+
+***
+
+# Week 7 — Generative AI, Developer Productivity & Advanced Architecture
+
+Focus: Gemini, Vertex AI, AI-assisted development, secure AI integration, and advanced architecture decisions.
+
+## Field 7.1 — Gemini & Vertex AI Fundamentals.
 
 
 
