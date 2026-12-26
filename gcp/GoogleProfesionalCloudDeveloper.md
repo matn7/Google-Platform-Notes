@@ -7828,6 +7828,33 @@ multiple spans for HTTP calls, database queries and internal processing.
 
 ***
 
+## TOP 2601–2620
+
+| Nr   | Niemiecki            | Angielski                  | Polski                  |
+|------|----------------------|----------------------------|-------------------------|
+| 2601 | die Begeisterung     | enthusiasm                 | entuzjazm / zachwyt     |
+| 2602 | die Zufriedenheit    | satisfaction / contentment | zadowolenie             |
+| 2603 | die Dankbarkeit      | gratitude                  | wdzięczność             |
+| 2604 | die Erleichterung    | relief                     | ulga                    |
+| 2605 | die Zuneigung        | affection                  | sympatia / przywiązanie |
+| 2606 | die Geborgenheit     | sense of security          | poczucie bezpieczeństwa |
+| 2607 | die Sehnsucht        | longing / yearning         | tęsknota                |
+| 2608 | die Enttäuschung     | disappointment             | rozczarowanie           |
+| 2609 | die Verzweiflung     | despair                    | rozpacz                 |
+| 2610 | die Frustration      | frustration                | frustracja              |
+| 2611 | die Eifersucht       | jealousy                   | zazdrość                |
+| 2612 | der Neid             | envy                       | zawiść / zazdrość       |
+| 2613 | die Scham            | shame                      | wstyd                   |
+| 2614 | das Schuldgefühl     | feeling of guilt           | poczucie winy           |
+| 2615 | die Reue             | remorse / regret           | skrucha / żal           |
+| 2616 | die Einsamkeit       | loneliness                 | samotność               |
+| 2617 | die Unsicherheit     | uncertainty / insecurity   | niepewność              |
+| 2618 | das Misstrauen       | distrust / mistrust        | nieufność               |
+| 2619 | die Gelassenheit     | composure / serenity       | spokój / opanowanie     |
+| 2620 | die Gleichgültigkeit | indifference               | obojętność              |
+
+***
+
 
 **132. How would you integrate OpenTelemetry with a Spring Boot application?**
 
@@ -7864,6 +7891,34 @@ Alternatively, I could use the OpenTelemetry Java Agent to instrument existing a
 instrumentation and telemetry transport, and Google Cloud provides the observability backends.
 
 ***
+
+## TOP 2621–2640
+
+| Nr   | Niemiecki              | Angielski                | Polski                      |
+|------|------------------------|--------------------------|-----------------------------|
+| 2621 | die Persönlichkeit     | personality              | osobowość                   |
+| 2622 | der Charakter          | character                | charakter                   |
+| 2623 | die Eigenschaft        | trait / characteristic   | cecha / właściwość          |
+| 2624 | die Empathie           | empathy                  | empatia                     |
+| 2625 | das Mitgefühl          | compassion               | współczucie                 |
+| 2626 | die Aufrichtigkeit     | sincerity                | szczerość                   |
+| 2627 | die Bescheidenheit     | modesty                  | skromność                   |
+| 2628 | die Großzügigkeit      | generosity               | hojność / wielkoduszność    |
+| 2629 | die Hilfsbereitschaft  | helpfulness              | gotowość do pomocy          |
+| 2630 | die Rücksichtnahme     | consideration for others | wzgląd na innych            |
+| 2631 | die Entschlossenheit   | determination            | zdecydowanie / determinacja |
+| 2632 | die Willenskraft       | willpower                | siła woli                   |
+| 2633 | die Selbstdisziplin    | self-discipline          | samodyscyplina              |
+| 2634 | die Beharrlichkeit     | persistence              | wytrwałość / nieustępliwość |
+| 2635 | der Ehrgeiz            | ambition                 | ambicja                     |
+| 2636 | die Geduld             | patience                 | cierpliwość                 |
+| 2637 | die Sturheit           | stubbornness             | upór                        |
+| 2638 | die Arroganz           | arrogance                | arogancja                   |
+| 2639 | die Eitelkeit          | vanity                   | próżność                    |
+| 2640 | die Selbstbeherrschung | self-control             | samokontrola / opanowanie   |
+
+***
+
 
 **133. What are trace IDs and span IDs, and how are they propagated between services?**
 
@@ -7902,6 +7957,34 @@ propagation connects those operations into a coherent distributed trace.
 
 ***
 
+## TOP 2641–2660
+
+| Nr   | Niemiecki       | Angielski                  | Polski                                 |
+|------|-----------------|----------------------------|----------------------------------------|
+| 2641 | einfühlsam      | empathetic / sensitive     | empatyczny / wrażliwy                  |
+| 2642 | verständnisvoll | understanding              | wyrozumiały                            |
+| 2643 | rücksichtsvoll  | considerate                | taktowny / liczący się z innymi        |
+| 2644 | rücksichtslos   | inconsiderate / ruthless   | bezwzględny / nieliczący się z innymi  |
+| 2645 | aufgeschlossen  | open-minded                | otwarty na innych i nowe doświadczenia |
+| 2646 | zurückhaltend   | reserved / restrained      | powściągliwy                           |
+| 2647 | selbstbewusst   | self-confident             | pewny siebie                           |
+| 2648 | selbstlos       | selfless                   | bezinteresowny                         |
+| 2649 | egoistisch      | selfish                    | egoistyczny                            |
+| 2650 | ehrgeizig       | ambitious                  | ambitny                                |
+| 2651 | zielstrebig     | goal-oriented / determined | dążący do celu                         |
+| 2652 | gewissenhaft    | conscientious              | sumienny                               |
+| 2653 | pflichtbewusst  | dutiful / conscientious    | obowiązkowy                            |
+| 2654 | nachlässig      | careless / negligent       | niedbały                               |
+| 2655 | impulsiv        | impulsive                  | impulsywny                             |
+| 2656 | nachtragend     | resentful / unforgiving    | pamiętliwy                             |
+| 2657 | nachgiebig      | yielding / accommodating   | ustępliwy                              |
+| 2658 | dickköpfig      | stubborn / pigheaded       | uparty                                 |
+| 2659 | voreingenommen  | biased / prejudiced        | uprzedzony / stronniczy                |
+| 2660 | ausgeglichen    | even-tempered / balanced   | zrównoważony emocjonalnie              |
+
+***
+
+
 **134. How would you trace a request that travels through Cloud Run, Pub/Sub, and a GKE-based worker?**
 
 I would instrument both the Cloud Run application and the GKE worker using OpenTelemetry.
@@ -7937,6 +8020,34 @@ Additionally, I would use Cloud Monitoring to investigate Pub/Sub backlog and pr
 Cloud Trace visualizes the execution, while Cloud Monitoring measures system health.
 
 ***
+
+## TOP 2661–2680
+
+| Nr   | Niemiecki              | Angielski                  | Polski                 |
+|------|------------------------|----------------------------|------------------------|
+| 2661 | die Freundschaft       | friendship                 | przyjaźń               |
+| 2662 | die Bekanntschaft      | acquaintance               | znajomość              |
+| 2663 | die Partnerschaft      | partnership / relationship | partnerstwo / związek  |
+| 2664 | die Verwandtschaft     | kinship / relatives        | pokrewieństwo / krewni |
+| 2665 | die Bindung            | bond / attachment          | więź / przywiązanie    |
+| 2666 | die Verbundenheit      | sense of connection        | poczucie więzi         |
+| 2667 | die Zugehörigkeit      | belonging / affiliation    | przynależność          |
+| 2668 | der Zusammenhalt       | cohesion / solidarity      | spójność / solidarność |
+| 2669 | die Wertschätzung      | appreciation / esteem      | docenianie / uznanie   |
+| 2670 | die Anerkennung        | recognition / appreciation | uznanie                |
+| 2671 | der Respekt            | respect                    | szacunek               |
+| 2672 | die Loyalität          | loyalty                    | lojalność              |
+| 2673 | die Treue              | fidelity / faithfulness    | wierność               |
+| 2674 | die Gegenseitigkeit    | reciprocity                | wzajemność             |
+| 2675 | das Missverständnis    | misunderstanding           | nieporozumienie        |
+| 2676 | der Konflikt           | conflict                   | konflikt               |
+| 2677 | die Auseinandersetzung | dispute / confrontation    | spór / konfrontacja    |
+| 2678 | der Vorwurf            | reproach / accusation      | zarzut / wyrzut        |
+| 2679 | die Versöhnung         | reconciliation             | pojednanie             |
+| 2680 | die Zurückweisung      | rejection                  | odrzucenie             |
+
+***
+
 
 **135. How would you investigate a request that has low application processing time but high end-to-end latency?**
 
@@ -7976,6 +8087,34 @@ bottlenecks.
 
 ***
 
+## TOP 2681–2700
+
+| Nr   | Niemiecki                        | Angielski                         | Polski                                        |
+|------|----------------------------------|-----------------------------------|-----------------------------------------------|
+| 2681 | jemanden bewundern               | to admire someone                 | podziwiać kogoś                               |
+| 2682 | jemanden schätzen                | to appreciate / value someone     | cenić kogoś                                   |
+| 2683 | jemanden beneiden                | to envy someone                   | zazdrościć komuś                              |
+| 2684 | jemanden trösten                 | to comfort someone                | pocieszać kogoś                               |
+| 2685 | jemanden ermutigen               | to encourage someone              | dodawać komuś odwagi                          |
+| 2686 | jemanden beruhigen               | to calm someone down              | uspokajać kogoś                               |
+| 2687 | jemandem verzeihen               | to forgive someone                | wybaczać komuś                                |
+| 2688 | jemandem vergeben                | to forgive someone                | przebaczać komuś                              |
+| 2689 | jemanden beleidigen              | to insult someone                 | obrażać kogoś                                 |
+| 2690 | jemanden demütigen               | to humiliate someone              | upokarzać kogoś                               |
+| 2691 | jemanden kränken                 | to offend / hurt someone          | urażać kogoś / ranić czyjeś uczucia           |
+| 2692 | jemanden hintergehen             | to deceive / betray someone       | oszukiwać / zdradzać kogoś                    |
+| 2693 | jemanden beschuldigen            | to accuse someone                 | oskarżać kogoś                                |
+| 2694 | jemanden beschwichtigen          | to appease / pacify someone       | łagodzić czyjś gniew / uspokajać kogoś        |
+| 2695 | jemanden ausgrenzen              | to exclude / marginalize someone  | wykluczać kogoś                               |
+| 2696 | sich versöhnen                   | to reconcile / make peace         | godzić się / pojednać się                     |
+| 2697 | sich durchsetzen                 | to assert oneself / prevail       | postawić na swoim / przeforsować swoje zdanie |
+| 2698 | sich zurückziehen                | to withdraw                       | wycofywać się                                 |
+| 2699 | sich jemandem anvertrauen        | to confide in someone             | zwierzać się komuś                            |
+| 2700 | sich in jemanden hineinversetzen | to put oneself in someone's shoes | wczuwać się w czyjąś sytuację                 |
+
+***
+
+
 ## Field 6.3 — SLI, SLO & Reliability Engineering.
 
 **136. What is the difference between an SLI, an SLO, and an SLA?**
@@ -8009,6 +8148,34 @@ I would use Cloud Monitoring to track SLIs, evaluate SLO complaince and monitor 
 obligations with SLAs.
 
 ***
+
+## TOP 2701–2720
+
+| Nr   | Niemiecki        | Angielski                   | Polski                                 |
+|------|------------------|-----------------------------|----------------------------------------|
+| 2701 | erfassen         | to capture / comprehend     | ujmować / rejestrować / pojmować       |
+| 2702 | ermitteln        | to determine / investigate  | ustalać / dochodzić                    |
+| 2703 | erschließen      | to deduce / make accessible | wywnioskować / udostępniać             |
+| 2704 | einordnen        | to classify / contextualize | klasyfikować / umieszczać w kontekście |
+| 2705 | zuordnen         | to assign / associate       | przyporządkowywać                      |
+| 2706 | abwägen          | to weigh up / consider      | rozważać / ważyć argumenty             |
+| 2707 | abschätzen       | to estimate                 | szacować                               |
+| 2708 | hinterlegen      | to deposit / store          | deponować / zapisywać                  |
+| 2709 | auswerten        | to evaluate / analyze       | analizować / opracowywać wyniki        |
+| 2710 | auslegen         | to interpret                | interpretować                          |
+| 2711 | deuten           | to interpret                | interpretować / odczytywać znaczenie   |
+| 2712 | veranschaulichen | to illustrate               | obrazować / unaoczniać                 |
+| 2713 | verallgemeinern  | to generalize               | uogólniać                              |
+| 2714 | präzisieren      | to specify / clarify        | precyzować                             |
+| 2715 | konkretisieren   | to make more specific       | konkretyzować                          |
+| 2716 | verknüpfen       | to link / interconnect      | łączyć / powiązywać                    |
+| 2717 | gegenüberstellen | to contrast / juxtapose     | zestawiać / przeciwstawiać             |
+| 2718 | verifizieren     | to verify                   | weryfikować                            |
+| 2719 | hinterleuchten   | to backlight                | podświetlać od tyłu                    |
+| 2720 | schlussfolgern   | to infer / conclude         | wnioskować / wyciągać wnioski          |
+
+***
+
 
 **137. How would you define meaningful SLIs and SLOs for a customer-facing REST API?**
 
@@ -8048,6 +8215,34 @@ targets are not automatically better - they must be justified by business requir
 
 ***
 
+## TOP 2721–2740
+
+| Nr   | Niemiecki                | Angielski                       | Polski                                  |
+|------|--------------------------|---------------------------------|-----------------------------------------|
+| 2721 | veranlagten              | to assess for taxation          | wymierzać podatek                       |
+| 2722 | veranlassen              | to initiate / arrange           | powodować / zlecać                      |
+| 2723 | veranlagungsbezogen      | assessment-related              | związany z wymiarem podatku             |
+| 2724 | veranlagungsfrei         | exempt from assessment          | zwolniony z wymiaru podatku             |
+| 2725 | veranlagungsfähig        | eligible for assessment         | podlegający wymiarowi podatku           |
+| 2726 | veranlagungspflichtig    | subject to assessment           | podlegający obowiązkowi wymiaru podatku |
+| 2727 | veranlagungsrelevant     | relevant to assessment          | istotny dla wymiaru podatku             |
+| 2728 | veranlagungsbedingt      | assessment-related              | wynikający z wymiaru podatku            |
+| 2729 | veranlagungstechnisch    | in terms of tax assessment      | pod względem wymiaru podatku            |
+| 2730 | veranlagungsrechtlich    | relating to assessment law      | dotyczący przepisów wymiaru podatku     |
+| 2731 | veranlagungsunabhängig   | independent of assessment       | niezależny od wymiaru podatku           |
+| 2732 | veranlagungsabhängig     | dependent on assessment         | zależny od wymiaru podatku              |
+| 2733 | veranlagungsorientiert   | assessment-oriented             | ukierunkowany na wymiar podatku         |
+| 2734 | veranlagungsspezifisch   | assessment-specific             | specyficzny dla wymiaru podatku         |
+| 2735 | veranlagungsbezogen      | assessment-related              | związany z wymiarem podatku             |
+| 2736 | veranlagungsübergreifend | across assessments              | obejmujący różne okresy rozliczeniowe   |
+| 2737 | veranlagungswirksam      | effective for assessment        | mający wpływ na wymiar podatku          |
+| 2738 | veranlagungsneutral      | assessment-neutral              | neutralny dla wymiaru podatku           |
+| 2739 | veranlagungsgerecht      | appropriate for assessment      | odpowiedni dla wymiaru podatku          |
+| 2740 | veranlagungskonform      | compliant with assessment rules | zgodny z zasadami wymiaru podatku       |
+
+***
+
+
 **138. What is an error budget, and how can it influence deployment decisions?**
 
 An error budget represents the amount of unreliability permitted by an SLO over a defined measurement window.
@@ -8080,6 +8275,34 @@ error-budget policy.
 > Key exam takeaway: Error budgets transform reliability measurements into objective engineering and deployment decisions.
 
 ***
+
+## TOP 2741–2760
+
+| Nr   | Niemiecki                           | Angielski                       | Polski                            |
+|------|-------------------------------------|---------------------------------|-----------------------------------|
+| 2741 | anknüpfen an (+ Akk.)               | to build on / link to           | nawiązywać do                     |
+| 2742 | anspielen auf (+ Akk.)              | to allude to                    | robić aluzję do                   |
+| 2743 | eingehen auf (+ Akk.)               | to address / respond to         | odnosić się do                    |
+| 2744 | zurückgreifen auf (+ Akk.)          | to resort to / draw on          | sięgać po / korzystać z           |
+| 2745 | zurückführen auf (+ Akk.)           | to attribute to / trace back to | przypisywać czemuś / wywodzić z   |
+| 2746 | beruhen auf (+ Dat.)                | to be based on                  | opierać się na                    |
+| 2747 | resultieren aus (+ Dat.)            | to result from                  | wynikać z                         |
+| 2748 | hervorgehen aus (+ Dat.)            | to emerge from                  | wyłaniać się z / wynikać z        |
+| 2749 | sich ableiten lassen aus (+ Dat.)   | to be derivable from            | dać się wyprowadzić z             |
+| 2750 | sich stützen auf (+ Akk.)           | to rely on / be based on        | opierać się na                    |
+| 2751 | sich berufen auf (+ Akk.)           | to invoke / refer to            | powoływać się na                  |
+| 2752 | sich auseinandersetzen mit (+ Dat.) | to engage with / deal with      | zajmować się / konfrontować się z |
+| 2753 | sich befassen mit (+ Dat.)          | to deal with / examine          | zajmować się czymś                |
+| 2754 | sich abfinden mit (+ Dat.)          | to come to terms with           | pogodzić się z                    |
+| 2755 | sich distanzieren von (+ Dat.)      | to distance oneself from        | dystansować się od                |
+| 2756 | sich abgrenzen von (+ Dat.)         | to distinguish oneself from     | odgraniczać się od                |
+| 2757 | sich widmen (+ Dat.)                | to devote oneself to            | poświęcać się czemuś              |
+| 2758 | sich hüten vor (+ Dat.)             | to beware of                    | wystrzegać się                    |
+| 2759 | sich sträuben gegen (+ Akk.)        | to resist                       | wzbraniać się przed               |
+| 2760 | sich wehren gegen (+ Akk.)          | to defend oneself against       | bronić się przed                  |
+
+***
+
 
 **139. How would you design alerts that detect real user-impacting problems while minimizing alert fatigue?**
 
@@ -8117,6 +8340,34 @@ degradation.
 
 ***
 
+## TOP 2761–2780
+
+| Nr   | Niemiecki                           | Angielski                               | Polski                              |
+|------|-------------------------------------|-----------------------------------------|-------------------------------------|
+| 2761 | jemanden aufklären über (+ Akk.)    | to inform someone about                 | uświadamiać kogoś w zakresie czegoś |
+| 2762 | jemanden unterrichten über (+ Akk.) | to inform someone about                 | informować kogoś o czymś            |
+| 2763 | jemanden hinweisen auf (+ Akk.)     | to draw someone's attention to          | zwracać komuś uwagę na              |
+| 2764 | jemanden verpflichten zu (+ Dat.)   | to oblige someone to                    | zobowiązywać kogoś do               |
+| 2765 | jemanden befähigen zu (+ Dat.)      | to enable someone to                    | uzdalniać kogoś do                  |
+| 2766 | jemanden verleiten zu (+ Dat.)      | to tempt someone into                   | skłaniać kogoś do                   |
+| 2767 | jemanden abhalten von (+ Dat.)      | to deter someone from                   | powstrzymywać kogoś od              |
+| 2768 | jemanden befreien von (+ Dat.)      | to free someone from                    | uwalniać kogoś od                   |
+| 2769 | jemanden entlasten                  | to relieve someone                      | odciążać kogoś                      |
+| 2770 | jemandem etwas zumuten              | to expect someone to endure something   | wymagać od kogoś znoszenia czegoś   |
+| 2771 | jemandem etwas zutrauen             | to believe someone capable of something | wierzyć w czyjeś możliwości         |
+| 2772 | jemandem etwas unterstellen         | to impute something to someone          | przypisywać komuś coś bezpodstawnie |
+| 2773 | jemandem etwas vorenthalten         | to withhold something from someone      | pozbawiać kogoś czegoś / zatajać    |
+| 2774 | jemandem etwas einräumen            | to grant someone something              | przyznawać komuś coś                |
+| 2775 | jemandem etwas zugestehen           | to concede / grant someone something    | przyznawać komuś coś                |
+| 2776 | jemandem entgegenkommen             | to accommodate someone                  | wychodzić komuś naprzeciw           |
+| 2777 | jemandem beistehen                  | to stand by / support someone           | wspierać kogoś                      |
+| 2778 | jemandem beipflichten               | to agree with someone                   | przyznawać komuś rację              |
+| 2779 | jemandem nachgeben                  | to give in to someone                   | ustępować komuś                     |
+| 2780 | jemandem misstrauen                 | to distrust someone                     | nie ufać komuś                      |
+
+***
+
+
 **140. What is the difference between availability, reliability, and resilience?**
 
 Availability describes whether a system is accessible and operational when required.
@@ -8150,6 +8401,34 @@ resilience through fault-tolerant architecture, retries and graceful degradation
 on symptoms and design for failure.
 
 ***
+
+## TOP 2781–2800
+
+| Nr   | Niemiecki                | Angielski                          | Polski                             |
+|------|--------------------------|------------------------------------|------------------------------------|
+| 2781 | veranlassen              | to cause / arrange                 | powodować / zlecać                 |
+| 2782 | unterbinden              | to prevent / suppress              | powstrzymywać / udaremniać         |
+| 2783 | eindämmen                | to contain / curb                  | ograniczać / hamować               |
+| 2784 | unterdrücken             | to suppress                        | tłumić                             |
+| 2785 | untergraben              | to undermine                       | podważać / osłabiać                |
+| 2786 | beeinträchtigen          | to impair / adversely affect       | negatywnie wpływać / upośledzać    |
+| 2787 | beeinträchtigungsfrei    | unimpaired                         | wolny od zakłóceń                  |
+| 2788 | beeinträchtigungsarm     | minimally disruptive               | powodujący niewielkie zakłócenia   |
+| 2789 | beeinträchtigungsbedingt | caused by impairment               | wynikający z ograniczenia          |
+| 2790 | beeinträchtigungsbezogen | impairment-related                 | związany z ograniczeniem           |
+| 2791 | aufrechterhalten         | to maintain / sustain              | utrzymywać / podtrzymywać          |
+| 2792 | auflösen                 | to dissolve / disband              | rozpuszczać / rozwiązywać          |
+| 2793 | aufschieben              | to postpone                        | odkładać na później                |
+| 2794 | nachlassen               | to decrease / subside              | słabnąć / ustępować                |
+| 2795 | nachweisen               | to demonstrate / prove             | wykazywać / udowadniać             |
+| 2796 | nachbessern              | to rectify / improve               | poprawiać / usuwać niedociągnięcia |
+| 2797 | nachkommen (+ Dat.)      | to comply with / fulfill           | wywiązywać się z                   |
+| 2798 | standhalten (+ Dat.)     | to withstand                       | wytrzymywać / stawiać opór         |
+| 2799 | voranschreiten           | to progress / advance              | postępować / posuwać się naprzód   |
+| 2800 | sich bewähren            | to prove effective / prove oneself | sprawdzać się / zdawać egzamin     |
+
+***
+
 
 ## Field 6.4 — Performance & Cost Optimization.
 
@@ -8190,6 +8469,34 @@ profiling identifies expensive code.
 
 ***
 
+## TOP 2801–2820
+
+| Nr   | Niemiecki               | Angielski                           | Polski                              |
+|------|-------------------------|-------------------------------------|-------------------------------------|
+| 2801 | der Zusammenhang        | connection / context                | związek / zależność / kontekst      |
+| 2802 | der Sachverhalt         | facts of a matter                   | stan faktyczny                      |
+| 2803 | der Umstand             | circumstance                        | okoliczność                         |
+| 2804 | die Gegebenheit         | existing circumstance               | zastana okoliczność / uwarunkowanie |
+| 2805 | die Hinsicht            | respect / aspect                    | wzgląd / aspekt                     |
+| 2806 | der Aspekt              | aspect                              | aspekt                              |
+| 2807 | der Gesichtspunkt       | point of view                       | punkt widzenia                      |
+| 2808 | der Standpunkt          | standpoint                          | stanowisko / punkt widzenia         |
+| 2809 | die Auffassung          | view / conception                   | pogląd / sposób rozumienia          |
+| 2810 | die Annahme             | assumption                          | założenie / przypuszczenie          |
+| 2811 | die Vermutung           | supposition                         | przypuszczenie                      |
+| 2812 | die Schlussfolgerung    | conclusion / inference              | wniosek                             |
+| 2813 | die Begründung          | justification / reasoning           | uzasadnienie                        |
+| 2814 | die Behauptung          | claim / assertion                   | twierdzenie                         |
+| 2815 | der Einwand             | objection                           | zastrzeżenie / kontrargument        |
+| 2816 | der Widerspruch         | contradiction / objection           | sprzeczność / sprzeciw              |
+| 2817 | die Übereinstimmung     | agreement / correspondence          | zgodność                            |
+| 2818 | die Erkenntnisgrundlage | basis of knowledge                  | podstawa poznawcza                  |
+| 2819 | die Tragweite           | significance / implications         | doniosłość / zakres konsekwencji    |
+| 2820 | die Aussagekraft        | explanatory power / informativeness | wartość informacyjna / wymowa       |
+
+***
+
+
 **142. How would you diagnose memory leaks and excessive garbage collection in a containerized JVM?**
 
 I would monitor JVM heap utilization, allocation rates, garbage collection pauses and container memory consumption
@@ -8227,6 +8534,34 @@ size can actually make container-level memory exhaustion worse.
 
 ***
 
+## TOP 2821–2840
+
+| Nr   | Niemiecki               | Angielski                     | Polski                           |
+|------|-------------------------|-------------------------------|----------------------------------|
+| 2821 | das Ausmaß              | extent / magnitude            | rozmiar / skala                  |
+| 2822 | der Umfang              | scope / extent                | zakres / rozmiar                 |
+| 2823 | der Bestandteil         | component / constituent       | składnik / część składowa        |
+| 2824 | das Merkmal             | feature / characteristic      | cecha charakterystyczna          |
+| 2825 | die Ausprägung          | manifestation / degree        | przejaw / stopień nasilenia      |
+| 2826 | die Beschaffenheit      | nature / condition            | właściwości / charakterystyka    |
+| 2827 | der Mangel              | deficiency / defect           | niedobór / wada                  |
+| 2828 | das Hindernis           | obstacle                      | przeszkoda                       |
+| 2829 | die Einschränkung       | restriction / limitation      | ograniczenie                     |
+| 2830 | die Auswirkung          | impact / effect               | skutek / oddziaływanie           |
+| 2831 | die Wechselwirkung      | interaction                   | wzajemne oddziaływanie           |
+| 2832 | die Ausnahmeregelung    | exemption / special provision | przepis wyjątkowy / odstępstwo   |
+| 2833 | der Spielraum           | leeway / room for maneuver    | pole manewru / swoboda działania |
+| 2834 | die Vorgehensweise      | approach / procedure          | sposób postępowania              |
+| 2835 | die Herangehensweise    | approach                      | sposób podejścia                 |
+| 2836 | die Machbarkeit         | feasibility                   | wykonalność                      |
+| 2837 | die Wirksamkeit         | effectiveness                 | skuteczność                      |
+| 2838 | die Beständigkeit       | stability / durability        | trwałość / stałość               |
+| 2839 | die Verhältnismäßigkeit | proportionality               | proporcjonalność                 |
+| 2840 | die Zweckmäßigkeit      | expediency / suitability      | celowość / zasadność             |
+
+***
+
+
 **143. How do Cloud Run concurrency, CPU allocation, minimum instances, and maximum instances affect performance and cost?**
 
 Cloud Run concurrency controls how many simultaneous requests an instance can process. Higher concurrency can improve
@@ -8263,6 +8598,34 @@ Higher concurrency and more instances do not automatically improve performance.
 
 ***
 
+## TOP 2841–2860
+
+| Nr   | Niemiecki        | Angielski                           | Polski                            |
+|------|------------------|-------------------------------------|-----------------------------------|
+| 2841 | unergründlich    | unfathomable                        | niezgłębiony                      |
+| 2842 | erschöpfend      | exhaustive / comprehensive          | wyczerpujący                      |
+| 2843 | ausschweifend    | rambling / extravagant              | rozwlekły / rozrzutny             |
+| 2844 | lückenlos        | complete / without gaps             | kompletny / bez luk               |
+| 2845 | widerspruchsfrei | consistent / free of contradictions | niesprzeczny                      |
+| 2846 | aussagekräftig   | informative / meaningful            | miarodajny / wymowny              |
+| 2847 | aussichtslos     | hopeless                            | beznadziejny / bez perspektyw     |
+| 2848 | aussichtsreich   | promising                           | obiecujący / rokujący             |
+| 2849 | aufschlussreich  | insightful / revealing              | pouczający / dostarczający wiedzy |
+| 2850 | stichhaltig      | sound / well-founded                | zasadny / przekonujący            |
+| 2851 | schlüssig        | coherent / conclusive               | logiczny / spójny                 |
+| 2852 | plausibel        | plausible                           | wiarygodny / prawdopodobny        |
+| 2853 | fundiert         | well-founded                        | dobrze uzasadniony / ugruntowany  |
+| 2854 | sachlich         | objective / factual                 | rzeczowy / obiektywny             |
+| 2855 | sachgerecht      | appropriate / technically correct   | właściwy / merytorycznie poprawny |
+| 2856 | zweckmäßig       | expedient / appropriate             | celowy / odpowiedni               |
+| 2857 | hinreichend      | sufficient                          | wystarczający                     |
+| 2858 | unzureichend     | insufficient                        | niewystarczający                  |
+| 2859 | unerheblich      | insignificant / irrelevant          | nieistotny                        |
+| 2860 | hinfällig        | obsolete / no longer applicable     | nieaktualny / bezprzedmiotowy     |
+
+***
+
+
 **144. How would you optimize the cost of a high-throughput Pub/Sub processing system?**
 
 I would optimize Pub/Sub costs by batching messages, minimizing payload sizes, configuring appropriate retention periods
@@ -8298,6 +8661,34 @@ I would use Cloud Monitoring and Cloud Billing reports to evaluate processing ef
 by a developer-configured partition count. Optimize based on workload, throughput, latency and downstream capacity.
 
 ***
+
+## TOP 2861–2880
+
+| Nr   | Niemiecki         | Angielski                    | Polski                               |
+|------|-------------------|------------------------------|--------------------------------------|
+| 2861 | ausschlaggebend   | decisive                     | rozstrzygający                       |
+| 2862 | unabdingbar       | indispensable                | nieodzowny                           |
+| 2863 | unbedenklich      | harmless / unobjectionable   | nieszkodliwy / niebudzący zastrzeżeń |
+| 2864 | unzulässig        | inadmissible / impermissible | niedopuszczalny                      |
+| 2865 | unumgänglich      | unavoidable / essential      | nieunikniony / nieodzowny            |
+| 2866 | beständig         | stable / enduring            | trwały / stały                       |
+| 2867 | anfällig          | susceptible / prone          | podatny / narażony                   |
+| 2868 | umstritten        | controversial / disputed     | kontrowersyjny / sporny              |
+| 2869 | unumstritten      | undisputed                   | bezsporny                            |
+| 2870 | umständlich       | cumbersome / complicated     | uciążliwy / skomplikowany            |
+| 2871 | aufwendig         | elaborate / labor-intensive  | pracochłonny / wymagający nakładów   |
+| 2872 | mühsam            | arduous / laborious          | mozolny / żmudny                     |
+| 2873 | mühelos           | effortless                   | niewymagający wysiłku                |
+| 2874 | unerwartet        | unexpected                   | nieoczekiwany                        |
+| 2875 | beträchtlich      | considerable                 | znaczny                              |
+| 2876 | unverhältnismäßig | disproportionate             | nieproporcjonalny                    |
+| 2877 | vorläufig         | provisional / preliminary    | tymczasowy / wstępny                 |
+| 2878 | endgültig         | final / definitive           | ostateczny                           |
+| 2879 | nachträglich      | subsequent / retrospective   | późniejszy / dokonany po fakcie      |
+| 2880 | verbindlich       | binding / obligatory         | wiążący / obowiązujący               |
+
+***
+
 
 **145. How would you compare the operational and infrastructure costs of running a Java workload on Cloud Run versus GKE?**
 
@@ -8339,6 +8730,34 @@ total cost.
 
 ***
 
+## TOP 2881–2900
+
+| Nr   | Niemiecki        | Angielski                    | Polski                             |
+|------|------------------|------------------------------|------------------------------------|
+| 2881 | bislang          | so far / until now           | dotychczas                         |
+| 2882 | einst            | once / formerly              | niegdyś                            |
+| 2883 | seinerzeit       | at that time                 | swego czasu / wówczas              |
+| 2884 | zeitweise        | temporarily / at times       | okresowo / chwilami                |
+| 2885 | zwischenzeitlich | in the meantime              | w międzyczasie                     |
+| 2886 | fortan           | henceforth                   | odtąd                              |
+| 2887 | neuerdings       | recently / lately            | od niedawna                        |
+| 2888 | allmählich       | gradually                    | stopniowo                          |
+| 2889 | überaus          | exceedingly / extremely      | nadzwyczaj / niezwykle             |
+| 2890 | zusehends        | visibly / increasingly       | widocznie / w zauważalnym tempie   |
+| 2891 | weitgehend       | largely / extensively        | w znacznym stopniu                 |
+| 2892 | gänzlich         | entirely / completely        | całkowicie / zupełnie              |
+| 2893 | nahezu           | almost / nearly              | niemal                             |
+| 2894 | annähernd        | approximately / nearly       | w przybliżeniu / niemal            |
+| 2895 | zwangsläufig     | inevitably                   | nieuchronnie / siłą rzeczy         |
+| 2896 | unweigerlich     | inevitably / inescapably     | nieuchronnie                       |
+| 2897 | vorsorglich      | as a precaution              | zapobiegawczo / na wszelki wypadek |
+| 2898 | versehentlich    | accidentally / inadvertently | przypadkowo / przez pomyłkę        |
+| 2899 | absichtlich      | intentionally / deliberately | celowo / umyślnie                  |
+| 2900 | vergeblich       | in vain / unsuccessfully     | na próżno / bezskutecznie          |
+
+***
+
+
 ## Field 6.5 — Follow-up Challenges.
 
 **146. A Cloud Run API has a p95 latency of 200 ms under normal traffic, but latency increases to 4 seconds during 
@@ -8378,6 +8797,34 @@ before increasing infrastructure capacity.
 
 ***
 
+## TOP 2901–2920
+
+| Nr   | Niemiecki                     | Angielski                          | Polski                                      |
+|------|-------------------------------|------------------------------------|---------------------------------------------|
+| 2901 | eine Entscheidung treffen     | to make a decision                 | podejmować decyzję                          |
+| 2902 | Maßnahmen ergreifen           | to take measures                   | podejmować działania                        |
+| 2903 | Verantwortung übernehmen      | to take responsibility             | brać odpowiedzialność                       |
+| 2904 | einen Antrag stellen          | to submit an application           | składać wniosek                             |
+| 2905 | Anforderungen erfüllen        | to meet requirements               | spełniać wymagania                          |
+| 2906 | Stellung nehmen zu (+ Dat.)   | to comment on / take a position on | zajmować stanowisko wobec                   |
+| 2907 | Bezug nehmen auf (+ Akk.)     | to refer to                        | odnosić się do                              |
+| 2908 | Einfluss nehmen auf (+ Akk.)  | to exert influence on              | wywierać wpływ na                           |
+| 2909 | Rücksicht nehmen auf (+ Akk.) | to take into consideration         | mieć wzgląd na / liczyć się z               |
+| 2910 | Abschied nehmen von (+ Dat.)  | to bid farewell to                 | żegnać się z                                |
+| 2911 | Abstand nehmen von (+ Dat.)   | to refrain from / abandon          | odstępować od / rezygnować z                |
+| 2912 | Einsicht nehmen in (+ Akk.)   | to inspect / consult documents     | uzyskiwać wgląd w                           |
+| 2913 | Stellung beziehen             | to take a stand                    | zajmować stanowisko                         |
+| 2914 | zur Sprache bringen           | to bring up / raise a topic        | poruszać temat                              |
+| 2915 | zur Diskussion stellen        | to put up for discussion           | poddawać pod dyskusję                       |
+| 2916 | zur Anwendung kommen          | to be applied                      | znajdować zastosowanie                      |
+| 2917 | zum Einsatz kommen            | to be used / deployed              | być wykorzystywanym                         |
+| 2918 | zum Vorschein kommen          | to come to light                   | wychodzić na jaw / ukazywać się             |
+| 2919 | zum Tragen kommen             | to come into effect                | znajdować zastosowanie / ujawniać działanie |
+| 2920 | zum Erliegen kommen           | to come to a standstill            | zamierać / ulegać zatrzymaniu               |
+
+***
+
+
 **147. Your monitoring dashboard shows normal CPU and memory usage, but customers report frequent timeouts.
 What other signals would you examine?**
 
@@ -8414,6 +8861,34 @@ computationally intensive operations.
 remain low.
 
 ***
+
+## TOP 2921–2940
+
+| Nr   | Niemiecki                  | Angielski                      | Polski                                          |
+|------|----------------------------|--------------------------------|-------------------------------------------------|
+| 2921 | in Kraft treten            | to enter into force            | wchodzić w życie                                |
+| 2922 | außer Kraft setzen         | to repeal / invalidate         | uchylać / unieważniać                           |
+| 2923 | in Betrieb nehmen          | to put into operation          | oddawać do użytku / uruchamiać                  |
+| 2924 | in Gang setzen             | to set in motion               | wprawiać w ruch / inicjować                     |
+| 2925 | in die Wege leiten         | to initiate / set in motion    | inicjować / podejmować odpowiednie kroki        |
+| 2926 | in Erfahrung bringen       | to find out / ascertain        | dowiadywać się / ustalać                        |
+| 2927 | in Erwägung ziehen         | to consider                    | rozważać / brać pod uwagę                       |
+| 2928 | in Zweifel ziehen          | to call into question          | podawać w wątpliwość                            |
+| 2929 | in Frage stellen           | to question / challenge        | kwestionować                                    |
+| 2930 | in Kauf genommen werden    | to be accepted as a downside   | być akceptowanym jako niekorzystna konsekwencja |
+| 2931 | in Erscheinung treten      | to emerge / make an appearance | ujawniać się / pojawiać się                     |
+| 2932 | in Vergessenheit geraten   | to fall into oblivion          | popadać w zapomnienie                           |
+| 2933 | in Schwierigkeiten geraten | to get into trouble            | popadać w kłopoty                               |
+| 2934 | unter Druck geraten        | to come under pressure         | znajdować się pod presją                        |
+| 2935 | unter Beweis stellen       | to demonstrate / prove         | dowodzić / wykazywać                            |
+| 2936 | unter Kontrolle bringen    | to bring under control         | opanowywać / przejmować kontrolę                |
+| 2937 | außer Acht lassen          | to disregard / overlook        | pomijać / nie uwzględniać                       |
+| 2938 | Rechnung tragen (+ Dat.)   | to take account of             | uwzględniać / brać pod uwagę                    |
+| 2939 | Abhilfe schaffen           | to remedy a situation          | zaradzać problemowi                             |
+| 2940 | Abkommen schließen         | to conclude agreements         | zawierać porozumienia                           |
+
+***
+
 
 **148. A Pub/Sub consumer occasionally processes the same message multiple times, but application logs do not clearly show why.
 How would you improve observability?**
@@ -8452,6 +8927,34 @@ business correctness.
 
 ***
 
+## TOP 2941–2960
+
+| Nr   | Niemiecki                         | Angielski                               | Polski                                |
+|------|-----------------------------------|-----------------------------------------|---------------------------------------|
+| 2941 | den Bogen überspannen             | to go too far                           | przesadzać / przekraczać granice      |
+| 2942 | den Gürtel enger schnallen        | to tighten one's belt                   | zaciskać pasa                         |
+| 2943 | den Spieß umdrehen                | to turn the tables                      | odwracać sytuację na swoją korzyść    |
+| 2944 | den Kürzeren ziehen               | to come off worse                       | przegrać / wyjść na czymś gorzej      |
+| 2945 | den Teufel an die Wand malen      | to expect the worst                     | przewidywać najgorsze / krakać        |
+| 2946 | den Wind aus den Segeln nehmen    | to take the wind out of someone's sails | pozbawiać kogoś argumentów lub impetu |
+| 2947 | den Stein ins Rollen bringen      | to get the ball rolling                 | zapoczątkowywać bieg wydarzeń         |
+| 2948 | den richtigen Ton treffen         | to strike the right tone                | dobierać odpowiedni ton wypowiedzi    |
+| 2949 | den Tatsachen ins Auge sehen      | to face the facts                       | stawiać czoła faktom                  |
+| 2950 | den Mund zu voll nehmen           | to boast / promise too much             | przechwalać się / obiecywać za dużo   |
+| 2951 | die Flinte ins Korn werfen        | to throw in the towel                   | poddawać się                          |
+| 2952 | die Zähne zusammenbeißen          | to grit one's teeth                     | zaciskać zęby                         |
+| 2953 | die Kirche im Dorf lassen         | to keep things in perspective           | zachowywać umiar / nie przesadzać     |
+| 2954 | die Spreu vom Weizen trennen      | to separate the wheat from the chaff    | oddzielać ziarno od plew              |
+| 2955 | die Dinge beim Namen nennen       | to call things by their proper names    | nazywać rzeczy po imieniu             |
+| 2956 | die Rechnung ohne den Wirt machen | to reckon without one's host            | nie uwzględniać istotnego czynnika    |
+| 2957 | die Karten auf den Tisch legen    | to put one's cards on the table         | wykładać karty na stół                |
+| 2958 | die Gunst der Stunde nutzen       | to seize the opportunity                | wykorzystywać sprzyjającą okazję      |
+| 2959 | die Oberhand gewinnen             | to gain the upper hand                  | zdobywać przewagę                     |
+| 2960 | die Weichen stellen               | to set the course                       | wyznaczać kierunek przyszłych działań |
+
+***
+
+
 **149. A production deployment causes a gradual increase in JVM heap usage until instances are terminated.
 How would you diagnose and resolve the problem?**
 
@@ -8488,6 +8991,34 @@ monitoring post-GC heap utilization.
 > Key exam takeaway: Increasing heap size may postpone memory exhaustion, but it does not resolve a memory leak.
 
 ***
+
+## TOP 2961–2980
+
+| Nr   | Niemiecki                                       | Angielski                         | Polski                                           |
+|------|-------------------------------------------------|-----------------------------------|--------------------------------------------------|
+| 2961 | auf dem Spiel stehen                            | to be at stake                    | być zagrożonym / być stawką                      |
+| 2962 | auf Nummer sicher gehen                         | to play it safe                   | nie ryzykować / działać ostrożnie                |
+| 2963 | auf eigene Faust                                | on one's own initiative           | na własną rękę                                   |
+| 2964 | auf Anhieb                                      | at the first attempt              | za pierwszym razem / od razu                     |
+| 2965 | auf Biegen und Brechen                          | at all costs                      | za wszelką cenę                                  |
+| 2966 | auf Herz und Nieren prüfen                      | to examine thoroughly             | gruntownie sprawdzać                             |
+| 2967 | auf dem Laufenden bleiben                       | to stay up to date                | być na bieżąco                                   |
+| 2968 | auf etwas gefasst sein                          | to be prepared for something      | być przygotowanym na coś                         |
+| 2969 | auf Granit beißen                               | to meet firm resistance           | napotykać zdecydowany opór                       |
+| 2970 | auf taube Ohren stoßen                          | to fall on deaf ears              | trafiać na głuche uszy                           |
+| 2971 | über die Stränge schlagen                       | to go overboard                   | przesadzać / przekraczać miarę                   |
+| 2972 | über den Tellerrand hinausschauen               | to think outside the box          | patrzeć szerzej / wykraczać poza schematy        |
+| 2973 | über die Runden kommen                          | to make ends meet                 | wiązać koniec z końcem                           |
+| 2974 | etwas auf die lange Bank schieben               | to put something off indefinitely | odkładać coś na później                          |
+| 2975 | etwas aus dem Ärmel schütteln                   | to produce something effortlessly | robić coś bez wysiłku / sypać czymś jak z rękawa |
+| 2976 | etwas an die große Glocke hängen                | to broadcast something publicly   | rozgłaszać coś wszem i wobec                     |
+| 2977 | etwas auf die leichte Schulter nehmen           | to take something lightly         | lekceważyć coś                                   |
+| 2978 | etwas auf die Beine stellen                     | to organize / establish something | organizować / tworzyć coś                        |
+| 2979 | jemandem einen Strich durch die Rechnung machen | to thwart someone's plans         | krzyżować komuś plany                            |
+| 2980 | jemandem reinen Wein einschenken                | to tell someone the plain truth   | mówić komuś całą prawdę                          |
+
+***
+
 
 **150. Your team has an availability SLO of 99.9%, but recent incidents have consumed most of the error budget.
 How would you adjust release and operational practices?**
@@ -8541,21 +9072,634 @@ budgets control releases.
 
 ***
 
+## TOP 2981–3000
+
+| Nr   | Niemiecki                         | Angielski                       | Polski                              |
+|------|-----------------------------------|---------------------------------|-------------------------------------|
+| 2981 | angesichts (+ Gen.)               | in view of / considering        | w obliczu / zważywszy na            |
+| 2982 | hinsichtlich (+ Gen.)             | with regard to                  | odnośnie do / pod względem          |
+| 2983 | bezüglich (+ Gen.)                | regarding / concerning          | w odniesieniu do                    |
+| 2984 | seitens (+ Gen.)                  | on the part of                  | ze strony                           |
+| 2985 | zwecks (+ Gen.)                   | for the purpose of              | w celu                              |
+| 2986 | mangels (+ Gen.)                  | for lack of                     | z braku                             |
+| 2987 | ungeachtet (+ Gen.)               | regardless of / notwithstanding | bez względu na / pomimo             |
+| 2988 | zugunsten (+ Gen.)                | in favor of                     | na rzecz / na korzyść               |
+| 2989 | zulasten (+ Gen.)                 | at the expense of               | kosztem / na niekorzyść             |
+| 2990 | im Hinblick auf (+ Akk.)          | with regard to / with a view to | w odniesieniu do / z myślą o        |
+| 2991 | in Anbetracht (+ Gen.)            | in consideration of             | zważywszy na / w obliczu            |
+| 2992 | im Gegensatz zu (+ Dat.)          | in contrast to                  | w przeciwieństwie do                |
+| 2993 | im Einklang mit (+ Dat.)          | in accordance with              | w zgodzie z                         |
+| 2994 | im Widerspruch zu (+ Dat.)        | in contradiction to             | w sprzeczności z                    |
+| 2995 | unter Berücksichtigung (+ Gen.)   | taking into account             | z uwzględnieniem                    |
+| 2996 | unter der Voraussetzung, dass ... | provided that ...               | pod warunkiem, że ...               |
+| 2997 | mit Ausnahme (+ Gen.)             | with the exception of           | z wyjątkiem                         |
+| 2998 | nicht zuletzt                     | not least                       | nie bez znaczenia / między innymi   |
+| 2999 | es sei denn, dass ...             | unless ...                      | chyba że ...                        |
+| 3000 | alles in allem                    | all in all                      | ogólnie rzecz biorąc / podsumowując |
+
+***
+
+
 # Week 7 — Generative AI, Developer Productivity & Advanced Architecture
 
 Focus: Gemini, Vertex AI, AI-assisted development, secure AI integration, and advanced architecture decisions.
 
 ## Field 7.1 — Gemini & Vertex AI Fundamentals.
 
+**151. What is Vertex AI, and how can a Java application integrate with generative AI models through Google Cloud?**
+
+Vertex AI is Google Cloud's managed platform for developing, deploying and integrating machine learning and generative
+AI models.
+
+A Java application can access Gemini models through the Google GenAI SDK or REST API.
+
+I would enable the Vertex AI API, configure a dedicated service account with appropriate IAM permissions and authenticate 
+using Application Default Credentials.
+
+The application would send prompts to the managed model endpoint and process the generated responses.
+
+For production, I would implement input validation, response validation, bounded retries, rate limiting, observability
+and token-based cost monitoring.
+
+**Key exam cheat sheet**
+
+| Exam keyword                        | Think of                        |
+|-------------------------------------|---------------------------------|
+| Managed AI platform                 | Vertex AI                       |
+| Generative AI doundation model      | Gemini                          |
+| Discover available models           | Model Garden                    |
+| Java integration                    | Google Gen AI SDK               |
+| Maven artifact                      | `com.google.genai:google-genai` |
+| Generate model response             | `generateContent()`             |
+| Model execution                     | Inference                       |
+| Model input                         | Prompt                          |
+| Unit of model processing            | Token                           |
+| Numerical representation of content | Embedding                       |
+| Text, images, audit and video       | Multimodal AI                   |
+| Keyless authentication              | ADC                             |
+| Runtime identity                    | Service account                 |
+| Vertex AI access                    | `roles/aiplatform.user`         |
+| Plausible but incorrect response    | Hallucination                   |
+| Reference trusted information       | Grounding                       |
+| Predictable response structure      | Response schema                 |
+| Reduce perceived response latency   | Streaming                       |
+| AI consumption costs                | Input and output tokens         |
+| Managed foundation model            | No custom deployment required   |
+
+> Memory phrase: Vertex AI provides the platform, Gemini provides the intelligence, the SDK provides integration, and 
+ADC provides authentication.
+
+> Key exam takeaway: From a Java developer's perspective, integrating generative AI is primarily an authenticated API
+integration problem. The additional challenges are managing nondeterministic responses, processing sensitive data,
+controlling costs and validating generated content.
+
+**151A. Your company wants to implement an AI-powered customer support assistant using Spring Boot and Cloud Run.
+The assistant must summarize customer complaints and generate suggested responses.
+Would you need to provision GPU instances, train a custom model or deploy Gemini yourself? 
+How would your Cloud Run application authenticate to Vertex AI without storing credentials?**
+
+I would use an existing Gemini foundation model through the managed Vertex AI API without provisioning GPUs, training
+a custom model or deploying model-serving infrastructure.
+
+I would integrate my Spring Boot application using the Google Gen AI SDK and attach a dedicated runtime service account
+to Cloud Run with appropriate Vertex AI IAM permissions.
+
+Application Default Credentials would automatically obtain and refresh short-lived access tokens, eliminating the need to
+store service account keys or manually manage credentials.
+
+> Memory phrase: Google manages the model, Cloud Run runs the application, ADC authenticates, and IAM authorizes.
+
+> Key exam takeaway: Integrating Gemini into a Java application follows essentially the same authentication pattern as
+integrating Pub/Sub, BugQuery or Cloud Storage. The AI-specific complexity lies primarily in prompt design, response validation,
+model selection and cost management - not authentication.
+
+***
+
+## TOP 0001–0010 – Przedstawianie się
+
+| Nr  | Niemiecki                           | Angielski                               | Polski                               | Gramatyka               |
+|-----|-------------------------------------|-----------------------------------------|--------------------------------------|-------------------------|
+| 1   | Ich heiße Anna.                     | My name is Anna.                        | Mam na imię Anna.                    | Präsens – heißen        |
+| 2   | Ich komme aus Polen.                | I come from Poland.                     | Pochodzę z Polski.                   | aus + Dativ             |
+| 3   | Ich wohne in Krakau.                | I live in Krakow.                       | Mieszkam w Krakowie.                 | in + Dativ              |
+| 4   | Ich bin dreißig Jahre alt.          | I am thirty years old.                  | Mam trzydzieści lat.                 | Präsens – sein          |
+| 5   | Ich spreche Polnisch und Englisch.  | I speak Polish and English.             | Mówię po polsku i angielsku.         | Präsens – sprechen      |
+| 6   | Ich lerne seit einem Jahr Deutsch.  | I have been learning German for a year. | Uczę się niemieckiego od roku.       | seit + Dativ            |
+| 7   | Ich arbeite als Programmierer.      | I work as a programmer.                 | Pracuję jako programista.            | als + Berufsbezeichnung |
+| 8   | Meine Muttersprache ist Polnisch.   | My native language is Polish.           | Moim językiem ojczystym jest polski. | Possessivartikel        |
+| 9   | Ich habe viele Interessen.          | I have many interests.                  | Mam wiele zainteresowań.             | haben + Akkusativ       |
+| 10  | Es freut mich, dich kennenzulernen. | Nice to meet you.                       | Miło mi cię poznać.                  | Infinitiv mit zu        |
+
+***
 
 
+**152. What is the difference between using Gemini through Vertex AI and hosting a custom machine learning model?**
+
+Gemini through Vertex AI provides access to pretrained, fully managed generative AI models without requiring custom
+training or model-serving infrastructure.
+
+Hosting a custom machine learning model provides greater control over the model architecture, training data, deployment
+configuration and optimization. However, it introduces additional responsibilities related to training, evaluation, monitoring,
+scaling and model maintenance.
+
+I would use Gemini for general-purpose generative AI tasks such as summarization and content generation, while considering
+custom models for specialized predication tasks or requirements that existing foundation models cannot adequately satisfy.
+
+Both approaches can leverage managed Vertex AI infrastructure.
+
+**Key exam cheat sheet**
+
+| Exam keyword                                  | Think of                 |
+|-----------------------------------------------|--------------------------|
+| Pretrained generative AI model                | Gemini                   |
+| Managed ML platform                           | Vertex AI                |
+| Specialized prediction                        | Custom ML model          |
+| Discover pretrained models                    | Model Garden             |
+| Custom model hosting                          | Vertex AI Endpoint       |
+| Model version management                      | Vertex AI Model Registry |
+| Managed model training                        | Vertex AI Training       |
+| Machine learning lifecycle                    | MLOps                    |
+| Model execution                               | Inference                |
+| Classification or numerical predictions       | Traditional ML           |
+| Generate new content                          | Generative AI            |
+| Changing model behavior through training      | Fine-tuning              |
+| Customize instructions without training       | Prompt engineering       |
+| Company-specific knowledge without retraining | RAG                      |
+| Changing input data distribution              | Data drift               |
+| Model quality degradation                     | Model monitoring         |
+| Minimize operational overhead                 | Managed foundation model |
+| Maximum model control                         | Custom model             |
+
+> Memory phrase: Use Gemini for general intelligence, RAG for external knowledge, fine-tuning for specialized behavior,
+and custom models for specialized predications or requirements.
+
+> Key exam takeaway: Start with the simplest managed solution that satisfies your business requirements. Introduce custom
+model training and hosting only when existing models cannot meet your accuracy, latency, cost or customization requirements.
+
+**152A: Your company wants to build an AI assistant that answers questions based on 50,000 internal technical documents. 
+The documents are updated daily, and answers must reflect the latest information. Would you choose: 
+a) Training a custom LLM from scratch.
+b) Fine-tuning Gemini every day.
+c) Gemini with Retrieval-Augmented Generation (RAG).
+Which approach would you recommend and why?**
+
+I would choose Gemini with Retrieval-Augmented Generation because the organization's technical documentation changes
+frequently.
+
+RAG allows the application to retrieve relevant, up-to-date document fragments from an external knowledge base and include
+them in the model's prompt during inference.
+
+When document change, I would update their  embeddings and search index rather than retraining the model.
+
+This approach reduces training costs, simplifies knowledge updates, improves grounding and enables source citations.
+
+I would also implement document-level access controls, incremental indexing and monitoring to ensure that retrieved
+information remains current and authorized.
+
+> Memory phrase: Retrieve the knowledge, augment the prompt, generate the answer - update the index, not the model.
+
+> Key exam takeaway: RAG separates knowledge management from model training. Think of Gemini as the processing engine and
+the external knowledge base as an independently maintained data sources. 
+
+***
+
+## TOP 0011–0020 – Codzienna rutyna
+
+| Nr  | Niemiecki                                 | Angielski                               | Polski                          | Gramatyka                 |
+|-----|-------------------------------------------|-----------------------------------------|---------------------------------|---------------------------|
+| 11  | Ich stehe jeden Morgen um sieben Uhr auf. | I get up at seven every morning.        | Wstaję każdego ranka o siódmej. | Trennbare Verben          |
+| 12  | Zuerst gehe ich ins Badezimmer.           | First, I go to the bathroom.            | Najpierw idę do łazienki.       | Verbzweitstellung         |
+| 13  | Ich putze mir die Zähne.                  | I brush my teeth.                       | Myję zęby.                      | Reflexivpronomen im Dativ |
+| 14  | Danach ziehe ich mich an.                 | After that, I get dressed.              | Następnie się ubieram.          | Reflexive Verben          |
+| 15  | Zum Frühstück esse ich Brot mit Käse.     | I eat bread with cheese for breakfast.  | Na śniadanie jem chleb z serem. | mit + Dativ               |
+| 16  | Morgens trinke ich eine Tasse Kaffee.     | I drink a cup of coffee in the morning. | Rano piję filiżankę kawy.       | Akkusativ                 |
+| 17  | Um acht Uhr verlasse ich das Haus.        | I leave the house at eight.             | O ósmej wychodzę z domu.        | Zeitangabe mit um         |
+| 18  | Ich fahre mit dem Bus zur Arbeit.         | I go to work by bus.                    | Jeżdżę do pracy autobusem.      | mit / zu + Dativ          |
+| 19  | Abends komme ich nach Hause.              | I come home in the evening.             | Wieczorem wracam do domu.       | nach Hause                |
+| 20  | Gegen elf Uhr gehe ich ins Bett.          | I go to bed at around eleven.           | Około jedenastej idę spać.      | gegen + Zeitangabe        |
+
+***
 
 
+**153. How would you securely invoke a Gemini model from a Spring Boot application running on Cloud Run?**
+
+I would integrate the Spring Boot application with Vertex AI using the Google Gen AI SDK.
+
+I would attach a dedicated runtime service account to Cloud Run and grant it the minimum required Vertex AI IAM permissions,
+typically through the Vertex AI User role.
+
+The SDK would use Application Default Credentials to automatically obtain and refresh short-lived OAuth 2.0 access tokens
+from the metadata server.
+
+This eliminates the need to store API keys or service account credentials.
+
+Additionally, I would implement sensitive data protection, prompt and resource validation, rate limiting, appropriate
+logging and application-level authorization.
+
+**Key exam cheat sheet**
+
+| Exam keyword                                | Think of                        |
+|---------------------------------------------|---------------------------------|
+| Secure Gemini invocation                    | Vertex AI API                   |
+| Java integration                            | Google Gen AI SDK               |
+| Application identity                        | Runtime service account         |
+| Automatic credential discovery              | ADC                             |
+| Runtime credential provider                 | Metadata server                 |
+| Google Cloud API authentication             | OAuth 2.0 access token          |
+| Private Cloud Run invocation                | OIDC ID token                   |
+| Vertex AI permissions                       | `roles/aiplatform.user`         |
+| Minimize granted permissions                | Least privilege                 |
+| Permanent credentials                       | Avoid service account keys      |
+| Automatic credential refresh                | Google authentication libraries |
+| Sensitive information detection             | Sensitive Data Protection       |
+| Malicious model instructions                | Prompt injection                |
+| Data exfiltration protection                | VPC Service Controls            |
+| Predictable output structure                | Response schema                 |
+| Harmful generated content                   | Safety filters                  |
+| HTTP 401                                    | Authentication problem          |
+| HTTP 403                                    | Authorization or policy problem |
+| HTTP 429                                    | Quota or capacity limits        |
+| Developer identity vs. application identity | Deployment SA vs. runtime SA    |
+
+> Memory phrase: Service account identifies, ADC authenticates, IAM authorizes, TLS protects, and application logic validates. 
+
+> Key exam takeaway: Gemini authentication follows standard Google Cloud security patterns. However, AI introduces an
+additional security boundary: the model's inputs, generated outputs and potential access to business data must be
+controlled independently of IAM.
+
+**153A: Your Spring Boot application successfully invokes Gemini when running locally using:
+`gcloud auth application-default login`
+However, after deploying the application to Cloud Run, every Gemini request returns HTTP 403.
+The developer who deployed the application has the `roles/aiplatform.user` role.
+Why might the deployed application still receive HTTP 403? 
+How would you diagnose and resolve this problem without introducing permanent credentials?**
+
+The local application uses the developer's credentials through Application Default Credentials, whereas the deployed 
+Cloud Run application uses its attached runtime service account. 
+
+The developer's Vertex AI permissions are not automatically inherited by the runtime service account.
+
+I would identify the service account attached to the affected Cloud Run revision, verify its effective IAM permissions
+using IAM Policy Troubleshooter and grant the required Vertex AI permissions in the target project. 
+
+I would continue using ADC and short-lived access tokens without introducing permanent credentials.
+
+If the issue persisted, I would investigate IAM Deny policies, VPC Service Controls, API configuration and credential overrides.
+
+> Memory phrase: Check who runs the application, not who deployed it.
+
+> Key exam takeaway: Whenever a Google Cloud application works locally but receives HTTP 403 in production, your first
+investigation should be the difference between the local identity and the runtime service account. This troubleshooting 
+pattern applies equally to Vertex AI, Pub/Sub, BigQuery, Secret Manager and Cloud Storage.
+
+***
+
+## TOP 0021–0030 – Rodzina i przyjaciele
+
+| Nr  | Niemiecki                                  | Angielski                            | Polski                                       | Gramatyka                         |
+|-----|--------------------------------------------|--------------------------------------|----------------------------------------------|-----------------------------------|
+| 21  | Meine Familie lebt in Polen.               | My family lives in Poland.           | Moja rodzina mieszka w Polsce.               | Possessivartikel                  |
+| 22  | Ich habe einen Bruder und eine Schwester.  | I have a brother and a sister.       | Mam brata i siostrę.                         | Unbestimmter Artikel im Akkusativ |
+| 23  | Mein Vater arbeitet in einer großen Firma. | My father works for a large company. | Mój ojciec pracuje w dużej firmie.           | Adjektivdeklination im Dativ      |
+| 24  | Meine Mutter kocht sehr gut.               | My mother cooks very well.           | Moja mama bardzo dobrze gotuje.              | Adverb                            |
+| 25  | Meine Schwester ist jünger als ich.        | My sister is younger than me.        | Moja siostra jest młodsza ode mnie.          | Komparativ mit als                |
+| 26  | Wir besuchen unsere Großeltern am Sonntag. | We visit our grandparents on Sunday. | W niedzielę odwiedzamy naszych dziadków.     | Possessivartikel im Akkusativ     |
+| 27  | Ich treffe mich oft mit meinen Freunden.   | I often meet up with my friends.     | Często spotykam się z przyjaciółmi.          | sich treffen mit + Dativ          |
+| 28  | Mein bester Freund wohnt in Berlin.        | My best friend lives in Berlin.      | Mój najlepszy przyjaciel mieszka w Berlinie. | Superlativ                        |
+| 29  | Wir verbringen viel Zeit zusammen.         | We spend a lot of time together.     | Spędzamy razem dużo czasu.                   | Präsens – verbringen              |
+| 30  | Heute hat meine Schwester Geburtstag.      | Today is my sister's birthday.       | Dzisiaj moja siostra ma urodziny.            | Verbzweitstellung                 |
+
+***
 
 
+**154. What factors would you consider when selecting a generative AI model for a production application?**
+
+When selecting a generative AI model for production, I would evaluate its accuracy, reasoning capabilities, latency, 
+throughput, context window, supported modalities and input and output token costs.
+
+I would also consider security, data privacy, data residency, model availability and integration capabilities such as
+structured output, grounding and function calling.
+
+I would benchmark candidate models using representative business scenarios and select the most cost-effective model that
+satisfies the application's quality, performance and security requirements.
+
+For workloads with different complexity levels, I would consider model routing to optimize costs and performance.
+
+Finally, I would continuously monitor model quality, latency, reliability and token consumption in production.
+
+**Key exam cheat sheet**
+
+| Exam keyword                                  | Think of                            |
+|-----------------------------------------------|-------------------------------------|
+| Select a foundation model                     | Quality, latency, cost and security |
+| Simple high-volume tasks                      | Gemini Flash-Lite                   |
+| Balanced general-purpose workloads            | Gemini Flash                        |
+| Complex reasoning                             | Gemini Pro                          |
+| Maximum processable context                   | Context window                      |
+| Model consumption unit                        | Token                               |
+| Control generation costs                      | Maximum output tokens               |
+| Repeated input context                        | Context caching                     |
+| Different models for different tasks          | Model routing                       |
+| Escalate difficult requests                   | Model cascade                       |
+| Compare candidate models                      | Model evaluation                    |
+| Representative test examples                  | Evaluation dataset                  |
+| Frequently changing knowledge                 | RAG                                 |
+| Machine-readable responses                    | Structured output                   |
+| External business operations                  | Function calling                    |
+| Multiple input types                          | Multimodality                       |
+| Reduce factual inaccuracies                   | Grounding                           |
+| Sensitive information                         | Sensitive Data Protection           |
+| Regional processing                           | Data residency                      |
+| Production capacity                           | Quotas and provisioned throughput   |
+| Model upgrade validation                      | Regression evaluation               |
+| Successful HTTP response but incorrect answer | AI quality monitoring               |
+| Best production model                         | Meets requirements at optimal cost  |
+
+> Memory phrase: Evaluate quality, measure latency, calculate cost, protect data and select the simplest model that satisfies
+the requirements.
+
+> Key exam takeaway: Generative AI model selection is a multi-dimensional architectural decision. Optimize for business
+outcomes rather than maximum model intelligence, and validate your decision through measurable production requirements.
+
+**154A: Your company processes one million customer emails every month.
+The AI application performs three operations:
+Operation	Traffic distribution	Complexity
+Classify emails into five categories	80%	Low
+Summarize customer complaints	15%	Medium
+Analyze complex technical problems	5%	High
+Currently, all requests are processed using the most expensive Gemini Pro model.
+How would you redesign this architecture to reduce costs and latency while maintaining response quality? 
+How would you verify that switching to cheaper models does not negatively affect business outcomes?**
+
+I would implement model routing to select different Gemini models according to task complexity.
+
+I would evaluate Gemini Flash-Lite for email classification, Gemini Flash for complaint summarization and Gemini Pro for
+complex technical analysis.
+
+To maintain response quality, I would create a representative evaluation dataset and compare candidate models against 
+existing Pro model using task-specific quality metrics, latency and cost.
+
+I would introduce cheaper models through shadow testing and canary deployments while monitoring business outcomes.
+
+If a cheaper model could not satisfy the required quality criteria, I would route the affected workload to a more capable 
+model.
+
+> Memory phrase: Route by complexity, evaluate by quality, deploy gradually and measure business outcomes.
+
+> Key exam takeaway: AI cost optimization is not simply about choosing a cheaper model. It is about selecting the 
+appropriate model for each operation and demonstrating that the resulting architecture continues to satisfy business 
+requirements.
+
+***
+
+## TOP 0031–0040 – Dom i mieszkanie
+
+| Nr  | Niemiecki                              | Angielski                             | Polski                           | Gramatyka                        |
+|-----|----------------------------------------|---------------------------------------|----------------------------------|----------------------------------|
+| 31  | Ich wohne in einer kleinen Wohnung.    | I live in a small apartment.          | Mieszkam w małym mieszkaniu.     | Adjektivdeklination im Dativ     |
+| 32  | Unsere Wohnung hat drei Zimmer.        | Our apartment has three rooms.        | Nasze mieszkanie ma trzy pokoje. | haben + Akkusativ                |
+| 33  | Der Tisch steht neben dem Fenster.     | The table is next to the window.      | Stół stoi obok okna.             | Wechselpräposition + Dativ       |
+| 34  | Das Buch liegt auf dem Schreibtisch.   | The book is lying on the desk.        | Książka leży na biurku.          | auf + Dativ                      |
+| 35  | Ich lege das Handy auf den Tisch.      | I put the phone on the table.         | Kładę telefon na stole.          | auf + Akkusativ                  |
+| 36  | Im Schlafzimmer steht ein großes Bett. | There is a large bed in the bedroom.  | W sypialni stoi duże łóżko.      | Adjektivdeklination im Nominativ |
+| 37  | Ich öffne das Fenster jeden Morgen.    | I open the window every morning.      | Otwieram okno każdego ranka.     | Bestimmter Artikel im Akkusativ  |
+| 38  | Wir räumen am Samstag die Wohnung auf. | We tidy up the apartment on Saturday. | W sobotę sprzątamy mieszkanie.   | Trennbare Verben                 |
+| 39  | Die Küche ist sauber und hell.         | The kitchen is clean and bright.      | Kuchnia jest czysta i jasna.     | Prädikative Adjektive            |
+| 40  | Ich fühle mich hier sehr wohl.         | I feel very comfortable here.         | Czuję się tutaj bardzo dobrze.   | Reflexive Verben                 |
+
+***
 
 
+**155. How would you manage model configuration, API quotas, latency, and costs in an AI-enabled microservice?**
 
+I would externalize model configuration, including model identifiers, generation parameters, output token limits,
+timeouts and retry policies, using Spring Boot configuration and Cloud Run environment variables.
+
+To manage API quotas and serving capacity, I would implement rate limiting, bounded concurrency, exponential backoff with
+jitter and circuit breakers. For predictable production capacity, I would consider Provisioned Throughput.
+
+I would optimize latency through appropriate model selection, prompt optimization, streaming, caching and asynchronous
+processing.
+
+To control costs, I would monitor input and output token consumption, implement model routing, restrict unnecessary
+generation and configure billing alerts.
+
+Finally, I would use Cloud Monitoring, Cloud Logging, Cloud Trace and custom application metrics to continuously evaluate
+performance, reliability, response quality and cost per business operation.
+
+**Key exam cheat sheet**
+
+| Exam keyword                          | Think of                        |
+|---------------------------------------|---------------------------------|
+| Externalized model configuration      | Spring Boot configuration       |
+| Environment-specific settings         | Cloud Run environment variables |
+| Model randomness                      | Temperature                     |
+| Token probablity distribution         | Top-P                           |
+| Restrict generated response length    | Max output tokens               |
+| HTTP 429                              | Quota or capacity exhaustion    |
+| Dynamically shared inference capacity | Dynamic Shared Quota            |
+| Predictable purchased model capacity  | Provisioned Throughput          |
+| Temporary API failure                 | Exponential backoff with jitter |
+| Prevent synchronized retries          | Random jitter                   |
+| Restrict request frequency            | RateLimiter                     |
+| Restrict simultaneous requests        | Bulkhead                        |
+| Unhealthy downstream dependency       | CircuitBreaker                  |
+| Bound execution duration              | Timeout                         |
+| Java resilience library               | Resilience4j                    |
+| Global rate control                   | Shared rate limiter             |
+| Controlled asynchronous execution     | Cloud Tasks                     |
+| Autoscaling overwhelms dependency     | Backpressure                    |
+| Time to first generated token         | TIFT                            |
+| Time per output token                 | TPOT                            |
+| Improve perceived responsiveness      | Streaming                       |
+| Nonurgent AI processing               | Batch inference                 |
+| Repeated prompt context               | Context caching                 |
+| Repeated identical business request   | Response caching                |
+| Different task complexity             | Model routing                   |
+| AI consumption measurement            | Token usage metadata            |
+| AI cost efficiency                    | Cost per successful operation   |
+| Unexpected expenditure                | Cloud Billing budgets           |
+| Strict consumption limits             | Application-level enforcement   |
+| AI operational metrics                | Micrometer and Cloud Monitoring |
+| Distributed latency analysis          | Cloud Trace                     |
+| AI response correctness               | Model evaluation                |
+
+> Memory phrase: Externalize configuration, limit consumption, protect capacity, optimize latency and measure every token.
+
+> Key exam takeaway: Treat Gemini as an expensive, capacity-constrained external dependency. Cloud Run autoscaling alone
+cannot guarantee AI service reliability. Combine distributed resilience patterns with token-aware cost management and
+continuous quality evaluation.
+
+> Field 7.1 master memory phrase: Gemini generates, Vertex AI manages, ADC authenticates, RAG retrieves, model routing
+optimizes, and observability controls production behavior.
+
+***
+
+## TOP 0041–0050 – Praca i nauka
+
+| Nr  | Niemiecki                                    | Angielski                                 | Polski                                    | Gramatyka                        |
+|-----|----------------------------------------------|-------------------------------------------|-------------------------------------------|----------------------------------|
+| 41  | Ich arbeite von Montag bis Freitag.          | I work from Monday to Friday.             | Pracuję od poniedziałku do piątku.        | von ... bis                      |
+| 42  | Mein Arbeitstag beginnt um neun Uhr.         | My working day starts at nine.            | Mój dzień pracy zaczyna się o dziewiątej. | Präsens – beginnen               |
+| 43  | Ich schreibe jeden Tag viele E-Mails.        | I write many emails every day.            | Codziennie piszę wiele e-maili.           | Akkusativ Plural                 |
+| 44  | Mein Kollege hilft mir bei der Arbeit.       | My colleague helps me with my work.       | Mój kolega pomaga mi w pracy.             | helfen + Dativ                   |
+| 45  | Heute haben wir eine wichtige Besprechung.   | We have an important meeting today.       | Dzisiaj mamy ważne spotkanie.             | Adjektivdeklination im Akkusativ |
+| 46  | Ich mache um zwölf Uhr eine Pause.           | I take a break at twelve.                 | O dwunastej robię sobie przerwę.          | Zeitangabe                       |
+| 47  | Nach der Arbeit lerne ich Deutsch.           | I study German after work.                | Po pracy uczę się niemieckiego.           | nach + Dativ                     |
+| 48  | Ich schreibe neue Wörter in mein Heft.       | I write new words in my notebook.         | Zapisuję nowe słowa w zeszycie.           | in + Akkusativ                   |
+| 49  | Diese Aufgabe ist nicht besonders schwierig. | This task is not particularly difficult.  | To zadanie nie jest szczególnie trudne.   | Negation mit nicht               |
+| 50  | Ich verstehe den Text schon ganz gut.        | I already understand the text quite well. | Już całkiem dobrze rozumiem ten tekst.    | Akkusativ                        |
+
+***
+
+
+## Field 7.2 — AI Application Architecture.
+
+**156. What is retrieval-augmented generation (RAG) (generowanie wspomagane wyszukiwaniem), and when would you use it 
+instead of relying only on a model's built-in knowledge?**
+
+Retrieval-Augmented Generation is an architectural pattern that enhances generative AI models by retrieving relevant
+information from external knowledge sources and including it in the model's input context.
+
+I would use RAG when an application requires private, domain-specific or frequently updated information that is not
+reliably available in the model's built-in knowledge, such as internal company documentation.
+
+A typical implementation uses embeddings and semantic search to retrieve relevant document fragments before invoking 
+Gemini.
+
+RAG improves grounding and enables source references without retraining model. I would also implement document-level
+authorization, incremental indexing and response validation to ensure security, freshness and accuracy.
+
+**Key exam cheat sheet**
+
+| Exam keyword                              | Think of                                 |
+|-------------------------------------------|------------------------------------------|
+| External knowledge augmentation           | RAG                                      |
+| Internal company documentation            | RAG                                      |
+| Frequently changing information           | Dynamic retrieval                        |
+| Model parameters unchanged                | RAG                                      |
+| Adapt model behavior                      | Fine-tuning                              |
+| Convert text into numerical vectors       | Embeddings                               |
+| Search by meaning                         | Semantic search                          |
+| Search by exact terms                     | Keyword search                           |
+| Combine semantic and keyword search       | Hybrid search                            |
+| Store and search embeddings               | Vertex AI Vector Search                  |
+| Managed RAG infrastructure                | Vertex AI RAG Engine                     |
+| Split large documents                     | Chunking                                 |
+| Extract text from complex PDFs            | Document AI                              |
+| Automatically process document updates    | Eventarc                                 |
+| Select relevant document fragments        | Retrieval                                |
+| Improve retrieved result ordering         | Reranking                                |
+| Combine question with retrieved knowledge | Prompt augmentation                      |
+| Base answers on authoritative information | Grounding                                |
+| Reference original documents              | Citations                                |
+| Restrict confidential information         | Retrieval-time authorization             |
+| Malicious instructions inside documents   | Indirect prompt injection                |
+| Keep indexed knowledge current            | Incremental reindexing                   |
+| Missing authoritative information         | Abstain (wstrzymać się) from answering   |
+| Evaluate RAG effectiveness                | Retrieval quality and answer correctness |
+
+> Memory phrase: Retrieve the knowledge, augment the prompt, generate the answer - update the index, not the model.
+
+> Key exam takeaway: RAG separates model intelligence from business knowledge. Gemini provides language understanding and
+reasoning, while the retrieval system provides relevant, current and authorized information.
+
+***
+
+## TOP 0051–0060 – Jedzenie i picie
+
+| Nr  | Niemiecki                            | Angielski                                   | Polski                                | Gramatyka                        |
+|-----|--------------------------------------|---------------------------------------------|---------------------------------------|----------------------------------|
+| 51  | Ich habe großen Hunger.              | I am very hungry.                           | Jestem bardzo głodny.                 | haben + Akkusativ                |
+| 52  | Ich trinke lieber Tee als Kaffee.    | I prefer drinking tea to coffee.            | Wolę pić herbatę niż kawę.            | lieber ... als                   |
+| 53  | Zum Mittagessen gibt es heute Suppe. | There is soup for lunch today.              | Dzisiaj na obiad jest zupa.           | es gibt + Akkusativ              |
+| 54  | Das Essen schmeckt sehr gut.         | The food tastes very good.                  | Jedzenie jest bardzo smaczne.         | Präsens – schmecken              |
+| 55  | Ich esse kein Fleisch.               | I do not eat meat.                          | Nie jem mięsa.                        | Negation mit kein                |
+| 56  | Wir kaufen frisches Obst und Gemüse. | We buy fresh fruit and vegetables.          | Kupujemy świeże owoce i warzywa.      | Adjektivdeklination ohne Artikel |
+| 57  | Meine Freundin bestellt einen Salat. | My friend orders a salad.                   | Moja przyjaciółka zamawia sałatkę.    | Akkusativ Maskulinum             |
+| 58  | Ich nehme ein Glas Wasser.           | I will have a glass of water.               | Poproszę szklankę wody.               | Präsens – nehmen                 |
+| 59  | Die Suppe ist noch zu heiß.          | The soup is still too hot.                  | Zupa jest jeszcze zbyt gorąca.        | zu + Adjektiv                    |
+| 60  | Wir essen heute Abend im Restaurant. | We are eating at a restaurant this evening. | Dzisiaj wieczorem jemy w restauracji. | im = in dem                      |
+
+***
+
+
+**157. How would you design a Java REST API that retrieves documents and uses a generative AI model to answer user questions?**
+
+I would design a Spring Boot REST API running on Cloud Run using a Retrieval-Augmented Generation architecture.
+
+I would implement an asynchronous document ingestion pipeline that extracts text, splits documents into chunks, generates
+embeddings using Vertex AI and stores them in a vector search index.
+
+When a user submits a question, the application would generate a query embedding, retrieve relevant authorized document
+fragments and augment the prompt with the retrieved context.
+
+The application would invoke Gemini through the Google Gen AI SDK using Application Default credentials and a dedicated 
+runtime service account.
+
+Finally, I would validate the generated response and return it together with source references.
+
+For production reliability, I would implement rate limiting, timeouts, bounded retries, token limits, document-level
+authorization and observability. I would also evaluate retrieval quality and answer correctness independently.
+
+**Key exam cheat sheet**
+
+| Exam keyword                             | Think of                                     |
+|------------------------------------------|----------------------------------------------|
+| Java AI Rest API                         | Spring Boot on Cloud Run                     |
+| External knowledge retrieval             | RAG                                          |
+| Managed RAG implementation               | Vertex AI RAG Engine                         |
+| Original document storage                | Cloud Storage                                |
+| PDF text extraction                      | Document AI                                  |
+| Document fragmentation                   | Chunking                                     |
+| Numerical text representation            | Embeddings                                   |
+| Semantic document retrieval              | Vertex AI Vector Search                      |
+| Number of retrieved fragments            | Tok-K                                        |
+| Exclude irrelevant results               | Similarity threshold                         |
+| Improve result ordering                  | Reranking                                    |
+| Department or tenant restriction         | Metadata filtering                           |
+| Document-level security                  | Retrieval-time authorization                 |
+| Enrich model input                       | PromptBuilder                                |
+| Java model invocation                    | Google Gen AI SDK                            |
+| Keyless authentication                   | ADC                                          |
+| Machine-readable model response          | Structured output                            |
+| Reference authoritative documents        | Citations                                    |
+| Missing relevant knowledge               | Insufficient-context response                |
+| Process documents before queries         | Asynchronous ingestion                       |
+| Document update events                   | Eventarc / Pub/Sub                           |
+| Duplicate ingestion                      | Idempotency                                  |
+| Relevant document successfully retrieved | Recall@K                                     |
+| Retrieved documents that are relevant    | Precision@K                                  |
+| Claims supported by context              | Groundedness                                 |
+| Malicious document instructions          | Indirect prompt injection                    |
+| AI API returns HTTP 200                  | Does not guarantee answer correctness        |
+| RAG troubleshooting                      | Evaluate retrieval and generation separately |
+
+> Memory phrase: Ingest, chunk, embed, index, retrieve, augment, generate and validate.
+
+> Key exam takeaway: A production RAG application is not simply a REST controller calling Gemini. It is a distributed
+system combining asynchronous data ingestion, semantic retrieval, secure model invocation, response validation and 
+continuous quality evaluation. Many of its architectural challenges can be solved using the Java microservice and
+Google Cloud patterns you already know.
+
+***
+
+## TOP 0061–0070 – Zakupy i pieniądze
+
+| Nr  | Niemiecki                                   | Angielski                                               | Polski                                            | Gramatyka                        |
+|-----|---------------------------------------------|---------------------------------------------------------|---------------------------------------------------|----------------------------------|
+| 61  | Ich brauche eine neue Jacke.                | I need a new jacket.                                    | Potrzebuję nowej kurtki.                          | brauchen + Akkusativ             |
+| 62  | Diese Schuhe sind zu teuer.                 | These shoes are too expensive.                          | Te buty są zbyt drogie.                           | Demonstrativartikel              |
+| 63  | Das Hemd kostet dreißig Euro.               | The shirt costs thirty euros.                           | Koszula kosztuje trzydzieści euro.                | Präsens – kosten                 |
+| 64  | Die blaue Hose gefällt mir.                 | I like the blue trousers.                               | Podobają mi się niebieskie spodnie.               | gefallen + Dativ                 |
+| 65  | Die Jacke passt mir sehr gut.               | The jacket fits me very well.                           | Kurtka bardzo dobrze na mnie pasuje.              | passen + Dativ                   |
+| 66  | Ich probiere diese Schuhe an.               | I am trying on these shoes.                             | Przymierzam te buty.                              | Trennbare Verben                 |
+| 67  | Ich bezahle mit meiner Kreditkarte.         | I pay by credit card.                                   | Płacę kartą kredytową.                            | mit + Dativ                      |
+| 68  | Das ist ein sehr günstiges Angebot.         | That is a very good deal.                               | To bardzo korzystna oferta.                       | Adjektivdeklination im Nominativ |
+| 69  | Ich habe nicht genug Bargeld dabei.         | I do not have enough cash with me.                      | Nie mam przy sobie wystarczającej ilości gotówki. | nicht genug                      |
+| 70  | Im Supermarkt gibt es heute viele Angebote. | There are many special offers at the supermarket today. | Dzisiaj w supermarkecie jest wiele promocji.      | es gibt + Akkusativ              |
+
+***
 
 
 
