@@ -65,6 +65,26 @@ Terminology and selected practical clarifications are editorial updates from gen
 
 **Answer:** Use Cloud Console, Google Cloud CLI (`gcloud`), REST APIs or client libraries. Cloud Shell provides a managed command-line environment with common tools installed.
 
+***
+
+## TOP 0401–0410 – Czasowniki wymagające Dativu
+
+| Nr  | Niemiecki                                       | Angielski                                  | Polski                                      | Gramatyka                     |
+|-----|-------------------------------------------------|--------------------------------------------|---------------------------------------------|-------------------------------|
+| 401 | Ich danke Ihnen für Ihre Geduld.                | Thank you for your patience.               | Dziękuję Panu/Pani za cierpliwość.          | danken + Dativ                |
+| 402 | Ich vertraue meinem besten Freund.              | I trust my best friend.                    | Ufam mojemu najlepszemu przyjacielowi.      | vertrauen + Dativ             |
+| 403 | Diese Entscheidung gefällt mir überhaupt nicht. | I do not like this decision at all.        | Ta decyzja w ogóle mi się nie podoba.       | gefallen + Dativ              |
+| 404 | Das Fahrrad gehört meinem Nachbarn.             | The bicycle belongs to my neighbour.       | Rower należy do mojego sąsiada.             | gehören + Dativ               |
+| 405 | Ich stimme deiner Meinung vollkommen zu.        | I completely agree with your opinion.      | Całkowicie zgadzam się z twoją opinią.      | zustimmen + Dativ             |
+| 406 | In diesem Punkt muss ich dir widersprechen.     | I have to disagree with you on this point. | W tej kwestii muszę się z tobą nie zgodzić. | widersprechen + Dativ         |
+| 407 | Meine Familie fehlt mir sehr.                   | I miss my family very much.                | Bardzo tęsknię za moją rodziną.             | fehlen + Dativ                |
+| 408 | Ich gratuliere dir zur bestandenen Prüfung.     | Congratulations on passing your exam.      | Gratuluję ci zdania egzaminu.               | gratulieren + Dativ           |
+| 409 | Folgen Sie bitte den Anweisungen.               | Please follow the instructions.            | Proszę postępować zgodnie z instrukcjami.   | folgen + Dativ                |
+| 410 | Ich kann ihm diesen Fehler verzeihen.           | I can forgive him for this mistake.        | Mogę mu wybaczyć ten błąd.                  | verzeihen + Dativ + Akkusativ |
+
+***
+
+
 ### 011. What is Cloud Marketplace?
 
 **Answer:** A catalog of deployable software and partner services. It simplifies discovery and provisioning, but customers must still evaluate licensing, configuration, security and operating costs.
@@ -104,6 +124,25 @@ Terminology and selected practical clarifications are editorial updates from gen
 ### 020. How do you choose a managed service instead of self-managing infrastructure?
 
 **Answer:** Compare required control, compatibility, availability, scaling, cost and operational effort. Prefer managed services when they meet requirements without imposing unacceptable constraints.
+
+***
+
+## TOP 0411–0420 – Czasowniki wymagające Akkusativu
+
+| Nr  | Niemiecki                                    | Angielski                                   | Polski                                       | Gramatyka                   |
+|-----|----------------------------------------------|---------------------------------------------|----------------------------------------------|-----------------------------|
+| 411 | Ich benötige einen gültigen Personalausweis. | I need a valid identity card.               | Potrzebuję ważnego dowodu osobistego.        | benötigen + Akkusativ       |
+| 412 | Wir erwarten eine schnelle Antwort.          | We expect a quick response.                 | Oczekujemy szybkiej odpowiedzi.              | erwarten + Akkusativ        |
+| 413 | Ich vermisse meine alten Kollegen.           | I miss my former colleagues.                | Tęsknię za moimi dawnymi kolegami z pracy.   | vermissen + Akkusativ       |
+| 414 | Sie vermeidet unnötige Konflikte.            | She avoids unnecessary conflicts.           | Unika niepotrzebnych konfliktów.             | vermeiden + Akkusativ       |
+| 415 | Wir unterstützen dieses Projekt finanziell.  | We support this project financially.        | Wspieramy ten projekt finansowo.             | unterstützen + Akkusativ    |
+| 416 | Ich bewundere seine Entschlossenheit.        | I admire his determination.                 | Podziwiam jego determinację.                 | bewundern + Akkusativ       |
+| 417 | Der Kunde akzeptiert unseren Vorschlag.      | The customer accepts our proposal.          | Klient akceptuje naszą propozycję.           | akzeptieren + Akkusativ     |
+| 418 | Ich habe den Fehler sofort erkannt.          | I recognised the mistake immediately.       | Natychmiast zauważyłem błąd.                 | erkennen + Akkusativ        |
+| 419 | Wir berücksichtigen alle wichtigen Faktoren. | We take all important factors into account. | Uwzględniamy wszystkie ważne czynniki.       | berücksichtigen + Akkusativ |
+| 420 | Diese Erfahrung hat mich stark beeinflusst.  | This experience influenced me greatly.      | To doświadczenie wywarło na mnie duży wpływ. | beeinflussen + Akkusativ    |
+
+***
 
 
 ## 2. IAM, identity and access control
@@ -150,6 +189,26 @@ Terminology and selected practical clarifications are editorial updates from gen
 
 **Answer:** IAM grants permissions; VM OAuth access scopes can further restrict API access using attached credentials. A common configuration is the cloud-platform scope with least-privilege IAM roles.
 
+***
+
+## TOP 0421–0430 – Czasowniki z Dativem i Akkusativem
+
+| Nr  | Niemiecki                                          | Angielski                                       | Polski                                            | Gramatyka                           |
+|-----|----------------------------------------------------|-------------------------------------------------|---------------------------------------------------|-------------------------------------|
+| 421 | Ich schenke meiner Mutter einen Blumenstrauß.      | I am giving my mother a bouquet of flowers.     | Daję mojej mamie bukiet kwiatów.                  | schenken + Dativ + Akkusativ        |
+| 422 | Kannst du mir deine Entscheidung erklären?         | Can you explain your decision to me?            | Czy możesz mi wyjaśnić swoją decyzję?             | erklären + Dativ + Akkusativ        |
+| 423 | Der Verkäufer zeigt uns verschiedene Modelle.      | The salesperson shows us different models.      | Sprzedawca pokazuje nam różne modele.             | zeigen + Dativ + Akkusativ          |
+| 424 | Ich empfehle dir dieses Buch.                      | I recommend this book to you.                   | Polecam ci tę książkę.                            | empfehlen + Dativ + Akkusativ       |
+| 425 | Sie hat ihrem Sohn eine Geschichte erzählt.        | She told her son a story.                       | Opowiedziała swojemu synowi historię.             | erzählen + Dativ + Akkusativ        |
+| 426 | Wir bieten unseren Kunden flexible Lösungen an.    | We offer our customers flexible solutions.      | Oferujemy naszym klientom elastyczne rozwiązania. | anbieten + Dativ + Akkusativ        |
+| 427 | Ich verspreche dir meine volle Unterstützung.      | I promise you my full support.                  | Obiecuję ci moje pełne wsparcie.                  | versprechen + Dativ + Akkusativ     |
+| 428 | Der Arzt verschreibt dem Patienten ein Medikament. | The doctor prescribes the patient a medication. | Lekarz przepisuje pacjentowi lek.                 | verschreiben + Dativ + Akkusativ    |
+| 429 | Ich leihe meinem Bruder mein Auto.                 | I am lending my brother my car.                 | Pożyczam mojemu bratu samochód.                   | leihen + Dativ + Akkusativ          |
+| 430 | Ich habe es ihm gestern geschickt.                 | I sent it to him yesterday.                     | Wysłałem mu to wczoraj.                           | Akkusativpronomen vor Dativpronomen |
+
+***
+
+
 ### 031. What is service account impersonation?
 
 **Answer:** An authorized principal obtains short-lived credentials for another service account. Grant appropriate token creation permissions narrowly; attaching a service account uses a different permission (`iam.serviceAccounts.actAs`).
@@ -189,6 +248,25 @@ Terminology and selected practical clarifications are editorial updates from gen
 ### 040. What is OAuth 2.0 versus OpenID Connect?
 
 **Answer:** OAuth 2.0 delegates authorization through access tokens. OpenID Connect adds an authentication layer and ID tokens. Validate token audience, issuer, signature and expiration as appropriate.
+
+***
+
+## TOP 0431–0440 – Rekcja czasowników: auf + Akkusativ
+
+| Nr  | Niemiecki                                              | Angielski                                      | Polski                                              | Gramatyka                          |
+|-----|--------------------------------------------------------|------------------------------------------------|-----------------------------------------------------|------------------------------------|
+| 431 | Wir warten noch auf eine Bestätigung.                  | We are still waiting for confirmation.         | Nadal czekamy na potwierdzenie.                     | warten auf + Akkusativ             |
+| 432 | Ich hoffe auf eine positive Entscheidung.              | I hope for a positive decision.                | Mam nadzieję na pozytywną decyzję.                  | hoffen auf + Akkusativ             |
+| 433 | Du kannst dich jederzeit auf mich verlassen.           | You can rely on me at any time.                | Zawsze możesz na mnie polegać.                      | sich verlassen auf + Akkusativ     |
+| 434 | Ich konzentriere mich auf meine wichtigsten Aufgaben.  | I focus on my most important tasks.            | Koncentruję się na moich najważniejszych zadaniach. | sich konzentrieren auf + Akkusativ |
+| 435 | Wir müssen auf mögliche Risiken achten.                | We have to pay attention to potential risks.   | Musimy zwracać uwagę na możliwe zagrożenia.         | achten auf + Akkusativ             |
+| 436 | Ich verzichte bewusst auf Alkohol.                     | I deliberately abstain from alcohol.           | Świadomie rezygnuję z alkoholu.                     | verzichten auf + Akkusativ         |
+| 437 | Das Unternehmen reagiert schnell auf Veränderungen.    | The company responds quickly to changes.       | Przedsiębiorstwo szybko reaguje na zmiany.          | reagieren auf + Akkusativ          |
+| 438 | Der Kunde besteht auf einer schriftlichen Bestätigung. | The customer insists on written confirmation.  | Klient nalega na pisemne potwierdzenie.             | bestehen auf + Dativ               |
+| 439 | Ich beziehe mich auf unser letztes Gespräch.           | I am referring to our last conversation.       | Odnoszę się do naszej ostatniej rozmowy.            | sich beziehen auf + Akkusativ      |
+| 440 | Wir freuen uns auf die weitere Zusammenarbeit.         | We look forward to continuing our cooperation. | Cieszymy się na dalszą współpracę.                  | sich freuen auf + Akkusativ        |
+
+***
 
 
 ## 3. VPC networking and hybrid connectivity
@@ -235,6 +313,26 @@ Terminology and selected practical clarifications are editorial updates from gen
 
 **Answer:** Lower numeric values have higher priority. For conflicting applicable VPC rules at the same priority, deny takes precedence. Hierarchical and network firewall policies add further evaluation layers.
 
+***
+
+## TOP 0441–0450 – Rekcja czasowników: an, in
+
+| Nr  | Niemiecki                                        | Angielski                                                   | Polski                                          | Gramatyka                     |
+|-----|--------------------------------------------------|-------------------------------------------------------------|-------------------------------------------------|-------------------------------|
+| 441 | Ich denke oft an meine Kindheit.                 | I often think about my childhood.                           | Często myślę o swoim dzieciństwie.              | denken an + Akkusativ         |
+| 442 | Wir glauben an den Erfolg dieses Projekts.       | We believe in the success of this project.                  | Wierzymy w sukces tego projektu.                | glauben an + Akkusativ        |
+| 443 | Ich erinnere mich gerne an unseren Urlaub.       | I fondly remember our holiday.                              | Chętnie wspominam nasze wakacje.                | sich erinnern an + Akkusativ  |
+| 444 | Man gewöhnt sich langsam an die neue Umgebung.   | You gradually get used to the new surroundings.             | Stopniowo przyzwyczaja się do nowego otoczenia. | sich gewöhnen an + Akkusativ  |
+| 445 | Mehrere Kollegen nehmen an der Schulung teil.    | Several colleagues are taking part in the training session. | Kilku kolegów uczestniczy w szkoleniu.          | teilnehmen an + Dativ         |
+| 446 | Wir arbeiten an einer langfristigen Lösung.      | We are working on a long-term solution.                     | Pracujemy nad długoterminowym rozwiązaniem.     | arbeiten an + Dativ           |
+| 447 | Ich zweifle an der Richtigkeit dieser Angaben.   | I doubt the accuracy of this information.                   | Wątpię w poprawność tych danych.                | zweifeln an + Dativ           |
+| 448 | Sie leidet seit Jahren an einer Allergie.        | She has suffered from an allergy for years.                 | Od lat cierpi na alergię.                       | leiden an + Dativ             |
+| 449 | Das Unternehmen investiert in neue Technologien. | The company invests in new technologies.                    | Przedsiębiorstwo inwestuje w nowe technologie.  | investieren in + Akkusativ    |
+| 450 | Er hat sich in seine Kollegin verliebt.          | He fell in love with his colleague.                         | Zakochał się w swojej koleżance z pracy.        | sich verlieben in + Akkusativ |
+
+***
+
+
 ### 051. What is Shared VPC?
 
 **Answer:** A host project owns a network and shares subnets with service projects. It centralizes networking while allowing application teams to manage resources in their own projects.
@@ -274,6 +372,25 @@ Terminology and selected practical clarifications are editorial updates from gen
 ### 060. What is the difference between Premium and Standard Network Service Tiers?
 
 **Answer:** Premium generally carries traffic across Google's backbone closer to users; Standard uses public internet routing more extensively. Neither guarantees that every end-to-end packet avoids the public internet.
+
+***
+
+## TOP 0451–0460 – Rekcja czasowników: für, um, über
+
+| Nr  | Niemiecki                                                 | Angielski                                            | Polski                                                 | Gramatyka                          |
+|-----|-----------------------------------------------------------|------------------------------------------------------|--------------------------------------------------------|------------------------------------|
+| 451 | Ich interessiere mich besonders für moderne Technologien. | I am particularly interested in modern technologies. | Szczególnie interesuję się nowoczesnymi technologiami. | sich interessieren für + Akkusativ |
+| 452 | Wir haben uns für die günstigere Variante entschieden.    | We decided on the cheaper option.                    | Zdecydowaliśmy się na tańszy wariant.                  | sich entscheiden für + Akkusativ   |
+| 453 | Sie setzt sich für die Rechte der Arbeitnehmer ein.       | She advocates for workers' rights.                   | Działa na rzecz praw pracowników.                      | sich einsetzen für + Akkusativ     |
+| 454 | Ich möchte mich für die Verspätung entschuldigen.         | I would like to apologise for the delay.             | Chciałbym przeprosić za spóźnienie.                    | sich entschuldigen für + Akkusativ |
+| 455 | Er bewirbt sich um eine neue Stelle.                      | He is applying for a new job.                        | Ubiega się o nowe stanowisko.                          | sich bewerben um + Akkusativ       |
+| 456 | Ich kümmere mich um die notwendigen Unterlagen.           | I will take care of the necessary documents.         | Zajmę się niezbędnymi dokumentami.                     | sich kümmern um + Akkusativ        |
+| 457 | Wir bitten Sie um etwas Geduld.                           | We ask you for a little patience.                    | Prosimy Pana/Panią o odrobinę cierpliwości.            | bitten um + Akkusativ              |
+| 458 | Wir müssen über die möglichen Folgen nachdenken.          | We have to think about the possible consequences.    | Musimy zastanowić się nad możliwymi konsekwencjami.    | nachdenken über + Akkusativ        |
+| 459 | Der Kunde beschwert sich über die schlechte Qualität.     | The customer complains about the poor quality.       | Klient skarży się na niską jakość.                     | sich beschweren über + Akkusativ   |
+| 460 | Ich habe mich sehr über deine Nachricht gefreut.          | I was very happy to receive your message.            | Bardzo ucieszyłem się z twojej wiadomości.             | sich freuen über + Akkusativ       |
+
+***
 
 
 ## 4. Load balancing, edge security and network troubleshooting
@@ -320,6 +437,26 @@ Terminology and selected practical clarifications are editorial updates from gen
 
 **Answer:** An edge cache for cacheable content delivered through supported external Application Load Balancers. It reduces origin load and latency; cache keys, TTLs and invalidation determine behavior.
 
+***
+
+## TOP 0461–0470 – Rekcja czasowników: mit, von, zu
+
+| Nr  | Niemiecki                                                 | Angielski                                        | Polski                                                    | Gramatyka                     |
+|-----|-----------------------------------------------------------|--------------------------------------------------|-----------------------------------------------------------|-------------------------------|
+| 461 | Ich beschäftige mich beruflich mit Datenanalyse.          | I work with data analysis professionally.        | Zawodowo zajmuję się analizą danych.                      | sich beschäftigen mit + Dativ |
+| 462 | Wir rechnen mit zusätzlichen Kosten.                      | We expect additional costs.                      | Liczymy się z dodatkowymi kosztami.                       | rechnen mit + Dativ           |
+| 463 | Ich möchte mich mit diesem Thema genauer befassen.        | I would like to examine this topic more closely. | Chciałbym dokładniej zająć się tym tematem.               | sich befassen mit + Dativ     |
+| 464 | Wir haben uns mit dem Lieferanten geeinigt.               | We reached an agreement with the supplier.       | Doszliśmy do porozumienia z dostawcą.                     | sich einigen mit + Dativ      |
+| 465 | Der Erfolg hängt von mehreren Faktoren ab.                | Success depends on several factors.              | Sukces zależy od kilku czynników.                         | abhängen von + Dativ          |
+| 466 | Alle Mitarbeiter profitieren von dieser Veränderung.      | All employees benefit from this change.          | Wszyscy pracownicy korzystają na tej zmianie.             | profitieren von + Dativ       |
+| 467 | Ich träume von einem unabhängigen Leben.                  | I dream of an independent life.                  | Marzę o niezależnym życiu.                                | träumen von + Dativ           |
+| 468 | Diese Maßnahme trägt zur Verbesserung der Qualität bei.   | This measure contributes to improving quality.   | To działanie przyczynia się do poprawy jakości.           | beitragen zu + Dativ          |
+| 469 | Zu viel Stress kann zu gesundheitlichen Problemen führen. | Too much stress can lead to health problems.     | Zbyt dużo stresu może prowadzić do problemów zdrowotnych. | führen zu + Dativ             |
+| 470 | Ich rate dir zu einer gründlichen Vorbereitung.           | I advise you to prepare thoroughly.              | Radzę ci dokładnie się przygotować.                       | raten zu + Dativ              |
+
+***
+
+
 ### 071. What is TLS termination?
 
 **Answer:** The proxy or load balancer decrypts the client TLS connection. Backend encryption is a separate configuration decision. Certificates establish server identity; SSL policies control supported TLS settings.
@@ -359,6 +496,25 @@ Terminology and selected practical clarifications are editorial updates from gen
 ### 080. How do you design a resilient hybrid connection?
 
 **Answer:** Use redundant tunnels or interconnect attachments, independent failure domains and BGP failover. Test route convergence and capacity during failures rather than assuming redundancy works.
+
+***
+
+## TOP 0471–0480 – Rekcja czasowników: nach, bei, vor, unter
+
+| Nr  | Niemiecki                                                     | Angielski                                         | Polski                                                    | Gramatyka                    |
+|-----|---------------------------------------------------------------|---------------------------------------------------|-----------------------------------------------------------|------------------------------|
+| 471 | Wir suchen nach einer geeigneten Lösung.                      | We are looking for a suitable solution.           | Szukamy odpowiedniego rozwiązania.                        | suchen nach + Dativ          |
+| 472 | Ich möchte mich nach dem aktuellen Stand erkundigen.          | I would like to inquire about the current status. | Chciałbym dowiedzieć się, jaki jest aktualny stan sprawy. | sich erkundigen nach + Dativ |
+| 473 | Sie sehnt sich nach Ruhe und Freiheit.                        | She longs for peace and freedom.                  | Tęskni za spokojem i wolnością.                           | sich sehnen nach + Dativ     |
+| 474 | Ich habe mich bei einem internationalen Unternehmen beworben. | I applied to an international company.            | Złożyłem aplikację do międzynarodowego przedsiębiorstwa.  | sich bewerben bei + Dativ    |
+| 475 | Wir bedanken uns bei Ihnen für die Unterstützung.             | We thank you for your support.                    | Dziękujemy Panu/Pani za wsparcie.                         | sich bedanken bei + Dativ    |
+| 476 | Ich helfe dir gerne bei der Vorbereitung.                     | I am happy to help you with the preparation.      | Chętnie pomogę ci w przygotowaniach.                      | helfen bei + Dativ           |
+| 477 | Die Experten warnen vor möglichen Gefahren.                   | The experts warn of potential dangers.            | Eksperci ostrzegają przed możliwymi zagrożeniami.         | warnen vor + Dativ           |
+| 478 | Diese Kleidung schützt vor Kälte und Wind.                    | This clothing protects against cold and wind.     | Ta odzież chroni przed zimnem i wiatrem.                  | schützen vor + Dativ         |
+| 479 | Viele Menschen leiden unter ständigem Zeitdruck.              | Many people suffer from constant time pressure.   | Wiele osób cierpi z powodu ciągłej presji czasu.          | leiden unter + Dativ         |
+| 480 | Ich fürchte mich vor unvorhersehbaren Veränderungen.          | I am afraid of unpredictable changes.             | Obawiam się nieprzewidywalnych zmian.                     | sich fürchten vor + Dativ    |
+
+***
 
 
 ## 5. Compute Engine and virtual machine migration
@@ -405,6 +561,26 @@ Terminology and selected practical clarifications are editorial updates from gen
 
 **Answer:** An image is a reusable disk template for provisioning; a snapshot captures disk contents for backup and restoration. Standard snapshots are incremental in storage usage after the initial snapshot.
 
+***
+
+## TOP 0481–0490 – Pronominaladverbien: darauf, darüber, damit, davon
+
+| Nr  | Niemiecki                                                | Angielski                                      | Polski                                                   | Gramatyka                     |
+|-----|----------------------------------------------------------|------------------------------------------------|----------------------------------------------------------|-------------------------------|
+| 481 | Ich warte schon seit Tagen darauf.                       | I have been waiting for it for days.           | Czekam na to już od kilku dni.                           | darauf – warten auf           |
+| 482 | Wir sollten noch einmal darüber nachdenken.              | We should think about it again.                | Powinniśmy jeszcze raz się nad tym zastanowić.           | darüber – nachdenken über     |
+| 483 | Ich bin damit vollkommen zufrieden.                      | I am completely satisfied with it.             | Jestem z tego całkowicie zadowolony.                     | damit – zufrieden mit         |
+| 484 | Der Erfolg hängt davon ab, wie gut wir vorbereitet sind. | Success depends on how well prepared we are.   | Sukces zależy od tego, jak dobrze jesteśmy przygotowani. | davon – abhängen von          |
+| 485 | Ich kann mich nicht mehr daran erinnern.                 | I can no longer remember it.                   | Nie mogę już sobie tego przypomnieć.                     | daran – sich erinnern an      |
+| 486 | Wir haben uns bewusst dafür entschieden.                 | We deliberately decided in favour of it.       | Świadomie się na to zdecydowaliśmy.                      | dafür – sich entscheiden für  |
+| 487 | Ich kümmere mich morgen darum.                           | I will take care of it tomorrow.               | Zajmę się tym jutro.                                     | darum – sich kümmern um       |
+| 488 | Damit habe ich überhaupt nicht gerechnet.                | I did not expect that at all.                  | W ogóle się tego nie spodziewałem.                       | damit – rechnen mit           |
+| 489 | Ich möchte mich nicht länger damit beschäftigen.         | I do not want to deal with it any longer.      | Nie chcę się tym dłużej zajmować.                        | damit – sich beschäftigen mit |
+| 490 | Wir müssen darauf achten, keine Fehler zu machen.        | We have to make sure not to make any mistakes. | Musimy uważać, aby nie popełniać błędów.                 | darauf + Infinitiv mit zu     |
+
+***
+
+
 ### 091. What is Persistent Disk versus Local SSD?
 
 **Answer:** Persistent Disk provides durable network-attached block storage. Local SSD offers high-performance locally attached temporary storage whose data can be lost during certain VM lifecycle events.
@@ -444,6 +620,25 @@ Terminology and selected practical clarifications are editorial updates from gen
 ### 100. How do you design a highly available VM application?
 
 **Answer:** Use a regional MIG across zones, health-checked load balancing, stateless instances and resilient external data storage. Plan regional DR separately if required.
+
+***
+
+## TOP 0491–0500 – Fragewörter: worauf, worüber, womit, wovon
+
+| Nr  | Niemiecki                              | Angielski                                | Polski                             | Gramatyka                      |
+|-----|----------------------------------------|------------------------------------------|------------------------------------|--------------------------------|
+| 491 | Worauf wartest du eigentlich?          | What exactly are you waiting for?        | Na co właściwie czekasz?           | worauf – warten auf            |
+| 492 | Worüber habt ihr gestern gesprochen?   | What did you talk about yesterday?       | O czym wczoraj rozmawialiście?     | worüber – sprechen über        |
+| 493 | Womit beschäftigst du dich zurzeit?    | What are you working on at the moment?   | Czym się obecnie zajmujesz?        | womit – sich beschäftigen mit  |
+| 494 | Wovon hängt diese Entscheidung ab?     | What does this decision depend on?       | Od czego zależy ta decyzja?        | wovon – abhängen von           |
+| 495 | Woran denkst du gerade?                | What are you thinking about right now?   | O czym teraz myślisz?              | woran – denken an              |
+| 496 | Wofür interessierst du dich besonders? | What are you particularly interested in? | Czym szczególnie się interesujesz? | wofür – sich interessieren für |
+| 497 | Worum geht es in diesem Gespräch?      | What is this conversation about?         | O co chodzi w tej rozmowie?        | worum – es geht um             |
+| 498 | Wonach suchst du genau?                | What exactly are you looking for?        | Czego dokładnie szukasz?           | wonach – suchen nach           |
+| 499 | Wovor hast du am meisten Angst?        | What are you most afraid of?             | Czego najbardziej się boisz?       | wovor – Angst haben vor        |
+| 500 | Wozu dient diese Funktion?             | What is this function used for?          | Do czego służy ta funkcja?         | wozu – dienen zu               |
+
+***
 
 
 ## 6. Containers, Kubernetes and execution environments
@@ -490,6 +685,26 @@ Terminology and selected practical clarifications are editorial updates from gen
 
 **Answer:** Kubelet is the node agent that ensures assigned Pods run. `kubectl` is a client for interacting with the Kubernetes API, such as `kubectl get pods` or `kubectl describe pod`.
 
+***
+
+## TOP 0501–0510 – Konjunktiv II: wäre, hätte
+
+| Nr  | Niemiecki                                     | Angielski                                                   | Polski                                                   | Gramatyka                        |
+|-----|-----------------------------------------------|-------------------------------------------------------------|----------------------------------------------------------|----------------------------------|
+| 501 | Ich wäre jetzt lieber zu Hause.               | I would rather be at home now.                              | Wolałbym być teraz w domu.                               | Konjunktiv II – wäre             |
+| 502 | Das wäre eine gute Gelegenheit.               | That would be a good opportunity.                           | To byłaby dobra okazja.                                  | Konjunktiv II – sein             |
+| 503 | Ohne deine Hilfe wäre alles viel schwieriger. | Without your help, everything would be much more difficult. | Bez twojej pomocy wszystko byłoby znacznie trudniejsze.  | ohne + Akkusativ + Konjunktiv II |
+| 504 | Ich hätte gerne mehr Freizeit.                | I would like to have more free time.                        | Chciałbym mieć więcej wolnego czasu.                     | Konjunktiv II – hätte            |
+| 505 | Wir hätten dann genug Geld für die Reise.     | We would then have enough money for the trip.               | Mielibyśmy wtedy wystarczająco dużo pieniędzy na podróż. | Konjunktiv II – haben            |
+| 506 | Wäre das für dich ein Problem?                | Would that be a problem for you?                            | Czy byłby to dla ciebie problem?                         | Ja-Nein-Frage mit wäre           |
+| 507 | Das wäre mir persönlich zu riskant.           | That would be too risky for me personally.                  | Dla mnie osobiście byłoby to zbyt ryzykowne.             | wäre + Dativ                     |
+| 508 | Ich wäre mit beiden Möglichkeiten zufrieden.  | I would be satisfied with either option.                    | Byłbym zadowolony z obu możliwości.                      | wäre + zufrieden mit             |
+| 509 | Hättest du morgen etwas mehr Zeit?            | Would you have a little more time tomorrow?                 | Czy miałbyś jutro trochę więcej czasu?                   | Frage mit hätte                  |
+| 510 | Es wäre besser, jetzt eine Pause zu machen.   | It would be better to take a break now.                     | Lepiej byłoby teraz zrobić sobie przerwę.                | wäre + Infinitiv mit zu          |
+
+***
+
+
 ### 111. What is GKE Standard versus Autopilot?
 
 **Answer:** Standard provides more control over node pools and infrastructure. Autopilot manages node provisioning and many operational settings, with workload configuration constraints and a different resource billing model.
@@ -529,6 +744,25 @@ Terminology and selected practical clarifications are editorial updates from gen
 ### 120. When should you choose Compute Engine, GKE, Cloud Run or functions?
 
 **Answer:** Choose VMs for OS control, GKE for Kubernetes orchestration, Cloud Run for managed container execution, and functions for focused HTTP or event handlers. Cloud Functions is also referred to as Cloud Run functions in newer terminology.
+
+***
+
+## TOP 0511–0520 – Konjunktiv II: würde + Infinitiv
+
+| Nr   | Niemiecki                                           | Angielski                                             | Polski                                        | Gramatyka                        |
+|------|-----------------------------------------------------|-------------------------------------------------------|-----------------------------------------------|----------------------------------|
+| 511  | Ich würde gerne länger im Ausland leben.            | I would like to live abroad for longer.               | Chciałbym dłużej mieszkać za granicą.         | würde + Infinitiv                |
+| 512  | An deiner Stelle würde ich das Angebot annehmen.    | If I were you, I would accept the offer.              | Na twoim miejscu przyjąłbym tę ofertę.        | An deiner Stelle + Konjunktiv II |
+| 513  | Wir würden gerne mehr darüber erfahren.             | We would like to learn more about it.                 | Chcielibyśmy dowiedzieć się o tym więcej.     | würde + gerne                    |
+| 514  | Ich würde diese Entscheidung nicht bereuen.         | I would not regret this decision.                     | Nie żałowałbym tej decyzji.                   | würde + Negation                 |
+| 515  | Was würdest du in dieser Situation tun?             | What would you do in this situation?                  | Co zrobiłbyś w tej sytuacji?                  | W-Frage mit würde                |
+| 516  | Ich würde mich zunächst gründlich informieren.      | I would first gather detailed information.            | Najpierw dokładnie bym się poinformował.      | würde + Reflexivverb             |
+| 517  | Meine Eltern würden uns bestimmt unterstützen.      | My parents would certainly support us.                | Moi rodzice z pewnością by nas wsparli.       | würde + Vermutung                |
+| 518  | Ich würde lieber eine andere Lösung ausprobieren.   | I would rather try a different solution.              | Wolałbym wypróbować inne rozwiązanie.         | würde + lieber                   |
+| 519  | Ohne einen konkreten Plan würde ich nicht anfangen. | I would not start without a specific plan.            | Nie zaczynałbym bez konkretnego planu.        | würde + trennbares Verb          |
+| 520  | Unter diesen Umständen würde ich anders reagieren.  | Under these circumstances, I would react differently. | W tych okolicznościach zareagowałbym inaczej. | würde + hypothetische Situation  |
+
+***
 
 
 ## 7. Storage and operational databases
@@ -575,6 +809,26 @@ Terminology and selected practical clarifications are editorial updates from gen
 
 **Answer:** Use bounded truncated exponential backoff with jitter and retry only safe or idempotent operations. Generation preconditions can protect writes from duplicate or conflicting updates.
 
+***
+
+## TOP 0521–0530 – Konjunktiv II: czasowniki modalne
+
+| Nr  | Niemiecki                                          | Angielski                                            | Polski                                                | Gramatyka                   |
+|-----|----------------------------------------------------|------------------------------------------------------|-------------------------------------------------------|-----------------------------|
+| 521 | Wir könnten gemeinsam eine Lösung finden.          | We could find a solution together.                   | Moglibyśmy wspólnie znaleźć rozwiązanie.              | Konjunktiv II – könnte      |
+| 522 | Ich könnte dir bei der Übersetzung helfen.         | I could help you with the translation.               | Mógłbym pomóc ci w tłumaczeniu.                       | könnte + Infinitiv          |
+| 523 | Dafür müsste ich meine Pläne ändern.               | I would have to change my plans for that.            | W tym celu musiałbym zmienić swoje plany.             | Konjunktiv II – müsste      |
+| 524 | Wir müssten die Kosten genauer berechnen.          | We would have to calculate the costs more precisely. | Musielibyśmy dokładniej obliczyć koszty.              | müsste + Infinitiv          |
+| 525 | Das dürfte kein großes Problem sein.               | That should not be a major problem.                  | To raczej nie powinno stanowić dużego problemu.       | dürfte – Vermutung          |
+| 526 | Die Reparatur dürfte ungefähr zwei Stunden dauern. | The repair will probably take about two hours.       | Naprawa prawdopodobnie potrwa około dwóch godzin.     | dürfte – Wahrscheinlichkeit |
+| 527 | Du solltest deine Möglichkeiten besser nutzen.     | You should make better use of your opportunities.    | Powinieneś lepiej wykorzystywać swoje możliwości.     | Konjunktiv II – sollte      |
+| 528 | Wir sollten uns nicht unter Druck setzen lassen.   | We should not let ourselves be put under pressure.   | Nie powinniśmy pozwalać, aby wywierano na nas presję. | sollte + lassen             |
+| 529 | Könnte das mit dem Wetter zusammenhängen?          | Could that be related to the weather?                | Czy mogłoby to mieć związek z pogodą?                 | könnte – Möglichkeit        |
+| 530 | Müsstest du dafür einen Kredit aufnehmen?          | Would you have to take out a loan for that?          | Czy musiałbyś w tym celu zaciągnąć kredyt?            | Frage mit müsste            |
+
+***
+
+
 ### 131. What is Cloud SQL?
 
 **Answer:** Managed relational databases for MySQL, PostgreSQL and SQL Server. Suitable for conventional transactional applications requiring SQL, relational constraints and familiar database tools.
@@ -614,6 +868,25 @@ Terminology and selected practical clarifications are editorial updates from gen
 ### 140. How do you select a storage or database service?
 
 **Answer:** Choose Cloud Storage for objects, Filestore for shared files, Cloud SQL for conventional OLTP, Spanner for distributed relational transactions, Firestore for documents, Bigtable for high-throughput key access and BigQuery for analytics.
+
+***
+
+## TOP 0531–0540 – Hipotetyczne zdania warunkowe
+
+| Nr  | Niemiecki                                                                 | Angielski                                                       | Polski                                                              | Gramatyka                           |
+|-----|---------------------------------------------------------------------------|-----------------------------------------------------------------|---------------------------------------------------------------------|-------------------------------------|
+| 531 | Wenn ich mehr Zeit hätte, würde ich öfter reisen.                         | If I had more time, I would travel more often.                  | Gdybym miał więcej czasu, częściej bym podróżował.                  | Irrealer Konditionalsatz            |
+| 532 | Wenn ich besser Deutsch könnte, würde ich mich sicherer fühlen.           | If my German were better, I would feel more confident.          | Gdybym lepiej znał niemiecki, czułbym się pewniej.                  | wenn + könnte                       |
+| 533 | Wenn das Wetter besser wäre, könnten wir draußen essen.                   | If the weather were better, we could eat outside.               | Gdyby pogoda była lepsza, moglibyśmy zjeść na zewnątrz.             | wenn + wäre + könnte                |
+| 534 | Wenn wir näher am Zentrum wohnen würden, bräuchten wir kein Auto.         | If we lived closer to the city centre, we would not need a car. | Gdybyśmy mieszkali bliżej centrum, nie potrzebowalibyśmy samochodu. | würde + bräuchte                    |
+| 535 | Wenn du mehr schlafen würdest, wärst du weniger müde.                     | If you slept more, you would be less tired.                     | Gdybyś więcej spał, byłbyś mniej zmęczony.                          | wenn + würde + wäre                 |
+| 536 | Wenn ich an deiner Stelle wäre, würde ich noch etwas warten.              | If I were you, I would wait a little longer.                    | Gdybym był na twoim miejscu, jeszcze trochę bym poczekał.           | Hypothetischer Ratschlag            |
+| 537 | Wenn die Preise niedriger wären, würden mehr Menschen das Produkt kaufen. | If prices were lower, more people would buy the product.        | Gdyby ceny były niższe, więcej osób kupowałoby ten produkt.         | wenn + Komparativ                   |
+| 538 | Wenn wir früher anfangen könnten, wären wir schneller fertig.             | If we could start earlier, we would finish sooner.              | Gdybyśmy mogli zacząć wcześniej, skończylibyśmy szybciej.           | wenn + Modalverb im Konjunktiv II   |
+| 539 | Wenn ich genug Geld hätte, würde ich ein eigenes Unternehmen gründen.     | If I had enough money, I would start my own company.            | Gdybym miał wystarczająco dużo pieniędzy, założyłbym własną firmę.  | wenn + hätte + würde                |
+| 540 | Wenn jeder seinen Teil beitragen würde, könnten wir viel erreichen.       | If everyone did their part, we could achieve a lot.             | Gdyby każdy wniósł swój wkład, moglibyśmy wiele osiągnąć.           | Irrealer Konditionalsatz mit könnte |
+
+***
 
 
 ## 8. Messaging, data analytics and machine learning
@@ -660,6 +933,26 @@ Terminology and selected practical clarifications are editorial updates from gen
 
 **Answer:** Managed Spark and Hadoop processing for existing ecosystem workloads. Use it for compatible jobs and libraries when cluster-based processing or supported serverless Spark execution is appropriate.
 
+***
+
+## TOP 0541–0550 – Życzenia i nierealne sytuacje
+
+| Nr  | Niemiecki                                                        | Angielski                                                | Polski                                                          | Gramatyka                       |
+|-----|------------------------------------------------------------------|----------------------------------------------------------|-----------------------------------------------------------------|---------------------------------|
+| 541 | Wenn ich doch mehr Geduld hätte!                                 | If only I had more patience!                             | Gdybym tylko miał więcej cierpliwości!                          | Irrealer Wunschsatz mit doch    |
+| 542 | Wäre ich doch jetzt am Meer!                                     | If only I were by the sea now!                           | Gdybym tylko był teraz nad morzem!                              | Wunschsatz ohne wenn            |
+| 543 | Wenn es doch endlich aufhören würde zu regnen!                   | If only it would finally stop raining!                   | Gdyby tylko wreszcie przestało padać!                           | Wunschsatz mit würde            |
+| 544 | Ich wünschte, ich könnte fließend Deutsch sprechen.              | I wish I could speak German fluently.                    | Chciałbym móc płynnie mówić po niemiecku.                       | ich wünschte + Konjunktiv II    |
+| 545 | Ich wünschte, wir hätten mehr Zeit füreinander.                  | I wish we had more time for each other.                  | Chciałbym, żebyśmy mieli dla siebie więcej czasu.               | Wunsch mit hätte                |
+| 546 | Es wäre schön, wenn du uns besuchen könntest.                    | It would be nice if you could visit us.                  | Byłoby miło, gdybyś mógł nas odwiedzić.                         | wäre schön + wenn               |
+| 547 | Wenn doch alles so einfach wäre!                                 | If only everything were that simple!                     | Gdyby tylko wszystko było takie proste!                         | Irrealer Wunschsatz             |
+| 548 | Ich wünschte, ich müsste morgen nicht arbeiten.                  | I wish I did not have to work tomorrow.                  | Chciałbym nie musieć jutro pracować.                            | Wunsch mit müsste               |
+| 549 | Hätte ich doch weniger Verpflichtungen!                          | If only I had fewer obligations!                         | Gdybym tylko miał mniej zobowiązań!                             | Wunschsatz mit Verberststellung |
+| 550 | Es wäre wunderbar, wenn wir alle unsere Ziele erreichen könnten. | It would be wonderful if we could achieve all our goals. | Byłoby wspaniale, gdybyśmy mogli osiągnąć wszystkie nasze cele. | Wunsch + könnte                 |
+
+***
+
+
 ### 151. What is BigQuery?
 
 **Answer:** A managed analytical data warehouse using SQL and columnar storage. It is optimized for large analytical scans and aggregations rather than high-frequency transactional point updates.
@@ -699,6 +992,25 @@ Terminology and selected practical clarifications are editorial updates from gen
 ### 160. When should you use a custom ML model instead of a pretrained API?
 
 **Answer:** Use a custom model when domain-specific accuracy, inputs or outputs require training and evaluation. Account for data quality, privacy, deployment, monitoring and ongoing model maintenance.
+
+***
+
+## TOP 0551–0560 – Uprzejme prośby, propozycje i sugestie
+
+| Nr  | Niemiecki                                                     | Angielski                                                     | Polski                                                          | Gramatyka                     |
+|-----|---------------------------------------------------------------|---------------------------------------------------------------|-----------------------------------------------------------------|-------------------------------|
+| 551 | Könnten Sie mir bitte die Unterlagen zusenden?                | Could you please send me the documents?                       | Czy mógłby Pan/Pani przesłać mi dokumenty?                      | Höfliche Bitte mit könnte     |
+| 552 | Wären Sie so freundlich, mir das genauer zu erklären?         | Would you be so kind as to explain that to me in more detail? | Czy byłby Pan/Pani tak uprzejmy, aby dokładniej mi to wyjaśnić? | wäre + Infinitiv mit zu       |
+| 553 | Dürfte ich Ihnen eine persönliche Frage stellen?              | May I ask you a personal question?                            | Czy mógłbym zadać Panu/Pani osobiste pytanie?                   | Höfliche Frage mit dürfte     |
+| 554 | Würdest du mir einen kleinen Gefallen tun?                    | Would you do me a small favour?                               | Czy wyświadczyłbyś mi małą przysługę?                           | Höfliche Bitte mit würde      |
+| 555 | Wie wäre es mit einem gemeinsamen Abendessen?                 | How about having dinner together?                             | Co powiesz na wspólną kolację?                                  | Vorschlag – Wie wäre es mit   |
+| 556 | Wir könnten den Termin auf nächste Woche verschieben.         | We could postpone the appointment until next week.            | Moglibyśmy przełożyć termin na przyszły tydzień.                | Vorschlag mit könnte          |
+| 557 | Hätten Sie etwas dagegen, wenn ich das Fenster öffne?         | Would you mind if I opened the window?                        | Czy miałby Pan/Pani coś przeciwko temu, żebym otworzył okno?    | etwas dagegen haben + wenn    |
+| 558 | Ich würde vorschlagen, zunächst die Ergebnisse zu besprechen. | I would suggest discussing the results first.                 | Zaproponowałbym, aby najpierw omówić wyniki.                    | Höflicher Vorschlag mit würde |
+| 559 | Wäre es möglich, den Vertrag noch einmal zu überprüfen?       | Would it be possible to review the contract again?            | Czy byłoby możliwe ponowne sprawdzenie umowy?                   | wäre es möglich + zu          |
+| 560 | Könnten wir uns auf einen anderen Preis einigen?              | Could we agree on a different price?                          | Czy moglibyśmy uzgodnić inną cenę?                              | könnte + sich einigen auf     |
+
+***
 
 
 ## 9. Security, encryption and compliance
@@ -740,6 +1052,26 @@ Terminology and selected practical clarifications are editorial updates from gen
 ### 169. What is secret rotation?
 
 **Answer:** Replacing credentials and updating consumers before retiring old values. Secret Manager versions and rotation notifications support the process, but external credentials must actually be changed at their issuer.
+
+***
+
+## TOP 0561–0570 – Konjunktiv II Vergangenheit
+
+| Nr  | Niemiecki                                                 | Angielski                                             | Polski                                          | Gramatyka                   |
+|-----|-----------------------------------------------------------|-------------------------------------------------------|-------------------------------------------------|-----------------------------|
+| 561 | Ich hätte das anders gemacht.                             | I would have done that differently.                   | Zrobiłbym to inaczej.                           | hätte + Partizip II         |
+| 562 | Wir wären gerne länger geblieben.                         | We would have liked to stay longer.                   | Chętnie zostalibyśmy dłużej.                    | wäre + Partizip II          |
+| 563 | Ich hätte dir gerne geholfen.                             | I would have liked to help you.                       | Chętnie bym ci pomógł.                          | Konjunktiv II Vergangenheit |
+| 564 | Das hätte ich nicht erwartet.                             | I would not have expected that.                       | Nie spodziewałbym się tego.                     | hätte + Negation            |
+| 565 | Er wäre bestimmt früher gekommen.                         | He would certainly have come earlier.                 | Z pewnością przyszedłby wcześniej.              | wäre + gekommen             |
+| 566 | Ich hätte dich gestern anrufen können.                    | I could have called you yesterday.                    | Mogłem wczoraj do ciebie zadzwonić.             | hätte + Ersatzinfinitiv     |
+| 567 | Wir hätten besser aufpassen müssen.                       | We should have paid more attention.                   | Powinniśmy byli bardziej uważać.                | hätte + müssen              |
+| 568 | Du hättest mir die Wahrheit sagen sollen.                 | You should have told me the truth.                    | Powinieneś był powiedzieć mi prawdę.            | hätte + sollen              |
+| 569 | Sie hätte das Angebot nicht ablehnen dürfen.              | She should not have turned down the offer.            | Nie powinna była odrzucać tej oferty.           | hätte + dürfen              |
+| 570 | Ohne deine Unterstützung wäre ich nicht so weit gekommen. | Without your support, I would not have come this far. | Bez twojego wsparcia nie zaszedłbym tak daleko. | wäre + Partizip II + ohne   |
+
+***
+
 
 ### 170. What is Security Command Center?
 
@@ -784,6 +1116,25 @@ Terminology and selected practical clarifications are editorial updates from gen
 ### 180. How do you implement defense in depth?
 
 **Answer:** Combine identity controls, network segmentation, encryption, secure application design, monitoring and recovery. Each layer limits impact when another control fails.
+
+***
+
+## TOP 0571–0580 – Nierealne warunki w przeszłości
+
+| Nr  | Niemiecki                                                                     | Angielski                                                      | Polski                                                         | Gramatyka                                  |
+|-----|-------------------------------------------------------------------------------|----------------------------------------------------------------|----------------------------------------------------------------|--------------------------------------------|
+| 571 | Wenn ich mehr gelernt hätte, hätte ich die Prüfung bestanden.                 | If I had studied more, I would have passed the exam.           | Gdybym więcej się uczył, zdałbym egzamin.                      | Irrealer Konditionalsatz der Vergangenheit |
+| 572 | Wenn wir früher losgefahren wären, hätten wir den Zug erreicht.               | If we had left earlier, we would have caught the train.        | Gdybyśmy wcześniej wyjechali, zdążylibyśmy na pociąg.          | wenn + wäre + hätte                        |
+| 573 | Wenn du mich informiert hättest, hätte ich dir helfen können.                 | If you had informed me, I could have helped you.               | Gdybyś mnie poinformował, mógłbym ci pomóc.                    | Konjunktiv II Vergangenheit + Modalverb    |
+| 574 | Wenn das Wetter besser gewesen wäre, wären wir wandern gegangen.              | If the weather had been better, we would have gone hiking.     | Gdyby pogoda była lepsza, poszlibyśmy na wędrówkę.             | wenn + gewesen wäre                        |
+| 575 | Wenn ich den Preis gekannt hätte, hätte ich das Produkt nicht gekauft.        | If I had known the price, I would not have bought the product. | Gdybym znał cenę, nie kupiłbym tego produktu.                  | Irreale Bedingung mit Negation             |
+| 576 | Wenn wir rechtzeitig reagiert hätten, hätten wir den Fehler vermeiden können. | If we had reacted in time, we could have avoided the mistake.  | Gdybyśmy zareagowali na czas, moglibyśmy uniknąć błędu.        | hätte + Modalverb in der Vergangenheit     |
+| 577 | Wenn sie das Angebot angenommen hätte, wäre sie nach Berlin gezogen.          | If she had accepted the offer, she would have moved to Berlin. | Gdyby przyjęła ofertę, przeprowadziłaby się do Berlina.        | wenn + hätte + wäre                        |
+| 578 | Wenn du vorsichtiger gefahren wärst, wäre nichts passiert.                    | If you had driven more carefully, nothing would have happened. | Gdybyś jechał ostrożniej, nic by się nie stało.                | Irreale Bedingung mit sein                 |
+| 579 | Wenn ich davon gewusst hätte, wäre ich nicht gekommen.                        | If I had known about it, I would not have come.                | Gdybym o tym wiedział, nie przyszedłbym.                       | wenn + davon gewusst hätte                 |
+| 580 | Wenn wir besser vorbereitet gewesen wären, hätten wir mehr erreichen können.  | If we had been better prepared, we could have achieved more.   | Gdybyśmy byli lepiej przygotowani, moglibyśmy osiągnąć więcej. | Irrealer Konditionalsatz + Ersatzinfinitiv |
+
+***
 
 
 ## 10. Application architecture, CI/CD and observability
@@ -869,3 +1220,38 @@ Terminology and selected practical clarifications are editorial updates from gen
 ### 200. How do you reduce operational risk during a deployment?
 
 **Answer:** Test contracts and dependencies, use backward-compatible schema changes, deploy progressively, monitor quality gates and retain a rollback path. Application rollback does not undo committed data changes.
+
+***
+
+## TOP 0581–0590 – Żal, niewykorzystane możliwości i alternatywy
+
+| Nr  | Niemiecki                                                   | Angielski                                               | Polski                                                | Gramatyka                             |
+|-----|-------------------------------------------------------------|---------------------------------------------------------|-------------------------------------------------------|---------------------------------------|
+| 581 | Hätte ich doch früher mit dem Deutschlernen angefangen!     | If only I had started learning German earlier!          | Gdybym tylko wcześniej zaczął uczyć się niemieckiego! | Irrealer Wunschsatz der Vergangenheit |
+| 582 | Ich hätte diese Gelegenheit besser nutzen sollen.           | I should have made better use of this opportunity.      | Powinienem był lepiej wykorzystać tę okazję.          | hätte + sollen                        |
+| 583 | Wir hätten uns viel Zeit sparen können.                     | We could have saved ourselves a lot of time.            | Mogliśmy zaoszczędzić sobie dużo czasu.               | hätte + können                        |
+| 584 | Du hättest nicht so viel Geld ausgeben müssen.              | You would not have needed to spend so much money.       | Nie musiałeś wydawać aż tylu pieniędzy.               | hätte + nicht müssen                  |
+| 585 | Es wäre besser gewesen, zuerst nachzufragen.                | It would have been better to ask first.                 | Lepiej byłoby najpierw dopytać.                       | wäre besser gewesen + zu              |
+| 586 | Ich wünschte, ich hätte damals anders entschieden.          | I wish I had made a different decision back then.       | Chciałbym, żebym wtedy podjął inną decyzję.           | Vergangenheitswunsch mit hätte        |
+| 587 | Wir hätten das Missverständnis leicht vermeiden können.     | We could easily have avoided the misunderstanding.      | Mogliśmy z łatwością uniknąć tego nieporozumienia.    | Verpasste Möglichkeit                 |
+| 588 | An deiner Stelle hätte ich mich sofort entschuldigt.        | If I had been you, I would have apologised immediately. | Na twoim miejscu natychmiast bym przeprosił.          | Vergangener hypothetischer Ratschlag  |
+| 589 | Ich hätte niemals gedacht, dass es so schwierig sein würde. | I would never have thought it would be so difficult.    | Nigdy bym nie pomyślał, że będzie to takie trudne.    | hätte gedacht + dass                  |
+| 590 | Wären wir doch etwas länger dort geblieben!                 | If only we had stayed there a little longer!            | Gdybyśmy tylko zostali tam trochę dłużej!             | Vergangenheitswunsch mit wäre         |
+
+## TOP 0591–0600 – Zaawansowane konstrukcje warunkowe
+
+| Nr  | Niemiecki                                                                           | Angielski                                                                        | Polski                                                                          | Gramatyka                            |
+|-----|-------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|---------------------------------------------------------------------------------|--------------------------------------|
+| 591 | Hätte ich mehr Erfahrung, würde ich mich um diese Stelle bewerben.                  | If I had more experience, I would apply for this position.                       | Gdybym miał więcej doświadczenia, ubiegałbym się o to stanowisko.               | Konditionalsatz ohne wenn            |
+| 592 | Wären die Bedingungen besser, könnten wir effizienter arbeiten.                     | If the conditions were better, we could work more efficiently.                   | Gdyby warunki były lepsze, moglibyśmy pracować wydajniej.                       | Konditionalsatz mit Verberststellung |
+| 593 | Sollte sich etwas ändern, informieren Sie mich bitte sofort.                        | Should anything change, please inform me immediately.                            | Gdyby coś się zmieniło, proszę mnie natychmiast poinformować.                   | Konditionales sollte                 |
+| 594 | Angenommen, du würdest deinen Job verlieren, was würdest du tun?                    | Suppose you lost your job, what would you do?                                    | Załóżmy, że straciłbyś pracę – co byś zrobił?                                   | Hypothese mit angenommen             |
+| 595 | Selbst wenn ich mehr verdienen würde, würde ich meinen Lebensstil nicht ändern.     | Even if I earned more, I would not change my lifestyle.                          | Nawet gdybym więcej zarabiał, nie zmieniłbym swojego stylu życia.               | Konzessiver Konditionalsatz          |
+| 596 | Ohne regelmäßige Übung wäre ein solcher Fortschritt kaum möglich.                   | Without regular practice, such progress would hardly be possible.                | Bez regularnych ćwiczeń taki postęp byłby mało prawdopodobny.                   | Implizite Bedingung mit ohne         |
+| 597 | Er tut so, als ob er alles wüsste.                                                  | He acts as if he knew everything.                                                | Zachowuje się tak, jakby wszystko wiedział.                                     | Irrealer Vergleichssatz mit als ob   |
+| 598 | Sie spricht, als wäre nichts passiert.                                              | She speaks as if nothing had happened.                                           | Mówi tak, jakby nic się nie wydarzyło.                                          | Irrealer Vergleichssatz mit als      |
+| 599 | Wenn ich damals mehr gelernt hätte, könnte ich heute besser Deutsch sprechen.       | If I had studied more back then, I could speak German better today.              | Gdybym wtedy więcej się uczył, dzisiaj lepiej mówiłbym po niemiecku.            | Gemischter irrealer Konditionalsatz  |
+| 600 | Hätten wir die Risiken früher erkannt, wären wir heute in einer besseren Situation. | If we had recognised the risks earlier, we would be in a better situation today. | Gdybyśmy wcześniej rozpoznali zagrożenia, bylibyśmy dzisiaj w lepszej sytuacji. | Gemischter Konditionalsatz ohne wenn |
+
+***
+

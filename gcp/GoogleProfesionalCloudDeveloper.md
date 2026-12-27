@@ -9702,6 +9702,621 @@ Google Cloud patterns you already know.
 ***
 
 
+**158. How would you handle model timeouts, rate limits, and transient failures in an AI integration?**
+
+I would apply standard distributed systems resilience patterns when integrating generative AI models.
+
+I would use Resilience4j to implement circuit breakers, bulkheads, rate limiting and bounded retries with exponential
+backoff and jitter.
+
+I would distinguish transient failures, such as HTTP 429 and 503, from permanent configuration or authorization errors.
+
+Timeouts would be based on measured inference latency and end-to-end service-level objectives, with an overall deadline 
+covering all retry attempts.
+
+To prevent Cloud Run autoscaling from overwhelming Vertex AI capacity, I would implement distributed rate limiting and
+consider Provisioned Throughput for predictable workloads.
+
+Additionally, I would implement graceful degradation, compatible fallback models and monitoring of token consumption,
+retry amplification, latency and inference costs.
+
+**Key exam cheat sheet**
+
+| Exam keyword                       | Think of                             |
+|------------------------------------|--------------------------------------|
+| Temporary downstream failure       | Bounded retry                        |
+| HTTP 429                           | Quota or capacity exhaustion         |
+| HTTP 503                           | Temporary unavailability             |
+| HTTP 403                           | Authorization or policy problem      |
+| Increasing retry delay             | Exponential backoff                  |
+| Prevent synchronized retries       | Jitter                               |
+| Unhealthy dependency               | Circuit breaker                      |
+| Concurrent inference limit         | Bulkhead                             |
+| Request frequency limit            | Rate limiter                         |
+| Individual instance protection     | Locat rate limiter                   |
+| Application-wide protection        | Distributed rate limiter             |
+| Java resilience library            | Resilience4j                         |
+| Total operation time limit         | Overall deadline                     |
+| Timeout based on measurements      | p95/p99 latency and SLO              |
+| Multiple retry layers              | Retry amplification                  |
+| SDK and application retries        | Multiplicative attempts              |
+| Sharded on-demand model capacity   | Dynamic Shared Quota                 |
+| Predictable purchased capacity     | Provisioned Throughput               |
+| Controlled asynchronous processing | Cloud Tasks                          |
+| Alternative model                  | Model fallback                       |
+| Partial streamed response          | Stream failure handling              |
+| Duplicate business side effects    | Idempotency                          |
+| Expensive repeated inference       | Token-aware retry management         |
+| Dependency failure isolation       | Graceful degradation                 |
+| Successful HTTP response           | Does not guarantee correct AI output |
+
+> Memory phrase: Retry selectively, back off randomly, limit globally, isolate failures and respect the deadline.
+
+> Key exam takeaway: Your existing microservice resilience knowledge is directly applicable to AI architecture. The main
+additional considerations are variable inference capacity, token-based costs, nondeterministic responses and the risk that
+aggressive retries combined with Cloud Run autoscaling will amplify both failures and expenditure.
+
+***
+
+## TOP 0071–0080 – Transport i podróżowanie
+
+| Nr  | Niemiecki                                   | Angielski                               | Polski                                 | Gramatyka                     |
+|-----|---------------------------------------------|-----------------------------------------|----------------------------------------|-------------------------------|
+| 71  | Der Bahnhof ist nicht weit von hier.        | The train station is not far from here. | Dworzec kolejowy nie jest daleko stąd. | von + Dativ                   |
+| 72  | Ich fahre morgen nach Berlin.               | I am going to Berlin tomorrow.          | Jutro jadę do Berlina.                 | Präsens mit Zukunftsbedeutung |
+| 73  | Der Zug fährt um zehn Uhr ab.               | The train leaves at ten.                | Pociąg odjeżdża o dziesiątej.          | Trennbare Verben              |
+| 74  | Wir warten an der Haltestelle.              | We are waiting at the bus stop.         | Czekamy na przystanku.                 | an + Dativ                    |
+| 75  | Ich steige an der nächsten Haltestelle aus. | I get off at the next stop.             | Wysiadam na następnym przystanku.      | Trennbare Verben              |
+| 76  | Das Hotel liegt in der Nähe des Bahnhofs.   | The hotel is near the train station.    | Hotel znajduje się w pobliżu dworca.   | Genitiv                       |
+| 77  | Ich bleibe drei Tage in München.            | I am staying in Munich for three days.  | Zostaję w Monachium przez trzy dni.    | Akkusativ der Zeitdauer       |
+| 78  | Mein Koffer ist ziemlich schwer.            | My suitcase is quite heavy.             | Moja walizka jest dość ciężka.         | Gradadverb                    |
+| 79  | Wir gehen zu Fuß ins Stadtzentrum.          | We walk to the city center.             | Idziemy pieszo do centrum miasta.      | ins = in das                  |
+| 80  | Der Bus kommt in fünf Minuten.              | The bus will arrive in five minutes.    | Autobus przyjedzie za pięć minut.      | in + Zeitangabe               |
+
+***
+
+
+**159. What is prompt injection, and what controls would you implement to reduce its impact?**
+
+Prompt injection is a security attack in which malicious instructions attempt to manipulate a generative AI model into
+ignoring its intended behavior, disclosing sensitive information or performing unauthorized operations.
+
+It can occur directly through user input or indirectly through external documents retrieved by a RAG application.
+
+To reduce its impact, I would implement defense-in-depth controls, including input screening, trusted system instructions,
+document-level authorization, least privilege IAM and output validation.
+
+I would use Google Cloud model Armour and Sensitive Data Protection where appropriate.
+
+Additionally, I would independently authorize all model-generated function calls and require human approval for high-risk
+business operations. The model itself should never be responsible for enforcing security boundaries.
+
+**Key exam cheat sheet**
+
+| Exam keyword                           | Think of                     |
+|----------------------------------------|------------------------------|
+| Malicious inference-time instructions  | Prompt injection             |
+| Malicious user input                   | Direct prompt injection      |
+| Malicious retrieved documents          | Indirect prompt injection    |
+| Manipulated training data              | Data poisoning               |
+| Bypass model safety restrictions       | Jailbreaking                 |
+| Prompt injection detection             | Model Armour                 |
+| Sensitive information redaction        | Sensitive Data Protection    |
+| Confidential RAG documents             | Retrieval-time authorization |
+| Excessive model capabilities           | Least privilege              |
+| Model-generated function calls         | Independent authorization    |
+| Machine-readable responses             | Structured output            |
+| Financial or destructive operations    | Human approval               |
+| Duplicate business operations          | Idempotency                  |
+| Multiple independent security controls | Defense in depth             |
+| Untrusted model responses              | Output validation            |
+
+> Memory phrase: Treat prompt as untrusted input, documents as untrusted data, and model-generated actions as untrusted
+requests.
+
+> Key exam takeaway: Do not design your application around the assumption that prompt injection will always be prevented.
+Design it so that even a successful prompt injection cannot cause unauthorized data disclosure or business operations.
+
+***
+
+## TOP 0081–0090 – Pogoda i czas wolny
+
+| Nr  | Niemiecki                                     | Angielski                               | Polski                                    | Gramatyka                          |
+|-----|-----------------------------------------------|-----------------------------------------|-------------------------------------------|------------------------------------|
+| 81  | Heute ist das Wetter sehr schön.              | The weather is very nice today.         | Dzisiaj pogoda jest bardzo ładna.         | Verbzweitstellung                  |
+| 82  | Im Winter ist es hier oft kalt.               | It is often cold here in winter.        | Zimą często jest tutaj zimno.             | Unpersönliches es                  |
+| 83  | Draußen regnet es schon wieder.               | It is raining outside again.            | Na zewnątrz znowu pada deszcz.            | Unpersönliche Verben               |
+| 84  | Am Wochenende gehe ich gerne spazieren.       | I like going for walks at weekends.     | W weekendy chętnie chodzę na spacery.     | gehen + Infinitiv                  |
+| 85  | In meiner Freizeit lese ich Bücher.           | I read books in my free time.           | W wolnym czasie czytam książki.           | Possessivartikel im Dativ          |
+| 86  | Mein Bruder spielt zweimal pro Woche Fußball. | My brother plays football twice a week. | Mój brat gra w piłkę dwa razy w tygodniu. | Häufigkeitsangabe                  |
+| 87  | Wir hören gerne klassische Musik.             | We like listening to classical music.   | Chętnie słuchamy muzyki klasycznej.       | Adjektivdeklination                |
+| 88  | Ich interessiere mich für Geschichte.         | I am interested in history.             | Interesuję się historią.                  | sich interessieren für + Akkusativ |
+| 89  | Im Sommer schwimmen wir oft im See.           | We often swim in the lake in summer.    | Latem często pływamy w jeziorze.          | in + Dativ                         |
+| 90  | Heute Abend sehen wir uns einen Film an.      | We are watching a film this evening.    | Dzisiaj wieczorem oglądamy film.          | Reflexivpronomen im Dativ          |
+
+***
+
+
+**160. How would you protect sensitive customer information when sending application data to a generative AI service?**
+
+I would protect sensitive customer information by applying data minimization, masking, redaction and pseudonymization
+before sending application data to a generative AI model.
+
+I would use Google Cloud Sensitive Data Protection to detect and de-identify personally identifiable information. 
+
+The application would authenticate through ADC using a dedicated service account with least privilege IAM permissions.
+
+Additionally, I would enforce encrypted communication, appropriate data residency and retention policies, secure logging
+and output validation.
+
+Sensitive information should only be provided to the model when it is necessary, authorized and complaint with applicable
+data protection requirements.
+
+**Key exam cheat sheet**
+
+| Exam keyword                              | Think of                  |
+|-------------------------------------------|---------------------------|
+| Personally identifiable information (PII) | Sensitive customer data   |
+| Send only necessary information           | Data minimization         |
+| Detect sensitive information              | Sensitive Data Protection |
+| Remove confidential values                | Redaction                 |
+| Partially hide values                     | Masking                   |
+| Replace customer identifiers              | Pseudonymization          |
+| Prevent reasonable reidentification       | Anonymization             |
+| Restrict resource permissions             | Least privilege IAM       |
+| Keyless model invocation                  | ADC                       |
+| Protect data in transit                   | TLS                       |
+| Geographic processing restrictions        | Data residency            |
+| Reduce data exfiltration                  | VPC Service Controls      |
+| Sensitive information in model output     | Output validation         |
+| Sensitive information in logs             | Secure structured logging |
+| Limit stored customer information         | Data retention policies   |
+| Multiple complementary security controls  | Defense in depth          |
+
+> Memory phrase: Minimize before collecting, sanitize before sending, authorize before accessing and validate before
+returning.
+
+> Key exam takeaway: Protecting sensitive information is an end-to-end data governance responsibility. Masking prompts 
+alone is insufficient if sensitive information remains accessible through logs, databases, caches or generated responses.
+
+***
+
+## TOP 0091–0100 – Potrzeby, emocje i podstawowe wypowiedzi
+
+| Nr  | Niemiecki                           | Angielski                            | Polski                             | Gramatyka                     |
+|-----|-------------------------------------|--------------------------------------|------------------------------------|-------------------------------|
+| 91  | Ich bin heute ein bisschen müde.    | I am a little tired today.           | Jestem dzisiaj trochę zmęczony.    | ein bisschen + Adjektiv       |
+| 92  | Mir geht es heute sehr gut.         | I am doing very well today.          | Czuję się dzisiaj bardzo dobrze.   | Personalpronomen im Dativ     |
+| 93  | Ich habe leider keine Zeit.         | Unfortunately, I have no time.       | Niestety nie mam czasu.            | Negation mit kein             |
+| 94  | Ich brauche deine Hilfe.            | I need your help.                    | Potrzebuję twojej pomocy.          | Possessivartikel im Akkusativ |
+| 95  | Das macht mir viel Spaß.            | I really enjoy that.                 | To sprawia mi dużo przyjemności.   | Dativ + Akkusativ             |
+| 96  | Ich freue mich auf das Wochenende.  | I am looking forward to the weekend. | Cieszę się na nadchodzący weekend. | sich freuen auf + Akkusativ   |
+| 97  | Ich habe Angst vor großen Hunden.   | I am afraid of large dogs.           | Boję się dużych psów.              | Angst haben vor + Dativ       |
+| 98  | Ich bin mit dem Ergebnis zufrieden. | I am satisfied with the result.      | Jestem zadowolony z wyniku.        | zufrieden mit + Dativ         |
+| 99  | Das ist für mich sehr wichtig.      | That is very important to me.        | To jest dla mnie bardzo ważne.     | für + Akkusativ               |
+| 100 | Ich lerne jeden Tag etwas Neues.    | I learn something new every day.     | Codziennie uczę się czegoś nowego. | Substantiviertes Adjektiv     |
+
+***
+
+
+## 7.3 — AI-Assisted Development & Testing.
+
+**161. How can Gemini Code Assist support Java development, debugging, and code review?**
+
+Gemini Code Assist supports Java development by providing context-aware code completion, code generation, refactoring,
+debugging and documentation assistance.
+
+It can help analyze exceptions, identify potential security vulnerabilities, detect resource management problems and 
+generate unit and integration tests.
+
+It also supports code review by suggesting improvements related to performance, maintainability, concurrency and reliability. 
+
+However, AI-generated code must be independently reviewed, tested and validated using established development tools and
+CI/CD quality gates before being deployed to production.
+
+**Key exam cheat sheet**
+
+| Exam keyword                       | Think of                       |
+|------------------------------------|--------------------------------|
+| AI-assisted Java development       | Gemini Code Assist             |
+| Context-aware suggestions          | Code completion                |
+| Generate boilerplate               | Code generation                |
+| Improve existing implementation    | Refactoring                    |
+| Understand legacy code             | Code explanation               |
+| Analyze exceptions                 | AI-assisted debugging          |
+| Generate test scenarios            | JUnit / Mockito                |
+| Identify potential code defects    | AI-assisted code review        |
+| Verify actual JVM memory leaks     | Heap dumps / Eclipse MAT       |
+| Runtime performance analysis       | Java Flight Recorder           |
+| AI-generated incorrect information | Hallucination                  |
+| Verify generated implementation    | Human review                   |
+| Enforce software quality           | CI/CD quality gates            |
+| Application runtime AI integration | Gemini on Vertex AI            |
+| High code coverage                 | Does not guarantee correctness |
+
+> Memory phrase: AI generates, developers verify, tests validate and CI/CD enforces.
+
+> Key exam takeaway: Gemini Code Assist is a developer productivity tool, not a replacement for software engineering
+expertise. Developers remain responsible for the correctness, security and reliability of AI-generated code.
+
+***
+
+## TOP 0101–0110 – Pytania szczegółowe (W-Fragen)
+
+| Nr  | Niemiecki                                  | Angielski                            | Polski                                  | Gramatyka                        |
+|-----|--------------------------------------------|--------------------------------------|-----------------------------------------|----------------------------------|
+| 101 | Wie heißt du?                              | What is your name?                   | Jak masz na imię?                       | Fragewort – wie                  |
+| 102 | Woher kommen Sie?                          | Where are you from?                  | Skąd Pan/Pani pochodzi?                 | Fragewort – woher                |
+| 103 | Wohin gehst du nach der Arbeit?            | Where are you going after work?      | Dokąd idziesz po pracy?                 | Fragewort – wohin                |
+| 104 | Wann beginnt der Unterricht?               | When does the lesson start?          | Kiedy zaczynają się zajęcia?            | Fragewort – wann                 |
+| 105 | Warum lernst du Deutsch?                   | Why are you learning German?         | Dlaczego uczysz się niemieckiego?       | Fragewort – warum                |
+| 106 | Was machst du am Wochenende?               | What are you doing at the weekend?   | Co robisz w weekend?                    | Fragewort – was                  |
+| 107 | Wer ist für dieses Projekt verantwortlich? | Who is responsible for this project? | Kto jest odpowiedzialny za ten projekt? | Fragewort – wer                  |
+| 108 | Wem gehört dieses Fahrrad?                 | Who does this bicycle belong to?     | Do kogo należy ten rower?               | Fragepronomen im Dativ – wem     |
+| 109 | Wen besuchst du morgen?                    | Who are you visiting tomorrow?       | Kogo jutro odwiedzasz?                  | Fragepronomen im Akkusativ – wen |
+| 110 | Welche Sprachen sprichst du?               | Which languages do you speak?        | Jakimi językami mówisz?                 | Frageartikel – welche            |
+
+***
+
+
+**162. What are the limitations and risks of using AI-generated code in production systems?**
+
+*** 
+
+## TOP 0111–0120 – Pytania zamknięte i pytania o szczegóły
+
+| Nr  | Niemiecki                                  | Angielski                                 | Polski                                      | Gramatyka              |
+|-----|--------------------------------------------|-------------------------------------------|---------------------------------------------|------------------------|
+| 111 | Hast du heute Abend Zeit?                  | Do you have time this evening?            | Masz dzisiaj wieczorem czas?                | Ja-Nein-Frage          |
+| 112 | Arbeitest du morgen von zu Hause aus?      | Are you working from home tomorrow?       | Czy jutro pracujesz z domu?                 | Verberststellung       |
+| 113 | Ist dieser Platz noch frei?                | Is this seat still available?             | Czy to miejsce jest jeszcze wolne?          | Ja-Nein-Frage mit sein |
+| 114 | Gibt es hier einen Geldautomaten?          | Is there an ATM here?                     | Czy jest tutaj bankomat?                    | es gibt + Akkusativ    |
+| 115 | Fährt dieser Bus zum Flughafen?            | Does this bus go to the airport?          | Czy ten autobus jedzie na lotnisko?         | zu + Dativ             |
+| 116 | Wie lange dauert die Fahrt?                | How long does the journey take?           | Jak długo trwa podróż?                      | Fragewort – wie lange  |
+| 117 | Wie oft gehst du ins Fitnessstudio?        | How often do you go to the gym?           | Jak często chodzisz na siłownię?            | Fragewort – wie oft    |
+| 118 | Wie viel kostet eine Fahrkarte?            | How much does a ticket cost?              | Ile kosztuje bilet?                         | Fragewort – wie viel   |
+| 119 | Wie viele Mitarbeiter hat das Unternehmen? | How many employees does the company have? | Ilu pracowników zatrudnia przedsiębiorstwo? | Fragewort – wie viele  |
+| 120 | Seit wann wohnst du in Deutschland?        | How long have you been living in Germany? | Od kiedy mieszkasz w Niemczech?             | Fragewort – seit wann  |
+
+***
+
+
+**163. How would you validate AI-generated unit tests and integration tests?**
+
+
+***
+
+## TOP 0121–0130 – Umiejętności i możliwości (können)
+
+| Nr  | Niemiecki                                             | Angielski                                          | Polski                                               | Gramatyka                    |
+|-----|-------------------------------------------------------|----------------------------------------------------|------------------------------------------------------|------------------------------|
+| 121 | Ich kann schon einfache Gespräche auf Deutsch führen. | I can already have simple conversations in German. | Potrafię już prowadzić proste rozmowy po niemiecku.  | Modalverb – können           |
+| 122 | Kannst du gut schwimmen?                              | Can you swim well?                                 | Czy potrafisz dobrze pływać?                         | Modalverb in einer Frage     |
+| 123 | Meine Schwester kann sehr gut Klavier spielen.        | My sister can play the piano very well.            | Moja siostra potrafi bardzo dobrze grać na pianinie. | können + Infinitiv           |
+| 124 | Ich kann heute leider nicht kommen.                   | Unfortunately, I cannot come today.                | Niestety nie mogę dzisiaj przyjść.                   | Negation mit nicht           |
+| 125 | Wir können das Problem gemeinsam lösen.               | We can solve the problem together.                 | Możemy wspólnie rozwiązać ten problem.               | Satzklammer                  |
+| 126 | Hier kann man kostenlos parken.                       | You can park here for free.                        | Tutaj można parkować bezpłatnie.                     | Indefinitpronomen – man      |
+| 127 | Du kannst die Datei per E-Mail schicken.              | You can send the file by email.                    | Możesz wysłać plik e-mailem.                         | können + Infinitiv           |
+| 128 | Ich kann mich nicht an seinen Namen erinnern.         | I cannot remember his name.                        | Nie mogę sobie przypomnieć jego imienia.             | sich erinnern an + Akkusativ |
+| 129 | Können wir morgen darüber sprechen?                   | Can we talk about it tomorrow?                     | Czy możemy jutro o tym porozmawiać?                  | Pronominaladverb – darüber   |
+| 130 | Ohne Internet kann ich nicht arbeiten.                | I cannot work without internet access.             | Bez internetu nie mogę pracować.                     | ohne + Akkusativ             |
+
+***
+
+**164. How would you use AI-assisted tools to investigate an application performance issue while verifying the accuracy 
+of their recommendations?**
+
+***
+
+## TOP 0131–0140 – Konieczność i obowiązki (müssen)
+
+| Nr  | Niemiecki                                   | Angielski                              | Polski                                 | Gramatyka                         |
+|-----|---------------------------------------------|----------------------------------------|----------------------------------------|-----------------------------------|
+| 131 | Ich muss morgen früh aufstehen.             | I have to get up early tomorrow.       | Muszę jutro wcześnie wstać.            | Modalverb – müssen                |
+| 132 | Du musst mehr Wasser trinken.               | You have to drink more water.          | Musisz pić więcej wody.                | müssen + Infinitiv                |
+| 133 | Wir müssen noch einige Aufgaben erledigen.  | We still have to complete a few tasks. | Musimy jeszcze wykonać kilka zadań.    | Indefinitartikel – einige         |
+| 134 | Er muss jeden Tag zur Arbeit fahren.        | He has to travel to work every day.    | On musi codziennie jeździć do pracy.   | Modalverb in der 3. Person        |
+| 135 | Muss ich dieses Formular unterschreiben?    | Do I have to sign this form?           | Czy muszę podpisać ten formularz?      | Modalverb in einer Frage          |
+| 136 | Ihr müsst hier noch ein bisschen warten.    | You have to wait here a little longer. | Musicie tutaj jeszcze trochę poczekać. | Modalverb in der 2. Person Plural |
+| 137 | Man muss sich vorher anmelden.              | You have to register in advance.       | Trzeba się wcześniej zarejestrować.    | man + Reflexivverb                |
+| 138 | Ich muss mich auf die Prüfung vorbereiten.  | I have to prepare for the exam.        | Muszę przygotować się do egzaminu.     | sich vorbereiten auf + Akkusativ  |
+| 139 | Du musst nicht auf mich warten.             | You do not have to wait for me.        | Nie musisz na mnie czekać.             | nicht müssen                      |
+| 140 | Heute müssen wir eine Entscheidung treffen. | We have to make a decision today.      | Dzisiaj musimy podjąć decyzję.         | Verbzweitstellung mit Modalverb   |
+
+***
+
+
+**165. What engineering practices would you introduce to ensure that AI-assisted development does not compromise code quality or security?**
+
+***
+
+## TOP 0141–0150 – Pozwolenia i zakazy (dürfen)
+
+| Nr  | Niemiecki                                | Angielski                                   | Polski                                              | Gramatyka                     |
+|-----|------------------------------------------|---------------------------------------------|-----------------------------------------------------|-------------------------------|
+| 141 | Darf ich hereinkommen?                   | May I come in?                              | Czy mogę wejść?                                     | Modalverb – dürfen            |
+| 142 | Darf ich hier sitzen?                    | May I sit here?                             | Czy mogę tutaj usiąść?                              | Erlaubnisfrage                |
+| 143 | Darf ich Ihnen eine Frage stellen?       | May I ask you a question?                   | Czy mogę zadać Panu/Pani pytanie?                   | Höflichkeitsform im Dativ     |
+| 144 | Hier darf man nicht rauchen.             | Smoking is not allowed here.                | Tutaj nie wolno palić.                              | nicht dürfen                  |
+| 145 | Kinder dürfen hier kostenlos spielen.    | Children are allowed to play here for free. | Dzieci mogą tutaj bawić się bezpłatnie.             | dürfen + Infinitiv            |
+| 146 | Du darfst mein Fahrrad benutzen.         | You may use my bicycle.                     | Możesz korzystać z mojego roweru.                   | Possessivartikel im Akkusativ |
+| 147 | Darf man in diesem Museum fotografieren? | Is photography allowed in this museum?      | Czy w tym muzeum wolno robić zdjęcia?               | man + dürfen                  |
+| 148 | Ihr dürft das Gebäude nicht betreten.    | You are not allowed to enter the building.  | Nie wolno wam wchodzić do budynku.                  | Verbot mit dürfen             |
+| 149 | Darf ich kurz Ihr Telefon benutzen?      | May I briefly use your phone?               | Czy mogę na chwilę skorzystać z Pana/Pani telefonu? | Höflicher Possessivartikel    |
+| 150 | Das darfst du niemandem erzählen.        | You must not tell anyone about that.        | Nie wolno ci nikomu o tym mówić.                    | Indefinitpronomen im Dativ    |
+
+***
+
+
+## Field 7.4 — Advanced Cloud Architecture
+
+**166. How would you decide between synchronous API calls, Pub/Sub events, and Workflows for coordinating multiple services?**
+
+***
+
+## TOP 0151–0160 – Zamiary, życzenia i preferencje (wollen, möchten, mögen)
+
+| Nr  | Niemiecki                                             | Angielski                                       | Polski                                        | Gramatyka                     |
+|-----|-------------------------------------------------------|-------------------------------------------------|-----------------------------------------------|-------------------------------|
+| 151 | Ich will mein Deutsch verbessern.                     | I want to improve my German.                    | Chcę poprawić swój niemiecki.                 | Modalverb – wollen            |
+| 152 | Wir wollen nächstes Jahr nach Österreich reisen.      | We want to travel to Austria next year.         | Chcemy w przyszłym roku pojechać do Austrii.  | wollen + Infinitiv            |
+| 153 | Was willst du heute Abend machen?                     | What do you want to do this evening?            | Co chcesz robić dzisiaj wieczorem?            | W-Frage mit Modalverb         |
+| 154 | Ich möchte einen Tisch für zwei Personen reservieren. | I would like to reserve a table for two people. | Chciałbym zarezerwować stolik dla dwóch osób. | möchten + Infinitiv           |
+| 155 | Möchtest du etwas trinken?                            | Would you like something to drink?              | Czy chciałbyś się czegoś napić?               | Höfliche Frage mit möchten    |
+| 156 | Ich möchte gerne einen Termin vereinbaren.            | I would like to make an appointment.            | Chciałbym umówić się na wizytę.               | Höflicher Wunsch              |
+| 157 | Meine Tochter mag keine Tomaten.                      | My daughter does not like tomatoes.             | Moja córka nie lubi pomidorów.                | mögen + Akkusativ             |
+| 158 | Ich mag ruhige Abende zu Hause.                       | I like quiet evenings at home.                  | Lubię spokojne wieczory w domu.               | Adjektivdeklination im Plural |
+| 159 | Wir möchten lieber mit dem Zug fahren.                | We would prefer to travel by train.             | Wolelibyśmy pojechać pociągiem.               | Präferenz mit lieber          |
+| 160 | Am liebsten würde ich am Meer wohnen.                 | Most of all, I would like to live by the sea.   | Najchętniej mieszkałbym nad morzem.           | Konjunktiv II – würde         |
+
+***
+
+
+**167. How would you design a multi-tenant Spring Boot application on Cloud Run while maintaining tenant isolation?**
+
+***
+
+## TOP 0161–0170 – Rady, zalecenia i powinności (sollen)
+
+| Nr  | Niemiecki                                         | Angielski                                           | Polski                                       | Gramatyka                      |
+|-----|---------------------------------------------------|-----------------------------------------------------|----------------------------------------------|--------------------------------|
+| 161 | Der Arzt sagt, ich soll mich ausruhen.            | The doctor says I should rest.                      | Lekarz mówi, że powinienem odpocząć.         | Modalverb – sollen             |
+| 162 | Du sollst deine Medikamente regelmäßig einnehmen. | You are supposed to take your medication regularly. | Powinieneś regularnie przyjmować swoje leki. | sollen + Infinitiv             |
+| 163 | Was soll ich jetzt machen?                        | What should I do now?                               | Co mam teraz zrobić?                         | W-Frage mit sollen             |
+| 164 | Soll ich das Fenster öffnen?                      | Shall I open the window?                            | Czy mam otworzyć okno?                       | Angebot mit sollen             |
+| 165 | Wir sollen den Bericht bis Freitag fertigstellen. | We are supposed to finish the report by Friday.     | Mamy ukończyć raport do piątku.              | bis + Zeitangabe               |
+| 166 | Du solltest früher ins Bett gehen.                | You should go to bed earlier.                       | Powinieneś wcześniej chodzić spać.           | Konjunktiv II – sollten        |
+| 167 | Ihr solltet mehr miteinander sprechen.            | You should talk to each other more.                 | Powinniście więcej ze sobą rozmawiać.        | Reziprokpronomen – miteinander |
+| 168 | Man sollte nicht zu viel Zucker essen.            | One should not eat too much sugar.                  | Nie powinno się jeść zbyt dużo cukru.        | man + sollten                  |
+| 169 | Du solltest dir mehr Zeit nehmen.                 | You should take more time.                          | Powinieneś dać sobie więcej czasu.           | Reflexivpronomen im Dativ      |
+| 170 | Soll ich dich vom Bahnhof abholen?                | Shall I pick you up from the train station?         | Czy mam odebrać cię z dworca?                | Modalverb + trennbares Verb    |
+
+***
+
+
+**168. What are the trade-offs between deploying a service in one region and multiple regions?**
+
+***
+
+## TOP 0171–0180 – Uprzejme prośby i pytania
+
+| Nr  | Niemiecki                                       | Angielski                                       | Polski                                           | Gramatyka                  |
+|-----|-------------------------------------------------|-------------------------------------------------|--------------------------------------------------|----------------------------|
+| 171 | Können Sie mir bitte helfen?                    | Could you please help me?                       | Czy może mi Pan/Pani pomóc?                      | Höfliche Bitte mit können  |
+| 172 | Kannst du das bitte wiederholen?                | Can you please repeat that?                     | Czy możesz to powtórzyć?                         | Bitte in einer Frage       |
+| 173 | Könnten Sie bitte etwas langsamer sprechen?     | Could you please speak a little more slowly?    | Czy mógłby Pan/Pani mówić trochę wolniej?        | Konjunktiv II – könnten    |
+| 174 | Würdest du mir bitte die Tür öffnen?            | Would you please open the door for me?          | Czy mógłbyś otworzyć mi drzwi?                   | Konjunktiv II – würden     |
+| 175 | Könnten Sie mir den Weg zum Bahnhof zeigen?     | Could you show me the way to the train station? | Czy mógłby Pan/Pani wskazać mi drogę na dworzec? | Dativ- und Akkusativobjekt |
+| 176 | Hätten Sie kurz Zeit für mich?                  | Would you have a moment for me?                 | Czy miałby Pan/Pani dla mnie chwilę?             | Konjunktiv II – hätten     |
+| 177 | Ich hätte gerne die Speisekarte.                | I would like the menu.                          | Poproszę kartę dań.                              | Höflicher Wunsch mit hätte |
+| 178 | Könntest du mir dein Ladegerät leihen?          | Could you lend me your charger?                 | Czy mógłbyś pożyczyć mi swoją ładowarkę?         | leihen + Dativ + Akkusativ |
+| 179 | Würden Sie mir bitte eine Bestätigung schicken? | Would you please send me a confirmation?        | Czy mógłby Pan/Pani przesłać mi potwierdzenie?   | Höfliche Bitte mit würden  |
+| 180 | Entschuldigung, könnten Sie mir das erklären?   | Excuse me, could you explain that to me?        | Przepraszam, czy mógłby mi Pan/Pani to wyjaśnić? | Höflichkeitsform           |
+
+***
+
+
+**169. How would you design an API that integrates Cloud SQL, Pub/Sub, BigQuery, and an external AI service while preserving reliability?**
+
+***
+
+## TOP 0181–0190 – Polecenia i instrukcje (Imperativ)
+
+| Nr  | Niemiecki                                | Angielski                             | Polski                                         | Gramatyka                     |
+|-----|------------------------------------------|---------------------------------------|------------------------------------------------|-------------------------------|
+| 181 | Komm bitte etwas früher!                 | Please come a little earlier!         | Przyjdź proszę trochę wcześniej!               | Imperativ – du                |
+| 182 | Ruf mich heute Abend an!                 | Call me this evening!                 | Zadzwoń do mnie dzisiaj wieczorem!             | Imperativ mit trennbarem Verb |
+| 183 | Vergiss deinen Schlüssel nicht!          | Do not forget your key!               | Nie zapomnij swojego klucza!                   | Imperativ mit Vokalwechsel    |
+| 184 | Sei bitte vorsichtig!                    | Please be careful!                    | Bądź proszę ostrożny!                          | Imperativ – sein              |
+| 185 | Nimm dir etwas Zeit!                     | Take some time for yourself!          | Daj sobie trochę czasu!                        | Imperativ – nehmen            |
+| 186 | Setzt euch bitte hierhin!                | Please sit down here!                 | Usiądźcie proszę tutaj!                        | Imperativ – ihr               |
+| 187 | Hört gut zu!                             | Listen carefully!                     | Słuchajcie uważnie!                            | Imperativ Plural              |
+| 188 | Füllen Sie bitte dieses Formular aus!    | Please fill out this form!            | Proszę wypełnić ten formularz!                 | Imperativ – Sie               |
+| 189 | Gehen Sie geradeaus und dann nach links! | Go straight ahead and then turn left! | Proszę iść prosto, a następnie skręcić w lewo! | Höflicher Imperativ           |
+| 190 | Lassen Sie mich bitte ausreden!          | Please let me finish speaking!        | Proszę pozwolić mi dokończyć wypowiedź!        | lassen + Infinitiv            |
+
+***
+
+
+**170. How would you evaluate whether an application should remain on GKE, migrate to Cloud Run, or adopt a hybrid architecture?**
+
+***
+
+## TOP 0191–0200 – Odpowiedzi, reakcje i komunikacja codzienna
+
+| Nr  | Niemiecki                                | Angielski                             | Polski                             | Gramatyka                        |
+|-----|------------------------------------------|---------------------------------------|------------------------------------|----------------------------------|
+| 191 | Ja, das klingt nach einer guten Idee.    | Yes, that sounds like a good idea.    | Tak, to brzmi jak dobry pomysł.    | klingen nach + Dativ             |
+| 192 | Nein, damit bin ich nicht einverstanden. | No, I do not agree with that.         | Nie, nie zgadzam się z tym.        | Pronominaladverb – damit         |
+| 193 | Doch, ich habe heute Zeit.               | Actually, I do have time today.       | Ależ tak, mam dzisiaj czas.        | Antwortpartikel – doch           |
+| 194 | Das weiß ich leider nicht.               | Unfortunately, I do not know that.    | Niestety tego nie wiem.            | Objekt auf Position 1            |
+| 195 | Ich bin mir noch nicht ganz sicher.      | I am not quite sure yet.              | Nie jestem jeszcze całkiem pewien. | Reflexivpronomen im Dativ        |
+| 196 | Das kommt für mich nicht infrage.        | That is not an option for me.         | To dla mnie nie wchodzi w grę.     | Feste Wendung                    |
+| 197 | Natürlich kann ich dir dabei helfen.     | Of course I can help you with that.   | Oczywiście mogę ci w tym pomóc.    | Pronominaladverb – dabei         |
+| 198 | Du brauchst dir keine Sorgen zu machen.  | You do not need to worry.             | Nie musisz się martwić.            | nicht/kein brauchen + zu         |
+| 199 | Lass uns morgen darüber reden.           | Let us talk about it tomorrow.        | Porozmawiajmy o tym jutro.         | Aufforderung mit lass uns        |
+| 200 | Vielen Dank für deine Unterstützung.     | Thank you very much for your support. | Bardzo dziękuję za twoje wsparcie. | Dankesformel mit für + Akkusativ |
+
+***
+
+
+## Field 7.5 — Follow-up Challenges.
+
+**171. A Java application calls Gemini for every incoming request. Traffic increases significantly, causing higher latency,
+quota errors, and rapidly increasing costs. How would you redesign the system?**
+
+***
+
+## TOP 0201–0210 – Perfekt z haben: czasowniki regularne
+
+| Nr  | Niemiecki                                   | Angielski                          | Polski                               | Gramatyka                   |
+|-----|---------------------------------------------|------------------------------------|--------------------------------------|-----------------------------|
+| 201 | Ich habe gestern den ganzen Tag gearbeitet. | I worked all day yesterday.        | Wczoraj pracowałem przez cały dzień. | Perfekt – gearbeitet        |
+| 202 | Wir haben zusammen Deutsch gelernt.         | We studied German together.        | Uczyliśmy się razem niemieckiego.    | Perfekt – gelernt           |
+| 203 | Meine Mutter hat eine Suppe gekocht.        | My mother cooked some soup.        | Moja mama ugotowała zupę.            | Perfekt – gekocht           |
+| 204 | Ich habe meine Hausaufgaben gemacht.        | I did my homework.                 | Odrobiłem pracę domową.              | Perfekt – gemacht           |
+| 205 | Er hat gestern seine Eltern besucht.        | He visited his parents yesterday.  | Wczoraj odwiedził swoich rodziców.   | Perfekt – besucht, ohne ge- |
+| 206 | Wir haben lange auf den Bus gewartet.       | We waited a long time for the bus. | Długo czekaliśmy na autobus.         | Perfekt – gewartet          |
+| 207 | Hast du die Rechnung bezahlt?               | Have you paid the bill?            | Czy zapłaciłeś rachunek?             | Perfekt – bezahlt, ohne ge- |
+| 208 | Ich habe das Auto selbst repariert.         | I repaired the car myself.         | Sam naprawiłem samochód.             | Perfekt – Verben auf -ieren |
+| 209 | Sie hat mir die Aufgabe erklärt.            | She explained the task to me.      | Wyjaśniła mi zadanie.                | Perfekt – erklärt, ohne ge- |
+| 210 | Die Kinder haben im Garten gespielt.        | The children played in the garden. | Dzieci bawiły się w ogrodzie.        | Perfekt – gespielt          |
+
+***
+
+
+**172. Your team wants to add an AI-powered document search feature to an existing Spring Boot application. 
+What architecture would you propose?**
+
+***
+
+## TOP 0211–0220 – Perfekt z haben: czasowniki nieregularne
+
+| Nr  | Niemiecki                                   | Angielski                           | Polski                              | Gramatyka             |
+|-----|---------------------------------------------|-------------------------------------|-------------------------------------|-----------------------|
+| 211 | Ich habe heute Morgen einen Apfel gegessen. | I ate an apple this morning.        | Dzisiaj rano zjadłem jabłko.        | Perfekt – gegessen    |
+| 212 | Wir haben gestern zu viel Kaffee getrunken. | We drank too much coffee yesterday. | Wczoraj wypiliśmy za dużo kawy.     | Perfekt – getrunken   |
+| 213 | Hast du meine Nachricht gelesen?            | Have you read my message?           | Czy przeczytałeś moją wiadomość?    | Perfekt – gelesen     |
+| 214 | Ich habe einen langen Bericht geschrieben.  | I wrote a long report.              | Napisałem długi raport.             | Perfekt – geschrieben |
+| 215 | Er hat seinen Schlüssel verloren.           | He lost his key.                    | Zgubił swój klucz.                  | Perfekt – verloren    |
+| 216 | Wir haben endlich eine Lösung gefunden.     | We finally found a solution.        | W końcu znaleźliśmy rozwiązanie.    | Perfekt – gefunden    |
+| 217 | Sie hat gestern mit ihrem Chef gesprochen.  | She spoke to her boss yesterday.    | Wczoraj rozmawiała ze swoim szefem. | Perfekt – gesprochen  |
+| 218 | Ich habe diesen Film schon gesehen.         | I have already seen this film.      | Widziałem już ten film.             | Perfekt – gesehen     |
+| 219 | Mein Bruder hat mir ein Buch gegeben.       | My brother gave me a book.          | Mój brat dał mi książkę.            | Perfekt – gegeben     |
+| 220 | Ich habe letzte Nacht schlecht geschlafen.  | I slept badly last night.           | Źle spałem ostatniej nocy.          | Perfekt – geschlafen  |
+
+***
+
+
+**173. An AI-generated code change passes unit tests but introduces a security vulnerability. How would you improve your 
+development and review process?**
+
+***
+
+## TOP 0221–0230 – Perfekt z sein: ruch i zmiana stanu
+
+| Nr  | Niemiecki                                         | Angielski                           | Polski                                     | Gramatyka                        |
+|-----|---------------------------------------------------|-------------------------------------|--------------------------------------------|----------------------------------|
+| 221 | Ich bin gestern zu Fuß nach Hause gegangen.       | I walked home yesterday.            | Wczoraj wróciłem do domu pieszo.           | Perfekt mit sein – gegangen      |
+| 222 | Wir sind am Wochenende nach Berlin gefahren.      | We went to Berlin at the weekend.   | W weekend pojechaliśmy do Berlina.         | Perfekt mit sein – gefahren      |
+| 223 | Wann bist du nach Hause gekommen?                 | When did you come home?             | Kiedy wróciłeś do domu?                    | Perfekt mit sein – gekommen      |
+| 224 | Meine Eltern sind nach Spanien geflogen.          | My parents flew to Spain.           | Moi rodzice polecieli do Hiszpanii.        | Perfekt mit sein – geflogen      |
+| 225 | Ich bin heute sehr früh aufgewacht.               | I woke up very early today.         | Dzisiaj obudziłem się bardzo wcześnie.     | Perfekt mit sein – aufgewacht    |
+| 226 | Das Kind ist sofort eingeschlafen.                | The child fell asleep immediately.  | Dziecko natychmiast zasnęło.               | Perfekt mit sein – eingeschlafen |
+| 227 | Wir sind den ganzen Abend zu Hause geblieben.     | We stayed at home all evening.      | Zostaliśmy w domu przez cały wieczór.      | Perfekt mit sein – geblieben     |
+| 228 | Mein Großvater ist neunzig Jahre alt geworden.    | My grandfather turned ninety.       | Mój dziadek skończył dziewięćdziesiąt lat. | Perfekt mit sein – geworden      |
+| 229 | Was ist gestern passiert?                         | What happened yesterday?            | Co się wczoraj wydarzyło?                  | Perfekt mit sein – passiert      |
+| 230 | Die Preise sind in den letzten Monaten gestiegen. | Prices have risen in recent months. | Ceny wzrosły w ostatnich miesiącach.       | Perfekt mit sein – gestiegen     |
+
+***
+
+
+**174. A generative AI integration sometimes produces incorrect structured JSON responses. How would you validate outputs 
+and handle failures?**
+
+***
+
+## TOP 0231–0240 – Perfekt: czasowniki rozdzielnie złożone
+
+| Nr  | Niemiecki                                             | Angielski                                      | Polski                                     | Gramatyka                |
+|-----|-------------------------------------------------------|------------------------------------------------|--------------------------------------------|--------------------------|
+| 231 | Ich bin heute um sechs Uhr aufgestanden.              | I got up at six today.                         | Dzisiaj wstałem o szóstej.                 | Perfekt – aufgestanden   |
+| 232 | Wir haben gestern im Supermarkt eingekauft.           | We went shopping at the supermarket yesterday. | Wczoraj zrobiliśmy zakupy w supermarkecie. | Perfekt – eingekauft     |
+| 233 | Hast du deinen Kollegen angerufen?                    | Have you called your colleague?                | Czy zadzwoniłeś do swojego kolegi?         | Perfekt – angerufen      |
+| 234 | Ich habe mein Zimmer aufgeräumt.                      | I tidied up my room.                           | Posprzątałem swój pokój.                   | Perfekt – aufgeräumt     |
+| 235 | Der Zug ist pünktlich abgefahren.                     | The train departed on time.                    | Pociąg odjechał punktualnie.               | Perfekt – abgefahren     |
+| 236 | Wir sind an der falschen Haltestelle ausgestiegen.    | We got off at the wrong stop.                  | Wysiedliśmy na niewłaściwym przystanku.    | Perfekt – ausgestiegen   |
+| 237 | Sie hat das Formular vollständig ausgefüllt.          | She filled out the entire form.                | Wypełniła cały formularz.                  | Perfekt – ausgefüllt     |
+| 238 | Ich habe alle wichtigen Informationen aufgeschrieben. | I wrote down all the important information.    | Zapisałem wszystkie ważne informacje.      | Perfekt – aufgeschrieben |
+| 239 | Mein Freund hat mich vom Flughafen abgeholt.          | My friend picked me up from the airport.       | Mój przyjaciel odebrał mnie z lotniska.    | Perfekt – abgeholt       |
+| 240 | Wir haben gestern mit dem neuen Projekt angefangen.   | We started the new project yesterday.          | Wczoraj rozpoczęliśmy nowy projekt.        | Perfekt – angefangen     |
+
+***
+
+
+**175. Your company wants to use generative AI to process sensitive financial documents. What security, compliance, reliability,
+and operational considerations would influence your design?**
+
+***
+
+## TOP 0241–0250 – Perfekt: doświadczenia i wydarzenia
+
+| Nr  | Niemiecki                                        | Angielski                                  | Polski                                        | Gramatyka                  |
+|-----|--------------------------------------------------|--------------------------------------------|-----------------------------------------------|----------------------------|
+| 241 | Ich habe mich für einen Deutschkurs angemeldet.  | I signed up for a German course.           | Zapisałem się na kurs niemieckiego.           | Perfekt – Reflexivverb     |
+| 242 | Wir haben uns gestern sehr gut unterhalten.      | We had a very good conversation yesterday. | Wczoraj bardzo dobrze nam się rozmawiało.     | Perfekt – sich unterhalten |
+| 243 | Hast du schon einmal in Deutschland gearbeitet?  | Have you ever worked in Germany?           | Czy kiedykolwiek pracowałeś w Niemczech?      | Perfekt – schon einmal     |
+| 244 | Ich habe noch nie Sushi gegessen.                | I have never eaten sushi.                  | Nigdy nie jadłem sushi.                       | Perfekt – noch nie         |
+| 245 | Sie hat sich auf die Prüfung vorbereitet.        | She prepared for the exam.                 | Przygotowała się do egzaminu.                 | Perfekt – sich vorbereiten |
+| 246 | Wir haben uns für ein anderes Hotel entschieden. | We decided on a different hotel.           | Zdecydowaliśmy się na inny hotel.             | Perfekt – sich entscheiden |
+| 247 | Ich habe leider vergessen, dich anzurufen.       | Unfortunately, I forgot to call you.       | Niestety zapomniałem do ciebie zadzwonić.     | Perfekt + Infinitiv mit zu |
+| 248 | Mein Kollege hat die Prüfung bestanden.          | My colleague passed the exam.              | Mój kolega zdał egzamin.                      | Perfekt – bestanden        |
+| 249 | Ich habe in diesem Jahr viel Neues gelernt.      | I have learned many new things this year.  | W tym roku nauczyłem się wielu nowych rzeczy. | Perfekt – Zeitangabe       |
+| 250 | Wir haben uns seit Monaten nicht gesehen.        | We have not seen each other for months.    | Nie widzieliśmy się od miesięcy.              | Perfekt – reziprokes sich  |
+
+***
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
