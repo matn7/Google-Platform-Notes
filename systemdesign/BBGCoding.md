@@ -35,6 +35,88 @@
 **10. Staged Traversal: When to use?**
 * When you need to find an element that satisfies a condition and then find additional information related to that element.
 
+***
+
+## 4. Neutrum – rodzaj nijaki
+
+Rodzajnik: **das**
+
+### 4.1. Zdrobnienia – Verkleinerungsformen
+
+Rzeczowniki utworzone za pomocą przyrostków
+**-chen** oraz **-lein** mają rodzaj nijaki.
+
+| Niemiecki    | Angielski    | Polski      |
+|--------------|--------------|-------------|
+| das Mädchen  | girl         | dziewczynka |
+| das Brötchen | bread roll   | bułka       |
+| das Häuschen | little house | domek       |
+| das Häschen  | little hare  | zajączek    |
+| das Kätzchen | kitten       | kotek       |
+| das Büchlein | little book  | książeczka  |
+
+Przykład:
+
+- die Katze – kot
+- das Kätzchen – kotek
+
+Mimo że Katze jest rodzaju żeńskiego, zdrobnienie
+Kätzchen jest rodzaju nijakiego.
+
+### 4.2. Czasowniki używane jako rzeczowniki
+
+Bezokoliczniki przekształcone w rzeczowniki
+mają rodzaj nijaki.
+
+| Czasownik  | Rzeczownik    | Polski       |
+|------------|---------------|--------------|
+| essen      | das Essen     | jedzenie     |
+| trinken    | das Trinken   | picie        |
+| lesen      | das Lesen     | czytanie     |
+| schreiben  | das Schreiben | pisanie      |
+| lernen     | das Lernen    | uczenie się  |
+| schlafen   | das Schlafen  | spanie       |
+| schwimmen  | das Schwimmen | pływanie     |
+| arbeiten   | das Arbeiten  | pracowanie   |
+| reisen     | das Reisen    | podróżowanie |
+| laufen     | das Laufen    | bieganie     |
+
+### 4.3. Typowe końcówki rodzaju nijakiego
+
+| Końcówka  | Niemiecki      | Polski      |
+|-----------|----------------|-------------|
+| -chen     | das Mädchen    | dziewczynka |
+| -lein     | das Büchlein   | książeczka  |
+| -ment     | das Dokument   | dokument    |
+| -ment     | das Instrument | instrument  |
+| -um       | das Zentrum    | centrum     |
+| -um       | das Museum     | muzeum      |
+| -um       | das Studium    | studia      |
+| -ma       | das Thema      | temat       |
+| -ma       | das Klima      | klimat      |
+| -ma       | das Drama      | dramat      |
+
+Istnieją wyjątki, np. der Moment, der Konsum,
+die Firma.
+
+### 4.4. Metale i pierwiastki chemiczne
+
+Wiele nazw metali i pierwiastków ma rodzaj nijaki.
+
+| Niemiecki     | Angielski  | Polski    |
+|---------------|------------|-----------|
+| das Gold      | gold       | złoto     |
+| das Silber    | silver     | srebro    |
+| das Eisen     | iron       | żelazo    |
+| das Kupfer    | copper     | miedź     |
+| das Aluminium | aluminum   | aluminium |
+| das Blei      | lead       | ołów      |
+| das Zink      | zinc       | cynk      |
+
+Wyjątki: der Stahl, der Sauerstoff, der Wasserstoff.
+
+***
+
 **11. Predictable Dynamics.**
 * A property of the data structure that allows you to make logical deductions as you move a pointer (e.g., sorted array, palindrome).
 
@@ -73,6 +155,47 @@ equal to the current one.
 **20. Two Pointers: Space Complexity.**
 * Usually `O(1)`, as it typically involves only a few extra variables (the pointers themselves).
 
+***
+
+## 5. Rzeczowniki złożone – Zusammengesetzte Nomen
+
+W języku niemieckim rodzaj rzeczownika złożonego
+jest określany przez jego ostatni człon.
+
+### Zasada
+
+**Pierwszy człon + ostatni człon = rodzaj ostatniego członu**
+
+| Pierwszy człon  | Ostatni człon  | Rzeczownik złożony   |
+|-----------------|----------------|----------------------|
+| das Haus        | die Tür        | die Haustür          |
+| die Arbeit      | der Platz      | der Arbeitsplatz     |
+| der Kaffee      | die Maschine   | die Kaffeemaschine   |
+| die Sonne       | der Schirm     | der Sonnenschirm     |
+| der Tisch       | das Tuch       | das Tischtuch        |
+| die Schule      | das Buch       | das Schulbuch        |
+| das Auto        | der Schlüssel  | der Autoschlüssel    |
+| das Wasser      | die Flasche    | die Wasserflasche    |
+| die Hand        | das Gepäck     | das Handgepäck       |
+| der Computer    | das Programm   | das Computerprogramm |
+
+### Przykłady praktyczne
+
+| Niemiecki            | Angielski        | Polski                   |
+|----------------------|------------------|--------------------------|
+| die Haustür          | front door       | drzwi wejściowe          |
+| der Arbeitsplatz     | workplace        | miejsce pracy            |
+| die Kaffeemaschine   | coffee machine   | ekspres do kawy          |
+| der Sonnenschirm     | sun umbrella     | parasol przeciwsłoneczny |
+| das Tischtuch        | tablecloth       | obrus                    |
+| das Schulbuch        | schoolbook       | podręcznik szkolny       |
+| der Autoschlüssel    | car key          | kluczyk samochodowy      |
+| die Wasserflasche    | water bottle     | butelka na wodę          |
+| das Handgepäck       | hand luggage     | bagaż podręczny          |
+| das Computerprogramm | computer program | program komputerowy      |
+
+***
+
 **21. Invariant (in Two Pointers).**
 * A condition that remains true throughout the execution of the two-pointer algorithm. 
 * Maintaining the invariant is crucial for correctness.
@@ -105,6 +228,36 @@ equal to the current one.
 
 **30. Sliding Window.**
 * Another pattern related to Two Pointers (covered in another chapter) that uses two pointers to define a "window" of elements.
+
+***
+
+## 6. Genus a płeć biologiczna
+
+Rodzaj gramatyczny (Genus) nie zawsze odpowiada
+płci biologicznej (Sexus).
+
+| Niemiecki    | Genus      | Polski                   |
+|--------------|------------|--------------------------|
+| das Mädchen  | Neutrum    | dziewczynka              |
+| das Kind     | Neutrum    | dziecko                  |
+| das Baby     | Neutrum    | niemowlę                 |
+| die Person   | Femininum  | osoba                    |
+| der Mensch   | Maskulinum | człowiek                 |
+| die Geisel   | Femininum  | zakładnik / zakładniczka |
+| das Mitglied | Neutrum    | członek / członkini      |
+
+Przykład:
+
+**Das Mädchen spielt im Garten.**
+
+The girl is playing in the garden.
+
+Dziewczynka bawi się w ogrodzie.
+
+Mädchen posiada rodzaj nijaki ze względu
+na przyrostek -chen.
+
+***
 
 ***
 
@@ -151,6 +304,33 @@ underlying array.
 * Minimizes collisions.
 * Is efficient to compute.
 
+***
+
+## 7. Różnice między językiem niemieckim a polskim
+
+Nie należy określać niemieckiego rodzaju gramatycznego
+na podstawie rodzaju rzeczownika w języku polskim.
+
+| Niemiecki     | Rodzaj niemiecki  | Polski     | Rodzaj polski  |
+|---------------|-------------------|------------|----------------|
+| die Sonne     | żeński            | słońce     | nijaki         |
+| der Mond      | męski             | księżyc    | męski          |
+| das Buch      | nijaki            | książka    | żeński         |
+| das Auto      | nijaki            | samochód   | męski          |
+| die Sprache   | żeński            | język      | męski          |
+| der Löffel    | męski             | łyżka      | żeński         |
+| die Gabel     | żeński            | widelec    | męski          |
+| das Messer    | nijaki            | nóż        | męski          |
+| der Käse      | męski             | ser        | męski          |
+| die Butter    | żeński            | masło      | nijaki         |
+| der Apfel     | męski             | jabłko     | nijaki         |
+| die Kartoffel | żeński            | ziemniak   | męski          |
+| der Computer  | męski             | komputer   | męski          |
+| die Wohnung   | żeński            | mieszkanie | nijaki         |
+| das Problem   | nijaki            | problem    | męski          |
+
+***
+
 **11. What is a collision in a Hash Map?**
 * A collision occurs when two different keys produce the same hash code (index) in the hash table.
 
@@ -187,6 +367,36 @@ underlying array.
 **20. What is "membership testing" in the context of a Hash Set, and why is it efficient?**
 * Checking if a particular key is present in the Hash Set. 
 * It's efficient because, on average, it takes `O(1)` time.
+
+***
+
+## 8. Zmiana rodzaju a zmiana znaczenia
+
+Niektóre niemieckie rzeczowniki mają identyczną pisownię,
+ale różne znaczenie w zależności od rodzaju gramatycznego.
+
+| Niemiecki  | Angielski             | Polski            |
+|------------|-----------------------|-------------------|
+| der See    | lake                  | jezioro           |
+| die See    | sea                   | morze             |
+| der Band   | volume of a book      | tom książki       |
+| die Band   | music band            | zespół muzyczny   |
+| das Band   | ribbon / tape         | wstążka / taśma   |
+| der Leiter | leader                | kierownik         |
+| die Leiter | ladder                | drabina           |
+| der Schild | shield                | tarcza            |
+| das Schild | sign                  | znak / tabliczka  |
+| der Kiefer | jaw                   | szczęka           |
+| die Kiefer | pine tree             | sosna             |
+| der Tau    | dew                   | rosa              |
+| das Tau    | rope                  | lina              |
+| der Gehalt | content               | zawartość         |
+| das Gehalt | salary                | wynagrodzenie     |
+| der Steuer | helmsman              | sternik (rzadkie) |
+| die Steuer | tax                   | podatek           |
+| das Steuer | steering wheel / helm | kierownica / ster |
+
+***
 
 **21. How can a Hash Set be used to remove duplicates from a list?**
 * Insert all elements from the list into the Hash Set. 
@@ -226,6 +436,26 @@ underlying array.
 * Do you need to maintain the order of elements? (If yes, consider a different data structure like a list or ordered dictionary)
 * How important is fast lookup/insertion/deletion? (Hash Maps and Sets excel at these)
 * What are the memory constraints?
+
+***
+
+## 9. Rzeczowniki posiadające więcej niż jeden rodzaj
+
+Niektóre rzeczowniki mogą występować z różnymi
+rodzajnikami bez istotnej zmiany znaczenia.
+
+| Niemiecki                     | Angielski  | Polski  |
+|-------------------------------|------------|---------|
+| der / das Joghurt             | yogurt     | jogurt  |
+| der / das Laptop              | laptop     | laptop  |
+| der / das Keks                | cookie     | ciastko |
+| der / das Virus               | virus      | wirus   |
+| der / das Radio (regionalnie) | radio      | radio   |
+
+Użycie poszczególnych form może zależeć od regionu,
+kraju niemieckojęzycznego lub przyjętej normy językowej.
+
+***
 
 **31. What does it mean for a key to be "hashable" in the context of a Hash Map or Hash Set?**
 * A hashable object is one that has a `__hash__()` method (in Python) or equivalent in other languages, which returns an 
@@ -296,6 +526,45 @@ not shift elements.
 **10. What is a common feature of doubly linked list implementations?**
 * Direct access to both the head and tail nodes.
 
+***
+
+## 10. Genus a odmiana rodzajnika
+
+Rodzaj gramatyczny rzeczownika wpływa na odmianę
+rodzajników przez przypadki.
+
+### Bestimmter Artikel – rodzajnik określony
+
+| Kasus     | Maskulinum  | Femininum  | Neutrum  | Plural  |
+|-----------|-------------|------------|----------|---------|
+| Nominativ | der         | die        | das      | die     |
+| Akkusativ | den         | die        | das      | die     |
+| Dativ     | dem         | der        | dem      | den     |
+| Genitiv   | des         | der        | des      | der     |
+
+### Unbestimmter Artikel – rodzajnik nieokreślony
+
+| Kasus     | Maskulinum  | Femininum  | Neutrum  |
+|-----------|-------------|------------|----------|
+| Nominativ | ein         | eine       | ein      |
+| Akkusativ | einen       | eine       | ein      |
+| Dativ     | einem       | einer      | einem    |
+| Genitiv   | eines       | einer      | eines    |
+
+Rodzaj gramatyczny rzeczownika pozostaje niezmienny,
+nawet jeśli jego rodzajnik zmienia formę.
+
+Przykład:
+
+- der Mann – Nominativ
+- den Mann – Akkusativ
+- dem Mann – Dativ
+- des Mannes – Genitiv
+
+Mann pozostaje rzeczownikiem rodzaju męskiego.
+
+***
+
 **11. What is the primary advantage of a doubly linked list?**
 * Bidirectional traversal. 
 * You can move forward or backward through the list.
@@ -328,6 +597,31 @@ not shift elements.
 
 **20. What steps are involved in deleting a node from a singly linked list?**
 * Update the next pointer of the previous node to point to the node after the node being deleted.
+
+***
+
+## 11. Genus a zaimki osobowe
+
+Rodzaj gramatyczny określa również wybór zaimka
+odnoszącego się do rzeczownika.
+
+| Genus      | Artikel  | Personalpronomen  |
+|------------|----------|-------------------|
+| Maskulinum | der      | er                |
+| Femininum  | die      | sie               |
+| Neutrum    | das      | es                |
+| Plural     | die      | sie               |
+
+### Przykłady
+
+| Niemiecki                                  | Angielski                                | Polski                                 |
+|--------------------------------------------|------------------------------------------|----------------------------------------|
+| Der Tisch ist groß. Er ist neu.            | The table is big. It is new.             | Stół jest duży. Jest nowy.             |
+| Die Lampe ist schön. Sie ist teuer.        | The lamp is beautiful. It is expensive.  | Lampa jest piękna. Jest droga.         |
+| Das Auto ist schnell. Es ist modern.       | The car is fast. It is modern.           | Samochód jest szybki. Jest nowoczesny. |
+| Die Bücher sind interessant. Sie sind neu. | The books are interesting. They are new. | Książki są interesujące. Są nowe.      |
+
+***
 
 **21. What steps are involved in inserting a new node into a doubly linked list?**
 * Update the next pointer of the previous node to point to the new node.
@@ -366,6 +660,30 @@ have a reference to the node before the insertion/deletion point?**
 **30. What is the time complexity of inserting or deleting a node in the middle of a doubly linked list, given you already 
 have a reference to the node to be deleted?**
 * `O(1)` - constant time.
+
+***
+
+## 12. Genus a liczba mnoga
+
+W mianowniku wszystkie rzeczowniki w liczbie mnogiej
+posiadają rodzajnik określony **die**, niezależnie
+od rodzaju gramatycznego w liczbie pojedynczej.
+
+| Singular     | Plural       |
+|--------------|--------------|
+| der Mann     | die Männer   |
+| die Frau     | die Frauen   |
+| das Kind     | die Kinder   |
+| der Tisch    | die Tische   |
+| die Lampe    | die Lampen   |
+| das Fenster  | die Fenster  |
+| der Computer | die Computer |
+| das Buch     | die Bücher   |
+
+Plural nie jest czwartym rodzajem gramatycznym,
+lecz liczbą mnogą.
+
+***
 
 **31. What is a sentinel node (or dummy node) in a linked list?**
 * A node added before the head or after the tail of a linked list. 
@@ -436,6 +754,30 @@ or data structure can be applied in other scenarios as well.
 
 ***
 
+## 13. Najważniejsze końcówki – tabela zbiorcza
+
+| Maskulinum (der)  | Femininum (die)  | Neutrum (das)                |
+|-------------------|------------------|------------------------------|
+| -ling             | -ung             | -chen                        |
+| -ismus            | -heit            | -lein                        |
+| -ist              | -keit            | -ment                        |
+| -ant              | -schaft          | -um                          |
+| -ent              | -ion             | -ma                          |
+| -or               | -tät             | nominalizowany bezokolicznik |
+| -eur              | -ik              |                              |
+|                   | -ie              |                              |
+|                   | -ur              |                              |
+|                   | -anz             |                              |
+|                   | -enz             |                              |
+|                   | -ei              |                              |
+
+Jest to zestaw typowych wskazówek, a nie reguł
+obowiązujących bez wyjątków.
+
+***
+
+***
+
 ## 05 Sliding Windows.
 
 **1. What is the Sliding Window technique and why is it useful?**
@@ -476,6 +818,53 @@ or adjusting it (in a dynamic window).
 
 **10. When is a Dynamic Sliding Window most appropriate?**
 * When the problem requires finding the longest or shortest subcomponent that satisfies a given condition.
+
+***
+
+## 14. Jak skutecznie uczyć się rodzajników?
+
+### Metoda 1 – rzeczownik razem z rodzajnikiem
+
+Nie ucz się:
+
+- Tisch
+- Wohnung
+- Buch
+
+Ucz się:
+
+- der Tisch
+- die Wohnung
+- das Buch
+
+### Metoda 2 – rzeczownik razem z liczbą mnogą
+
+| Singular    | Plural        | Polski     |
+|-------------|---------------|------------|
+| der Tisch   | die Tische    | stół       |
+| die Wohnung | die Wohnungen | mieszkanie |
+| das Buch    | die Bücher    | książka    |
+| der Mann    | die Männer    | mężczyzna  |
+| das Kind    | die Kinder    | dziecko    |
+
+### Metoda 3 – oznaczanie kolorami
+
+- Niebieski – Maskulinum (der)
+- Czerwony – Femininum (die)
+- Zielony – Neutrum (das)
+
+Kolory są jedynie metodą pomocniczą w zapamiętywaniu.
+
+### Metoda 4 – nauka pełnych zdań
+
+- Der Tisch ist groß.
+- Die Wohnung ist schön.
+- Das Buch ist interessant.
+
+W ten sposób jednocześnie uczymy się słownictwa,
+rodzajników i konstrukcji gramatycznych.
+
+***
 
 **11. How does a dynamic sliding window typically expand and shrink when searching for the longest subcomponent?**
 * Expand: If the current window satisfies the condition, expand it (move right) to potentially find a longer valid window.
@@ -521,6 +910,75 @@ depends on the condition being checked.
 * However, if you need to store the window's contents in a hash map or other data structure, the space complexity could 
 be `O(k)` in the case of fixed window or `O(n)` in the worst case of dynamic window, where k is the size of the window 
 and n is the size of the input data.
+
+***
+
+## 15. Ćwiczenia
+
+Uzupełnij rzeczowniki odpowiednim rodzajnikiem
+określonym: der, die lub das.
+
+1. ___ Tisch
+2. ___ Wohnung
+3. ___ Mädchen
+4. ___ Freiheit
+5. ___ Sommer
+6. ___ Dokument
+7. ___ Information
+8. ___ Programmierer
+9. ___ Universität
+10. ___ Museum
+11. ___ Freundschaft
+12. ___ Frühling
+13. ___ Brötchen
+14. ___ Arbeitsplatz
+15. ___ Kaffeemaschine
+16. ___ Computerprogramm
+17. ___ Entwicklung
+18. ___ Gesundheit
+19. ___ Zentrum
+20. ___ Lernen
+
+### Odpowiedzi
+
+1. der Tisch
+2. die Wohnung
+3. das Mädchen
+4. die Freiheit
+5. der Sommer
+6. das Dokument
+7. die Information
+8. der Programmierer
+9. die Universität
+10. das Museum
+11. die Freundschaft
+12. der Frühling
+13. das Brötchen
+14. der Arbeitsplatz
+15. die Kaffeemaschine
+16. das Computerprogramm
+17. die Entwicklung
+18. die Gesundheit
+19. das Zentrum
+20. das Lernen
+
+## 16. Podsumowanie
+
+- Genus oznacza rodzaj gramatyczny rzeczownika.
+- W języku niemieckim występują trzy rodzaje:
+    - Maskulinum – der
+    - Femininum – die
+    - Neutrum – das
+- Rodzaj gramatyczny nie zawsze odpowiada płci biologicznej.
+- Rodzaj gramatyczny może różnić się od rodzaju polskiego.
+- Końcówki rzeczowników często pomagają określić ich rodzaj.
+- Zdrobnienia z przyrostkami -chen i -lein mają rodzaj nijaki.
+- Nominalizowane bezokoliczniki mają rodzaj nijaki.
+- Rodzaj rzeczownika złożonego określa jego ostatni człon.
+- Rodzaj wpływa na odmianę rodzajników, przymiotników oraz wybór zaimków.
+- Rzeczowników najlepiej uczyć się razem z rodzajnikiem i formą liczby mnogiej.
+
+***
 
 **21. Are there situations where the sliding window technique is NOT the most efficient approach?**
 * Yes. If the problem requires random access to elements far apart in the data structure, or if the problem inherently 

@@ -3961,6 +3961,27 @@ Odpowiedź: Der Verkäufer empfiehlt das Produkt.
 * Aggregation service: add nodes/threads. 
 * Database: horizontal scaling (e.g., Cassandra).
 
+***
+
+# 012: Unbestimmter Artikel – rodzajnik nieokreślony
+
+## 1. Zastosowanie
+
+Rodzajnik nieokreślony (Unbestimmter Artikel) stosujemy,
+gdy mówimy o osobie, przedmiocie lub zjawisku, które nie
+jest dokładnie określone lub znane rozmówcy.
+
+Odpowiada angielskim rodzajnikom **a / an**.
+
+| Rodzaj                | Niemiecki  | Angielski  | Polski    |
+|-----------------------|------------|------------|-----------|
+| Maskulinum (męski)    | ein Mann   | a man      | mężczyzna |
+| Femininum (żeński)    | eine Frau  | a woman    | kobieta   |
+| Neutrum (nijaki)      | ein Kind   | a child    | dziecko   |
+| Plural (liczba mnoga) | Kinder     | children   | dzieci    |
+
+***
+
 **21. What are some common causes of data duplication in an ad click aggregation system?**
 * Client-side resends, server outages during processing.
 
@@ -4003,6 +4024,21 @@ record offsets for data consumption, helping to prevent data duplication in case
 * ClickHouse and Druid are OLAP (Online Analytical Processing) databases optimized for fast query performance on large 
 datasets. 
 * They are mentioned as alternative solutions for ad click data aggregation and analysis.
+
+***
+
+## 2. Odmiana rodzajnika nieokreślonego
+
+| Kasus     | Maskulinum (der)  | Femininum (die)  | Neutrum (das)  |
+|-----------|-------------------|------------------|----------------|
+| Nominativ | ein               | eine             | ein            |
+| Akkusativ | einen             | eine             | ein            |
+| Dativ     | einem             | einer            | einem          |
+| Genitiv   | eines             | einer            | eines          |
+
+**Ważne:** rodzajnik nieokreślony nie występuje w liczbie mnogiej.
+
+***
 
 ***
 
@@ -4049,6 +4085,22 @@ datasets.
 **10. Why is reservationID important in the POST `/v1/reservations` API?**
 * Acts as an idempotency key to prevent double booking.
 
+***
+
+## 3. Nominativ – mianownik
+
+Pytania: **Wer? Was?** – Kto? Co?
+
+| Niemiecki                    | Angielski                       | Polski                 |
+|------------------------------|---------------------------------|------------------------|
+| Ein Mann wartet.             | A man is waiting.               | Mężczyzna czeka.       |
+| Eine Frau arbeitet.          | A woman is working.             | Kobieta pracuje.       |
+| Ein Kind spielt.             | A child is playing.             | Dziecko się bawi.      |
+| Ein Hund schläft.            | A dog is sleeping.              | Pies śpi.              |
+| Eine Katze sitzt am Fenster. | A cat is sitting by the window. | Kot siedzi przy oknie. |
+
+***
+
 **11. What are the common data access patterns for this system?**
 * View hotel info, find available rooms (date range), record reservation, lookup reservation history.
 
@@ -4078,6 +4130,26 @@ datasets.
 
 **20. How does the reservation API change with room types?**
 * roomID is replaced by roomTypeID and roomCount in the request parameters.
+
+***
+
+## 4. Akkusativ – biernik
+
+Pytania: **Wen? Was?** – Kogo? Co?
+
+W bierniku zmienia się wyłącznie forma rodzajnika męskiego:
+
+**ein → einen**
+
+| Niemiecki                 | Angielski               | Polski                     |
+|---------------------------|-------------------------|----------------------------|
+| Ich sehe einen Mann.      | I see a man.            | Widzę mężczyznę.           |
+| Ich kaufe eine Tasche.    | I buy a bag.            | Kupuję torbę.              |
+| Ich lese ein Buch.        | I read a book.          | Czytam książkę.            |
+| Er hat einen Hund.        | He has a dog.           | On ma psa.                 |
+| Sie braucht eine Wohnung. | She needs an apartment. | Ona potrzebuje mieszkania. |
+
+***
 
 **21. What are the key tables in the improved database schema?**
 * room, room_type_rate, reservation, room_type_inventory.
@@ -4109,6 +4181,22 @@ datasets.
 
 **30. How does optimistic locking work?**
 * Add a "version" column. Update increments version. Transaction fails if version doesn't match.
+
+***
+
+## 5. Dativ – celownik
+
+Pytanie: **Wem?** – Komu?
+
+| Niemiecki                     | Angielski                | Polski                  |
+|-------------------------------|--------------------------|-------------------------|
+| Ich helfe einem Mann.         | I help a man.            | Pomagam mężczyźnie.     |
+| Ich danke einer Frau.         | I thank a woman.         | Dziękuję kobiecie.      |
+| Ich gebe einem Kind ein Buch. | I give a child a book.   | Daję dziecku książkę.   |
+| Ich fahre mit einem Bus.      | I travel by bus.         | Jadę autobusem.         |
+| Wir wohnen in einer Wohnung.  | We live in an apartment. | Mieszkamy w mieszkaniu. |
+
+***
 
 **31. Besides sharding, what other techniques can improve database scalability?**
 * Read replicas (offload read traffic), connection pooling (reduce connection overhead), and caching.
@@ -4155,6 +4243,25 @@ datasets.
   * Authentication and authorization.
   * Rate limiting.
   * Benefits: Simplifies client requests, improves security, and manages traffic.
+
+***
+
+## 6. Genitiv – dopełniacz
+
+Pytanie: **Wessen?** – Czyj? Kogo? Czego?
+
+| Niemiecki                   | Angielski            | Polski              |
+|-----------------------------|----------------------|---------------------|
+| Das Auto eines Mannes.      | A man's car.         | Samochód mężczyzny. |
+| Die Tasche einer Frau.      | A woman's bag.       | Torba kobiety.      |
+| Das Zimmer eines Kindes.    | A child's room.      | Pokój dziecka.      |
+| Die Meinung eines Experten. | An expert's opinion. | Opinia eksperta.    |
+| Die Tür einer Wohnung.      | An apartment's door. | Drzwi mieszkania.   |
+
+W rodzaju męskim i nijakim rzeczownik w dopełniaczu
+zazwyczaj otrzymuje końcówkę **-s** lub **-es**.
+
+***
 
 **41. gRPC.**
 * Purpose: High-performance Remote Procedure Call (RPC) framework for inter-service communication.
@@ -4228,6 +4335,24 @@ Flexibility/Extensibility (new features, custom protocols).
 * A common directory structure for storing email messages on a traditional mail server. 
 * Each email is stored as a separate file.
 
+***
+
+## 7. Rodzajnik określony a nieokreślony
+
+Rodzajnika nieokreślonego używamy często podczas
+pierwszego wspomnienia o danej rzeczy.
+
+Przy kolejnym wspomnieniu stosujemy rodzajnik określony.
+
+| Niemiecki            | Angielski       | Polski                  |
+|----------------------|-----------------|-------------------------|
+| Ich sehe einen Hund. | I see a dog.    | Widzę psa.              |
+| Der Hund ist groß.   | The dog is big. | Ten pies jest duży.     |
+| Ich kaufe ein Auto.  | I buy a car.    | Kupuję samochód.        |
+| Das Auto ist neu.    | The car is new. | Ten samochód jest nowy. |
+
+***
+
 **11. Give examples of common webmail APIs.**
 * POST `/v1/messages` (send).
 * GET `/v1/folders` (get folders).
@@ -4268,6 +4393,32 @@ email authentication (SPF, DKIM, DMARC).
 **20. What are the two main options for implementing email search?**
 * Elasticsearch or a custom search solution. 
 * Consider scalability, system complexity, data consistency, and development effort when choosing.
+
+***
+
+## 8. Liczba mnoga – Plural
+
+W liczbie mnogiej pomijamy rodzajnik nieokreślony.
+
+| Liczba pojedyncza  | Liczba mnoga |
+|--------------------|--------------|
+| ein Hund           | Hunde        |
+| eine Katze         | Katzen       |
+| ein Buch           | Bücher       |
+| ein Haus           | Häuser       |
+| eine Wohnung       | Wohnungen    |
+| ein Kind           | Kinder       |
+
+### Przykłady
+
+| Niemiecki             | Angielski          | Polski             |
+|-----------------------|--------------------|--------------------|
+| Ich habe ein Buch.    | I have a book.     | Mam książkę.       |
+| Ich habe Bücher.      | I have books.      | Mam książki.       |
+| Sie kauft eine Blume. | She buys a flower. | Ona kupuje kwiat.  |
+| Sie kauft Blumen.     | She buys flowers.  | Ona kupuje kwiaty. |
+
+***
 
 **21. Why are message queues important in a distributed email service?**
 * Decouple components (e.g., web servers and SMTP workers), enable asynchronous processing, 
@@ -4319,6 +4470,32 @@ an email to a specific domain.
 * A standard that allows attachments and non-text content to be sent via email.
 * Role in Email System: Enables the inclusion of attachments like images, videos, and documents in emails.
 
+***
+
+## 9. Przeczenie – kein / keine
+
+Do zaprzeczania rzeczownikom z rodzajnikiem
+nieokreślonym lub bez rodzajnika używamy **kein**.
+
+| Kasus     | Maskulinum  | Femininum  | Neutrum  | Plural  |
+|-----------|-------------|------------|----------|---------|
+| Nominativ | kein        | keine      | kein     | keine   |
+| Akkusativ | keinen      | keine      | kein     | keine   |
+| Dativ     | keinem      | keiner     | keinem   | keinen  |
+| Genitiv   | keines      | keiner     | keines   | keiner  |
+
+### Przykłady
+
+| Niemiecki               | Angielski                      | Polski                 |
+|-------------------------|--------------------------------|------------------------|
+| Ich habe kein Auto.     | I don't have a car.            | Nie mam samochodu.     |
+| Er hat keinen Hund.     | He doesn't have a dog.         | On nie ma psa.         |
+| Sie hat keine Wohnung.  | She doesn't have an apartment. | Ona nie ma mieszkania. |
+| Wir haben keine Kinder. | We don't have children.        | Nie mamy dzieci.       |
+| Das ist kein Problem.   | That's not a problem.          | To nie jest problem.   |
+
+***
+
 **31. HTTP/HTTPS (Hypertext Transfer Protocol Secure).**
 * The foundation of data communication on the web. 
 * HTTPS is the secure version of HTTP, providing encrypted communication.
@@ -4366,6 +4543,27 @@ and/or DKIM, and tells receivers what to do if neither of those authentication m
 
 ***
 
+## 10. Kiedy pomijamy rodzajnik?
+
+Rodzajnik często pomijamy przy:
+
+- nazwach zawodów po czasownikach sein i werden,
+- nazwach narodowości pełniących funkcję orzecznika,
+- nieokreślonych substancjach,
+- rzeczownikach niepoliczalnych.
+
+| Niemiecki              | Angielski          | Polski                  |
+|------------------------|--------------------|-------------------------|
+| Ich bin Programmierer. | I am a programmer. | Jestem programistą.     |
+| Sie ist Ärztin.        | She is a doctor.   | Ona jest lekarką.       |
+| Er ist Pole.           | He is Polish.      | On jest Polakiem.       |
+| Ich trinke Wasser.     | I drink water.     | Piję wodę.              |
+| Wir brauchen Geld.     | We need money.     | Potrzebujemy pieniędzy. |
+
+***
+
+***
+
 ## 25 - S3-like Object Storage.
 
 **1. What are the three main categories of storage systems?**
@@ -4405,6 +4603,51 @@ and/or DKIM, and tells receivers what to do if neither of those authentication m
 **10. What level of service availability should the system have?**
 * Service availability is 4 nines (99.99%).
 
+***
+
+## 11. Ćwiczenia
+
+Uzupełnij zdania odpowiednią formą rodzajnika
+nieokreślonego.
+
+1. Das ist ___ Hund.
+2. Ich kaufe ___ Auto.
+3. Sie liest ___ Zeitung.
+4. Er sieht ___ Mann.
+5. Wir helfen ___ Kind.
+6. Ich spreche mit ___ Frau.
+7. Sie fährt mit ___ Fahrrad.
+8. Er braucht ___ Computer.
+9. Das ist das Haus ___ Lehrers.
+10. Ich wohne in ___ kleinen Wohnung.
+
+### Odpowiedzi
+
+1. ein
+2. ein
+3. eine
+4. einen
+5. einem
+6. einer
+7. einem
+8. einen
+9. eines
+10. einer
+
+## 12. Podsumowanie
+
+- **ein** – rodzaj męski i nijaki w mianowniku,
+  również rodzaj nijaki w bierniku.
+- **eine** – rodzaj żeński w mianowniku i bierniku.
+- **einen** – rodzaj męski w bierniku.
+- **einem** – rodzaj męski i nijaki w celowniku.
+- **einer** – rodzaj żeński w celowniku i dopełniaczu.
+- **eines** – rodzaj męski i nijaki w dopełniaczu.
+- Rodzajnik nieokreślony nie występuje w liczbie mnogiej.
+- **kein** służy do tworzenia przeczenia.
+
+***
+
 **11. Name the main components in the high-level design of the object storage system.**
 * Load Balancer, API Service, IAM, Data Store, Metadata Store.
 
@@ -4435,6 +4678,28 @@ and/or DKIM, and tells receivers what to do if neither of those authentication m
 
 **20. What is the purpose of garbage collection in object storage?**
 * Reclaiming storage space from deleted objects, orphaned data, and corrupted data.
+
+***
+
+# 013: Nullartikel – brak rodzajnika
+
+## 1. Zastosowanie
+
+Nullartikel oznacza brak rodzajnika przed rzeczownikiem.
+
+W języku niemieckim istnieją sytuacje, w których nie używamy
+ani rodzajnika określonego (der, die, das), ani rodzajnika
+nieokreślonego (ein, eine).
+
+| Rodzaj rodzajnika    | Przykład   | Polski         |
+|----------------------|------------|----------------|
+| Bestimmter Artikel   | das Wasser | określona woda |
+| Unbestimmter Artikel | ein Glas   | szklanka       |
+| Nullartikel          | Wasser     | woda           |
+
+Nullartikel nie posiada własnej formy i nie podlega odmianie.
+
+***
 
 **21. What are the consistency trade-offs in the Data Store?**
 * Strong consistency (wait for all replicas) = high latency. 
@@ -4486,6 +4751,45 @@ and/or DKIM, and tells receivers what to do if neither of those authentication m
 * Has a globally unique name.
 * Must create a bucket before uploading data to object storage.
 
+***
+
+## 2. Rzeczowniki niepoliczalne – Unzählbare Nomen
+
+Nie używamy rodzajnika, gdy mówimy o nieokreślonej ilości
+substancji, materiałów lub produktów.
+
+| Niemiecki  | Angielski  | Polski    |
+|------------|------------|-----------|
+| Wasser     | water      | woda      |
+| Milch      | milk       | mleko     |
+| Zucker     | sugar      | cukier    |
+| Salz       | salt       | sól       |
+| Mehl       | flour      | mąka      |
+| Geld       | money      | pieniądze |
+| Gold       | gold       | złoto     |
+| Holz       | wood       | drewno    |
+| Reis       | rice       | ryż       |
+| Kaffee     | coffee     | kawa      |
+
+### Przykłady
+
+| Niemiecki                   | Angielski                  | Polski                       |
+|-----------------------------|----------------------------|------------------------------|
+| Ich trinke Wasser.          | I drink water.             | Piję wodę.                   |
+| Sie kauft Milch.            | She buys milk.             | Ona kupuje mleko.            |
+| Wir brauchen Geld.          | We need money.             | Potrzebujemy pieniędzy.      |
+| Er isst Reis.               | He eats rice.              | On je ryż.                   |
+| Der Tisch besteht aus Holz. | The table is made of wood. | Stół jest wykonany z drewna. |
+
+Jeżeli mówimy o konkretnej substancji lub określonej ilości,
+możemy użyć rodzajnika.
+
+- Ich trinke Wasser. – Piję wodę.
+- Das Wasser ist kalt. – Ta woda jest zimna.
+- Ich trinke ein Glas Wasser. – Piję szklankę wody.
+
+***
+
 **31. Object.**
 * Fundamental unit of storage in object storage.
 * Contains data (payload) and metadata.
@@ -4533,6 +4837,35 @@ access speeds.
 **40. TIMEUUID.**
 * A version 1 UUID whose timestamp is determined from the current system time.
 * Used for the object_version column in the object table when versioning is enabled.
+
+***
+
+## 3. Liczba mnoga – Plural
+
+Rodzajnik nieokreślony nie występuje w liczbie mnogiej.
+Jeżeli mówimy o nieokreślonych osobach lub przedmiotach,
+stosujemy Nullartikel.
+
+| Singular   | Plural  |
+|------------|---------|
+| ein Buch   | Bücher  |
+| ein Hund   | Hunde   |
+| eine Katze | Katzen  |
+| ein Kind   | Kinder  |
+| ein Auto   | Autos   |
+| eine Frage | Fragen  |
+
+### Przykłady
+
+| Niemiecki                  | Angielski                           | Polski                        |
+|----------------------------|-------------------------------------|-------------------------------|
+| Ich lese Bücher.           | I read books.                       | Czytam książki.               |
+| Kinder spielen im Garten.  | Children are playing in the garden. | Dzieci bawią się w ogrodzie.  |
+| Wir kaufen Äpfel.          | We buy apples.                      | Kupujemy jabłka.              |
+| Sie hat Freunde in Berlin. | She has friends in Berlin.          | Ona ma przyjaciół w Berlinie. |
+| Ich habe Fragen.           | I have questions.                   | Mam pytania.                  |
+
+***
 
 **41. Multipart Upload.**
 * A process for uploading large objects in smaller parts.
@@ -4596,6 +4929,32 @@ access speeds.
 * A data structure that stores members with associated scores, sorted by score.
 * Efficient for ranking, retrieving top N members, and updating scores in real-time.
 
+***
+
+## 4. Zawody – Berufe
+
+Przy określaniu zawodu po czasownikach **sein**, **werden**
+oraz w konstrukcji **arbeiten als** zazwyczaj nie używamy
+rodzajnika.
+
+| Niemiecki                     | Angielski                                  | Polski                          |
+|-------------------------------|--------------------------------------------|---------------------------------|
+| Ich bin Programmierer.        | I am a programmer.                         | Jestem programistą.             |
+| Er ist Lehrer.                | He is a teacher.                           | On jest nauczycielem.           |
+| Sie ist Ärztin.               | She is a doctor.                           | Ona jest lekarką.               |
+| Mein Bruder wird Ingenieur.   | My brother is going to become an engineer. | Mój brat zostanie inżynierem.   |
+| Sie arbeitet als Verkäuferin. | She works as a sales assistant.            | Ona pracuje jako sprzedawczyni. |
+
+Jeżeli zawód jest dodatkowo opisywany, często stosujemy
+rodzajnik nieokreślony.
+
+- Er ist Lehrer. – On jest nauczycielem.
+- Er ist ein guter Lehrer. – On jest dobrym nauczycielem.
+- Sie ist Ärztin. – Ona jest lekarką.
+- Sie ist eine erfahrene Ärztin. – Ona jest doświadczoną lekarką.
+
+***
+
 **11. Explain the purpose of the `ZADD` and `ZINCRBY` Redis commands in the context of a leaderboard.**
 * `ZADD`: Adds a new member with a score to the sorted set, or updates the score if the member already exists.
 * `ZINCRBY`: Increments the score of a member in the sorted set.
@@ -4641,6 +5000,23 @@ access speeds.
 * Prevents hot partitions by distributing writes across multiple partitions.
 * Append a partition number (e.g., user_id % number_of_partitions) to the partition key.
 * Requires querying all partitions and merging results for reads.
+
+***
+
+## 5. Narodowości – Nationalitäten
+
+Przy określaniu narodowości po czasowniku **sein**
+zazwyczaj pomijamy rodzajnik.
+
+| Niemiecki          | Angielski      | Polski              |
+|--------------------|----------------|---------------------|
+| Ich bin Pole.      | I am Polish.   | Jestem Polakiem.    |
+| Sie ist Polin.     | She is Polish. | Ona jest Polką.     |
+| Er ist Deutscher.  | He is German.  | On jest Niemcem.    |
+| Sie ist Französin. | She is French. | Ona jest Francuzką. |
+| Er ist Italiener.  | He is Italian. | On jest Włochem.    |
+
+***
 
 **21. Relational Databases (e.g., MySQL).**
 * Uses tables with rows and columns.
@@ -4733,6 +5109,22 @@ access speeds.
 **10. PSP Role.**
 * Moves money between accounts (e.g., buyer's credit card to e-commerce platform).
 
+***
+
+## 6. Języki – Sprachen
+
+Przy nazwach języków zazwyczaj nie stosujemy rodzajnika.
+
+| Niemiecki              | Angielski              | Polski                    |
+|------------------------|------------------------|---------------------------|
+| Ich spreche Deutsch.   | I speak German.        | Mówię po niemiecku.       |
+| Ich lerne Englisch.    | I am learning English. | Uczę się angielskiego.    |
+| Sie spricht Polnisch.  | She speaks Polish.     | Ona mówi po polsku.       |
+| Er lernt Französisch.  | He is learning French. | On uczy się francuskiego. |
+| Wir sprechen Spanisch. | We speak Spanish.      | Mówimy po hiszpańsku.     |
+
+***
+
 **11. Ledger.**
 * Financial record of transactions (debits/credits). Crucial for analysis.
 
@@ -4768,6 +5160,43 @@ wallet_updated.
 **20. Reconciliation - Settlement Files.**
 * PSPs/Banks send daily settlement files with balances and transactions.
 
+***
+
+## 7. Nazwy własne – Eigennamen
+
+Imiona, nazwiska oraz większość nazw miast, państw
+i kontynentów występują bez rodzajnika.
+
+| Niemiecki                    | Angielski                | Polski                     |
+|------------------------------|--------------------------|----------------------------|
+| Anna wohnt in Berlin.        | Anna lives in Berlin.    | Anna mieszka w Berlinie.   |
+| Peter arbeitet in München.   | Peter works in Munich.   | Peter pracuje w Monachium. |
+| Ich komme aus Polen.         | I come from Poland.      | Pochodzę z Polski.         |
+| Wir fahren nach Deutschland. | We are going to Germany. | Jedziemy do Niemiec.       |
+| Frankreich liegt in Europa.  | France is in Europe.     | Francja leży w Europie.    |
+
+### Wyjątki
+
+Niektóre nazwy państw występują z rodzajnikiem.
+
+| Niemiecki       | Angielski       | Polski            |
+|-----------------|-----------------|-------------------|
+| die Schweiz     | Switzerland     | Szwajcaria        |
+| die Türkei      | Turkey          | Turcja            |
+| die Ukraine     | Ukraine         | Ukraina           |
+| die Niederlande | the Netherlands | Holandia          |
+| die USA         | the USA         | Stany Zjednoczone |
+| der Irak        | Iraq            | Irak              |
+
+Przykłady:
+
+- Ich fahre nach Deutschland.
+- Ich fahre in die Schweiz.
+- Ich komme aus Polen.
+- Ich komme aus der Türkei.
+
+***
+
 **21. Handling Payment Processing Delays.**
 * PSP may require human review or extra authentication (3D Secure). 
 * Use webhooks or polling for status updates.
@@ -4801,6 +5230,41 @@ wallet_updated.
 
 **30. Payment Security.**
 * HTTPS, encryption, SSL, rate limiting, tokenization, PCI DSS, fraud detection (AVS, CVV, etc.).
+
+***
+
+## 8. Pojęcia abstrakcyjne – Abstrakte Nomen
+
+Rodzajnik często pomijamy przy ogólnych pojęciach,
+uczuciach, stanach i wartościach.
+
+| Niemiecki     | Angielski      | Polski           |
+|---------------|----------------|------------------|
+| Liebe         | love           | miłość           |
+| Glück         | happiness      | szczęście        |
+| Freiheit      | freedom        | wolność          |
+| Geduld        | patience       | cierpliwość      |
+| Hoffnung      | hope           | nadzieja         |
+| Angst         | fear           | strach           |
+| Zeit          | time           | czas             |
+| Verantwortung | responsibility | odpowiedzialność |
+
+### Przykłady
+
+| Niemiecki                   | Angielski                | Polski                      |
+|-----------------------------|--------------------------|-----------------------------|
+| Liebe ist wichtig.          | Love is important.       | Miłość jest ważna.          |
+| Ich brauche Zeit.           | I need time.             | Potrzebuję czasu.           |
+| Du brauchst Geduld.         | You need patience.       | Potrzebujesz cierpliwości.  |
+| Wir haben Hoffnung.         | We have hope.            | Mamy nadzieję.              |
+| Er übernimmt Verantwortung. | He takes responsibility. | On bierze odpowiedzialność. |
+
+Użycie rodzajnika zależy również od kontekstu.
+
+- Ich brauche Zeit. – Potrzebuję czasu.
+- Die Zeit vergeht schnell. – Czas szybko mija.
+
+***
 
 **31. Card Schemes.**
 * Organizations that process credit card transactions (Visa, MasterCard, Amex, Discover). 
@@ -4836,6 +5300,24 @@ wallet_updated.
 
 **40. Currency Exchange.**
 * Important consideration for international payment systems.
+
+***
+
+## 9. Sport i przedmioty szkolne
+
+Przy nazwach dyscyplin sportowych i przedmiotów szkolnych
+często nie używamy rodzajnika.
+
+| Niemiecki               | Angielski                    | Polski                   |
+|-------------------------|------------------------------|--------------------------|
+| Ich spiele Fußball.     | I play football.             | Gram w piłkę nożną.      |
+| Sie spielt Tennis.      | She plays tennis.            | Ona gra w tenisa.        |
+| Wir spielen Basketball. | We play basketball.          | Gramy w koszykówkę.      |
+| Er studiert Informatik. | He studies computer science. | On studiuje informatykę. |
+| Ich lerne Mathematik.   | I study mathematics.         | Uczę się matematyki.     |
+| Sie studiert Medizin.   | She studies medicine.        | Ona studiuje medycynę.   |
+
+***
 
 **41. What is a PSP?**
 * A third-party that moves money from account A to account B. 
@@ -4881,6 +5363,33 @@ wallet_updated.
 **50. What is Idempotency and why is it important?**
 * The property of an operation that can be applied multiple times without changing the result beyond the initial application. 
 * Crucial for preventing double charges. Achieved using idempotency keys.
+
+***
+
+## 10. Stałe wyrażenia – Feste Wendungen
+
+Wiele niemieckich wyrażeń posiada ustaloną formę
+bez rodzajnika.
+
+| Niemiecki     | Angielski          | Polski           |
+|---------------|--------------------|------------------|
+| zu Hause      | at home            | w domu           |
+| nach Hause    | home               | do domu          |
+| zu Fuß        | on foot            | pieszo           |
+| mit Absicht   | on purpose         | celowo           |
+| ohne Zweifel  | without doubt      | bez wątpienia    |
+| ohne Probleme | without problems   | bez problemów    |
+| in Ruhe       | in peace           | w spokoju        |
+| Hunger haben  | to be hungry       | być głodnym      |
+| Durst haben   | to be thirsty      | być spragnionym  |
+| Angst haben   | to be afraid       | bać się          |
+| Zeit haben    | to have time       | mieć czas        |
+| Spaß haben    | to have fun        | dobrze się bawić |
+| Recht haben   | to be right        | mieć rację       |
+| Urlaub machen | to go on vacation  | spędzać urlop    |
+| Musik hören   | to listen to music | słuchać muzyki   |
+
+***
 
 **51. What is an Idempotency Key?**
 * A unique value generated by the client for each request, used to ensure idempotency. 
@@ -4929,6 +5438,35 @@ wallet_updated.
 **10. Zookeeper.**
 * Used to store sharding information for Redis nodes in the in-memory solution.
 
+***
+
+## 11. Odmiana przymiotników po Nullartikel
+
+Jeżeli przed rzeczownikiem nie występuje rodzajnik,
+przymiotnik przyjmuje zazwyczaj końcówki odmiany mocnej
+(starke Deklination).
+
+| Kasus     | Maskulinum  | Femininum  | Neutrum  | Plural  |
+|-----------|-------------|------------|----------|---------|
+| Nominativ | -er         | -e         | -es      | -e      |
+| Akkusativ | -en         | -e         | -es      | -e      |
+| Dativ     | -em         | -er        | -em      | -en     |
+| Genitiv   | -en         | -er        | -en      | -er     |
+
+### Przykłady
+
+| Niemiecki          | Angielski         | Polski             |
+|--------------------|-------------------|--------------------|
+| guter Kaffee       | good coffee       | dobra kawa         |
+| frische Milch      | fresh milk        | świeże mleko       |
+| kaltes Wasser      | cold water        | zimna woda         |
+| frisches Brot      | fresh bread       | świeży chleb       |
+| schöne Blumen      | beautiful flowers | piękne kwiaty      |
+| mit kaltem Wasser  | with cold water   | z zimną wodą       |
+| mit frischer Milch | with fresh milk   | ze świeżym mlekiem |
+
+***
+
 **11. Wallet Service.**
 * A stateless service that receives, validates, and executes transfer commands.
 
@@ -4961,6 +5499,24 @@ wallet_updated.
 **20. Event Sourcing.**
 * A design pattern where all state changes are recorded as a sequence of events.
 
+***
+
+## 12. Przeczenie Nullartikel
+
+Rzeczowniki występujące bez rodzajnika zazwyczaj
+zaprzeczamy za pomocą **kein / keine**.
+
+| Zdanie twierdzące  | Zdanie przeczące          |
+|--------------------|---------------------------|
+| Ich habe Zeit.     | Ich habe keine Zeit.      |
+| Ich habe Geld.     | Ich habe kein Geld.       |
+| Ich trinke Kaffee. | Ich trinke keinen Kaffee. |
+| Ich habe Fragen.   | Ich habe keine Fragen.    |
+| Er hat Hunger.     | Er hat keinen Hunger.     |
+| Ich bin Lehrer.    | Ich bin kein Lehrer.      |
+
+***
+
 **21. Command vs. Event.**
 * A command is a request to perform an action, while an event is a record of a state change that has occurred.
 
@@ -4992,6 +5548,25 @@ wallet_updated.
 **30. Redis.**
 * An in-memory data structure store, often used as a cache or message broker.
 * Role: Initial design used Redis for fast account balance storage, but it lacked durability and transactional guarantees.
+
+***
+
+## 13. Porównanie trzech rodzajników
+
+| Bestimmter Artikel  | Unbestimmter Artikel  | Nullartikel  |
+|---------------------|-----------------------|--------------|
+| der Kaffee          | ein Kaffee            | Kaffee       |
+| die Milch           | eine Milch            | Milch        |
+| das Wasser          | ein Wasser            | Wasser       |
+| die Bücher          | —                     | Bücher       |
+| die Kinder          | —                     | Kinder       |
+| die Blumen          | —                     | Blumen       |
+
+Formy takie jak **ein Kaffee**, **eine Milch** lub
+**ein Wasser** mogą oznaczać jedną porcję napoju,
+np. podczas składania zamówienia.
+
+***
 
 **31. Zookeeper.**
 * A centralized service for maintaining configuration information, naming, providing distributed synchronization, 
@@ -5040,6 +5615,72 @@ and compensating transactions are used for rollback.
 * Embedded file-based databases. 
 * SQLite is a relational database, while RocksDB is a key-value store.
 * Role: Used for local state storage, with RocksDB's LSM tree structure optimizing write performance.
+
+***
+
+## 14. Ćwiczenia
+
+Uzupełnij zdania odpowiednim rodzajnikiem.
+Jeżeli rodzajnik nie jest potrzebny, wpisz X.
+
+1. Ich trinke ___ Wasser.
+2. Er ist ___ Programmierer.
+3. Wir fahren nach ___ Deutschland.
+4. Sie spielt ___ Tennis.
+5. Ich kaufe ___ Bücher.
+6. Er ist ___ guter Lehrer.
+7. Wir fahren in ___ Schweiz.
+8. Sie spricht ___ Englisch.
+9. Ich habe ___ Hunger.
+10. Er studiert ___ Informatik.
+11. Ich brauche ___ Geld.
+12. ___ Wasser in diesem Glas ist kalt.
+13. Wir gehen zu ___ Fuß.
+14. Sie ist ___ Ärztin.
+15. Ich habe ___ Frage.
+
+### Odpowiedzi
+
+1. X
+2. X
+3. X
+4. X
+5. X
+6. ein
+7. die
+8. X
+9. X
+10. X
+11. X
+12. Das
+13. X
+14. X
+15. eine
+
+## 15. Podsumowanie
+
+Nullartikel stosujemy najczęściej przy:
+
+- rzeczownikach niepoliczalnych,
+- nieokreślonej liczbie mnogiej,
+- nazwach zawodów,
+- określeniach narodowości,
+- nazwach języków,
+- nazwach własnych,
+- większości nazw miast, państw i kontynentów,
+- ogólnych pojęciach abstrakcyjnych,
+- nazwach dyscyplin sportowych,
+- przedmiotach szkolnych,
+- stałych wyrażeniach.
+
+Najważniejsze zasady:
+
+- Nullartikel oznacza brak rodzajnika.
+- Użycie rodzajnika zależy od kontekstu.
+- Przymiotniki bez rodzajnika wymagają zazwyczaj odmiany mocnej.
+- Rzeczowniki bez rodzajnika najczęściej zaprzeczamy za pomocą kein.
+
+***
 
 **41. Apache Hadoop (HDFS).**
 * A distributed file system designed to store and process large datasets.
@@ -5092,6 +5733,42 @@ updates to clients.
 **10. What are the main responsibilities of the Client Gateway?**
 * Input validation, rate limiting, authentication, and normalization of orders.
 
+***
+
+# 014: Genus der Nomen – rodzaj gramatyczny
+
+## 1. Wprowadzenie
+
+W języku niemieckim każdy rzeczownik (Nomen / Substantiv)
+posiada rodzaj gramatyczny (Genus).
+
+Wyróżniamy trzy rodzaje gramatyczne:
+
+| Genus      | Rodzaj  | Rodzajnik określony  | Rodzajnik nieokreślony  |
+|------------|---------|----------------------|-------------------------|
+| Maskulinum | męski   | der                  | ein                     |
+| Femininum  | żeński  | die                  | eine                    |
+| Neutrum    | nijaki  | das                  | ein                     |
+
+### Przykłady
+
+| Niemiecki   | Angielski  | Polski    |
+|-------------|------------|-----------|
+| der Mann    | man        | mężczyzna |
+| die Frau    | woman      | kobieta   |
+| das Kind    | child      | dziecko   |
+| der Tisch   | table      | stół      |
+| die Lampe   | lamp       | lampa     |
+| das Fenster | window     | okno      |
+
+Rodzaj gramatyczny nie zawsze odpowiada rodzajowi
+rzeczownika w języku polskim.
+
+Dlatego rzeczowników niemieckich najlepiej uczyć się
+zawsze razem z rodzajnikiem.
+
+***
+
 **11. What are the key functions of the Order Manager?**
 * Risk checks, wallet verification (sufficient funds), and order state management.
 
@@ -5122,6 +5799,81 @@ updates to clients.
 
 **20. How do exchanges achieve high availability?**
 * Redundant instances (hot-warm), fast failover mechanisms, and data replication (e.g., using Raft).
+
+***
+
+## 2. Maskulinum – rodzaj męski
+
+Rodzajnik: **der**
+
+### 2.1. Mężczyźni i męskie nazwy zawodów
+
+| Niemiecki         | Angielski  | Polski      |
+|-------------------|------------|-------------|
+| der Mann          | man        | mężczyzna   |
+| der Vater         | father     | ojciec      |
+| der Bruder        | brother    | brat        |
+| der Sohn          | son        | syn         |
+| der Lehrer        | teacher    | nauczyciel  |
+| der Arzt          | doctor     | lekarz      |
+| der Ingenieur     | engineer   | inżynier    |
+| der Programmierer | programmer | programista |
+
+### 2.2. Dni tygodnia, miesiące i pory roku
+
+| Niemiecki    | Angielski  | Polski       |
+|--------------|------------|--------------|
+| der Montag   | Monday     | poniedziałek |
+| der Freitag  | Friday     | piątek       |
+| der Januar   | January    | styczeń      |
+| der Dezember | December   | grudzień     |
+| der Frühling | spring     | wiosna       |
+| der Sommer   | summer     | lato         |
+| der Herbst   | autumn     | jesień       |
+| der Winter   | winter     | zima         |
+
+### 2.3. Kierunki świata
+
+| Niemiecki  | Angielski  | Polski   |
+|------------|------------|----------|
+| der Norden | north      | północ   |
+| der Süden  | south      | południe |
+| der Osten  | east       | wschód   |
+| der Westen | west       | zachód   |
+
+### 2.4. Zjawiska pogodowe
+
+Wiele nazw zjawisk pogodowych ma rodzaj męski.
+
+| Niemiecki  | Angielski  | Polski          |
+|------------|------------|-----------------|
+| der Regen  | rain       | deszcz          |
+| der Schnee | snow       | śnieg           |
+| der Wind   | wind       | wiatr           |
+| der Sturm  | storm      | burza / wichura |
+| der Nebel  | fog        | mgła            |
+| der Hagel  | hail       | grad            |
+| der Donner | thunder    | grzmot          |
+| der Frost  | frost      | mróz            |
+
+Wyjątki: die Sonne, die Wolke, das Gewitter.
+
+### 2.5. Typowe końcówki rodzaju męskiego
+
+| Końcówka  | Przykłady                       |
+|-----------|---------------------------------|
+| -ling     | der Frühling, der Lehrling      |
+| -ismus    | der Kapitalismus, der Tourismus |
+| -ist      | der Polizist, der Journalist    |
+| -ant      | der Praktikant, der Lieferant   |
+| -ent      | der Student, der Präsident      |
+| -or       | der Motor, der Autor            |
+| -eur      | der Ingenieur, der Friseur      |
+
+Końcówki stanowią wskazówkę, ale nie zawsze pozwalają
+jednoznacznie określić rodzaj rzeczownika.
+
+***
 
 **21. What are the two types of determinism important in exchange design?**
 * Functional determinism (replaying events in the same order yields the same results) and Latency determinism 
@@ -5171,6 +5923,86 @@ and lock contention.
 * Ensures that if the primary instance goes down, one of the backup instances can take over and continue operations 
 without data loss.
 * Important for fault tolerance and high availability.
+
+***
+
+## 3. Femininum – rodzaj żeński
+
+Rodzajnik: **die**
+
+### 3.1. Kobiety i żeńskie nazwy zawodów
+
+| Niemiecki           | Angielski  | Polski       |
+|---------------------|------------|--------------|
+| die Frau            | woman      | kobieta      |
+| die Mutter          | mother     | matka        |
+| die Schwester       | sister     | siostra      |
+| die Tochter         | daughter   | córka        |
+| die Lehrerin        | teacher    | nauczycielka |
+| die Ärztin          | doctor     | lekarka      |
+| die Ingenieurin     | engineer   | inżynierka   |
+| die Programmiererin | programmer | programistka |
+
+### 3.2. Typowe końcówki rodzaju żeńskiego
+
+| Końcówka  | Niemiecki         | Polski        |
+|-----------|-------------------|---------------|
+| -ung      | die Wohnung       | mieszkanie    |
+| -ung      | die Entwicklung   | rozwój        |
+| -heit     | die Freiheit      | wolność       |
+| -heit     | die Gesundheit    | zdrowie       |
+| -keit     | die Möglichkeit   | możliwość     |
+| -keit     | die Schwierigkeit | trudność      |
+| -schaft   | die Freundschaft  | przyjaźń      |
+| -schaft   | die Gesellschaft  | społeczeństwo |
+| -ion      | die Information   | informacja    |
+| -ion      | die Situation     | sytuacja      |
+| -tät      | die Universität   | uniwersytet   |
+| -tät      | die Qualität      | jakość        |
+| -ik       | die Musik         | muzyka        |
+| -ik       | die Technik       | technika      |
+| -ie       | die Energie       | energia       |
+| -ie       | die Demokratie    | demokracja    |
+| -ur       | die Kultur        | kultura       |
+| -ur       | die Natur         | przyroda      |
+| -anz      | die Distanz       | odległość     |
+| -enz      | die Kompetenz     | kompetencja   |
+| -ei       | die Bäckerei      | piekarnia     |
+| -in       | die Verkäuferin   | sprzedawczyni |
+
+Najbardziej niezawodne końcówki to:
+
+**-ung, -heit, -keit, -schaft, -tät**
+
+### 3.3. Rzeczowniki zakończone na -e
+
+Wiele rzeczowników zakończonych na **-e**
+posiada rodzaj żeński.
+
+| Niemiecki   | Angielski  | Polski  |
+|-------------|------------|---------|
+| die Straße  | street     | ulica   |
+| die Schule  | school     | szkoła  |
+| die Tasche  | bag        | torba   |
+| die Lampe   | lamp       | lampa   |
+| die Küche   | kitchen    | kuchnia |
+| die Sprache | language   | język   |
+| die Frage   | question   | pytanie |
+| die Reise   | journey    | podróż  |
+
+### Wyjątki
+
+| Niemiecki  | Angielski  | Polski       |
+|------------|------------|--------------|
+| der Name   | name       | imię / nazwa |
+| der Junge  | boy        | chłopiec     |
+| der Käse   | cheese     | ser          |
+| der Hase   | hare       | zając        |
+| der Löwe   | lion       | lew          |
+| das Ende   | end        | koniec       |
+| das Auge   | eye        | oko          |
+
+***
 
 **31. HdrHistogram.**
 * Used to measure latency determinism, specifically the 99th percentile latency. 

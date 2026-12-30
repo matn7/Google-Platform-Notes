@@ -37,3 +37,16 @@ Flipping Physics → Michel van Biezen / Organic Chemistry Tutor → Physics Vid
 Go through my notes from this repos, and extract top 100 most useful questions for senior roles, choose as you see fit it.
 
 
+
+
+Nr	Konstrukcja
+011	Bestimmter Artikel – rodzajnik określony *
+012	Unbestimmter Artikel – rodzajnik nieokreślony *
+013	Nullartikel – brak rodzajnika *
+014	Genus der Nomen – rodzaj gramatyczny *
+015	Pluralbildung – tworzenie liczby mnogiej
+016	Nominativ – mianownik
+017	Akkusativ – biernik
+018	Dativ – celownik
+019	Genitiv – dopełniacz
+020	Deklination der Artikel – odmiana rodzajników przez przypadki

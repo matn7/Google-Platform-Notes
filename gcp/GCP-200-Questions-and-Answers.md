@@ -1181,6 +1181,26 @@ Terminology and selected practical clarifications are editorial updates from gen
 
 **Answer:** Route percentages of requests between immutable revisions. Deploy a new revision without traffic, validate it, gradually promote it and redirect traffic to the previous revision if needed.
 
+***
+
+## TOP 0581–0590 – Żal, niewykorzystane możliwości i alternatywy
+
+| Nr  | Niemiecki                                                   | Angielski                                               | Polski                                                | Gramatyka                             |
+|-----|-------------------------------------------------------------|---------------------------------------------------------|-------------------------------------------------------|---------------------------------------|
+| 581 | Hätte ich doch früher mit dem Deutschlernen angefangen!     | If only I had started learning German earlier!          | Gdybym tylko wcześniej zaczął uczyć się niemieckiego! | Irrealer Wunschsatz der Vergangenheit |
+| 582 | Ich hätte diese Gelegenheit besser nutzen sollen.           | I should have made better use of this opportunity.      | Powinienem był lepiej wykorzystać tę okazję.          | hätte + sollen                        |
+| 583 | Wir hätten uns viel Zeit sparen können.                     | We could have saved ourselves a lot of time.            | Mogliśmy zaoszczędzić sobie dużo czasu.               | hätte + können                        |
+| 584 | Du hättest nicht so viel Geld ausgeben müssen.              | You would not have needed to spend so much money.       | Nie musiałeś wydawać aż tylu pieniędzy.               | hätte + nicht müssen                  |
+| 585 | Es wäre besser gewesen, zuerst nachzufragen.                | It would have been better to ask first.                 | Lepiej byłoby najpierw dopytać.                       | wäre besser gewesen + zu              |
+| 586 | Ich wünschte, ich hätte damals anders entschieden.          | I wish I had made a different decision back then.       | Chciałbym, żebym wtedy podjął inną decyzję.           | Vergangenheitswunsch mit hätte        |
+| 587 | Wir hätten das Missverständnis leicht vermeiden können.     | We could easily have avoided the misunderstanding.      | Mogliśmy z łatwością uniknąć tego nieporozumienia.    | Verpasste Möglichkeit                 |
+| 588 | An deiner Stelle hätte ich mich sofort entschuldigt.        | If I had been you, I would have apologised immediately. | Na twoim miejscu natychmiast bym przeprosił.          | Vergangener hypothetischer Ratschlag  |
+| 589 | Ich hätte niemals gedacht, dass es so schwierig sein würde. | I would never have thought it would be so difficult.    | Nigdy bym nie pomyślał, że będzie to takie trudne.    | hätte gedacht + dass                  |
+| 590 | Wären wir doch etwas länger dort geblieben!                 | If only we had stayed there a little longer!            | Gdybyśmy tylko zostali tam trochę dłużej!             | Vergangenheitswunsch mit wäre         |
+
+***
+
+
 ### 191. What is Cloud Monitoring?
 
 **Answer:** A service for collecting and analyzing metrics, dashboards, uptime checks and alerting policies. Monitor user-visible latency, errors, traffic and saturation rather than CPU alone.
@@ -1222,21 +1242,6 @@ Terminology and selected practical clarifications are editorial updates from gen
 **Answer:** Test contracts and dependencies, use backward-compatible schema changes, deploy progressively, monitor quality gates and retain a rollback path. Application rollback does not undo committed data changes.
 
 ***
-
-## TOP 0581–0590 – Żal, niewykorzystane możliwości i alternatywy
-
-| Nr  | Niemiecki                                                   | Angielski                                               | Polski                                                | Gramatyka                             |
-|-----|-------------------------------------------------------------|---------------------------------------------------------|-------------------------------------------------------|---------------------------------------|
-| 581 | Hätte ich doch früher mit dem Deutschlernen angefangen!     | If only I had started learning German earlier!          | Gdybym tylko wcześniej zaczął uczyć się niemieckiego! | Irrealer Wunschsatz der Vergangenheit |
-| 582 | Ich hätte diese Gelegenheit besser nutzen sollen.           | I should have made better use of this opportunity.      | Powinienem był lepiej wykorzystać tę okazję.          | hätte + sollen                        |
-| 583 | Wir hätten uns viel Zeit sparen können.                     | We could have saved ourselves a lot of time.            | Mogliśmy zaoszczędzić sobie dużo czasu.               | hätte + können                        |
-| 584 | Du hättest nicht so viel Geld ausgeben müssen.              | You would not have needed to spend so much money.       | Nie musiałeś wydawać aż tylu pieniędzy.               | hätte + nicht müssen                  |
-| 585 | Es wäre besser gewesen, zuerst nachzufragen.                | It would have been better to ask first.                 | Lepiej byłoby najpierw dopytać.                       | wäre besser gewesen + zu              |
-| 586 | Ich wünschte, ich hätte damals anders entschieden.          | I wish I had made a different decision back then.       | Chciałbym, żebym wtedy podjął inną decyzję.           | Vergangenheitswunsch mit hätte        |
-| 587 | Wir hätten das Missverständnis leicht vermeiden können.     | We could easily have avoided the misunderstanding.      | Mogliśmy z łatwością uniknąć tego nieporozumienia.    | Verpasste Möglichkeit                 |
-| 588 | An deiner Stelle hätte ich mich sofort entschuldigt.        | If I had been you, I would have apologised immediately. | Na twoim miejscu natychmiast bym przeprosił.          | Vergangener hypothetischer Ratschlag  |
-| 589 | Ich hätte niemals gedacht, dass es so schwierig sein würde. | I would never have thought it would be so difficult.    | Nigdy bym nie pomyślał, że będzie to takie trudne.    | hätte gedacht + dass                  |
-| 590 | Wären wir doch etwas länger dort geblieben!                 | If only we had stayed there a little longer!            | Gdybyśmy tylko zostali tam trochę dłużej!             | Vergangenheitswunsch mit wäre         |
 
 ## TOP 0591–0600 – Zaawansowane konstrukcje warunkowe
 
