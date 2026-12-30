@@ -9961,6 +9961,45 @@ expertise. Developers remain responsible for the correctness, security and relia
 
 **162. What are the limitations and risks of using AI-generated code in production systems?**
 
+AI-generated code can contain functional errors, security vulnerabilities, outdated dependencies, hallucinated APIs and
+architectural inconsistencies.
+
+It may also introduce concurrency problems, performance issues and incorrect assumptions about business requirements.
+
+I would mitigate these risks through mandatory code reviews, automated unit and integration testing, static code analysis,
+dependency scanning and security testing.
+
+I would also verify generated code against official documentation and organizational architecture standards.
+
+AI-generated code should pass the same CI/CD quality gates as manually written code, and developers must remain responsible
+for its correctness, security and maintainability.
+
+**Key exam cheat sheet**
+
+| Exam keyword                          | Think of                       |
+|---------------------------------------|--------------------------------|
+| Nonexistent SDK methods               | AI hallucinations              |
+| Deprecated APIs                       | Outdated model knowledge       |
+| Incorrect business behavior           | Functional validation          |
+| Potential security vulnerabilities    | Static security analysis       |
+| Vulnerable dependencies               | Software composition analysis  |
+| Concurrent execution problems         | Concurrency testing            |
+| Duplicate event processing            | Idempotency                    |
+| Incorrect distributed behavior        | Integration testing            |
+| High code coverage                    | Does not guarantee correctness |
+| AI-generated implementation and tests | Shared incorrect assumptions   |
+| Container vulnerability scanning      | Artifact Analysis              |
+| Deployment policy enforcement         | Binary Authorization           |
+| Confidential source code              | Data governance                |
+| Generated code ownership              | Developer responsibility       |
+| Automated quality enforcement         | CI/CD quality gates            |
+
+> Memory phrase: AI generated possibilities, not guarantees - review, test, scan and verify.
+
+> Key exam takeaway: AI-generated code is not inherently production-ready. Automated tools can detect many technical
+defects, but developers must independently verify business correctness, distributed systems behavior and architectural 
+decisions.
+
 *** 
 
 ## TOP 0111–0120 – Pytania zamknięte i pytania o szczegóły
@@ -9983,6 +10022,44 @@ expertise. Developers remain responsible for the correctness, security and relia
 
 **163. How would you validate AI-generated unit tests and integration tests?**
 
+I would validate AI-generated unit and integration tests through code review and independently defined test data and
+expected results based on business requirements.
+
+I would verify that the tests cover successful execution, boundary conditions, invalid inputs, exception handling and
+concurrency scenarios.
+
+I would use code coverage and mutation testing to evaluate test effectiveness, while ensuring that mocks do not hide
+integration problems.
+
+For integration tests, I would use Testcontainers, Google Cloud emulators and dedicated test environments where appropriate.
+
+Finally, I would include the validated tests in automated CI/CD quality gates.
+
+**Key exam cheat sheet**
+
+| Exam keyword                           | Think of              |
+|----------------------------------------|-----------------------|
+| Independently defined expected results | Test oracle           |
+| Tests based on expected behavior       | Business requirements |
+| Minimum and maximum values             | Boundary testing      |
+| Invalid input and failures             | Negative testing      |
+| Executed source code                   | Code coverage         |
+| Ability to detect introduced defects   | Mutation testing      |
+| Java mutation testing                  | PIT                   |
+| Real database integration              | Testcontainers        |
+| Simulated external HTTP services       | WireMock              |
+| Local Google Cloud testing             | Emulators             |
+| Excessive mocking                      | False confidence      |
+| Nondeterministic AI responses          | Semantic evaluation   |
+| Unstable test results                  | Flaky tests           |
+| Automated test execution               | Cloud Build           |
+| AI-generated test verification         | Human review          |
+
+> Memory phrase: Define expectations independently, test boundaries, challenge assumptions and verify that tests can 
+actually fail.
+
+> Key exam takeaway: Code coverage tells you what your tests execute. Mutation testing helps determine whether your
+tests can detect defects. Neither replaces independently defined business requirements.
 
 ***
 
@@ -10003,8 +10080,49 @@ expertise. Developers remain responsible for the correctness, security and relia
 
 ***
 
+
 **164. How would you use AI-assisted tools to investigate an application performance issue while verifying the accuracy 
 of their recommendations?**
+
+I would use Gemini Code Assist to analyze application code, sanitized logs, stack traces and performance metrics to
+identify potential bottlenecks and generate optimization recommendations.
+
+I would independently verify these recommendations using Cloud Monitoring, Cloud Trace, Java Flight Recorder, heap dumps
+and Cloud SQL Query Insights.
+
+Before implementing changes, I would evaluate their impact on downstream dependencies, infrastructure capacity and application 
+correctness.
+
+Finally, I would perform controlled load testing, compare performance metrics against a baseline and use canary
+deployments to validate improvements in production.
+
+AI-assisted recommendations should be treated as diagnostic hypotheses rather than confirmed root causes.
+
+**Key exam cheat sheet**
+
+| Exam keyword                        | Think of                      |
+|-------------------------------------|-------------------------------|
+| AI-assisted troubleshooting         | Gemini Code Assist            |
+| AI-generated root cause             | Diagnostic hypothesis         |
+| Production performance metrics      | Cloud Monitoring              |
+| Distributed latency                 | Cloud Trace                   |
+| JVM runtime profiling               | Java Flight Recorder          |
+| Memory leak investigation           | Heap dump / Eclipse MAT       |
+| Thread contention                   | Thread dumps                  |
+| Slow database queries               | Cloud SQL Query Insights      |
+| SQL execution analysis              | EXPLAIN ANALYZE               |
+| Database pool saturation            | HikariCP metrics              |
+| Java microbenchmarking              | JMH                           |
+| Downstream resource constraints     | Capacity planning             |
+| Verify optimization effectiveness   | Before-and-after measurements |
+| Controlled performance validation   | Load testing                  |
+| Production validation               | Canary deployment             |
+| Confidential diagnostic information | Data sanitization             |
+
+> Memory phrase: AI suggests, metrics confirm, profilers identify, tests validate and monitoring verifies.
+
+> Key exam takeaway: AI can accelerate performance investigation, but optimizations must be based on measurable evidence 
+rather than plausible recommendations. Always distinguish between testing a symptom and eliminating its root cause.
 
 ***
 
@@ -10026,7 +10144,44 @@ of their recommendations?**
 ***
 
 
-**165. What engineering practices would you introduce to ensure that AI-assisted development does not compromise code quality or security?**
+**165. What engineering practices would you introduce to ensure that AI-assisted development does not compromise code 
+quality or security?**
+
+I would establish mandatory CI/CD quality gates for both AI-generated and manually written code.
+
+The pipeline would include unit, integration, acceptance, contract and performance tests, as well as static code analysis,
+dependency scanning and vulnerability detection.
+
+I would require human code reviews to verify business logic, architectural decisions and security requirements.
+
+On Google Cloud, I would use Cloud Build, Artifact Analysis, Binary Authorization and Cloud Deploy to automate verification
+and enforce controlled deployments.
+
+Additionally, I would establish organizational policies governing approved AI tools, confidential information protection
+and dependency licensing.
+
+**Key exam cheat sheet**
+
+| Exam keyword                         | Think of             |
+|--------------------------------------|----------------------|
+| Automated quality gates              | Cloud Build          |
+| Source code security analysis        | SAST                 |
+| Running application security testing | DAST                 |
+| Dependency vulnerabilities           | SCA                  |
+| Exposed credentials                  | Secret scanning      |
+| Insecure Terraform configuration     | IaC scanning         |
+| Container vulnerabilities            | Artifact Analysis    |
+| Trusted deployment evidence          | Attestations         |
+| Deployment policy enforcement        | Binary Authorization |
+| Controlled production rollout        | Cloud Deploy         |
+| Architectural correctness            | Human code review    |
+| Confidential source code             | AI governance        |
+| Excessive IAM permissions            | Least privilege      |
+
+> Memory phrase: AI generates, engineers review, pipelines verify, policies enforce.
+
+> Master memory phrase for Field 7.3: AI accelerates development, engineers ensure correctness, automated tests verify 
+behavior, security scans detect vulnerabilities and CI/CD enforces quality.
 
 ***
 
@@ -10052,6 +10207,41 @@ of their recommendations?**
 
 **166. How would you decide between synchronous API calls, Pub/Sub events, and Workflows for coordinating multiple services?**
 
+I would choose synchronous API calls when an immediate response is required and the operation has predictable latency.
+
+I would use Pub/Sub for asynchronous, loosely coupled communication, event distribution and independent background
+processing.
+
+I would choose Google Cloud Workflows when multiple services must execute in a coordinated sequence with explicit
+dependencies, conditional logic, retries and compensation mechanisms.
+
+The final decision would depend on latency requirements, service coupling, consistency requirements, failure handling
+and business process complexity.
+
+**Key exam cheat sheet**
+
+| Exam keyword                         | Think of                  |
+|--------------------------------------|---------------------------|
+| Immediate response                   | Synchronous REST/gRCP     |
+| Temporal coupling                    | Synchronous communication |
+| Independent event consumers          | Pub/Sub                   |
+| Event distribution                   | Fan-out                   |
+| Traffic spike absorption             | Pub/Sub                   |
+| Decentralized coordination           | Choreography              |
+| Centralized coordination             | Workflows                 |
+| Explicit execution dependencies      | Workflows                 |
+| Conditional execution                | Workflows                 |
+| Long-running process coordination    | Workflows                 |
+| Distributed transaction compensation | Saga pattern              |
+| Duplicate event delivery             | Idempotency               |
+| Cascading failures                   | Circuit breaker           |
+| Asynchronous processing              | Eventual consistency      |
+
+> Memory phrase: APIs request, Pub/Sub broadcasts, Workflows coordinates.
+
+> Key exam takeaway: Choose synchronous APIs for immediate results, Pub/Sub for independent event-driven processing and
+Workflows for coordinated multistep business processes.
+
 ***
 
 ## TOP 0151–0160 – Zamiary, życzenia i preferencje (wollen, möchten, mögen)
@@ -10073,6 +10263,42 @@ of their recommendations?**
 
 
 **167. How would you design a multi-tenant Spring Boot application on Cloud Run while maintaining tenant isolation?**
+
+I would design a multi-tenant Spring Boot application by selecting an appropriate isolation model based on security,
+compliance and cost requirements.
+
+For a shared Cloud Run service, I would identify tenants through authenticates user identifiers and enforce tenant-level
+authorization on every request.
+
+I would isolate customer data using tenant identifiers, row-level security or separate databases with dynamic data source
+routing.
+
+For stronger isolation, I would deploy dedicated Cloud Run services with separate service accounts, databases, secrets
+and environment configurations.
+
+Additionally, I would implement tenant-aware caching, logging, rate limiting and automated cross-tenant security tests.
+
+**Key exam cheat sheet**
+
+| Exam keyword                        | Think of                                |
+|-------------------------------------|-----------------------------------------|
+| Shared application                  | Multi-tenancy                           |
+| Request-level tenant identification | Tenant context                          |
+| Authenticated tenant identity       | Validated JWT and membership            |
+| Cross-tenant data access            | Authorization vulnerability             |
+| Shared database isolation           | Tenant ID + Row-Level Security          |
+| Dynamic database selection          | AbstractRoutingDataSource               |
+| Deployment-level configuration      | Spring profiles / environment variables |
+| Strong infrastructure isolation     | Dedicated Cloud Run services            |
+| Tenant-specific credentials         | Secret Manager                          |
+| Resource contention between tenants | Noisy neighbor problem                  |
+| Per-tenant resource protection      | Rate limiting                           |
+| Tenant-specific connection pools    | Connection exhaustion risk              |
+
+> Memory phrase: Identify the tenant, authorize the request, isolate the data and limit resource consumption.
+
+> Key exam takeaway: Configuration separation is not the same as tenant isolation. Tenant isolation must be enforced across
+authentication, authorization, data access and resource consumption.
 
 ***
 
@@ -10096,6 +10322,40 @@ of their recommendations?**
 
 **168. What are the trade-offs between deploying a service in one region and multiple regions?**
 
+Single-region deployments are generally cheaper, easier to maintain and simpler in terms of data consistency. However,
+they remain vulnerable to regional outages.
+
+Multi-region deployments improve availability, disaster recovery capabilities and potentially geographical latency, but
+introduce additional infrastructure costs, replication complexity and operational overhead.
+
+I would select an architecture based on business availability requirements, RTO, RPO, data consistency, data residency 
+and infrastructure costs.
+
+For a multi-region Cloud Run application, I would also ensure that traffic routing and critical downstream dependencies
+support regional failover.
+
+**Key exam cheat sheet**
+
+| Exam keyword                         | Think of                   |
+|--------------------------------------|----------------------------|
+| Zonal failure protection             | Regional high availability |
+| Regional failure protection          | Multi-region architecture  |
+| Multiple regions serving traffic     | Active-active              |
+| Standby recovery region              | Active-passive             |
+| Global traffic distribution          | Global Load Balancer       |
+| Maximum acceptable recovery time     | RTO                        |
+| Maximum acceptable data loss         | RPO                        |
+| Cloud SQL regional disaster recovery | Cross-region replica       |
+| Strong multi-region consistency      | Spanner                    |
+| Asynchronous replication             | Replication lag            |
+| Geographical restrictions            | Data residency             |
+| Shared critical dependency           | Single point of failure    |
+
+> Memory phrase: Single-region simplifies, multi-region protects, replication preserves and failover restores.
+
+> Key exam takeaway: Design multi-region resilience for the entire system, not just the application layer. The availability 
+of your application depends on the availability of its critical dependencies.  
+
 ***
 
 ## TOP 0171–0180 – Uprzejme prośby i pytania
@@ -10116,7 +10376,49 @@ of their recommendations?**
 ***
 
 
-**169. How would you design an API that integrates Cloud SQL, Pub/Sub, BigQuery, and an external AI service while preserving reliability?**
+**169. How would you design an API that integrates Cloud SQL, Pub/Sub, BigQuery, and an external AI service while 
+preserving reliability?**
+
+I would use Cloud SQL as the transactional source of truth and Pub/Sub for asynchronous communication between independent
+services.
+
+I would implement the Transactional Outbox pattern to ensure reliable event publication and idempotent consumers to handle
+duplicate deliveries.
+
+BigQuery ingestion and external AI processing would execute asynchronously to avoid introducing unnecessary dependencies
+into the critical API request path.
+
+I would protect external integrations using timeouts, bounded retries, exponential backoff, circuit breakers and bulkheads.
+
+For distributed business transactions, I would use the Saga pattern with explicit compensation mechanisms.
+
+Finally, I would implement monitoring, dead-letter topics, high availability and disaster recovery strategies based on
+business reliability requirements.
+
+**Key exam cheat sheet**
+
+| Exam keyword                       | Think of             |
+|------------------------------------|----------------------|
+| Transactional source of truth      | Cloud SQL            |
+| Database and event consistency     | Transactional Outbox |
+| Asynchronous communication         | Pub/Sub              |
+| Analytical processing              | BigQuery             |
+| Duplicate event delivery           | Idempotency          |
+| Independent background processing  | Eventual consistency |
+| Distributed business transactions  | Saga                 |
+| Undo completed business operations | Compensation         |
+| Unavailable external service       | Circuit breaker      |
+| Resource isolation                 | Bulkhead             |
+| Temporary traffic accumulation     | Pub/Sub backlog      |
+| Controlled backlog processing      | Backpressure         |
+| Permanent processing failures      | Dead-letter topic    |
+| Business recovery requirements     | RTO / RPO            |
+
+> Memory phrase: SQL persists, Outbox guarantees durable event intent, Pub/Sub distributes, BigQuery analyzes, AI enriches
+and resilience patterns isolate failures.
+
+> Key exam takeaway: Reliability is not only about redundancy. It is also about designing service dependencies so that the
+failure of a noncritical component does not interrupt critical business operations.
 
 ***
 
@@ -10139,6 +10441,41 @@ of their recommendations?**
 
 
 **170. How would you evaluate whether an application should remain on GKE, migrate to Cloud Run, or adopt a hybrid architecture?**
+
+I would evaluate GKE, Cloud Run and hybrid architecture based on workload characteristics, Kubernetes-specific requirements,
+scalability, security and total cost of ownership.
+
+I would prefer Cloud Run for stateless, containerized applications that benefit from managed infrastructure and
+automatic scaling.
+
+I would retain GKE for workloads requiring advanced Kubernetes capabilities, persistent storage, specialized scheduling
+or greater infrastructure control.
+
+A hybrid architecture would be appropriate when different workloads have different platform requirements or when 
+performing an incremental migration.
+
+The final decision should be validated through performance testing, cost analysis and operational assessments.
+
+**Key exam cheat sheet**
+
+| Exam keyword                         | Think of              |
+|--------------------------------------|-----------------------|
+| Stateless containers                 | Cloud Run             |
+| Kubernetes-specific requirements     | GKE                   |
+| Managed Kubernetes infrastructure    | GKE Autopilot         |
+| Persistent volumes                   | GKE                   |
+| Custom operators                     | GKE                   |
+| Unpredictable traffic                | Cloud Run             |
+| Scheduled batch processing           | Cloud Run Jobs        |
+| Sustained resource utilization       | Cost benchmarking     |
+| Infrastructure and engineering costs | TCO                   |
+| Mixed workload requirements          | Hybrid architecture   |
+| Gradual platform migration           | Strangler Fig pattern |
+
+> Memory phrase: Cloud Run simplifies, GKE provides control, hybrid combines and measurements decide.
+
+> Master memory phrase for Field 7.4: Choose communication by dependency, isolation by security, regions by reliability
+and compute platforms by workloads.
 
 ***
 
@@ -10165,6 +10502,41 @@ of their recommendations?**
 **171. A Java application calls Gemini for every incoming request. Traffic increases significantly, causing higher latency,
 quota errors, and rapidly increasing costs. How would you redesign the system?**
 
+I would reduce unnecessary Gemini invocations by implementing exact and semantic response caching and using deterministic
+business logic where possible.
+
+For noninteractive workloads, I would introduce asynchronous processing through Pub/Sub or Vertex AI batch inference.
+
+I would implement model routing, optimize input and output token consumption, and protect the integration using
+distributed rate limiting, bounded retries, circuit breakers and bulkheads.
+
+Additionally, I would monitor cache hit ration, token consumption, inference latency, HTTP 429 errors and cost per
+successful requests.
+
+For sustained workloads requiring predictable inference capacity, I would evaluate Vertex AI Provisioned Throughput.
+
+**Key exam cheat sheet**
+
+| Exam keyword                    | Think of                  |
+|---------------------------------|---------------------------|
+| Identical requests              | Exact response caching    |
+| Semantically similar requests   | Semantic caching          |
+| Repeated large prompt context   | Context caching           |
+| Distributed response cache      | Memorystore               |
+| Noninteractive AI processing    | Batch inference           |
+| Traffic spike absorption        | Pub/Sub                   |
+| Select model by task complexity | Model routing             |
+| HTTP 429                        | Rate limiting and backoff |
+| Aggregate application traffic   | Distributed rate limiter  |
+| Predictable inference capacity  | Provisioned Throughput    |
+| Reduce inference costs          | Token optimization        |
+| Cross-tenant cache leakage      | Tenant-aware cache keys   |
+
+> Memory phrase: Cache repetitions, batch background work, route by complexity, limit globally and measure every token.
+
+> Key exam takeaway: Scaling an AI-enabled application required controlling model consumption, not simply scaling 
+application instances.
+
 ***
 
 ## TOP 0201–0210 – Perfekt z haben: czasowniki regularne
@@ -10187,6 +10559,44 @@ quota errors, and rapidly increasing costs. How would you redesign the system?**
 
 **172. Your team wants to add an AI-powered document search feature to an existing Spring Boot application. 
 What architecture would you propose?**
+
+I would introduce a dedicated document search microservice running on Cloud Run.
+
+Documents would be stored in Cloud Storage and processed asynchronously using Eventarc or Pub/Sub. The ingestion service
+would extract document content, divide it into chunks, generate embeddings using Vertex AI and store them in Vertex AI
+Vector search.
+
+For incoming search requests, the microservice would generate query embeddings and retrieve relevant, authorized document
+chunks.
+
+If natural-language answers were required, I would implement RAG using Gemini to generate responses grounded in the 
+retrieved documents.
+
+I would also enforce document-level authorization, secure authentication, independent scaling and monitoring.
+
+**Key exam cheat sheet**
+
+| Exam keyword                              | Think of                             |
+|-------------------------------------------|--------------------------------------|
+| Independent AI functionality              | Dedicated microservice               |
+| Original document storage                 | Cloud Storage                        |
+| Document upload trigger                   | Eventarc                             |
+| Asynchronous document processing          | Pub/Sub                              |
+| Extract text from scanned documents       | Document AI                          |
+| Divide large documents                    | Chunking                             |
+| Numerical representation of meaning       | Embeddings                           |
+| Semantic similarity                       | Vertex AI Vector Search              |
+| Combine keyword and semantic search       | Hybrid search                        |
+| Generate answers from retrieved documents | RAG                                  |
+| Managed retrieval infrastructure          | Vertex AI RAG Engine                 |
+| Updated documents                         | Incremental reindexing               |
+| Unauthorized document retrieval           | Metadata filtering and authorization |
+| Avoid unnecessary inference               | Semantic search without Gemini       |
+
+> Memory phrase: Store, extract, chink, embed, index, retrieve and optionally generate.
+
+> Key exam takeaway: A microservice defines where the functionality runs. Embeddings, vector search and RAG defines how
+the AI-powered functionality actually works.
 
 ***
 
@@ -10211,6 +10621,40 @@ What architecture would you propose?**
 **173. An AI-generated code change passes unit tests but introduces a security vulnerability. How would you improve your 
 development and review process?**
 
+I would introduce mandatory security quality gates into the CI/CD pipeline, including static code analysis, dependency 
+scanning, secret detection and infrastructure configuration validation.
+
+I would also require human code reviews supported by a standardized security checklist covering authentication, authorization,
+least privilege and sensitive data protection.
+
+For every discovered vulnerability, I would introduce security regression tests and investigate why the existing verification 
+process failed.
+
+AI-generated code should meet the same security standards as manually written code, and production developments should
+requre successful completion of all mandatory security checks.
+
+**Key exam cheat sheet**
+
+| Exam keyword                        | Think of                   |
+|-------------------------------------|----------------------------|
+| Source code security                | SAST                       |
+| Runtime security testing            | DAST                       |
+| Vulnerable dependencies             | SCA                        |
+| Insecure infrastructure             | IaC scanning               |
+| Excessive IAM permissions           | IaC scanning               |
+| Unauthorized object access          | BOLA / IDOR                |
+| Cross-customer data leakage         | Object-level authorization |
+| Previously discovered vulnerability | Security regression test   |
+| Mandatory automated verification    | CI/CD quality gates        |
+| Deployment policy enforcement       | Binary Authorization       |
+| Business security requirements      | Human code review          |
+| Prevent recurring defects           | Root cause analysis        |
+
+> Memory phrase: Scan the code, review the permissions, test the attacks and enforce the gates.
+
+> Key exam takeaway: Passing functional tests does not prove security correctness. Automated security scanning and human
+architectural review must complement each other.
+
 ***
 
 ## TOP 0221–0230 – Perfekt z sein: ruch i zmiana stanu
@@ -10233,6 +10677,40 @@ development and review process?**
 
 **174. A generative AI integration sometimes produces incorrect structured JSON responses. How would you validate outputs 
 and handle failures?**
+
+I would configure Gemini to generate structured JSON using a response MIME type and response schema.
+
+At runtime, I would validate every response using JSON parsing, schema validation and application-specific business rules.
+
+In a Spring Boot application, I would use Jackson and Jakarta Bean Validation to deserialize and validate generated responses.
+
+If validation fails, I would perform a limited number of regeneration attempts or return a controlled fallback response.
+
+Additionally, I would implement automated tests covering malformed JSON, missing fields, invalid values and failure
+handling, while monitoring validation failure rates, latency and retry costs.
+
+**Key exam cheat sheet**
+
+| Exam keyword                      | Think of                   |
+|-----------------------------------|----------------------------|
+| Controlled JSON generation        | Structured output          |
+| Expected response structure       | Response schema            |
+| JSON deserialization              | Jackson                    |
+| Java object validation            | Jakarta Bean Validation    |
+| Malformed JSON                    | Syntactic validation       |
+| Missing fields or incorrect types | Structural validation      |
+| Incorrect business values         | Semantic validation        |
+| Incomplete generated response     | Finish reason/ token limit |
+| Invalid model response            | Bounded regeneration       |
+| Repeated validation failures      | Fallback                   |
+| Verify response handling          | CI/CD tests                |
+| Verify every generated response   | Runtime validation         |
+
+> Memory phrase: Constrain generation, parse the response, validate the structure, verify the business rules and handle
+failures safely.
+
+> Key exam takeaway: CI/CD validates your application's ability to handle AI responses. Runtime validation determines 
+whether each individual response is safe to use. You need both.
 
 ***
 
@@ -10257,6 +10735,51 @@ and handle failures?**
 **175. Your company wants to use generative AI to process sensitive financial documents. What security, compliance, reliability,
 and operational considerations would influence your design?**
 
+I would design the system using data minimization, sensitive data masking, anonymization and least privilege IAM permissions.
+
+I would use Sensitive Data Protection to indentify and de-identify confidential information before invoking Gemini 
+through Vertex AI.
+
+I would enforce encryption, appropriate data residency, retention policies and auditability according to applicable
+financial regulations.
+
+For reliability, I would implement asynchronous processing, idempotency, bounded retries, output validation and disaster
+recovery mechanisms.
+
+Critical financial decisions would require deterministic business validation and human approval. Finally, I would continuously
+monitor model accuracy, security, processing latency and operational costs.
+
+**Key exam cheat sheet**
+
+| Exam keyword                       | Think of                  |
+|------------------------------------|---------------------------|
+| Sensitive financial information    | Sensitive Data Protection |
+| Geographic processing restrictions | Data residency            |
+| Customer-controlled encryption     | CMEK / Cloud KMS          |
+| Data exfiltration protection       | VPC Service Controls      |
+| Regulatory traceability            | Cloud Audit Logs          |
+| Incorrect AI-generated facts       | Hallucination             |
+| Financial calculation correctness  | Deterministic validation  |
+| Critical financial decisions       | Human-in-the-loop         |
+| Duplicate document processing      | Idempotency               |
+| Regulatory responsibility          | Shared responsibility     |
+| Model accuracy monitoring          | AI evaluation             |
+
+> Memory phrase: Minimize tha data, protect the boundaries, validate the numbers, audit the decisions and require human
+approval.
+
+**Master memory phrases for Week 7**
+
+> 7.1 - AI fundamentals: Gemini generates, Vertex AI manages, ADC authenticates.
+
+> 7.2 - AI architecture: Retrieve, augment, generate and validate.
+
+> 7.3 - AI development: AI generates, engineers review, pipelines verify.
+
+> 7.4 - Advanced architecture: APIs request, Pub/Sub broadcasts, Workflows coordinates. 
+
+> 7.5 - Challenges: Cache repetitions, isolate failures, protect data and verify outputs.
+
 ***
 
 ## TOP 0241–0250 – Perfekt: doświadczenia i wydarzenia
@@ -10277,47 +10800,783 @@ and operational considerations would influence your design?**
 ***
 
 
+# Week 8 — Mock Examination & Architecture Review.
+
+Focus: Integrated scenarios, service selection, incident response, troubleshooting, and architectural trade-offs.
+
+## Field 8.1 — Compute & Scaling Scenarios.
+
+**176. A Spring Boot REST API experiences highly variable traffic and must minimize operational overhead. It also requires
+predictable latency for critical requests. Which Google Cloud platform and configuration would you recommend?**
+
+I would recommend Cloud Run because it provides automatic scaling, managed infrastructure and low operational overhead.
+
+To achieve predictable latency, I would configure minimum instances, enable startup CPU boost and optimize Spring Boot
+initialization.
+
+I would tune concurrency, CPU, memory and maximum instances through load testing while protecting downstream dependencies.
+
+If critical and noncritical endpoints have different latency requirements, I would consider deploying them as 
+separate Cloud Run services.
+
+**Key exam cheat sheet**
+
+| Exam keyword                 | Think of               |
+|------------------------------|------------------------|
+| Variable traffic             | Cloud Run autoscaling  |
+| Minimal operational overhead | Serverless             |
+| No incoming traffic          | Scale to zero          |
+| Predictable latency          | Minimum instances      |
+| Slow JVM initialization      | Startup CPU boost      |
+| Downstream protection        | Maximum instances      |
+| Parallel request processing  | Concurrency            |
+| Tail latency                 | p95 / p99              |
+| Warm capacity exceeded       | Additional cold starts |
+
+> Memory phrase: Scale automatically, keep critical capacity warm, tune concurrency and protect dependencies.
+
+***
 
 
+**177. A company operates a Java application with persistent background workers, long-running tasks, and custom networking requirements.
+Would you choose Cloud Run, Cloud Run worker pools, or GKE? Explain your decision.**
+
+I would recommend GKE if the application requires advanced networking capabilities that Cloud Run cannot provide.
+
+GKE supports continuously running background workers, flexible resource management, persistent volumes and advanced
+networking configurations.
+
+However, if the workers are stateless and do not require Kubernetes-specific capabilities, I would consider Cloud Run
+worker pools to minimize operational overhead.
+
+For finite, long-running batch workloads, I would evaluate Cloud Run Jobs.
+
+**Key exam cheat sheet**
+
+| Exam keyword                   | Think of              |
+|--------------------------------|-----------------------|
+| Request-driven application     | Cloud Run service     |
+| Continuous non-HTTP worker     | Cloud Run worker pool |
+| Finite batch processing        | Cloud Run Jobs        |
+| Advanced networking            | GKE                   |
+| Kubernetes persistent storage  | Persistent Volumes    |
+| Private VPC connectivity       | Direct VPC egress     |
+| Minimize Kubernetes management | GKE autopilot         |
+
+> Memory phrase: Service handle requests, worker pools process continuously, jobs run to completion, and GKE provides
+infrastructure control.
+
+***
 
 
+**178. A Cloud Run service experiences frequent cold starts despite receiving traffic throughout the day. 
+What factors would you investigate?**
+
+I would investigate traffic patterns, minimum instance configuration, concurrency, CPU utilization, memory-related
+terminations and recent revision deployments.
+
+Using Cloud Monitoring and Cloud Logging, I would correlate instance creation events with request latency and resource
+utilization.
+
+Depending on the root cause, I would configure minimum instances, optimize concurrency, enable startup CPU boost and
+reduce Spring Boot initialization time.
+
+**Key exam cheat sheet**
+
+| Exam keyword                    | Think of                    |
+|---------------------------------|-----------------------------|
+| Idle service                    | Scale to zero               |
+| Warm capacity                   | Minimum instances           |
+| Excessive instance creation     | Concurrency and autoscaling |
+| Slow container initialization   | Startup latency             |
+| Slow Java startup               | Startup CPU boost           |
+| Unexpected instance termination | OOM / container logs        |
+| New deployment                  | New revision instances      |
+
+> Memory phrase: Minimum instances keep capacity warm, concurrency controls demand, and startup optimization reduces
+cold start duration.
+
+***
 
 
+**179. A GKE application experiences uneven CPU utilization and poor scaling behavior. How would you investigate
+HPA configuration, resource requests, and application bottlenecks?**
+
+I would inspect HPA targets, replica limits, scaling events and container CPU requests and limits.
+
+I would investigate CPU throttling, uneven traffic distribution, node capacity and application bottlenecks using Cloud
+Monitoring and Kubernetes metrics.
+
+Depending on the workload, I would consider custom scaling metrics instead of CPU utilization alone.
+
+Finally, I would validate the adjusted configuration through load testing, stress testing and benchmarking.
+
+**Key exam cheat sheet**
+
+| Exam keyword                  | Think of                |
+|-------------------------------|-------------------------|
+| Horizontal pod scaling        | HPA                     |
+| CPU utilization denominator   | CPU requests            |
+| CPU throttling                | CPU limits              |
+| Insufficient node capacity    | Cluster Autoscaler      |
+| Uneven pod utilization        | Load distribution       |
+| Frequent scaling fluctuations | Stabilization window    |
+| I/O-bound workload            | Custom scaling metrics  |
+| Configuration verification    | Load and stress testing |
+
+> Memory phrase: Requests determine utilization, limits can cause throttling, HPA scales pods, and Cluster Autoscaler
+scales nodes.
+
+***
 
 
+**180. A Java application must support thousands of concurrent requests while maintaining predictable database performance.
+How would you configure scaling, concurrency, and connection pooling?**
+
+I would determine the database's sustainable capacity through load testing and establish a connection budget.
+
+I would configure maximum application instances and HikariCP connection pool sizes to prevent database connection exhaustion.
+
+Additionally, I would tune request concurrency, implement bounded waiting times and backpressure, optimize database queries
+and introduce caching where appropriate.
+
+I would continuously monitor database saturation, connection pool utilization and request latency.
+
+**Key exam cheat sheet**
+
+| Exam keyword                    | Think of                |
+|---------------------------------|-------------------------|
+| Database connection exhaustion  | Instances * pool size   |
+| Protect downstream dependencies | Maximum instances       |
+| Connection management           | HikariCP                |
+| Excessive connection waiting    | Connection timeout      |
+| Database saturation             | Backpressure            |
+| Slow SQL queries                | Query insights          |
+| Read-heavy workloads            | Caching / read replicas |
+
+> Memory phrase: Scale the application within the database's capacity, not beyond it.
+
+***
 
 
+**181. A Cloud Run service must access Cloud SQL, Pub/Sub, and Cloud Storage. Design a secure identity and authorization
+model following least-privilege principles.**
+
+I would create a dedicated runtime service account for the Cloud Run service and use Application Default Credentials for
+keyless authentication.
+
+I would grant predefined IAM roles at the narrowest supported resource scope, including Cloud SQL Client, Pub/Sub Publisher
+and Storage Object Viewer.
+
+For Cloud SQL, I would additionally configure secure network connectivity and least-privilege database permissions.
+
+I would avoid broad project-level roles and long-lived service account keys, and monitor resource access using 
+Cloud Audit Logs.
+
+**Key exam cheat sheet**
+
+| Exam keyword                  | Think of                  |
+|-------------------------------|---------------------------|
+| Application runtime identity  | Dedicated service account |
+| Keyless authentication        | ADC                       |
+| Temporary credentials         | Metadata server           |
+| Publish events                | Pub/Sub Publisher         |
+| Consumer events               | Pub/Sub Subscriber        |
+| Read bucket objects           | Storage Object Viewer     |
+| Establish database connection | Cloud SQL Client          |
+| IAM database authentication   | Cloud SQL Instance User   |
+| SQL operation permissions     | Database grants           |
+| Least privilege               | Resource-level IAM        |
+
+> Memory phrase: One dedicated identity, short-lived credentials, narrowly scoped IAM roles and separate database
+permissions.
+
+***
 
 
+**182. A Spring Boot application deployed to GKE needs to access a third-party API using sensitive credentials.
+How would you manage authentication, secret rotation, and auditability?**
+
+I would store third-party API credentials in Secret Manager and configure Workload Identity Federation for GKE to enable
+keyless authentication through ADC.
+
+I would grant the application secret access permissions at the individual secret level.
+
+For credential rotation, I would implement an automated workflow that creates new credentials, updates Secret Manager,
+refreshes the application and revokes obsolete credentials after successful verification.
+
+I would enable Cloud Audit Logs to monitor secret access and configuration changes.
+
+**Key exam cheat sheet**
+
+| Exam keyword               | Think of                                 |
+|----------------------------|------------------------------------------|
+| Third-party credentials    | Secret Manager                           |
+| Keyless GKE authentication | Workload Identity Federation             |
+| Credentials discovery      | ADC                                      |
+| Retrieve secret values     | Secret Manager Secret Accessor           |
+| Credential lifecycle       | Secret versions                          |
+| Scheduled rotation         | Pub/Sub notification and custom workflow |
+| Zero-downtime rotation     | Overlapping credentials                  |
+| Secret access auditability | Data Access audit logs                   |
+
+> Memory phrase: WIF establishes identity, ADC obtains credentials, Secret Manager stores secrets, rotation workflows
+renew them, and Audit Logs track access.
+
+***
 
 
+**183. A globally distributed application requires strongly consistent transactions and high availability.
+Which Google Cloud database would you recommend, and why?**
+
+I would recommend Spanner with a multi-region configuration because it provides externally consistent ACID transactions,
+horizontal scalability and high availability.
+
+Spanner uses TrueTime for global transaction ordering and Paxos for synchronous replication and fault tolerance.
+
+Compared with Cloud SQL, Spanner provides native distributed write scalability and stronger cross-region consistency
+guarantees.
+
+However, I would evaluate replication latency, infrastructure costs and data access patterns before selecting the 
+appropriate configuration.
+
+**Key exam cheat sheet**
+
+| Exam keyword                             | Think of                             |
+|------------------------------------------|--------------------------------------|
+| Globally distributed relational database | Spanner                              |
+| Strong global consistency                | External consistency                 |
+| Global transaction ordering              | TrueTime                             |
+| Replica consensus                        | Paxos                                |
+| Cross-partition transactions             | Two-phase commit                     |
+| Horizontal write scalability             | Distributed partitioning             |
+| Regional outage tolerance                | Multi-region configuration           |
+| Increased write latency                  | Geographic replication and consensus |
+
+> Memory phrase: TrueTime orders, Paxos replicates, two-phase commit coordinates, and Spanner scales globally.
+
+***
 
 
+**184. An application must allow users to upload large files directly to Cloud Storage without exposing credentials.
+Design a secure upload workflow.**
+
+I would authenticate the user through the Spring Boot application and generate a short-lived V4 Signed URL authorizing
+an upload to a specific Cloud Storage object.
+
+The client would upload the file directly to Cloud Storage without receiving Google Cloud credentials.
+
+For large files, I would use resumable uploads to improve reliability.
+
+I would enforce least-privilege IAM, private bucket access and post-upload validation triggered by Eventarc.
+
+**Key exam cheat sheet**
+
+| Exam keyword                | Think of                  |
+|-----------------------------|---------------------------|
+| Azure SAS equivalent        | Signed URL                |
+| Temporary upload permission | V4 Signed URL             |
+| Direct client upload        | Signed HTTP PUT           |
+| Keyless signing             | IAM signBlob              |
+| Interrupted large upload    | Resumable upload          |
+| Browser cross-origin upload | CORS                      |
+| Post-upload processing      | Eventarc                  |
+| Untrusted uploaded content  | Quarantine and validation |
+
+> Memory phrase: Authenticate the user, sign the upload, transfer directly, resume interruptions and validate the content.
+
+***
 
 
+**185. A Java service publishes an event after updating a database, but occasionally the event is never delivered.
+How would you redesign the workflow to ensure reliable event publication?**
+
+I would implement the Transactional Outbox Pattern by storing the business update and corresponding event within the
+same database transaction.
+
+A separate publisher would reliably publish pending outbox events to Pub/Sub and retry temporary failure. 
+
+Since duplicate publication remains possible, consumers would implement idempotency using unique event identifiers and
+database constraints.
+
+**Key exam cheat sheet**
+
+| Exam keyword                             | Think of                   |
+|------------------------------------------|----------------------------|
+| Database and messaging inconsistency     | Dual-write problem         |
+| Missing event publication                | Transactional Outbox       |
+| Atomic business update and event storage | Local database transaction |
+| Duplicate event processing               | Idempotent consumer        |
+| Previously processed event               | Transactional Inbox        |
+| Duplicate detection                      | Unique event ID            |
+
+> memory phrase: Outbox prevents lost events, inbox prevents duplicate effects.
+
+***
 
 
+## Field 8.3 — Event-Driven Processing Scenarios.
+
+**186. A Pub/Sub-based system experiences duplicate messages, processing failures, and a growing backlog. 
+How would you investigate and improve its reliability?**
+
+I would investigate Pub/Sub backlog, acknowledgment deadlines, processing errors and consumer throughput using Cloud 
+Monitoring and Cloud Logging.
+
+I would implement idempotent consumers using unique event identifiers and atomic database transactions, acknowledging
+messages only after successful processing.
+
+I would configure retry policies, dead-letter topics and flow control.
+
+Finally, I would scale consumers according to backlog growth and downstream capacity while investigating application
+bottlenecks.
+
+**Key exam cheat sheet**
+
+| Exam keyword             | Think of            |
+|--------------------------|---------------------|
+| Duplicate delivery       | Idempotency         |
+| Atomic deduplication     | Transactional Inbox |
+| Premature acknowledgment | Ack after commit    |
+| Long processing duration | Lease extension     |
+| Temporary failures       | Exponential backoff |
+| Poison messages          | Dead-letter topic   |
+| Growing backlog          | Consumer throughput |
+| Consumer overload        | Flow control        |
+| Database saturation      | Bounded concurrency |
+
+> Memory phrase: Deduplicate, commit, acknowledge, retry safely, isolate poison messages and scale within capacity.
+
+***
 
 
+**187. An order-processing system requires payment, inventory, and shipping services to coordinate without using distributed
+database transactions. What architecture would you propose?**
+
+I would implement an orchestrated Sage using Google Cloud Workflows to coordinate payment, inventory and shipping
+microservices.
+
+Each service would execute its own local transaction. If an operation failed permanently, the orchestrator would execute
+compensating operations, such as refunding payment and releasing inventory.
+
+I would additionally implement the Transactional Outbox Pattern for reliable event publication and idempotent operations 
+to support safe retries.
+
+**Key exam cheat sheet**
+
+| Exam keyword                     | Think of             |
+|----------------------------------|----------------------|
+| Distributed business transaction | Saga                 |
+| Central coordination             | Workflows            |
+| Decentralized coordination       | Pub/Sub              |
+| Reverse business operation       | Compensation         |
+| Reliable event publication       | Transactional Outbox |
+| Safe operation retries           | Idempotency          |
+| Distributed business consistency | Eventual consistency |
+
+> Memory phrase: Saga coordinates, compensation reverses, Outbox publishes reliably, and idempotency prevents duplicate
+effects.
+
+***
 
 
+**188. A Java application processes events from Pub/Sub and writes results to BigQuery. How would you design it for
+high throughput, retry safety, and cost efficiency?**
+
+I would implement scalable Pub/Sub consumers with bounded concurrency, flow control and batches writes through the 
+BigQuery Storage Write API.
+
+I would ensure retry safety using stable event identifiers, deduplication and acknowledgment after successful writes.
+
+To optimize costs, I would configure scaling limits, efficient batching, table partitioning and clustering, while 
+monitoring ingestion throughput, backlog and billing metrics.
+
+If no custom transformation were required, I would consider a direct Pub/Sub BigQuery subscription.
+
+**Key exam cheat sheet**
+
+| Exam keyword                  | Think of                      |
+|-------------------------------|-------------------------------|
+| High-throughput ingestion     | Storage Write API             |
+| Efficient message consumption | StreamingPull                 |
+| Reduce API overhead           | Batching                      |
+| Consumer overload             | Flow control                  |
+| Exactly-once writes           | Commited streams with offsets |
+| Duplicate BigQuery records    | Event ID and deduplication    |
+| No custom transformation      | BigQuery subscription         |
+| Reduce query costs            | Partitioning and clustering   |
+| Spending notifications        | Budget alerts                 |
+
+> Memory phrase: Consume concurrently, write in batches, acknowledge after success, deduplicate explicitly and optimize
+storage access.
+
+***
 
 
+**189. A Cloud Run service receives Pub/Sub push messages, but downstream processing sometimes takes longer than the
+request timeout. How would you redesign the processing flow?**
+
+I would first measure processing duration and determine whether increasing the timeout is sufficient.
+
+For workloads exceeding Pub/Sub push acknowledgment deadlines, I would decouple message retention from long-running
+processing using a durable task handoff.
+
+I would execute processing using Cloud Run Jobs or dedicated background workers, implementing idempotency, bounded
+retries and persistent processing status.
+
+**Key exam cheat sheet**
+
+| Exam keyword                     | Think of                           |
+|----------------------------------|------------------------------------|
+| Pub/Sub push timeout             | Maximum 600 seconds                |
+| Cloud Run request timeout        | Maximum 60 minutes                 |
+| Long-running processing          | Asynchronous architecture          |
+| Safe early acknowledgment        | Durable handoff                    |
+| Finite background execution      | Cloud Run Jobs                     |
+| Continuous background execution  | Worker pools                       |
+| Extended acknowledgment deadline | Pull subscription lease management |
+| Repeated processing              | Idempotency                        |
+
+> Memory phrase: Receive quickly, persist reliably, acknowledge safely and process independently.
+
+***
 
 
+**190. A company needs to execute a task exactly once from a business perspective, even though the messaging system may
+redeliver messages. How would you implement this guarantee?**
+
+I would implement an idempotent consumer using stable business event identifiers and the Transactional Inbox Pattern.
+
+I would store the event identifier using a unique database constraint and execute the business operation within the same
+transaction.
+
+The message would be acknowledged only after successful commit.
+
+For external operations, I would use provider-supported idempotency keys to prevent duplicate side effects.
+
+**Key exam cheat sheet**
+
+| Exam keyword                    | Think of                 |
+|---------------------------------|--------------------------|
+| Exactly-once business effects   | Idempotency              |
+| Stable operation identifier     | Idempotency key          |
+| Atomic deduplication            | Transational Inbox       |
+| Concurrent duplicate processing | Unique constraint        |
+| Safe acknowledgment             | Ack after commit         |
+| External payment retries        | Provider idempotency key |
+| Reliable event publication      | Transactional Outbox     |
+
+> Memory phrase: Deduplicate and execute atomically, commit first, acknowledge second.
+
+***
 
 
+## Field 8.4 — Deployment & Observability Scenarios.
+
+**191. A production deployment introduces increased latency without increasing error rates. How would you detect, diagnose,
+and mitigate the regression?**
+
+I would detect the regression using Cloud Monitoring by comparing latency percentiles and SLO compliance across application
+revisions.
+
+I would use Cloud Trace to identify slow operations and correlate them with database, JVM and downstream dependency metrics.
+
+If the regression significantly affected users, I would redirect traffic to the previous healthy revision.
+
+After resolving the root cause, I would validate performance through load testing and gradually redeploy the corrected version.
+
+**Key exam cheat sheet**
+
+| Exam keyword                    | Think of                    |
+|---------------------------------|-----------------------------|
+| Detect latency regression       | Cloud Monitoring            |
+| Locate slow operations          | Cloud Trace                 |
+| Explain application behavior    | Cloud logging               |
+| Slow database queries           | Query Insights              |
+| Tail latency                    | p95 / p99                   |
+| Immediate mitigation            | Revision rollback           |
+| Controlled deployment           | Canary                      |
+| Prevent performance regressions | Automated performance tests |
+
+> Memory phrase: Monitoring detects, tracing locates, profiling explains, rollback protects, and performance tests 
+prevent recurrence.
+
+***
 
 
+**192. A Cloud Build pipeline deploys a new Cloud Run revision that fails health checks. How would you design the deployment
+process to prevent customer impact?**
+
+I would deploy the new Cloud Run revision without production traffic and execute automated health checks, smoke tests and
+integration tests.
+
+After successful verification, I would gradually migrate traffic using a canary deployment strategy while monitoring
+latency, error rates and SLO compliance.
+
+If verification failed, I would stop the rollout and retain or restore traffic to the previous healthy revision.
+
+**Key exam cheat sheet**
+
+| Exam keyword                        | Think of          |
+|-------------------------------------|-------------------|
+| Deploy without customer exposure    | `--no-traffic`    |
+| Test a specific revision            | Revision tag      |
+| Gradual traffic migration           | Canary deployment |
+| Container initialization            | Startup probe     |
+| Unhealthy running container         | Liveness probe    |
+| Business functionality verification | Smoke tests       |
+| Deployment orchestration            | Cloud Deploy      |
+| Failed rollout                      | Traffic rollback  |
+
+> memory phrase: Deploy without traffic, verify functionality, promote gradually and roll back safely.
+
+***
 
 
+**193. A Java application occasionally experiences out-of-memory failures under high traffic. How would you investigate
+JVM memory usage, container limits, and scaling behavior?**
+
+I would investigate JVM heap usage, garbage collection behavior and container memory consumption using Cloud Monitoring,
+heap dumps and Java Flight Recorder.
+
+I would distinguish between memory leaks, excessive allocations and container-level memory exhaustion.
+
+Using production-like load tests, I would determine appropriate JVM heap settings, container memory limits, request
+concurrency and scaling configuration.
+
+**Key exam cheat sheet**
+
+| Exam keyword                  | Think of                 |
+|-------------------------------|--------------------------|
+| Memory leak                   | Heap dump + MAT          |
+| Allocation rate               | JFR                      |
+| Garbage collection            | GC logs                  |
+| Container OOM                 | Total memory consumption |
+| JVM heap sizing               | MaxRAMPercentage / Xmx   |
+| Traffic-related memory spikes | Request concurrency      |
+| Resource configuration        | Load testing             |
+| Scaling behavior              | Cloud Monitoring         |
+
+> Memory phrase: Heap is not total memory; measure allocations, preserve headroom and control concurrency.
+
+***
 
 
+**194. A company wants to standardize observability across 20 Java microservices running on Cloud Run and GKE. What tools,
+instrumentation, and conventions would you recommend?**
+
+I would standardize observability using Cloud Monitoring, Cloud Logging and Cloud Trace, with OpenTelemetry and Micrometer
+providing consistent Java instrumentation.
+
+I would introduce a shared Spring Boot observability starter, structured logging, standardized resource attributes and 
+distributed trace context propagation.
+
+I would establish common dashboards, latency and availability SLOs, alerting policies and trace sampling strategies 
+across Cloud Run and GKE services.
+
+Grafana could provide additional visualization capabilities.
+
+**Key exam cheat sheet**
+
+| Exam keyword                     | Think of                   |
+|----------------------------------|----------------------------|
+| Vendor-neutral instrumentation   | OpenTelemetry              |
+| Spring Boot metrics              | Micrometer                 |
+| Centralized telemetry processing | OTel Collector             |
+| Structured logs                  | Cloud Logging              |
+| Distributed tracing              | Cloud Trace                | 
+| Context propagation              | W3C traceparent            |
+| Consistency instrumentation      | Shared Spring Boot starter |
+| Monitoring costs                 | Cardinality and sampling   |
+| User-centric alerting            | SLO burn rate              |
+
+> Memory phrase: Instrument consistently, propagate context, correlate signals, standardize dashboards and alert on 
+user impact.
+
+***
 
 
+**195. Your team must achieve 99.95% availability for a business-critical API. How would you design the application,
+monitoring, deployment process, and incident response strategy?**
+
+I would design a highly available, stateless application with redundant infrastructure, database failover and resilient 
+downstream integrations.
+
+I would define a 99.95% availability SLO and monitor error budget consumption using Cloud Monitoring and burn-rate alerts.
+
+I would implement canary deployments with automated verification and rollback capabilities.
+
+Finally, I would establish incident response procedures, on-call responsibilities, disaster recovery testing and
+blameless postmortems.
+
+**Key exam cheat sheet**
+
+| Exam keyword                  | Think of             |
+|-------------------------------|----------------------|
+| Availability target           | SLO                  |
+| Permitted failures            | Error budget         |
+| Rapid reliability degradation | Burn-rate alerts     |
+| Zonal database failure        | Cloud SQL HA         |
+| Dependency failure            | Circuit breaker      |
+| Safe deployment               | Canary and rollback  |
+| Incident monitoring           | Runbooks             |
+| Prevent recurrence            | Blameless postmortem |
+
+> Memory phrase: Design for failure, measure user impact, deploy gradually, recover quickly and learn continuously.
+
+***
 
 
+## Field 8.5 — Final Architecture Challenges.
+
+**196. Design a highly scalable e-commerce backend using Spring Boot, Cloud Run, Pub/Sub, Cloud SQL, and BigQuery.
+Explain the responsibilities of each component and the key reliability considerations.**
+
+I would deploy stateless Spring Boot microservices on Cloud Run, using Cloud SQL as the transactional system of record.
+
+Pub/Sub would decouple asynchronous business operations, while BigQuery would provide analytical processing.
+
+I would ensure reliability through database high availability, controlled autoscaling, transactional outbox, idempotent
+consumers, bounded retries and Saga-based compensation.
+
+I would also implement centralized observability, least-privilege IAm and gradual deployments.
+
+**Key exam cheat sheet**
+
+| Exam keyword                      | Think of               |
+|-----------------------------------|------------------------|
+| Stateless application             | SpringBoot + Cloud Run |
+| Transactional storage             | Cloud SQL              |
+| Asynchronous decoupling           | Pub/Sub                |
+| Analytical processing             | BigQuery               |
+| Reliable event publication        | Outbox                 |
+| Duplicate event protection        | Inbox                  |
+| Distributed business transactions | Saga                   |
+| Database overload                 | Connection budget      |
+
+> Memory phrase: Scale compute independently, protect transactional storage, decouple through events and isolate analytics
+from business operations.
+
+***
 
 
+**197. A company wants to migrate a monolithic Java application from on-premises infrastructure to Google Cloud.
+Describe your migration strategy, service selection, risks, and validation process.**
+
+I would begin by assessing application dependencies, infrastructure requirements and migration risks.
+
+For a legacy monolith requiring minimal modifications, I would initially use a lift-and-shift migration to Compute Engine
+and migrate compatible databases to Cloud SQL.
+
+After validating functionality, performance and sata consistency, I would gradually modernize the application using the
+Strangler Fig Pattern, extracting independent services to Cloud Run and introducing asynchronous communication
+through Pub/Sub.
+
+**Key exam cheat sheet**
+
+| Exam keyword              | Think of                             |
+|---------------------------|--------------------------------------|
+| Rehost                    | Compute Engine                       |
+| Replatform                | Managed service with limited changes |
+| Refactor                  | Cloud-native architecture            |
+| Incremental modernization | Strangler Fig Pattern                |
+| VM migration              | Migrate to Virtual Machines          |
+| Database migration        | Database Migration Service           |
+| Migration validation      | Testing and data reconciliation      |
+| Minimize migration risk   | Phased cutover and rollback          |
+
+> Memory phrase: Assess first, migrate safely, validate thoroughly and modernize incrementally.
+
+***
 
 
+**198. Design a secure, multi-region event-processing platform that receives millions of messages per day and must
+tolerate regional failures.**
+
+I would deploy stateless ingestion service and event-processing workers across multiple regions using a global load
+balancer and Pub/Sub for asynchronous communication.
+
+I would implement multi-region persistent storage, idempotent consumers, bounded retries, dead-letter topics and 
+backlog-based scaling.
+
+I would design regional message redundancy according to RTO and RPO requirements, enforce least-privilege IAM and regularly
+test regional failover.
+
+**Key exam cheat sheet**
+
+| Exam keyword                | Think of                     |
+|-----------------------------|------------------------------|
+| Regional traffic failover   | Global load balancer         |
+| Independent compute scaling | Stateless services           |
+| Traffic buffering           | Pub/Sub                      |
+| Multi-region transactions   | Spanner                      |
+| Duplicate processing        | Transactional Inbox          |
+| Disaster recovery           | RTO and RPO                  |
+| Secure service identity     | ADC and least-privilege IAM  |
+| Regional message durability | Explicit redundancy strategy |
+
+> Memory phrase: Replicate compute, protect data, decouple processing, secure identities and test regional failure recovery.
+
+***
+
+
+**199. Your organization has 30 Java microservices distributed across GKE and Cloud Run. How would you improve developer
+productivity, deployment reliability, security, and cost efficiency without requiring a complete platform migration?**
+
+I would introduce reusable CI/CD pipelines using Cloud Build, Artifact Registry and Cloud Deploy across both GKE and 
+Cloud Run.
+
+I would standardize Spring Boot libraries, infrastructure provisioning, observability and automated security controls.
+
+I would improve cost efficiency through workload-specific resource optimization, autoscaling and centralized billing 
+analysis while preserving independent microservice deployments.
+
+**Key exam cheat sheet**
+
+| Exam keyword                   | Think of                       |
+|--------------------------------|--------------------------------|
+| Developer productivity         | Shared libraries and templates |
+| Continuous integration         | Cloud build                    |
+| Continuous delivery            | Cloud Deploy                   |
+| Deployment security            | Binary Authorization           |
+| Vulnerability scanning         | Artifact Analysis              |
+| Infrastructure standardization | Terraform                      |
+| Cost analysis                  | Billing export to BigQuery     |
+| Business orchestration         | Workflows                      |
+
+> Memory phrase: Standardize engineering processes, automate delivery, enforce security and optimize each platform 
+independently.
+
+***
+
+
+**200. You are responsible for the technical design of a new cloud-native system. Explain how you would evaluate
+functional requirements, non-functional requirements, service selection, security, scalability, observability,
+and operational costs before implementation.**
+
+I would begin by gathering functional and non-functional requirements, including business processes, consistency 
+requirements, availability targets and expected traffic patterns.
+
+I would evaluate GCP services according to scalability, security, reliability, operational complexity and total cost
+of ownership.
+
+I would define observability standards, automated deployment processes and disaster recovery strategies.
+
+Finally, I would document architectural trade-offs and validate critical assumptions through prototypes, load testing
+and cost analysis before implementation.
+
+**Key exam cheat sheet**
+
+| Exam keyword             | Think of                    |
+|--------------------------|-----------------------------|
+| Business requirements    | Functional requirements     |
+| Quality attributes       | Non-functional requirements |
+| Architectural trade-offs | ADR                         |
+| Security evaluation      | Threat modeling             |
+| Disaster recovery        | RTO and RPO                 |
+| Operational costs        | TCO                         |
+| Validate assumptions     | Proof of concept            |
+| Reduce complexity        | Managed services            |
+
+> Memory phrase: Requirements drive architecture, constraints guide service selection, measurements validate decisions,
+and simplicity reduces operational risk.

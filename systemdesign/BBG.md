@@ -36,6 +36,25 @@
 * Add more servers to the resource pool. 
 * Preferred for large scale.
 
+***
+
+## TOP 0601–0610 – Vorgangspassiv: Präsens
+
+| Nr  | Niemiecki                                                      | Angielski                                                  | Polski                                                         | Gramatyka                  |
+|-----|----------------------------------------------------------------|------------------------------------------------------------|----------------------------------------------------------------|----------------------------|
+| 601 | Die Bestellung wird gerade bearbeitet.                         | The order is currently being processed.                    | Zamówienie jest właśnie przetwarzane.                          | Vorgangspassiv Präsens     |
+| 602 | Die Produkte werden regelmäßig kontrolliert.                   | The products are checked regularly.                        | Produkty są regularnie kontrolowane.                           | werden + Partizip II       |
+| 603 | Das Gebäude wird derzeit renoviert.                            | The building is currently being renovated.                 | Budynek jest obecnie remontowany.                              | Passiv mit Zeitangabe      |
+| 604 | Die Mitarbeiter werden über alle Änderungen informiert.        | The employees are informed about all changes.              | Pracownicy są informowani o wszystkich zmianach.               | Passiv + informieren über  |
+| 605 | Diese Software wird von einem internationalen Team entwickelt. | This software is being developed by an international team. | To oprogramowanie jest rozwijane przez międzynarodowy zespół.  | Passiv + von + Dativ       |
+| 606 | Die Daten werden automatisch gespeichert.                      | The data is saved automatically.                           | Dane są zapisywane automatycznie.                              | Passiv Präsens Plural      |
+| 607 | Der Antrag wird innerhalb einer Woche geprüft.                 | The application is reviewed within a week.                 | Wniosek jest rozpatrywany w ciągu tygodnia.                    | Passiv + innerhalb         |
+| 608 | Die Kosten werden durch eine Versicherung gedeckt.             | The costs are covered by insurance.                        | Koszty są pokrywane przez ubezpieczenie.                       | Passiv + durch + Akkusativ |
+| 609 | In diesem Unternehmen wird viel Wert auf Qualität gelegt.      | This company places great importance on quality.           | W tym przedsiębiorstwie przywiązuje się dużą wagę do jakości.  | Passiv – Wert legen auf    |
+| 610 | Hier wird ausschließlich mit modernen Geräten gearbeitet.      | Only modern equipment is used here.                        | Tutaj pracuje się wyłącznie przy użyciu nowoczesnych urządzeń. | Unpersönliches Passiv      |
+
+***
+
 **11. Load Balancer.**
 * Distributes traffic evenly across web servers.
 
@@ -66,6 +85,25 @@
 
 **20. Cache Considerations.**
 * When to use, expiration policy, consistency, failure mitigation, eviction policy.
+
+***
+
+## TOP 0611–0620 – Vorgangspassiv: Präteritum
+
+| Nr  | Niemiecki                                               | Angielski                                                 | Polski                                                    | Gramatyka                        |
+|-----|---------------------------------------------------------|-----------------------------------------------------------|-----------------------------------------------------------|----------------------------------|
+| 611 | Das Unternehmen wurde vor zwanzig Jahren gegründet.     | The company was founded twenty years ago.                 | Przedsiębiorstwo zostało założone dwadzieścia lat temu.   | Passiv Präteritum                |
+| 612 | Die Entscheidung wurde gestern bekannt gegeben.         | The decision was announced yesterday.                     | Decyzja została ogłoszona wczoraj.                        | wurde + Partizip II              |
+| 613 | Mehrere Straßen wurden wegen des Unwetters gesperrt.    | Several roads were closed because of the severe weather.  | Kilka dróg zostało zamkniętych z powodu gwałtownej burzy. | Passiv + wegen + Genitiv         |
+| 614 | Der Fehler wurde während der Prüfung entdeckt.          | The error was discovered during the inspection.           | Błąd został wykryty podczas kontroli.                     | Passiv + während + Genitiv       |
+| 615 | Alle Teilnehmer wurden persönlich eingeladen.           | All participants were invited personally.                 | Wszyscy uczestnicy zostali zaproszeni osobiście.          | Passiv Präteritum Plural         |
+| 616 | Die Veranstaltung wurde kurzfristig abgesagt.           | The event was cancelled at short notice.                  | Wydarzenie zostało odwołane w ostatniej chwili.           | Passiv + trennbares Verb         |
+| 617 | Der Vertrag wurde von beiden Parteien unterschrieben.   | The contract was signed by both parties.                  | Umowa została podpisana przez obie strony.                | Passiv + von + Dativ             |
+| 618 | Die ursprünglichen Pläne wurden vollständig geändert.   | The original plans were changed completely.               | Pierwotne plany zostały całkowicie zmienione.             | Passiv Präteritum                |
+| 619 | Das Problem wurde zunächst unterschätzt.                | The problem was initially underestimated.                 | Problem został początkowo niedoceniony.                   | Passiv + untrennbares Verb       |
+| 620 | Über die möglichen Konsequenzen wurde lange diskutiert. | The possible consequences were discussed for a long time. | Długo dyskutowano o możliwych konsekwencjach.             | Unpersönliches Passiv Präteritum |
+
+***
 
 **21. Content Delivery Network (CDN).**
 * Network of geographically dispersed servers for static content.
@@ -98,6 +136,25 @@
 **30. Message Queue.**
 * Asynchronous communication, decoupling. 
 * Producers (publish) / Consumers (subscribe).
+
+***
+
+## TOP 0621–0630 – Vorgangspassiv: Perfekt, Plusquamperfekt, Futur I
+
+| Nr  | Niemiecki                                                           | Angielski                                                        | Polski                                                                 | Gramatyka                     |
+|-----|---------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------------|-------------------------------|
+| 621 | Ihre Anfrage ist bereits beantwortet worden.                        | Your enquiry has already been answered.                          | Na Pana/Pani zapytanie już udzielono odpowiedzi.                       | Passiv Perfekt                |
+| 622 | Die notwendigen Änderungen sind vorgenommen worden.                 | The necessary changes have been made.                            | Niezbędne zmiany zostały wprowadzone.                                  | sein + Partizip II + worden   |
+| 623 | Das Problem ist inzwischen behoben worden.                          | The problem has been resolved in the meantime.                   | W międzyczasie problem został rozwiązany.                              | Passiv Perfekt                |
+| 624 | Die Rechnung ist noch nicht bezahlt worden.                         | The invoice has not been paid yet.                               | Faktura nie została jeszcze opłacona.                                  | Passiv Perfekt + Negation     |
+| 625 | Die Dokumente waren bereits vor der Besprechung vorbereitet worden. | The documents had already been prepared before the meeting.      | Dokumenty zostały przygotowane jeszcze przed spotkaniem.               | Passiv Plusquamperfekt        |
+| 626 | Das Gebäude war vor dem Verkauf vollständig renoviert worden.       | The building had been completely renovated before the sale.      | Budynek został całkowicie wyremontowany przed sprzedażą.               | war + Partizip II + worden    |
+| 627 | Die Daten waren versehentlich gelöscht worden.                      | The data had been deleted accidentally.                          | Dane zostały przypadkowo usunięte.                                     | Passiv Plusquamperfekt Plural |
+| 628 | Die Ergebnisse werden morgen veröffentlicht werden.                 | The results will be published tomorrow.                          | Wyniki zostaną opublikowane jutro.                                     | Passiv Futur I                |
+| 629 | Das neue System wird im nächsten Monat eingeführt werden.           | The new system will be introduced next month.                    | Nowy system zostanie wdrożony w przyszłym miesiącu.                    | werden + Partizip II + werden |
+| 630 | Alle offenen Fragen werden bei der nächsten Sitzung geklärt werden. | All outstanding questions will be clarified at the next meeting. | Wszystkie otwarte kwestie zostaną wyjaśnione na następnym posiedzeniu. | Passiv Futur I Plural         |
+
+***
 
 **31. Logging, Metrics, Automation.**
 * Essential for large systems. 
@@ -169,6 +226,25 @@
 **10. Common Estimations.**
 * QPS (Queries Per Second), Peak QPS, Storage requirements, Cache size, Number of servers needed. 
 
+***
+
+## TOP 0631–0640 – Strona bierna z czasownikami modalnymi
+
+| Nr  | Niemiecki                                                        | Angielski                                               | Polski                                                                   | Gramatyka                            |
+|-----|------------------------------------------------------------------|---------------------------------------------------------|--------------------------------------------------------------------------|--------------------------------------|
+| 631 | Die Rechnung muss bis Freitag bezahlt werden.                    | The invoice must be paid by Friday.                     | Faktura musi zostać opłacona do piątku.                                  | müssen + Passiv                      |
+| 632 | Diese Aufgabe kann problemlos automatisiert werden.              | This task can easily be automated.                      | To zadanie można bez problemu zautomatyzować.                            | können + Passiv                      |
+| 633 | Persönliche Daten dürfen nicht weitergegeben werden.             | Personal data must not be disclosed.                    | Danych osobowych nie wolno przekazywać dalej.                            | dürfen + Passiv + Negation           |
+| 634 | Der Bericht soll bis Ende des Monats fertiggestellt werden.      | The report is to be completed by the end of the month.  | Raport ma zostać ukończony do końca miesiąca.                            | sollen + Passiv                      |
+| 635 | Die Sicherheitsvorschriften müssen unbedingt eingehalten werden. | The safety regulations must be strictly followed.       | Przepisy bezpieczeństwa muszą być bezwzględnie przestrzegane.            | müssen + Partizip II + werden        |
+| 636 | Das Gerät darf nur von Fachpersonal repariert werden.            | The device may only be repaired by qualified personnel. | Urządzenie może być naprawiane wyłącznie przez wykwalifikowany personel. | dürfen + Passiv + von                |
+| 637 | Die Lieferung konnte nicht rechtzeitig zugestellt werden.        | The delivery could not be made on time.                 | Przesyłka nie mogła zostać dostarczona na czas.                          | Modalverb Präteritum + Passiv        |
+| 638 | Der Termin musste erneut verschoben werden.                      | The appointment had to be postponed again.              | Termin musiał zostać ponownie przełożony.                                | musste + Passiv                      |
+| 639 | Diese Angelegenheit sollte vertraulich behandelt werden.         | This matter should be treated confidentially.           | Ta sprawa powinna być traktowana poufnie.                                | sollte + Passiv                      |
+| 640 | Der Fehler hätte früher erkannt werden können.                   | The error could have been detected earlier.             | Błąd mógł zostać wykryty wcześniej.                                      | Konjunktiv II Vergangenheit + Passiv |
+
+***
+
 **11. Importance of Assumptions.**
 * Clearly state all assumptions before starting calculations. 
 * These assumptions drastically impact the final estimations. 
@@ -226,6 +302,25 @@
 * Don't jump into a solution without clarifying.
 * Don't get stuck without asking for hints.
 * Don't think in silence – communicate!
+
+***
+
+## TOP 0641–0650 – Zustandspassiv: strona bierna opisująca stan
+
+| Nr  | Niemiecki                                               | Angielski                                        | Polski                                           | Gramatyka                 |
+|-----|---------------------------------------------------------|--------------------------------------------------|--------------------------------------------------|---------------------------|
+| 641 | Die Eingangstür ist abgeschlossen.                      | The entrance door is locked.                     | Drzwi wejściowe są zamknięte na klucz.           | Zustandspassiv Präsens    |
+| 642 | Alle Plätze sind bereits reserviert.                    | All seats are already reserved.                  | Wszystkie miejsca są już zarezerwowane.          | sein + Partizip II        |
+| 643 | Das Formular ist vollständig ausgefüllt.                | The form is completely filled in.                | Formularz jest w całości wypełniony.             | Zustandspassiv            |
+| 644 | Die Straße ist wegen Bauarbeiten gesperrt.              | The road is closed due to construction work.     | Droga jest zamknięta z powodu robót budowlanych. | Zustandspassiv + wegen    |
+| 645 | Der Computer ist mit dem Netzwerk verbunden.            | The computer is connected to the network.        | Komputer jest połączony z siecią.                | Zustandspassiv + mit      |
+| 646 | Die erforderlichen Programme sind bereits installiert.  | The required programs are already installed.     | Wymagane programy są już zainstalowane.          | Zustandspassiv Plural     |
+| 647 | Das Geschäft war den ganzen Tag geschlossen.            | The shop was closed all day.                     | Sklep był zamknięty przez cały dzień.            | Zustandspassiv Präteritum |
+| 648 | Die wichtigsten Aufgaben waren schon erledigt.          | The most important tasks were already completed. | Najważniejsze zadania były już wykonane.         | waren + Partizip II       |
+| 649 | Der Zugang zum System ist durch ein Passwort geschützt. | Access to the system is protected by a password. | Dostęp do systemu jest zabezpieczony hasłem.     | Zustandspassiv + durch    |
+| 650 | Bis morgen wird alles vorbereitet sein.                 | Everything will be ready by tomorrow.            | Do jutra wszystko będzie przygotowane.           | Zustandspassiv Futur I    |
+
+***
 
 **11. What is a major "red flag" to avoid?**
 * Over-engineering! 
@@ -285,6 +380,25 @@
 **10. Fixed Window Issue.**
 * Traffic spikes at window edges allow more requests than quota.
 
+***
+
+## TOP 0651–0660 – Passiversatzformen: man, sich lassen, sein + zu
+
+| Nr  | Niemiecki                                                    | Angielski                                           | Polski                                               | Gramatyka                             |
+|-----|--------------------------------------------------------------|-----------------------------------------------------|------------------------------------------------------|---------------------------------------|
+| 651 | In Deutschland trennt man den Müll sehr sorgfältig.          | In Germany, people sort their waste very carefully. | W Niemczech bardzo starannie segreguje się odpady.   | Aktivsatz mit man                     |
+| 652 | Man sollte solche Entscheidungen nicht überstürzt treffen.   | Such decisions should not be made hastily.          | Takich decyzji nie powinno się podejmować pochopnie. | man + Modalverb                       |
+| 653 | Dieses Problem lässt sich relativ leicht lösen.              | This problem can be solved relatively easily.       | Ten problem można stosunkowo łatwo rozwiązać.        | sich lassen + Infinitiv               |
+| 654 | Die Ergebnisse lassen sich nicht eindeutig interpretieren.   | The results cannot be interpreted unambiguously.    | Wyników nie można jednoznacznie zinterpretować.      | sich lassen + Negation                |
+| 655 | Der Text lässt sich ohne Wörterbuch verstehen.               | The text can be understood without a dictionary.    | Tekst można zrozumieć bez słownika.                  | Passiversatz mit lassen               |
+| 656 | Die Vorschriften sind unbedingt zu beachten.                 | The regulations must be strictly observed.          | Przepisów należy bezwzględnie przestrzegać.          | sein + zu + Infinitiv – Notwendigkeit |
+| 657 | Die Rechnung ist innerhalb von vierzehn Tagen zu begleichen. | The invoice must be settled within fourteen days.   | Fakturę należy uregulować w ciągu czternastu dni.    | sein + zu + Infinitiv                 |
+| 658 | Diese Entwicklung ist kaum vorherzusehen.                    | This development is hardly predictable.             | Ten rozwój wydarzeń jest trudny do przewidzenia.     | sein + zu + Infinitiv – Möglichkeit   |
+| 659 | Die Datei ist problemlos lesbar.                             | The file can be read without difficulty.            | Plik można odczytać bez problemu.                    | Passiversatz mit -bar                 |
+| 660 | Diese Entscheidung ist nachvollziehbar.                      | This decision is understandable.                    | Tę decyzję można zrozumieć.                          | Adjektiv mit -bar                     |
+
+***
+
 **11. Sliding Window Log Algorithm.**
 * Tracks request timestamps in a log (e.g., Redis sorted set).
 * Removes outdated timestamps; rejects if log size exceeds limit.
@@ -324,6 +438,25 @@
 **20. Distributed Rate Limiting Solutions.**
 * Race Conditions: Lua scripts or Redis sorted sets for atomic operations.
 * Synchronization: Centralized data store (e.g., Redis).
+
+***
+
+## TOP 0661–0670 – Relativsätze: Nominativ
+
+| Nr  | Niemiecki                                                           | Angielski                                                    | Polski                                                                     | Gramatyka                        |
+|-----|---------------------------------------------------------------------|--------------------------------------------------------------|----------------------------------------------------------------------------|----------------------------------|
+| 661 | Der Mann, der dort steht, ist mein Nachbar.                         | The man who is standing there is my neighbour.               | Mężczyzna, który tam stoi, jest moim sąsiadem.                             | Relativpronomen – der            |
+| 662 | Die Frau, die neben mir sitzt, arbeitet als Ärztin.                 | The woman who is sitting next to me works as a doctor.       | Kobieta, która siedzi obok mnie, pracuje jako lekarka.                     | Relativpronomen – die            |
+| 663 | Das Kind, das im Garten spielt, ist mein Neffe.                     | The child who is playing in the garden is my nephew.         | Dziecko, które bawi się w ogrodzie, jest moim siostrzeńcem lub bratankiem. | Relativpronomen – das            |
+| 664 | Die Menschen, die hier leben, kommen aus verschiedenen Ländern.     | The people who live here come from different countries.      | Ludzie, którzy tutaj mieszkają, pochodzą z różnych krajów.                 | Relativpronomen – die Plural     |
+| 665 | Ich suche einen Computer, der zuverlässig funktioniert.             | I am looking for a computer that works reliably.             | Szukam komputera, który działa niezawodnie.                                | Relativsatz Nominativ Maskulinum |
+| 666 | Wir brauchen eine Lösung, die langfristig funktioniert.             | We need a solution that works in the long term.              | Potrzebujemy rozwiązania, które sprawdzi się długoterminowo.               | Relativsatz Nominativ Femininum  |
+| 667 | Das ist ein Thema, das viele Menschen beschäftigt.                  | This is a topic that concerns many people.                   | To temat, który zajmuje wiele osób.                                        | Relativsatz Nominativ Neutrum    |
+| 668 | Mitarbeiter, die Verantwortung übernehmen, sind besonders wertvoll. | Employees who take responsibility are particularly valuable. | Pracownicy, którzy biorą na siebie odpowiedzialność, są szczególnie cenni. | Relativsatz Nominativ Plural     |
+| 669 | Kennst du jemanden, der mir dabei helfen könnte?                    | Do you know anyone who could help me with that?              | Czy znasz kogoś, kto mógłby mi w tym pomóc?                                | Relativsatz + Konjunktiv II      |
+| 670 | Wir verwenden ein System, das automatisch aktualisiert wird.        | We use a system that is updated automatically.               | Korzystamy z systemu, który jest automatycznie aktualizowany.              | Relativsatz + Passiv             |
+
+***
 
 **21. Performance Optimization: Multi-Data Center.**
 * Use multiple data centers/edge servers to reduce latency for geographically diverse users.
@@ -380,6 +513,25 @@
 **10. Uneven Partition Sizes.**
 * Basic consistent hashing can lead to uneven distribution of hash space (partitions) among servers.
 
+***
+
+## TOP 0671–0680 – Relativsätze: Akkusativ
+
+| Nr  | Niemiecki                                                      | Angielski                                                       | Polski                                                     | Gramatyka                        |
+|-----|----------------------------------------------------------------|-----------------------------------------------------------------|------------------------------------------------------------|----------------------------------|
+| 671 | Der Film, den wir gestern gesehen haben, war ausgezeichnet.    | The film that we watched yesterday was excellent.               | Film, który wczoraj obejrzeliśmy, był znakomity.           | Relativpronomen – den            |
+| 672 | Die Wohnung, die wir besichtigt haben, ist leider zu teuer.    | The apartment that we viewed is unfortunately too expensive.    | Mieszkanie, które oglądaliśmy, jest niestety zbyt drogie.  | Relativpronomen – die Akkusativ  |
+| 673 | Das Buch, das du mir empfohlen hast, ist sehr interessant.     | The book that you recommended to me is very interesting.        | Książka, którą mi poleciłeś, jest bardzo interesująca.     | Relativpronomen – das Akkusativ  |
+| 674 | Die Unterlagen, die Sie angefordert haben, liegen bereit.      | The documents that you requested are ready.                     | Dokumenty, o które Pan/Pani prosił(a), są przygotowane.    | Relativpronomen – die Plural     |
+| 675 | Der Vorschlag, den du gemacht hast, klingt vernünftig.         | The suggestion that you made sounds reasonable.                 | Propozycja, którą przedstawiłeś, brzmi rozsądnie.          | Relativsatz Akkusativ Maskulinum |
+| 676 | Die Sprache, die ich gerade lerne, ist ziemlich anspruchsvoll. | The language that I am currently learning is quite challenging. | Język, którego się obecnie uczę, jest dość wymagający.     | Relativsatz Akkusativ Femininum  |
+| 677 | Das Gerät, das wir gekauft haben, funktioniert einwandfrei.    | The device that we bought works perfectly.                      | Urządzenie, które kupiliśmy, działa bez zarzutu.           | Relativsatz Akkusativ Neutrum    |
+| 678 | Die Fehler, die wir entdeckt haben, müssen behoben werden.     | The errors that we discovered must be fixed.                    | Błędy, które wykryliśmy, muszą zostać usunięte.            | Relativsatz + Modalverb + Passiv |
+| 679 | Gibt es einen bestimmten Grund, den ich kennen sollte?         | Is there a particular reason that I should know about?          | Czy istnieje jakiś konkretny powód, który powinienem znać? | Relativsatz + Modalverb          |
+| 680 | Die Entscheidung, die wir treffen müssen, ist nicht einfach.   | The decision that we have to make is not easy.                  | Decyzja, którą musimy podjąć, nie jest łatwa.              | Relativsatz Akkusativ + müssen   |
+
+***
+
 **11. Non-Uniform Key Distribution.**
 * Basic consistent hashing doesn't guarantee keys are evenly distributed across servers. 
 * Some servers might get most of the keys.
@@ -414,6 +566,25 @@ the next server.
 **20. Hash Function Choice.**
 * Consistent hashing relies on a uniformly distributed hash function (like SHA-1) to map keys and servers to the ring. 
 * The quality of the hash function directly impacts the evenness of distribution.
+
+***
+
+## TOP 0681–0690 – Relativsätze: Dativ und Genitiv
+
+| Nr  | Niemiecki                                                                  | Angielski                                                                       | Polski                                                                     | Gramatyka                           |
+|-----|----------------------------------------------------------------------------|---------------------------------------------------------------------------------|----------------------------------------------------------------------------|-------------------------------------|
+| 681 | Der Kollege, dem ich geholfen habe, hat sich bedankt.                      | The colleague whom I helped thanked me.                                         | Kolega, któremu pomogłem, podziękował mi.                                  | Relativpronomen – dem               |
+| 682 | Die Kundin, der ich geantwortet habe, war sehr zufrieden.                  | The customer whom I replied to was very satisfied.                              | Klientka, której odpowiedziałem, była bardzo zadowolona.                   | Relativpronomen – der Dativ         |
+| 683 | Das Kind, dem wir das Spielzeug geschenkt haben, hat sich sehr gefreut.    | The child whom we gave the toy to was very happy.                               | Dziecko, któremu podarowaliśmy zabawkę, bardzo się ucieszyło.              | Relativpronomen – dem Neutrum       |
+| 684 | Die Mitarbeiter, denen wir vertrauen, erhalten mehr Verantwortung.         | The employees whom we trust are given more responsibility.                      | Pracownicy, którym ufamy, otrzymują większą odpowiedzialność.              | Relativpronomen – denen             |
+| 685 | Das ist der Mann, dessen Auto gestohlen wurde.                             | That is the man whose car was stolen.                                           | To mężczyzna, któremu skradziono samochód.                                 | Relativpronomen – dessen            |
+| 686 | Ich kenne eine Frau, deren Sohn in Österreich studiert.                    | I know a woman whose son studies in Austria.                                    | Znam kobietę, której syn studiuje w Austrii.                               | Relativpronomen – deren             |
+| 687 | Das Unternehmen, dessen Umsatz gestiegen ist, stellt neue Mitarbeiter ein. | The company whose revenue has increased is hiring new employees.                | Przedsiębiorstwo, którego przychody wzrosły, zatrudnia nowych pracowników. | Relativpronomen – dessen Neutrum    |
+| 688 | Die Kunden, deren Bestellungen verspätet sind, werden informiert.          | The customers whose orders are delayed will be informed.                        | Klienci, których zamówienia są opóźnione, zostaną poinformowani.           | Relativpronomen – deren Plural      |
+| 689 | Wir suchen einen Experten, dessen Erfahrung für das Projekt wertvoll wäre. | We are looking for an expert whose experience would be valuable to the project. | Szukamy eksperta, którego doświadczenie byłoby cenne dla projektu.         | Relativsatz Genitiv + Konjunktiv II |
+| 690 | Das ist eine Organisation, deren Ziele ich unterstütze.                    | That is an organisation whose goals I support.                                  | To organizacja, której cele popieram.                                      | Relativsatz Genitiv Femininum       |
+
+***
 
 **21. Data Migration.**
 * When keys are redistributed (due to adding or removing servers), a data migration process is required to move the actual 
@@ -501,6 +672,24 @@ propagated through the network.
   * Heterogeneity: Servers with different capacities can be assigned a proportional number of virtual nodes.
   * Minimal data movement: When servers are added or removed, only a small portion of the data needs to be moved.
 
+***
+
+## TOP 0691–0700 – Zdania względne z przyimkami, wo, was
+
+| Nr  | Niemiecki                                                                   | Angielski                                                           | Polski                                                       | Gramatyka                           |
+|-----|-----------------------------------------------------------------------------|---------------------------------------------------------------------|--------------------------------------------------------------|-------------------------------------|
+| 691 | Das ist der Kollege, mit dem ich zusammenarbeite.                           | That is the colleague I work with.                                  | To kolega, z którym współpracuję.                            | Relativsatz – mit + Dativ           |
+| 692 | Die Stelle, um die ich mich beworben habe, ist noch frei.                   | The position I applied for is still available.                      | Stanowisko, o które się ubiegałem, jest nadal wolne.         | Relativsatz – um + Akkusativ        |
+| 693 | Das Projekt, an dem wir arbeiten, ist sehr umfangreich.                     | The project we are working on is very extensive.                    | Projekt, nad którym pracujemy, jest bardzo obszerny.         | Relativsatz – an + Dativ            |
+| 694 | Die Themen, über die wir gesprochen haben, sind besonders wichtig.          | The topics we discussed are particularly important.                 | Tematy, o których rozmawialiśmy, są szczególnie ważne.       | Relativsatz – über + Akkusativ      |
+| 695 | Das ist ein Ziel, für das es sich zu kämpfen lohnt.                         | That is a goal worth fighting for.                                  | To cel, o który warto walczyć.                               | Relativsatz – für + Akkusativ       |
+| 696 | Ich suche einen Ort, an dem ich mich entspannen kann.                       | I am looking for a place where I can relax.                         | Szukam miejsca, w którym mogę odpocząć.                      | Lokaler Relativsatz – an dem        |
+| 697 | Berlin ist die Stadt, in der ich früher gearbeitet habe.                    | Berlin is the city where I used to work.                            | Berlin to miasto, w którym dawniej pracowałem.               | Relativsatz – in + Dativ            |
+| 698 | Dort, wo ich aufgewachsen bin, hat sich vieles verändert.                   | Many things have changed where I grew up.                           | Tam, gdzie dorastałem, wiele się zmieniło.                   | Lokaler Relativsatz mit wo          |
+| 699 | Alles, was du gesagt hast, ergibt einen Sinn.                               | Everything you said makes sense.                                    | Wszystko, co powiedziałeś, ma sens.                          | Relativpronomen – was nach alles    |
+| 700 | Er hat die Aufgabe selbstständig erledigt, was mich positiv überrascht hat. | He completed the task independently, which pleasantly surprised me. | Wykonał zadanie samodzielnie, co mnie pozytywnie zaskoczyło. | Weiterführender Relativsatz mit was |
+
+***
 
 **11. What is a key-value store?**
 * A non-relational database that stores data as key-value pairs. 
@@ -534,6 +723,25 @@ propagated through the network.
 
 **20. Why is data replication used in key-value stores?**
 * To improve availability and reliability by storing multiple copies of data on different servers.
+
+***
+
+## TOP 0701–0710 – Rekrutacja i rozmowy kwalifikacyjne
+
+| Nr  | Niemiecki                                                              | Angielski                                                        | Polski                                                                 | Gramatyka                                |
+|-----|------------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------------|------------------------------------------|
+| 701 | Ich verfüge über mehrjährige Berufserfahrung in diesem Bereich.        | I have several years of professional experience in this field.   | Mam kilkuletnie doświadczenie zawodowe w tej dziedzinie.               | verfügen über + Akkusativ                |
+| 702 | Was hat Sie dazu bewogen, sich bei uns zu bewerben?                    | What prompted you to apply to our company?                       | Co skłoniło Pana/Panią do ubiegania się o pracę w naszej firmie?       | bewegen zu + Infinitiv mit zu            |
+| 703 | Zu meinen größten Stärken zählen Zuverlässigkeit und Eigeninitiative.  | My greatest strengths include reliability and initiative.        | Do moich największych zalet należą niezawodność i inicjatywa.          | zählen zu + Dativ                        |
+| 704 | Ich bin es gewohnt, selbstständig zu arbeiten.                         | I am used to working independently.                              | Jestem przyzwyczajony do samodzielnej pracy.                           | es gewohnt sein + Infinitiv mit zu       |
+| 705 | In meiner bisherigen Position war ich für mehrere Projekte zuständig.  | In my previous position, I was responsible for several projects. | Na dotychczasowym stanowisku odpowiadałem za kilka projektów.          | zuständig sein für + Akkusativ           |
+| 706 | Welche Erwartungen haben Sie an Ihre zukünftigen Mitarbeiter?          | What expectations do you have of your future employees?          | Jakie oczekiwania ma Pan/Pani wobec przyszłych pracowników?            | Erwartungen an + Akkusativ               |
+| 707 | Ich möchte meine bisherigen Kenntnisse gezielt erweitern.              | I would like to expand my existing knowledge in a targeted way.  | Chciałbym w ukierunkowany sposób poszerzyć swoją dotychczasową wiedzę. | Modalverb + Infinitiv                    |
+| 708 | Meine Gehaltsvorstellungen richten sich nach dem Aufgabenbereich.      | My salary expectations depend on the scope of responsibilities.  | Moje oczekiwania finansowe zależą od zakresu obowiązków.               | sich richten nach + Dativ                |
+| 709 | Ab wann könnte ich die Stelle antreten?                                | When could I start the job?                                      | Od kiedy mógłbym rozpocząć pracę na tym stanowisku?                    | Konjunktiv II – könnte                   |
+| 710 | Ich sehe diese Position als Chance, mich beruflich weiterzuentwickeln. | I see this position as an opportunity to develop professionally. | Postrzegam to stanowisko jako szansę na rozwój zawodowy.               | etwas als etwas sehen + Infinitiv mit zu |
+
+***
 
 **21. What is quorum consensus? Define N, W, and R.**
 * A method to achieve consistency in replicated data. 
@@ -572,6 +780,25 @@ when the node recovers.
 **30. What are Merkle trees used for in key-value stores?**
 * To efficiently detect and repair inconsistencies between replicas. 
 * They allow for comparing data without transferring the entire dataset.
+
+***
+
+## TOP 0711–0720 – Obowiązki zawodowe i organizacja pracy
+
+| Nr  | Niemiecki                                                         | Angielski                                                   | Polski                                                           | Gramatyka                    |
+|-----|-------------------------------------------------------------------|-------------------------------------------------------------|------------------------------------------------------------------|------------------------------|
+| 711 | Zu meinen täglichen Aufgaben gehört die Betreuung unserer Kunden. | My daily duties include looking after our customers.        | Do moich codziennych obowiązków należy obsługa naszych klientów. | gehören zu + Dativ           |
+| 712 | Ich muss meine Aufgaben nach Dringlichkeit priorisieren.          | I have to prioritise my tasks according to urgency.         | Muszę ustalać priorytety swoich zadań według ich pilności.       | nach + Dativ                 |
+| 713 | Wir stimmen unsere Arbeitsabläufe regelmäßig aufeinander ab.      | We regularly coordinate our workflows.                      | Regularnie koordynujemy nasze procesy pracy.                     | trennbares Verb – abstimmen  |
+| 714 | Die Verantwortung für diesen Bereich liegt bei mir.               | I am responsible for this area.                             | Odpowiedzialność za ten obszar spoczywa na mnie.                 | liegen bei + Dativ           |
+| 715 | Ich versuche, unnötige Unterbrechungen zu vermeiden.              | I try to avoid unnecessary interruptions.                   | Staram się unikać niepotrzebnych przerw w pracy.                 | versuchen + Infinitiv mit zu |
+| 716 | Wir müssen die verfügbaren Ressourcen effizient einsetzen.        | We need to use the available resources efficiently.         | Musimy efektywnie wykorzystywać dostępne zasoby.                 | Modalverb + trennbares Verb  |
+| 717 | Bei Bedarf kann ich zusätzliche Aufgaben übernehmen.              | If necessary, I can take on additional tasks.               | W razie potrzeby mogę przejąć dodatkowe zadania.                 | bei Bedarf + Modalverb       |
+| 718 | Der Arbeitsaufwand hängt von der Komplexität der Aufgabe ab.      | The workload depends on the complexity of the task.         | Nakład pracy zależy od złożoności zadania.                       | abhängen von + Dativ         |
+| 719 | Ich lege großen Wert auf eine strukturierte Arbeitsweise.         | I attach great importance to a structured approach to work. | Przywiązuję dużą wagę do uporządkowanego sposobu pracy.          | Wert legen auf + Akkusativ   |
+| 720 | Wir sollten unsere internen Prozesse kontinuierlich verbessern.   | We should continuously improve our internal processes.      | Powinniśmy stale usprawniać nasze wewnętrzne procesy.            | Konjunktiv II – sollte       |
+
+***
 
 **31. What is the role of a coordinator node in a distributed key-value store?**
 * The coordinator acts as a proxy between the client and the data nodes. 
@@ -648,6 +875,25 @@ coordination issues.
 **10. What is a UUID?**
 * A 128-bit number with a very low probability of collision.
 
+***
+
+## TOP 0721–0730 – Spotkania i dyskusje biznesowe
+
+| Nr  | Niemiecki                                                   | Angielski                                                | Polski                                                          | Gramatyka                             |
+|-----|-------------------------------------------------------------|----------------------------------------------------------|-----------------------------------------------------------------|---------------------------------------|
+| 721 | Lassen Sie uns zunächst die Tagesordnung durchgehen.        | Let us go through the agenda first.                      | Omówmy najpierw porządek obrad.                                 | lassen + Infinitiv                    |
+| 722 | Ich würde gerne auf einen wichtigen Punkt eingehen.         | I would like to address an important point.              | Chciałbym odnieść się do ważnej kwestii.                        | eingehen auf + Akkusativ              |
+| 723 | Aus meiner Sicht besteht hier noch Klärungsbedarf.          | In my view, this still needs clarification.              | Z mojego punktu widzenia ta kwestia nadal wymaga wyjaśnienia.   | aus + Dativ                           |
+| 724 | Könnten Sie Ihren Vorschlag etwas näher erläutern?          | Could you explain your proposal in a little more detail? | Czy mógłby Pan/Pani nieco dokładniej wyjaśnić swoją propozycję? | Höfliche Frage mit Konjunktiv II      |
+| 725 | Ich möchte an dieser Stelle einen Einwand erheben.          | I would like to raise an objection at this point.        | Chciałbym w tym miejscu zgłosić zastrzeżenie.                   | Funktionsverbgefüge – Einwand erheben |
+| 726 | Wir sollten alle Beteiligten in die Diskussion einbeziehen. | We should involve all stakeholders in the discussion.    | Powinniśmy włączyć wszystkie zainteresowane osoby do dyskusji.  | einbeziehen in + Akkusativ            |
+| 727 | Darauf würde ich gerne später zurückkommen.                 | I would like to come back to that later.                 | Chciałbym wrócić do tego później.                               | Pronominaladverb – darauf             |
+| 728 | Können wir uns auf eine gemeinsame Vorgehensweise einigen?  | Can we agree on a common approach?                       | Czy możemy uzgodnić wspólny sposób postępowania?                | sich einigen auf + Akkusativ          |
+| 729 | Ich fasse die wichtigsten Ergebnisse kurz zusammen.         | I will briefly summarise the most important results.     | Krótko podsumuję najważniejsze ustalenia.                       | trennbares Verb – zusammenfassen      |
+| 730 | Die offenen Punkte werden im Protokoll festgehalten.        | The outstanding issues will be recorded in the minutes.  | Nierozstrzygnięte kwestie zostaną odnotowane w protokole.       | Vorgangspassiv Präsens                |
+
+***
+
 **11. What are the advantages of using UUIDs?**
 * Simple to generate, no coordination needed, easy to scale.
 
@@ -679,6 +925,25 @@ coordination issues.
 
 **20. What do Datacenter and Machine IDs represent?**
 * Datacenter ID identifies the datacenter, Machine ID identifies the machine within the datacenter.
+
+***
+
+## TOP 0731–0740 – Formalna korespondencja e-mailowa
+
+| Nr  | Niemiecki                                                                            | Angielski                                                                   | Polski                                                                                            | Gramatyka                                  |
+|-----|--------------------------------------------------------------------------------------|-----------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|--------------------------------------------|
+| 731 | Vielen Dank für Ihre zeitnahe Rückmeldung.                                           | Thank you for your prompt response.                                         | Dziękuję za szybką odpowiedź.                                                                     | Dank für + Akkusativ                       |
+| 732 | Bezugnehmend auf Ihre Anfrage übersende ich Ihnen die gewünschten Informationen.     | With reference to your enquiry, I am sending you the requested information. | W nawiązaniu do Pana/Pani zapytania przesyłam żądane informacje.                                  | Partizipialkonstruktion – Bezug nehmend    |
+| 733 | Im Anhang finden Sie die aktualisierte Version des Dokuments.                        | Please find the updated version of the document attached.                   | W załączniku znajduje się zaktualizowana wersja dokumentu.                                        | Genitivattribut + Partizip II als Adjektiv |
+| 734 | Ich wäre Ihnen dankbar, wenn Sie mir den Erhalt bestätigen könnten.                  | I would be grateful if you could confirm receipt.                           | Byłbym wdzięczny za potwierdzenie otrzymania wiadomości.                                          | Konjunktiv II + wenn-Satz                  |
+| 735 | Für weitere Rückfragen stehe ich Ihnen gerne zur Verfügung.                          | I am happy to assist you with any further questions.                        | W razie dodatkowych pytań pozostaję do Pana/Pani dyspozycji.                                      | Funktionsverbgefüge – zur Verfügung stehen |
+| 736 | Leider muss ich Ihnen mitteilen, dass sich die Lieferung verzögert.                  | Unfortunately, I have to inform you that the delivery has been delayed.     | Niestety muszę poinformować, że dostawa się opóźnia.                                              | mitteilen + Dativ + dass-Satz              |
+| 737 | Ich bitte Sie, die beigefügten Unterlagen sorgfältig zu prüfen.                      | I kindly ask you to review the attached documents carefully.                | Proszę o dokładne sprawdzenie załączonych dokumentów.                                             | bitten + Akkusativ + Infinitiv mit zu      |
+| 738 | Wie telefonisch besprochen, sende ich Ihnen unser Angebot zu.                        | As discussed over the phone, I am sending you our offer.                    | Zgodnie z ustaleniami telefonicznymi przesyłam naszą ofertę.                                      | Verkürzter Vergleichssatz mit wie          |
+| 739 | Sollten Sie weitere Informationen benötigen, können Sie mich jederzeit kontaktieren. | Should you require further information, you can contact me at any time.     | Gdyby potrzebował Pan/Pani dodatkowych informacji, można się ze mną skontaktować w każdej chwili. | Konditionalsatz ohne wenn                  |
+| 740 | Ich freue mich auf Ihre Antwort und bedanke mich im Voraus.                          | I look forward to your reply and thank you in advance.                      | Oczekuję na odpowiedź i z góry dziękuję.                                                          | sich freuen auf + sich bedanken            |
+
+***
 
 **21. What is the sequence number used for?**
 * Incremented for each ID generated in the same millisecond on the same server.
@@ -770,6 +1035,25 @@ ID generator. Easier to figure out the next available short URL, which can be a 
 **10. What are the key requirements for a hash function in a URL shortener?**
 * Must map each longURL to one hashValue, and each hashValue must be mappable back to the original longURL.
 
+***
+
+## TOP 0741–0750 – Zarządzanie projektami i terminami
+
+| Nr  | Niemiecki                                                                 | Angielski                                                        | Polski                                                           | Gramatyka                             |
+|-----|---------------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|---------------------------------------|
+| 741 | Zunächst müssen wir den Umfang des Projekts festlegen.                    | First, we need to define the scope of the project.               | Najpierw musimy określić zakres projektu.                        | Modalverb + Genitivattribut           |
+| 742 | Der Zeitplan muss an die neuen Anforderungen angepasst werden.            | The schedule must be adjusted to the new requirements.           | Harmonogram musi zostać dostosowany do nowych wymagań.           | Modalverb + Passiv + an + Akkusativ   |
+| 743 | Wir liegen derzeit hinter dem ursprünglichen Zeitplan zurück.             | We are currently behind the original schedule.                   | Obecnie mamy opóźnienie względem pierwotnego harmonogramu.       | zurückliegen hinter + Dativ           |
+| 744 | Die einzelnen Meilensteine wurden bereits definiert.                      | The individual milestones have already been defined.             | Poszczególne kamienie milowe zostały już określone.              | Vorgangspassiv Präteritum             |
+| 745 | Es ist entscheidend, mögliche Risiken frühzeitig zu erkennen.             | It is crucial to identify potential risks at an early stage.     | Kluczowe jest wczesne rozpoznanie potencjalnych zagrożeń.        | unpersönliches es + Infinitiv mit zu  |
+| 746 | Wir müssen sicherstellen, dass alle Fristen eingehalten werden.           | We must ensure that all deadlines are met.                       | Musimy zapewnić dotrzymanie wszystkich terminów.                 | sicherstellen + dass-Satz + Passiv    |
+| 747 | Der Projektfortschritt wird anhand festgelegter Kriterien bewertet.       | Project progress is assessed using predefined criteria.          | Postęp projektu jest oceniany na podstawie ustalonych kryteriów. | anhand + Genitiv + Passiv             |
+| 748 | Aufgrund unerwarteter Schwierigkeiten mussten wir den Termin verschieben. | Due to unexpected difficulties, we had to postpone the deadline. | Z powodu nieoczekiwanych trudności musieliśmy przesunąć termin.  | aufgrund + Genitiv                    |
+| 749 | Sobald die Freigabe vorliegt, können wir mit der Umsetzung beginnen.      | As soon as approval is received, we can begin implementation.    | Gdy tylko otrzymamy zgodę, możemy rozpocząć realizację.          | Temporalsatz mit sobald               |
+| 750 | Das Projekt soll innerhalb des vorgesehenen Budgets abgeschlossen werden. | The project is to be completed within the allocated budget.      | Projekt ma zostać ukończony w ramach przewidzianego budżetu.     | sollen + Passiv + innerhalb + Genitiv |
+
+***
+
 **11. How do you determine the appropriate length for the shortened URL (hash value)?**
 * Calculate based on the number of URLs the system needs to support (e.g., 62^n >= total URLs).
 
@@ -802,6 +1086,25 @@ ID generator. Easier to figure out the next available short URL, which can be a 
 **20. Describe the steps in the URL redirecting process.**
 * User clicks shortURL -> Load balancer directs to web server -> Check cache -> If in cache, return longURL ->
 If not, check DB -> Return longURL (or error if not found).
+
+***
+
+## TOP 0751–0760 – IT, programowanie i dokumentacja techniczna
+
+| Nr  | Niemiecki                                                                             | Angielski                                                                    | Polski                                                                   | Gramatyka                           |
+|-----|---------------------------------------------------------------------------------------|------------------------------------------------------------------------------|--------------------------------------------------------------------------|-------------------------------------|
+| 751 | Die Anwendung wurde speziell für große Datenmengen entwickelt.                        | The application was developed specifically for large volumes of data.        | Aplikacja została opracowana specjalnie do obsługi dużych ilości danych. | Passiv Präteritum                   |
+| 752 | Wir müssen zunächst die Ursache des Fehlers ermitteln.                                | We first need to determine the cause of the error.                           | Najpierw musimy ustalić przyczynę błędu.                                 | Genitivattribut                     |
+| 753 | Der Fehler lässt sich unter bestimmten Bedingungen reproduzieren.                     | The error can be reproduced under certain conditions.                        | Błąd można odtworzyć w określonych warunkach.                            | sich lassen + Infinitiv             |
+| 754 | Die Schnittstelle ermöglicht den Austausch von Daten zwischen verschiedenen Systemen. | The interface enables data exchange between different systems.               | Interfejs umożliwia wymianę danych między różnymi systemami.             | zwischen + Dativ                    |
+| 755 | Bevor der Code in den Hauptzweig übernommen wird, muss er überprüft werden.           | Before the code is merged into the main branch, it must be reviewed.         | Zanim kod zostanie włączony do głównej gałęzi, musi zostać sprawdzony.   | bevor-Satz + Modalverb + Passiv     |
+| 756 | Durch die Automatisierung wiederkehrender Aufgaben sparen wir wertvolle Zeit.         | By automating recurring tasks, we save valuable time.                        | Dzięki automatyzacji powtarzalnych zadań oszczędzamy cenny czas.         | durch + Akkusativ + Genitivattribut |
+| 757 | Die technische Dokumentation sollte regelmäßig aktualisiert werden.                   | The technical documentation should be updated regularly.                     | Dokumentacja techniczna powinna być regularnie aktualizowana.            | Konjunktiv II + Passiv              |
+| 758 | Wir prüfen, ob die neue Version mit bestehenden Systemen kompatibel ist.              | We are checking whether the new version is compatible with existing systems. | Sprawdzamy, czy nowa wersja jest kompatybilna z istniejącymi systemami.  | Indirekter Fragesatz mit ob         |
+| 759 | Um die Leistung zu verbessern, müssen wir den Quellcode optimieren.                   | To improve performance, we need to optimise the source code.                 | Aby poprawić wydajność, musimy zoptymalizować kod źródłowy.              | Finalsatz mit um ... zu             |
+| 760 | Die Änderungen wurden erfolgreich in der Produktionsumgebung bereitgestellt.          | The changes have been successfully deployed to the production environment.   | Zmiany zostały pomyślnie wdrożone w środowisku produkcyjnym.             | Passiv Präteritum + trennbares Verb |
+
+***
 
 **21. Why is caching important in a URL shortener?**
 * Improves performance by storing frequently accessed shortURL - longURL mappings, reducing database load.
@@ -836,6 +1139,25 @@ If not, check DB -> Return longURL (or error if not found).
 * Short URL length is not fixed. 
 * It goes up with the ID. 
 * Exposes a possible security concern of being able to guess/crawl URLs if IDs are sequential.
+
+***
+
+## TOP 0761–0770 – Analiza danych, raporty i prezentacje
+
+| Nr  | Niemiecki                                                                 | Angielski                                                             | Polski                                                       | Gramatyka                             |
+|-----|---------------------------------------------------------------------------|-----------------------------------------------------------------------|--------------------------------------------------------------|---------------------------------------|
+| 761 | Aus den vorliegenden Daten geht hervor, dass die Nachfrage gestiegen ist. | The available data indicates that demand has increased.               | Z dostępnych danych wynika, że popyt wzrósł.                 | hervorgehen aus + Dativ + dass-Satz   |
+| 762 | Im Vergleich zum Vorjahr ist der Umsatz deutlich gestiegen.               | Compared with the previous year, revenue has increased significantly. | W porównaniu z poprzednim rokiem przychody znacznie wzrosły. | im Vergleich zu + Dativ               |
+| 763 | Die Betriebskosten konnten um zwölf Prozent gesenkt werden.               | Operating costs were reduced by twelve percent.                       | Udało się obniżyć koszty operacyjne o dwanaście procent.     | Modalverb Präteritum + Passiv         |
+| 764 | Die Grafik veranschaulicht die Entwicklung der letzten Monate.            | The chart illustrates the trend over the past few months.             | Wykres przedstawia rozwój sytuacji w ostatnich miesiącach.   | Genitivattribut                       |
+| 765 | Bei der Auswertung müssen mehrere Faktoren berücksichtigt werden.         | Several factors must be taken into account during the analysis.       | Podczas analizy należy uwzględnić kilka czynników.           | bei + Dativ + Modalpassiv             |
+| 766 | Die Ergebnisse entsprechen weitgehend unseren Erwartungen.                | The results largely meet our expectations.                            | Wyniki w dużej mierze odpowiadają naszym oczekiwaniom.       | entsprechen + Dativ                   |
+| 767 | Daraus lässt sich schließen, dass weitere Maßnahmen erforderlich sind.    | It can be concluded from this that further measures are necessary.    | Można z tego wywnioskować, że konieczne są dalsze działania. | daraus + sich lassen + dass-Satz      |
+| 768 | Ich möchte Ihre Aufmerksamkeit auf diese Abweichung lenken.               | I would like to draw your attention to this deviation.                | Chciałbym zwrócić Pana/Pani uwagę na to odchylenie.          | Aufmerksamkeit lenken auf + Akkusativ |
+| 769 | Die Aussagekraft der Ergebnisse hängt von der Qualität der Daten ab.      | The significance of the results depends on the quality of the data.   | Wartość informacyjna wyników zależy od jakości danych.       | abhängen von + Genitivattribut        |
+| 770 | Abschließend möchte ich die zentralen Erkenntnisse hervorheben.           | Finally, I would like to highlight the key findings.                  | Na zakończenie chciałbym podkreślić najważniejsze wnioski.   | Modalverb + trennbares Verb           |
+
+***
 
 ***
 
@@ -891,6 +1213,25 @@ locality, and short timeouts.
 * Avoid making too many requests to a single website in a short time to prevent overwhelming the server 
 (avoid being seen as a DOS attack).
 
+***
+
+## TOP 0771–0780 – Negocjacje, umowy i współpraca
+
+| Nr  | Niemiecki                                                                  | Angielski                                                       | Polski                                                         | Gramatyka                                       |
+|-----|----------------------------------------------------------------------------|-----------------------------------------------------------------|----------------------------------------------------------------|-------------------------------------------------|
+| 771 | Wir sind grundsätzlich an einer langfristigen Zusammenarbeit interessiert. | In principle, we are interested in long-term cooperation.       | Zasadniczo jesteśmy zainteresowani długoterminową współpracą.  | interessiert sein an + Dativ                    |
+| 772 | Unter welchen Bedingungen wären Sie bereit, das Angebot anzunehmen?        | Under what conditions would you be willing to accept the offer? | Na jakich warunkach byłby Pan/Pani gotowy przyjąć ofertę?      | Konjunktiv II + bereit sein + zu                |
+| 773 | In diesem Punkt besteht noch Verhandlungsspielraum.                        | There is still room for negotiation on this point.              | W tej kwestii nadal istnieje pole do negocjacji.               | bestehen + Nominalstil                          |
+| 774 | Wir könnten Ihnen hinsichtlich der Zahlungsbedingungen entgegenkommen.     | We could accommodate you regarding the payment terms.           | Moglibyśmy pójść Państwu na rękę w kwestii warunków płatności. | hinsichtlich + Genitiv + entgegenkommen + Dativ |
+| 775 | Beide Seiten sollten von der Vereinbarung profitieren.                     | Both parties should benefit from the agreement.                 | Obie strony powinny odnieść korzyści z porozumienia.           | profitieren von + Dativ                         |
+| 776 | Die Vertragsbedingungen müssen für beide Parteien akzeptabel sein.         | The contractual terms must be acceptable to both parties.       | Warunki umowy muszą być akceptowalne dla obu stron.            | Modalverb + Adjektiv                            |
+| 777 | Wir sind bereit, gewisse Zugeständnisse zu machen.                         | We are prepared to make certain concessions.                    | Jesteśmy gotowi pójść na pewne ustępstwa.                      | bereit sein + Infinitiv mit zu                  |
+| 778 | Eine endgültige Entscheidung steht noch aus.                               | A final decision is still pending.                              | Ostateczna decyzja jeszcze nie zapadła.                        | trennbares Verb – ausstehen                     |
+| 779 | Die Vereinbarung tritt mit der Unterzeichnung in Kraft.                    | The agreement enters into force upon signing.                   | Porozumienie wchodzi w życie z chwilą podpisania.              | Funktionsverbgefüge – in Kraft treten           |
+| 780 | Wir gehen davon aus, dass sämtliche Verpflichtungen erfüllt werden.        | We assume that all obligations will be fulfilled.               | Zakładamy, że wszystkie zobowiązania zostaną wypełnione.       | davon ausgehen + dass-Satz + Passiv             |
+
+***
+
 **11. What is extensibility in web crawler design?**
 * The system should be flexible to support new content types (e.g., images, PDFs) with minimal changes.
 
@@ -922,6 +1263,25 @@ locality, and short timeouts.
 
 **20. What is the "URL Seen?" component used for?**
 * Keeps track of URLs that have already been visited or are in the Frontier to avoid processing the same URL multiple times.
+
+***
+
+## TOP 0781–0790 – Rozwiązywanie problemów i reklamacje
+
+| Nr  | Niemiecki                                                                              | Angielski                                                             | Polski                                                                                          | Gramatyka                                  |
+|-----|----------------------------------------------------------------------------------------|-----------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|--------------------------------------------|
+| 781 | Wir bedauern die entstandenen Unannehmlichkeiten.                                      | We regret the inconvenience caused.                                   | Ubolewamy z powodu powstałych niedogodności.                                                    | Partizip II als Adjektiv                   |
+| 782 | Die gelieferte Ware entspricht nicht den vereinbarten Spezifikationen.                 | The delivered goods do not meet the agreed specifications.            | Dostarczony towar nie odpowiada uzgodnionym specyfikacjom.                                      | entsprechen + Dativ                        |
+| 783 | Wir werden den Sachverhalt umgehend überprüfen.                                        | We will investigate the matter immediately.                           | Niezwłocznie zbadamy sprawę.                                                                    | Futur I                                    |
+| 784 | Es muss geklärt werden, wie es zu diesem Fehler kommen konnte.                         | It must be clarified how this error could have occurred.              | Należy wyjaśnić, jak mogło dojść do tego błędu.                                                 | Passiv + indirekter Fragesatz              |
+| 785 | Wir arbeiten bereits daran, die Störung zu beheben.                                    | We are already working on resolving the issue.                        | Pracujemy już nad usunięciem awarii.                                                            | daran arbeiten + Infinitiv mit zu          |
+| 786 | Bitte teilen Sie uns mit, welche Probleme aufgetreten sind.                            | Please let us know what problems have occurred.                       | Prosimy poinformować nas, jakie problemy wystąpiły.                                             | Imperativ + indirekter Fragesatz           |
+| 787 | Als Entschädigung bieten wir Ihnen eine teilweise Rückerstattung an.                   | As compensation, we are offering you a partial refund.                | W ramach rekompensaty oferujemy częściowy zwrot pieniędzy.                                      | anbieten + Dativ + Akkusativ               |
+| 788 | Wir möchten verhindern, dass sich ein solcher Vorfall wiederholt.                      | We want to prevent such an incident from happening again.             | Chcemy zapobiec powtórzeniu się takiego zdarzenia.                                              | verhindern + dass-Satz                     |
+| 789 | Sollte das Problem weiterhin bestehen, wenden Sie sich bitte an unseren Kundendienst.  | Should the problem persist, please contact our customer service team. | Jeśli problem będzie się utrzymywał, prosimy skontaktować się z naszym działem obsługi klienta. | Konditionalsatz ohne wenn + sich wenden an |
+| 790 | Wir werden geeignete Maßnahmen ergreifen, um die Qualität langfristig sicherzustellen. | We will take appropriate measures to ensure quality in the long term. | Podejmiemy odpowiednie działania, aby zapewnić jakość w dłuższej perspektywie.                  | Maßnahmen ergreifen + um ... zu            |
+
+***
 
 **21. Which search algorithm (DFS or BFS) is generally preferred for web crawling and why?**
 * BFS (Breadth-First Search) is preferred because DFS can go too deep and get stuck.
@@ -1012,6 +1372,25 @@ and worker threads download one page at a time from the same host with a delay.
 * Device table stores device_token, user_id. 
 * One user can have multiple devices.
 
+***
+
+## TOP 0791–0800 – Zarządzanie zespołem i rozwój zawodowy
+
+| Nr  | Niemiecki                                                                                        | Angielski                                                                          | Polski                                                                           | Gramatyka                            |
+|-----|--------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|--------------------------------------|
+| 791 | Eine erfolgreiche Führungskraft sollte Verantwortung delegieren können.                          | A successful manager should be able to delegate responsibility.                    | Skuteczny menedżer powinien umieć delegować odpowiedzialność.                    | Konjunktiv II + doppelter Infinitiv  |
+| 792 | Wir fördern den regelmäßigen Wissensaustausch innerhalb des Teams.                               | We encourage regular knowledge sharing within the team.                            | Wspieramy regularną wymianę wiedzy w zespole.                                    | innerhalb + Genitiv                  |
+| 793 | Konstruktives Feedback trägt wesentlich zur persönlichen Entwicklung bei.                        | Constructive feedback contributes significantly to personal development.           | Konstruktywna informacja zwrotna znacząco przyczynia się do rozwoju osobistego.  | beitragen zu + Dativ                 |
+| 794 | Jeder Mitarbeiter sollte die Möglichkeit haben, seine Fähigkeiten weiterzuentwickeln.            | Every employee should have the opportunity to develop their skills further.        | Każdy pracownik powinien mieć możliwość dalszego rozwijania swoich umiejętności. | Möglichkeit haben + Infinitiv mit zu |
+| 795 | Es liegt in unserer Verantwortung, ein positives Arbeitsumfeld zu schaffen.                      | It is our responsibility to create a positive working environment.                 | Naszym obowiązkiem jest stworzenie pozytywnego środowiska pracy.                 | in der Verantwortung liegen + zu     |
+| 796 | Wir ermutigen unsere Mitarbeiter dazu, eigene Ideen einzubringen.                                | We encourage our employees to contribute their own ideas.                          | Zachęcamy naszych pracowników do przedstawiania własnych pomysłów.               | jemanden dazu ermutigen + zu         |
+| 797 | Konflikte sollten möglichst frühzeitig angesprochen werden.                                      | Conflicts should be addressed as early as possible.                                | Konflikty powinny być omawiane możliwie wcześnie.                                | Konjunktiv II + Passiv               |
+| 798 | Ich nehme regelmäßig an Weiterbildungen teil, um fachlich auf dem neuesten Stand zu bleiben.     | I regularly attend training courses to keep my professional knowledge up to date.  | Regularnie uczestniczę w szkoleniach, aby być na bieżąco z wiedzą branżową.      | teilnehmen an + Dativ + um ... zu    |
+| 799 | Langfristig strebe ich eine Position mit mehr Verantwortung an.                                  | In the long term, I am aiming for a position with greater responsibility.          | W dłuższej perspektywie dążę do objęcia stanowiska z większą odpowiedzialnością. | trennbares Verb – anstreben          |
+| 800 | Je besser wir zusammenarbeiten, desto effizienter können wir unsere gemeinsamen Ziele erreichen. | The better we work together, the more efficiently we can achieve our shared goals. | Im lepiej współpracujemy, tym efektywniej możemy osiągać nasze wspólne cele.     | Proportionalsatz mit je ... desto    |
+
+***
+
 **11. High-Level Architecture.**
 * Services -> Notification System -> Third-Party Services (APNs, FCM, SMS, Email) -> User Devices.
 
@@ -1041,6 +1420,25 @@ and worker threads download one page at a time from the same host with a delay.
 
 **20. Deduplication.**
 * Implement a dedupe mechanism using event IDs to reduce duplicate notifications.
+
+***
+
+## TOP 0801–0810 – Wyrażanie opinii i zajmowanie stanowiska
+
+| Nr  | Niemiecki                                                                  | Angielski                                                               | Polski                                                                    | Gramatyka                        |
+|-----|----------------------------------------------------------------------------|-------------------------------------------------------------------------|---------------------------------------------------------------------------|----------------------------------|
+| 801 | Meines Erachtens wird dieses Problem häufig unterschätzt.                  | In my opinion, this problem is often underestimated.                    | Moim zdaniem ten problem jest często niedoceniany.                        | Adverbialer Genitiv + Passiv     |
+| 802 | Ich bin der Auffassung, dass wir einen anderen Ansatz benötigen.           | I am of the opinion that we need a different approach.                  | Jestem zdania, że potrzebujemy innego podejścia.                          | Prädikativer Genitiv + dass-Satz |
+| 803 | Ich vertrete den Standpunkt, dass Bildung für alle zugänglich sein sollte. | I take the view that education should be accessible to everyone.        | Reprezentuję stanowisko, że edukacja powinna być dostępna dla wszystkich. | Standpunkt vertreten + dass-Satz |
+| 804 | Nach meinem Dafürhalten wäre eine solche Maßnahme sinnvoll.                | In my judgement, such a measure would be sensible.                      | Według mnie takie działanie byłoby rozsądne.                              | nach + Dativ + Konjunktiv II     |
+| 805 | Ich halte diese Vorgehensweise für äußerst problematisch.                  | I consider this approach extremely problematic.                         | Uważam ten sposób postępowania za niezwykle problematyczny.               | halten für + Akkusativ           |
+| 806 | Für mich steht außer Frage, dass Veränderungen notwendig sind.             | There is no doubt in my mind that changes are necessary.                | Nie mam wątpliwości, że zmiany są konieczne.                              | außer Frage stehen + dass-Satz   |
+| 807 | Ich neige dazu, diese Entwicklung positiv zu bewerten.                     | I tend to assess this development positively.                           | Skłaniam się ku pozytywnej ocenie tego rozwoju sytuacji.                  | dazu neigen + Infinitiv mit zu   |
+| 808 | Soweit ich das beurteilen kann, ist die Entscheidung gerechtfertigt.       | As far as I can judge, the decision is justified.                       | O ile mogę to ocenić, decyzja jest uzasadniona.                           | Restriktivsatz mit soweit        |
+| 809 | Ich stehe diesem Vorschlag eher skeptisch gegenüber.                       | I am rather sceptical about this proposal.                              | Podchodzę do tej propozycji raczej sceptycznie.                           | gegenüberstehen + Dativ          |
+| 810 | Es wäre voreilig, daraus eine allgemeingültige Schlussfolgerung zu ziehen. | It would be premature to draw a universally valid conclusion from this. | Wyciąganie z tego uniwersalnego wniosku byłoby przedwczesne.              | Konjunktiv II + Infinitiv mit zu |
+
+***
 
 **21. Notification Templates.**
 * Preformatted notifications with customizable parameters to ensure consistency and save time.
@@ -1156,6 +1554,25 @@ and worker threads download one page at a time from the same host with a delay.
 * User posts -> Load Balancer -> Web Servers.
 * Web Servers -> Post Service, Fanout Service, Notification Service.
 
+***
+
+## TOP 0811–0820 – Argumentowanie i uzasadnianie
+
+| Nr  | Niemiecki                                                                             | Angielski                                                                         | Polski                                                                    | Gramatyka                      |
+|-----|---------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|---------------------------------------------------------------------------|--------------------------------|
+| 811 | Für diese Lösung sprechen mehrere überzeugende Argumente.                             | Several convincing arguments support this solution.                               | Za tym rozwiązaniem przemawia kilka przekonujących argumentów.            | sprechen für + Akkusativ       |
+| 812 | Ein wesentlicher Vorteil besteht darin, dass die Kosten langfristig sinken.           | A major advantage is that costs decrease in the long term.                        | Istotna zaleta polega na tym, że koszty maleją w dłuższej perspektywie.   | darin bestehen + dass-Satz     |
+| 813 | Hinzu kommt, dass sich dadurch die Arbeitsbedingungen verbessern.                     | In addition, this improves working conditions.                                    | Do tego dochodzi poprawa warunków pracy.                                  | hinzukommen + dass-Satz        |
+| 814 | Diese Annahme lässt sich anhand konkreter Beispiele belegen.                          | This assumption can be substantiated using concrete examples.                     | To założenie można poprzeć konkretnymi przykładami.                       | sich lassen + anhand + Genitiv |
+| 815 | Nicht zuletzt spielt auch die gesellschaftliche Akzeptanz eine wichtige Rolle.        | Last but not least, public acceptance also plays an important role.               | Istotną rolę odgrywa również akceptacja społeczna.                        | Fokusadverbial – nicht zuletzt |
+| 816 | Es spricht einiges dafür, dass sich die Investition langfristig auszahlt.             | There is considerable evidence that the investment will pay off in the long term. | Wiele przemawia za tym, że inwestycja opłaci się w dłuższej perspektywie. | dafür sprechen + dass-Satz     |
+| 817 | Dieses Argument gewinnt angesichts der aktuellen Entwicklungen an Bedeutung.          | This argument is gaining importance in light of current developments.             | Argument ten zyskuje na znaczeniu w obliczu obecnych wydarzeń.            | angesichts + Genitiv           |
+| 818 | Man darf nicht außer Acht lassen, dass die Ressourcen begrenzt sind.                  | One must not overlook the fact that resources are limited.                        | Nie wolno pomijać faktu, że zasoby są ograniczone.                        | außer Acht lassen + dass-Satz  |
+| 819 | Die vorliegenden Erkenntnisse stützen diese These.                                    | The available findings support this thesis.                                       | Dostępne ustalenia potwierdzają tę tezę.                                  | Partizip I als Adjektiv        |
+| 820 | Entscheidend ist nicht die Menge, sondern die Qualität der verfügbaren Informationen. | What matters is not the quantity but the quality of the available information.    | Decydująca jest nie ilość, lecz jakość dostępnych informacji.             | nicht ... sondern              |
+
+***
+
 **11. High-Level Design - News Feed Building.**
 * User requests feed -> Load Balancer -> Web Servers -> News Feed Service -> News Feed Cache.
 
@@ -1196,6 +1613,25 @@ and worker threads download one page at a time from the same host with a delay.
 * Push for most users.
 * Pull for celebrities/users with many followers.
 * Consistent hashing to mitigate hotkey problem.
+
+***
+
+## TOP 0821–0830 – Kontrargumenty i wyrażanie sprzeciwu
+
+| Nr  | Niemiecki                                                                         | Angielski                                                                 | Polski                                                                                             | Gramatyka                                 |
+|-----|-----------------------------------------------------------------------------------|---------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|-------------------------------------------|
+| 821 | Diesem Argument kann ich nur bedingt zustimmen.                                   | I can agree with this argument only to a limited extent.                  | Mogę zgodzić się z tym argumentem jedynie częściowo.                                               | zustimmen + Dativ                         |
+| 822 | Dem lässt sich entgegenhalten, dass die langfristigen Folgen unklar sind.         | It can be argued in response that the long-term consequences are unclear. | Można na to odpowiedzieć, że długoterminowe konsekwencje są niejasne.                              | entgegenhalten + Dativ + Passiversatz     |
+| 823 | So überzeugend diese Argumentation auch sein mag, sie weist einige Schwächen auf. | However convincing this argument may be, it has some weaknesses.          | Jakkolwiek przekonująca może być ta argumentacja, ma ona pewne słabości.                           | Konzessivsatz mit so ... auch             |
+| 824 | Ich bezweifle, dass diese Maßnahme den gewünschten Effekt erzielen wird.          | I doubt that this measure will achieve the desired effect.                | Wątpię, czy to działanie przyniesie pożądany efekt.                                                | bezweifeln + dass-Satz + Futur I          |
+| 825 | Gegen diese Annahme spricht vor allem der Mangel an verlässlichen Daten.          | The lack of reliable data is the main argument against this assumption.   | Przeciwko temu założeniu przemawia przede wszystkim brak wiarygodnych danych.                      | sprechen gegen + Akkusativ                |
+| 826 | Diese Schlussfolgerung erscheint mir nicht hinreichend begründet.                 | This conclusion does not seem sufficiently justified to me.               | Ten wniosek wydaje mi się niewystarczająco uzasadniony.                                            | erscheinen + Dativ + Prädikativ           |
+| 827 | Zwar sind Fortschritte erkennbar, doch bleiben zahlreiche Fragen offen.           | Although progress is evident, numerous questions remain unanswered.       | Wprawdzie postęp jest widoczny, jednak liczne pytania pozostają otwarte.                           | zwar ... doch                             |
+| 828 | Es wäre falsch, sämtliche Probleme auf einen einzigen Faktor zurückzuführen.      | It would be wrong to attribute all problems to a single factor.           | Błędem byłoby przypisywanie wszystkich problemów jednemu czynnikowi.                               | zurückführen auf + Akkusativ              |
+| 829 | Dieser Einwand ist durchaus berechtigt, greift jedoch zu kurz.                    | This objection is certainly justified, but it does not go far enough.     | To zastrzeżenie jest jak najbardziej uzasadnione, jednak nie uwzględnia całej złożoności problemu. | Adversatives Konjunktionaladverb – jedoch |
+| 830 | Ich möchte dieser Darstellung in einigen Punkten widersprechen.                   | I would like to disagree with this account on several points.             | Chciałbym zakwestionować ten sposób przedstawienia sprawy w kilku kwestiach.                       | widersprechen + Dativ                     |
+
+***
 
 **21. Fanout Service Details.**
 * Fetch friend IDs (Graph DB).
@@ -1243,6 +1679,25 @@ and worker threads download one page at a time from the same host with a delay.
 **30. Hotkey Problem.**
 * Occurs when a single key (e.g., a celebrity user) receives a disproportionate amount of traffic.
 * Mitigation: Consistent hashing, caching, and fanout on read for high-traffic users.
+
+***
+
+## TOP 0831–0840 – Przyczyny, konsekwencje i wnioskowanie
+
+| Nr   | Niemiecki                                                                           | Angielski                                                                          | Polski                                                                                | Gramatyka                           |
+|------|-------------------------------------------------------------------------------------|------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|-------------------------------------|
+| 831  | Die Schwierigkeiten sind größtenteils auf mangelnde Planung zurückzuführen.         | The difficulties are largely attributable to inadequate planning.                  | Trudności wynikają w dużej mierze z niewystarczającego planowania.                    | sein + zu + Infinitiv               |
+| 832  | Infolge der wirtschaftlichen Veränderungen mussten zahlreiche Unternehmen umdenken. | As a result of economic changes, numerous companies had to rethink their approach. | W wyniku zmian gospodarczych liczne przedsiębiorstwa musiały zmienić sposób myślenia. | infolge + Genitiv                   |
+| 833  | Die Nachfrage ist gesunken, was wiederum Auswirkungen auf die Produktion hat.       | Demand has fallen, which in turn affects production.                               | Popyt spadł, co z kolei wpływa na produkcję.                                          | Weiterführender Relativsatz mit was |
+| 834  | Aus diesem Umstand ergeben sich weitreichende Konsequenzen.                         | This circumstance has far-reaching consequences.                                   | Z tej okoliczności wynikają daleko idące konsekwencje.                                | sich ergeben aus + Dativ            |
+| 835  | Mangels ausreichender Beweise konnte die Behauptung nicht bestätigt werden.         | Due to insufficient evidence, the claim could not be confirmed.                    | Z powodu braku wystarczających dowodów nie udało się potwierdzić twierdzenia.         | mangels + Genitiv + Modalpassiv     |
+| 836  | Die zunehmende Komplexität führt zwangsläufig zu höheren Anforderungen.             | Increasing complexity inevitably leads to higher requirements.                     | Rosnąca złożoność nieuchronnie prowadzi do wyższych wymagań.                          | führen zu + Dativ                   |
+| 837  | Daraus folgt jedoch nicht zwangsläufig, dass die gesamte Strategie ungeeignet ist.  | However, it does not necessarily follow that the entire strategy is unsuitable.    | Nie wynika z tego jednak automatycznie, że cała strategia jest niewłaściwa.           | daraus folgen + dass-Satz           |
+| 838  | Je stärker die Abhängigkeit ist, desto größer wird das damit verbundene Risiko.     | The greater the dependency, the greater the associated risk becomes.               | Im większa zależność, tym większe staje się związane z nią ryzyko.                    | Proportionalsatz mit je ... desto   |
+| 839  | Die Ergebnisse legen nahe, dass ein Zusammenhang zwischen beiden Faktoren besteht.  | The results suggest that there is a connection between the two factors.            | Wyniki sugerują istnienie związku między oboma czynnikami.                            | nahelegen + dass-Satz               |
+| 840  | Unter diesen Umständen erscheint eine Neubewertung der Situation unumgänglich.      | Under these circumstances, a reassessment of the situation seems unavoidable.      | W tych okolicznościach ponowna ocena sytuacji wydaje się nieunikniona.                | unter + Dativ + Genitivattribut     |
+
+***
 
 ***
 
@@ -1300,6 +1755,25 @@ and worker threads download one page at a time from the same host with a delay.
 * Caching to reduce latency and load on servers.
 * Service discovery for dynamic server selection.
 
+***
+
+## TOP 0841–0850 – Zaawansowane spójniki i konektory
+
+| Nr  | Niemiecki                                                                                             | Angielski                                                                                          | Polski                                                                                          | Gramatyka                              |
+|-----|-------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|----------------------------------------|
+| 841 | Die Maßnahme ist insofern sinnvoll, als sie langfristige Verbesserungen ermöglicht.                   | The measure is sensible insofar as it enables long-term improvements.                              | Działanie jest o tyle rozsądne, że umożliwia długoterminowe usprawnienia.                       | insofern ... als                       |
+| 842 | Sofern keine weiteren Schwierigkeiten auftreten, können wir wie geplant fortfahren.                   | Provided that no further difficulties arise, we can proceed as planned.                            | Pod warunkiem że nie wystąpią dalsze trudności, możemy kontynuować zgodnie z planem.            | Konditionalsatz mit sofern             |
+| 843 | Wenngleich die Ergebnisse vielversprechend sind, bedarf es weiterer Untersuchungen.                   | Although the results are promising, further investigations are required.                           | Chociaż wyniki są obiecujące, konieczne są dalsze badania.                                      | wenngleich + bedürfen + Genitiv        |
+| 844 | Anstatt das Problem zu ignorieren, sollten wir nach einer nachhaltigen Lösung suchen.                 | Instead of ignoring the problem, we should look for a sustainable solution.                        | Zamiast ignorować problem, powinniśmy poszukać trwałego rozwiązania.                            | anstatt ... zu                         |
+| 845 | Die Anforderungen wurden erhöht, ohne dass zusätzliche Ressourcen bereitgestellt wurden.              | The requirements were increased without additional resources being provided.                       | Wymagania zostały zwiększone bez zapewnienia dodatkowych zasobów.                               | Modalsatz mit ohne dass                |
+| 846 | Die Effizienz lässt sich steigern, indem unnötige Arbeitsschritte entfallen.                          | Efficiency can be increased by eliminating unnecessary work steps.                                 | Efektywność można zwiększyć poprzez wyeliminowanie zbędnych etapów pracy.                       | Modalsatz mit indem                    |
+| 847 | Während einige davon profitieren, entstehen für andere erhebliche Nachteile.                          | While some benefit from it, others face considerable disadvantages.                                | Podczas gdy niektórzy czerpią z tego korzyści, inni ponoszą znaczne straty.                     | Adversativsatz mit während             |
+| 848 | Die Nachfrage nimmt weiter zu, wohingegen das Angebot nahezu unverändert bleibt.                      | Demand continues to increase, whereas supply remains almost unchanged.                             | Popyt nadal rośnie, podczas gdy podaż pozostaje niemal niezmieniona.                            | Adversativsatz mit wohingegen          |
+| 849 | Die Umsetzung ist mit hohen Kosten verbunden; nichtsdestotrotz halten wir sie für notwendig.          | Implementation involves high costs; nevertheless, we consider it necessary.                        | Realizacja wiąże się z wysokimi kosztami, niemniej jednak uważamy ją za konieczną.              | Konjunktionaladverb – nichtsdestotrotz |
+| 850 | Die Ergebnisse sind nur eingeschränkt vergleichbar, zumal unterschiedliche Methoden angewandt wurden. | The results are comparable only to a limited extent, especially since different methods were used. | Wyniki można porównywać jedynie w ograniczonym zakresie, zwłaszcza że zastosowano różne metody. | Kausalsatz mit zumal                   |
+
+***
+
 **11. Requirements.**
 * Question: 1-on-1 or group chat?
 * Mobile, web, or both?
@@ -1351,6 +1825,25 @@ and worker threads download one page at a time from the same host with a delay.
 * Single server is a bad idea (single point of failure).
 * Start with single server for simplicity, but plan for scaling.
 
+***
+
+## TOP 0851–0860 – Konjunktiv I: mowa zależna
+
+| Nr  | Niemiecki                                                                                | Angielski                                                                    | Polski                                                                          | Gramatyka                    |
+|-----|------------------------------------------------------------------------------------------|------------------------------------------------------------------------------|---------------------------------------------------------------------------------|------------------------------|
+| 851 | Der Sprecher erklärte, die Situation sei unter Kontrolle.                                | The spokesperson stated that the situation was under control.                | Rzecznik oświadczył, że sytuacja jest pod kontrolą.                             | Konjunktiv I – sein          |
+| 852 | Die Ministerin betonte, sie habe keine Kenntnis von dem Vorfall gehabt.                  | The minister emphasised that she had had no knowledge of the incident.       | Minister podkreśliła, że nie wiedziała o tym zdarzeniu.                         | Konjunktiv I Vergangenheit   |
+| 853 | Der Geschäftsführer teilte mit, das Unternehmen werde seine Strategie ändern.            | The managing director announced that the company would change its strategy.  | Dyrektor zarządzający poinformował, że przedsiębiorstwo zmieni swoją strategię. | Konjunktiv I Futur I         |
+| 854 | Der Zeuge behauptete, er habe nichts Verdächtiges bemerkt.                               | The witness claimed that he had noticed nothing suspicious.                  | Świadek twierdził, że nie zauważył niczego podejrzanego.                        | Konjunktiv I Perfekt         |
+| 855 | Die Expertin erklärte, man müsse die Ergebnisse vorsichtig interpretieren.               | The expert explained that the results had to be interpreted cautiously.      | Ekspertka wyjaśniła, że wyniki należy interpretować ostrożnie.                  | Konjunktiv I – müssen        |
+| 856 | Der Bericht besagt, die wirtschaftliche Lage verbessere sich allmählich.                 | The report states that the economic situation is gradually improving.        | Raport wskazuje, że sytuacja gospodarcza stopniowo się poprawia.                | Konjunktiv I Präsens         |
+| 857 | Der Politiker versicherte, alle Maßnahmen seien sorgfältig geprüft worden.               | The politician assured that all measures had been carefully reviewed.        | Polityk zapewnił, że wszystkie działania zostały dokładnie przeanalizowane.     | Konjunktiv I Perfekt Passiv  |
+| 858 | Die Forscher gaben an, sie hätten keine eindeutigen Hinweise gefunden.                   | The researchers stated that they had found no conclusive evidence.           | Badacze poinformowali, że nie znaleźli jednoznacznych dowodów.                  | Konjunktiv II als Ersatzform |
+| 859 | Die Behörde teilte mit, der Antrag könne derzeit nicht bearbeitet werden.                | The authority stated that the application could not currently be processed.  | Urząd poinformował, że wniosek nie może być obecnie rozpatrzony.                | Konjunktiv I + Modalpassiv   |
+| 860 | Der Wissenschaftler wies darauf hin, dass die Untersuchung noch nicht abgeschlossen sei. | The scientist pointed out that the investigation had not yet been completed. | Naukowiec zwrócił uwagę, że badanie nie zostało jeszcze zakończone.             | dass-Satz + Konjunktiv I     |
+
+***
+
 **21. System Components.**
 * Chat servers: Send/receive messages.
 * Presence servers: Online/offline status.
@@ -1401,6 +1894,25 @@ and worker threads download one page at a time from the same host with a delay.
 * Each friend pair maintains a channel.
 * Status changes published to relevant channels.
 
+***
+
+## TOP 0861–0870 – Partizip I i Partizip II jako przydawki
+
+| Nr  | Niemiecki                                                                               | Angielski                                                                    | Polski                                                                        | Gramatyka                                  |
+|-----|-----------------------------------------------------------------------------------------|------------------------------------------------------------------------------|-------------------------------------------------------------------------------|--------------------------------------------|
+| 861 | Die steigenden Lebenshaltungskosten belasten viele Haushalte.                           | Rising living costs are putting pressure on many households.                 | Rosnące koszty utrzymania obciążają wiele gospodarstw domowych.               | Partizip I als Attribut                    |
+| 862 | Die im vergangenen Jahr eingeführten Maßnahmen zeigen erste Erfolge.                    | The measures introduced last year are showing initial signs of success.      | Działania wprowadzone w ubiegłym roku przynoszą pierwsze sukcesy.             | Erweitertes Partizip-II-Attribut           |
+| 863 | Die sich ständig verändernden Marktbedingungen erfordern flexible Strategien.           | Constantly changing market conditions require flexible strategies.           | Stale zmieniające się warunki rynkowe wymagają elastycznych strategii.        | Erweitertes reflexives Partizip-I-Attribut |
+| 864 | Die von unabhängigen Experten erstellte Analyse liefert wertvolle Erkenntnisse.         | The analysis prepared by independent experts provides valuable insights.     | Analiza przygotowana przez niezależnych ekspertów dostarcza cennych wniosków. | Partizip II + von + Dativ                  |
+| 865 | Die noch ausstehenden Zahlungen müssen berücksichtigt werden.                           | The outstanding payments must be taken into account.                         | Należy uwzględnić nadal nieuregulowane płatności.                             | Partizip I + Modalpassiv                   |
+| 866 | Die während der Untersuchung gewonnenen Erkenntnisse wurden veröffentlicht.             | The findings obtained during the investigation were published.               | Ustalenia uzyskane podczas badania zostały opublikowane.                      | Erweitertes Partizip-II-Attribut + Passiv  |
+| 867 | Die auf eine Entscheidung wartenden Mitarbeiter wurden über die Verzögerung informiert. | The employees waiting for a decision were informed about the delay.          | Pracownicy oczekujący na decyzję zostali poinformowani o opóźnieniu.          | Partizip I + Präpositionalergänzung        |
+| 868 | Die unter schwierigen Bedingungen erzielten Ergebnisse sind bemerkenswert.              | The results achieved under difficult conditions are remarkable.              | Wyniki osiągnięte w trudnych warunkach są godne uwagi.                        | Erweitertes Partizip-II-Attribut           |
+| 869 | Die zunehmende Bedeutung digitaler Technologien lässt sich kaum bestreiten.             | The growing importance of digital technologies can hardly be disputed.       | Trudno zaprzeczyć rosnącemu znaczeniu technologii cyfrowych.                  | Partizip I + Genitivattribut               |
+| 870 | Die bis Ende des Monats zu erledigenden Aufgaben haben höchste Priorität.               | The tasks to be completed by the end of the month have the highest priority. | Zadania, które należy wykonać do końca miesiąca, mają najwyższy priorytet.    | Gerundiv – zu + Partizip I                 |
+
+***
+
 **31. Message Synchronization Across Multiple Devices.**
 * Each device maintains cur_max_message_id.
 * New messages: recipient ID matches user, message ID > cur_max_message_id.
@@ -1449,6 +1961,25 @@ and worker threads download one page at a time from the same host with a delay.
 **10. Trie DB.**
 * Persistent storage for the trie data. Can be a document store (e.g., MongoDB) or a key-value store.
 
+***
+
+## TOP 0871–0880 – Rozbudowane konstrukcje nominalne
+
+| Nr  | Niemiecki                                                                                              | Angielski                                                                               | Polski                                                                                            | Gramatyka                             |
+|-----|--------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|---------------------------------------|
+| 871 | Die Einführung neuer Technologien setzt eine sorgfältige Vorbereitung voraus.                          | The introduction of new technologies requires careful preparation.                      | Wprowadzenie nowych technologii wymaga starannego przygotowania.                                  | Nominalisierung + Genitivattribut     |
+| 872 | Zur Gewährleistung der Datensicherheit sind zusätzliche Maßnahmen erforderlich.                        | Additional measures are required to ensure data security.                               | W celu zapewnienia bezpieczeństwa danych konieczne są dodatkowe działania.                        | Finalangabe – zu + Dativ              |
+| 873 | Bei Nichteinhaltung der Vorschriften drohen erhebliche Konsequenzen.                                   | Failure to comply with the regulations may have serious consequences.                   | W przypadku nieprzestrzegania przepisów grożą poważne konsekwencje.                               | Konditionale Nominalisierung          |
+| 874 | Trotz intensiver Bemühungen konnte keine Einigung erzielt werden.                                      | Despite intensive efforts, no agreement could be reached.                               | Pomimo intensywnych starań nie udało się osiągnąć porozumienia.                                   | trotz + Genitiv + Modalpassiv         |
+| 875 | Zwecks Verbesserung der internen Kommunikation wurde ein neues System eingeführt.                      | A new system was introduced to improve internal communication.                          | W celu usprawnienia komunikacji wewnętrznej wprowadzono nowy system.                              | zwecks + Genitiv                      |
+| 876 | Mit zunehmender Erfahrung wächst auch die Fähigkeit zur selbstständigen Problemlösung.                 | As experience increases, so does the ability to solve problems independently.           | Wraz ze wzrostem doświadczenia rośnie również zdolność do samodzielnego rozwiązywania problemów.  | mit + Dativ + Partizip I              |
+| 877 | Nach eingehender Prüfung aller Unterlagen wurde der Antrag genehmigt.                                  | After a thorough review of all documents, the application was approved.                 | Po dokładnym sprawdzeniu wszystkich dokumentów wniosek został zatwierdzony.                       | Temporale Nominalisierung             |
+| 878 | Aufgrund fehlender finanzieller Mittel musste das Vorhaben aufgegeben werden.                          | Due to a lack of financial resources, the undertaking had to be abandoned.              | Z powodu braku środków finansowych przedsięwzięcie musiało zostać porzucone.                      | Kausale Nominalisierung + Modalpassiv |
+| 879 | Durch die gezielte Förderung individueller Fähigkeiten lassen sich bessere Ergebnisse erzielen.        | Better results can be achieved by deliberately developing individual abilities.         | Dzięki ukierunkowanemu rozwijaniu indywidualnych umiejętności można osiągnąć lepsze wyniki.       | Modale Nominalisierung + Passiversatz |
+| 880 | Die Berücksichtigung sämtlicher relevanter Faktoren ist Voraussetzung für eine fundierte Entscheidung. | Taking all relevant factors into account is a prerequisite for a well-founded decision. | Uwzględnienie wszystkich istotnych czynników jest warunkiem podjęcia dobrze uzasadnionej decyzji. | Komplexes Genitivattribut             |
+
+***
+
 **11. Query Service Architecture.**
 * Load balancer distributes requests to API servers, which fetch data from the Trie Cache. 
 * Cache misses are handled by querying the Trie DB.
@@ -1486,6 +2017,25 @@ and worker threads download one page at a time from the same host with a delay.
 **20. What data structure is commonly used for autocomplete and why?**
 * Trie (prefix tree). Efficient for prefix-based search and storage of strings.
 
+***
+
+## TOP 0881–0890 – Subiektywne znaczenie czasowników modalnych
+
+| Nr  | Niemiecki                                                                    | Angielski                                                                    | Polski                                                                    | Gramatyka                                |
+|-----|------------------------------------------------------------------------------|------------------------------------------------------------------------------|---------------------------------------------------------------------------|------------------------------------------|
+| 881 | Er muss von der Entscheidung bereits erfahren haben.                         | He must have already heard about the decision.                               | Musiał już dowiedzieć się o decyzji.                                      | müssen – starke Vermutung                |
+| 882 | Die Ursache dürfte in einer fehlerhaften Konfiguration liegen.               | The cause is likely to be a faulty configuration.                            | Przyczyną jest prawdopodobnie błędna konfiguracja.                        | dürfte – wahrscheinliche Vermutung       |
+| 883 | Die Angaben könnten inzwischen veraltet sein.                                | The information may be outdated by now.                                      | Informacje mogą być już nieaktualne.                                      | könnte – Möglichkeit                     |
+| 884 | Das kann unmöglich die einzige Erklärung sein.                               | That cannot possibly be the only explanation.                                | To nie może być jedyne wyjaśnienie.                                       | können – Unmöglichkeit                   |
+| 885 | Das Unternehmen soll erhebliche finanzielle Schwierigkeiten haben.           | The company is said to be experiencing considerable financial difficulties.  | Podobno przedsiębiorstwo ma poważne trudności finansowe.                  | sollen – Wiedergabe fremder Aussagen     |
+| 886 | Der Verdächtige will zur fraglichen Zeit nicht vor Ort gewesen sein.         | The suspect claims not to have been there at the time in question.           | Podejrzany twierdzi, że nie było go na miejscu w danym czasie.            | wollen – Wiedergabe eigener Behauptungen |
+| 887 | Sie dürfte die Nachricht noch nicht gelesen haben.                           | She probably has not read the message yet.                                   | Prawdopodobnie nie przeczytała jeszcze wiadomości.                        | dürfte + Infinitiv Perfekt               |
+| 888 | Die Verantwortlichen sollen bereits über den Vorfall informiert worden sein. | Those responsible are said to have already been informed about the incident. | Podobno osoby odpowiedzialne zostały już poinformowane o zdarzeniu.       | sollen + Infinitiv Perfekt Passiv        |
+| 889 | Mag diese Erklärung auch plausibel sein, sie ist noch nicht bewiesen.        | Plausible though this explanation may be, it has not yet been proven.        | Choć to wyjaśnienie może być wiarygodne, nie zostało jeszcze udowodnione. | mögen – konzessive Einräumung            |
+| 890 | Er kann die Tragweite seiner Entscheidung kaum erkannt haben.                | He can hardly have realised the implications of his decision.                | Trudno uwierzyć, że zdawał sobie sprawę z konsekwencji swojej decyzji.    | können + Infinitiv Perfekt               |
+
+***
+
 **21. What does the root node in a trie represent?**
 * An empty string.
 
@@ -1517,6 +2067,25 @@ and worker threads download one page at a time from the same host with a delay.
 **30. What are the two options for storing the trie data persistently?**
 * Document store (e.g., MongoDB) for serialized trie snapshots. 
 * Key-value store, mapping trie nodes to key-value pairs.
+
+***
+
+## TOP 0891–0900 – Złożone wypowiedzi i podsumowywanie argumentacji
+
+| Nr  | Niemiecki                                                                                                                                        | Angielski                                                                                                     | Polski                                                                                                  | Gramatyka                                       |
+|-----|--------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|-------------------------------------------------|
+| 891 | Zusammenfassend lässt sich feststellen, dass die Vorteile überwiegen.                                                                            | In summary, it can be concluded that the advantages outweigh the disadvantages.                               | Podsumowując, można stwierdzić, że zalety przeważają.                                                   | Partizip I adverbial + Passiversatz             |
+| 892 | Unter Berücksichtigung aller genannten Aspekte erscheint dieser Ansatz gerechtfertigt.                                                           | Taking all the aforementioned aspects into account, this approach seems justified.                            | Po uwzględnieniu wszystkich wymienionych aspektów to podejście wydaje się uzasadnione.                  | Nominalisierung + Genitivattribut               |
+| 893 | Einerseits eröffnet die Digitalisierung neue Möglichkeiten, andererseits bringt sie erhebliche Herausforderungen mit sich.                       | On the one hand, digitalisation creates new opportunities; on the other, it brings considerable challenges.   | Z jednej strony cyfryzacja otwiera nowe możliwości, z drugiej niesie ze sobą poważne wyzwania.          | einerseits ... andererseits                     |
+| 894 | Es kommt letztlich darauf an, inwieweit die Maßnahmen tatsächlich umgesetzt werden können.                                                       | Ultimately, it depends on the extent to which the measures can actually be implemented.                       | Ostatecznie zależy to od tego, w jakim stopniu działania można rzeczywiście wdrożyć.                    | darauf ankommen + indirekter Fragesatz          |
+| 895 | Selbst wenn die kurzfristigen Kosten steigen sollten, könnte sich die Investition langfristig lohnen.                                            | Even if short-term costs were to rise, the investment could pay off in the long term.                         | Nawet gdyby krótkoterminowe koszty wzrosły, inwestycja mogłaby się opłacić w dłuższej perspektywie.     | Konzessiver Konditionalsatz + Konjunktiv II     |
+| 896 | Es bleibt abzuwarten, ob sich die prognostizierten Entwicklungen tatsächlich bestätigen.                                                         | It remains to be seen whether the predicted developments actually materialise.                                | Pozostaje poczekać, czy prognozowany rozwój wydarzeń rzeczywiście się potwierdzi.                       | bleiben + zu + Infinitiv + ob-Satz              |
+| 897 | Angesichts der vorliegenden Erkenntnisse wäre es ratsam, die bisherige Strategie grundlegend zu überdenken.                                      | In light of the available findings, it would be advisable to fundamentally reconsider the existing strategy.  | W świetle dostępnych ustaleń należałoby gruntownie przemyśleć dotychczasową strategię.                  | angesichts + Genitiv + Konjunktiv II            |
+| 898 | Ungeachtet der bestehenden Schwierigkeiten sollten wir das langfristige Ziel nicht aus den Augen verlieren.                                      | Regardless of the existing difficulties, we should not lose sight of the long-term goal.                      | Niezależnie od istniejących trudności nie powinniśmy tracić z oczu długoterminowego celu.               | ungeachtet + Genitiv + Konjunktiv II            |
+| 899 | Ausschlaggebend ist letztendlich, ob ein angemessenes Verhältnis zwischen Aufwand und Nutzen erreicht werden kann.                               | Ultimately, the decisive factor is whether an appropriate balance between effort and benefit can be achieved. | Ostatecznie decydujące jest to, czy można osiągnąć odpowiednią równowagę między nakładem a korzyściami. | Prädikatives Partizip I + ob-Satz + Modalpassiv |
+| 900 | Alles in allem lässt sich sagen, dass nachhaltiger Erfolg sowohl fundierte Entscheidungen als auch die Bereitschaft zur Veränderung voraussetzt. | All in all, sustainable success requires both well-founded decisions and a willingness to change.             | Podsumowując, trwały sukces wymaga zarówno dobrze uzasadnionych decyzji, jak i gotowości do zmian.      | Passiversatz + sowohl ... als auch              |
+
+***
 
 **31. What is the purpose of the Trie Cache?**
 * To store the trie in memory for fast read access by the query service.
@@ -1554,6 +2123,25 @@ possibly stored in CDNs.
 **40. What is the purpose of the Shard Map Manager?**
 * The Shard Map Manager maintains a lookup database to identify which shard a query should be stored on, enabling more 
 even data distribution across shards.
+
+***
+
+## TOP 0901–0910 – Naturalne wyrażenia idiomatyczne (Redewendungen)
+
+| Nr  | Niemiecki                                                      | Angielski                                                   | Polski                                                 | Gramatyka                                        |
+|-----|----------------------------------------------------------------|-------------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------|
+| 901 | Du hast mit deiner Bemerkung den Nagel auf den Kopf getroffen. | Your remark hit the nail on the head.                       | Swoją uwagą trafiłeś w sedno.                          | Redewendung – den Nagel auf den Kopf treffen     |
+| 902 | Wir sollten die Sache nicht auf die lange Bank schieben.       | We should not keep putting the matter off.                  | Nie powinniśmy odkładać tej sprawy na później.         | Redewendung – etwas auf die lange Bank schieben  |
+| 903 | Nach mehreren erfolglosen Versuchen warf er das Handtuch.      | After several unsuccessful attempts, he threw in the towel. | Po kilku nieudanych próbach poddał się.                | Redewendung – das Handtuch werfen                |
+| 904 | Sie hat die Gelegenheit beim Schopf gepackt.                   | She seized the opportunity.                                 | Chwyciła okazję.                                       | Redewendung – die Gelegenheit beim Schopf packen |
+| 905 | Man sollte nicht alles über einen Kamm scheren.                | One should not lump everything together.                    | Nie należy wrzucać wszystkiego do jednego worka.       | Redewendung – über einen Kamm scheren            |
+| 906 | Seine Bemerkung hat das Fass zum Überlaufen gebracht.          | His remark was the last straw.                              | Jego uwaga przelała czarę goryczy.                     | Redewendung – das Fass zum Überlaufen bringen    |
+| 907 | Bei dieser Entscheidung steht einiges auf dem Spiel.           | Quite a lot is at stake in this decision.                   | Przy podejmowaniu tej decyzji wiele jest do stracenia. | Redewendung – auf dem Spiel stehen               |
+| 908 | Ich möchte nicht länger um den heißen Brei herumreden.         | I do not want to beat around the bush any longer.           | Nie chcę dłużej owijać w bawełnę.                      | Redewendung – um den heißen Brei herumreden      |
+| 909 | Trotz aller Schwierigkeiten hat sie einen kühlen Kopf bewahrt. | Despite all the difficulties, she kept a cool head.         | Pomimo wszystkich trudności zachowała zimną krew.      | Redewendung – einen kühlen Kopf bewahren         |
+| 910 | Mit diesem Vorschlag stößt du bei mir auf offene Ohren.        | I am very receptive to your proposal.                       | Jestem bardzo otwarty na twoją propozycję.             | Redewendung – auf offene Ohren stoßen            |
+
+***
 
 ***
 
@@ -1608,6 +2196,25 @@ Transcoded Storage, CDN, Completion Queue, Completion Handler.
 * Technique: Loosely coupled system with message queues.
 * Benefits: Increased parallelism, reduced dependencies between modules.
 
+***
+
+## TOP 0911–0920 – Partykuły modalne (Modalpartikeln)
+
+| Nr  | Niemiecki                                          | Angielski                                             | Polski                                                       | Gramatyka                      |
+|-----|----------------------------------------------------|-------------------------------------------------------|--------------------------------------------------------------|--------------------------------|
+| 911 | Das habe ich dir doch schon gestern erklärt.       | But I already explained that to you yesterday.        | Przecież wyjaśniłem ci to już wczoraj.                       | Modalpartikel – doch           |
+| 912 | Wie bist du denn auf diese Idee gekommen?          | So how did you come up with this idea?                | Jak właściwie wpadłeś na ten pomysł?                         | Modalpartikel – denn           |
+| 913 | Das ist ja wesentlich komplizierter als erwartet.  | That is much more complicated than expected!          | To przecież znacznie bardziej skomplikowane, niż oczekiwano! | Modalpartikel – ja             |
+| 914 | Dann müssen wir eben eine andere Lösung finden.    | Then we will simply have to find another solution.    | W takim razie musimy po prostu znaleźć inne rozwiązanie.     | Modalpartikel – eben           |
+| 915 | So ist das halt manchmal im Leben.                 | That is just how life is sometimes.                   | Tak już czasami bywa w życiu.                                | Modalpartikel – halt           |
+| 916 | Er wird wohl noch unterwegs sein.                  | He is probably still on his way.                      | Prawdopodobnie jest jeszcze w drodze.                        | Modalpartikel – wohl + Futur I |
+| 917 | Schau dir das doch mal genauer an.                 | Why not take a closer look at that?                   | Przyjrzyj się temu trochę dokładniej.                        | Modalpartikeln – doch mal      |
+| 918 | Vergiss bloß nicht, die Unterlagen mitzunehmen.    | Whatever you do, do not forget to take the documents. | Tylko nie zapomnij zabrać dokumentów.                        | Modalpartikel – bloß           |
+| 919 | Was soll ich da schon machen?                      | What can I possibly do about it?                      | Cóż mogę na to poradzić?                                     | Modalpartikel – schon          |
+| 920 | Hast du etwa geglaubt, dass niemand etwas bemerkt? | Did you really think nobody would notice anything?    | Czyżbyś sądził, że nikt niczego nie zauważy?                 | Modalpartikel – etwa           |
+
+***
+
 **11. Safety Optimization - Pre-signed URLs.**
 * Technique: Use pre-signed URLs for uploads.
 * Benefits: Secure uploads, authorized access only.
@@ -1653,6 +2260,25 @@ with ISPs.
 * Purpose: Stores video metadata (URL, size, resolution, user info, etc.).
 * Requirements: Sharded and replicated for performance and high availability.
 
+***
+
+## TOP 0921–0930 – Utrwalone połączenia wyrazowe (Kollokationen)
+
+| Nr  | Niemiecki                                                               | Angielski                                                              | Polski                                                            | Gramatyka                              |
+|-----|-------------------------------------------------------------------------|------------------------------------------------------------------------|-------------------------------------------------------------------|----------------------------------------|
+| 921 | Die Untersuchung hat erhebliche Mängel zutage gefördert.                | The investigation has revealed significant shortcomings.               | Badanie ujawniło istotne niedociągnięcia.                         | Kollokation – etwas zutage fördern     |
+| 922 | Wir müssen zunächst die notwendigen Voraussetzungen schaffen.           | We must first create the necessary conditions.                         | Najpierw musimy stworzyć niezbędne warunki.                       | Kollokation – Voraussetzungen schaffen |
+| 923 | Die neuen Erkenntnisse werfen zahlreiche Fragen auf.                    | The new findings raise numerous questions.                             | Nowe ustalenia rodzą liczne pytania.                              | Kollokation – Fragen aufwerfen         |
+| 924 | Die Entscheidung hat weitreichende Folgen nach sich gezogen.            | The decision has had far-reaching consequences.                        | Decyzja pociągnęła za sobą daleko idące konsekwencje.             | Kollokation – Folgen nach sich ziehen  |
+| 925 | Die Ergebnisse haben unsere ursprünglichen Befürchtungen zerstreut.     | The results have dispelled our initial fears.                          | Wyniki rozwiały nasze początkowe obawy.                           | Kollokation – Befürchtungen zerstreuen |
+| 926 | Wir sollten keine unbegründeten Erwartungen wecken.                     | We should not raise unfounded expectations.                            | Nie powinniśmy wzbudzać nieuzasadnionych oczekiwań.               | Kollokation – Erwartungen wecken       |
+| 927 | Die Reform ist in der Bevölkerung auf breite Zustimmung gestoßen.       | The reform has met with widespread public approval.                    | Reforma spotkała się z szeroką aprobatą społeczeństwa.            | Kollokation – auf Zustimmung stoßen    |
+| 928 | Diese Entwicklung gibt durchaus Anlass zur Sorge.                       | This development certainly gives cause for concern.                    | Ten rozwój sytuacji rzeczywiście daje powody do niepokoju.        | Kollokation – Anlass zur Sorge geben   |
+| 929 | Die Beteiligten konnten ihre Differenzen schließlich beilegen.          | The parties involved were eventually able to settle their differences. | Zainteresowanym stronom udało się ostatecznie rozstrzygnąć spory. | Kollokation – Differenzen beilegen     |
+| 930 | Langfristig gilt es, das Vertrauen der Öffentlichkeit zurückzugewinnen. | In the long term, the aim is to regain public trust.                   | W dłuższej perspektywie należy odzyskać zaufanie społeczeństwa.   | es gilt + Infinitiv mit zu             |
+
+***
+
 **21. Video Transcoding (Encoding).**
 * Purpose: Converts videos into multiple formats, resolutions, and bitrates.
 * Benefit: Ensures compatibility across devices and network conditions.
@@ -1697,6 +2323,25 @@ with ISPs.
 
 ***
 
+## TOP 0921–0930 – Utrwalone połączenia wyrazowe (Kollokationen)
+
+| Nr  | Niemiecki                                                               | Angielski                                                              | Polski                                                            | Gramatyka                              |
+|-----|-------------------------------------------------------------------------|------------------------------------------------------------------------|-------------------------------------------------------------------|----------------------------------------|
+| 921 | Die Untersuchung hat erhebliche Mängel zutage gefördert.                | The investigation has revealed significant shortcomings.               | Badanie ujawniło istotne niedociągnięcia.                         | Kollokation – etwas zutage fördern     |
+| 922 | Wir müssen zunächst die notwendigen Voraussetzungen schaffen.           | We must first create the necessary conditions.                         | Najpierw musimy stworzyć niezbędne warunki.                       | Kollokation – Voraussetzungen schaffen |
+| 923 | Die neuen Erkenntnisse werfen zahlreiche Fragen auf.                    | The new findings raise numerous questions.                             | Nowe ustalenia rodzą liczne pytania.                              | Kollokation – Fragen aufwerfen         |
+| 924 | Die Entscheidung hat weitreichende Folgen nach sich gezogen.            | The decision has had far-reaching consequences.                        | Decyzja pociągnęła za sobą daleko idące konsekwencje.             | Kollokation – Folgen nach sich ziehen  |
+| 925 | Die Ergebnisse haben unsere ursprünglichen Befürchtungen zerstreut.     | The results have dispelled our initial fears.                          | Wyniki rozwiały nasze początkowe obawy.                           | Kollokation – Befürchtungen zerstreuen |
+| 926 | Wir sollten keine unbegründeten Erwartungen wecken.                     | We should not raise unfounded expectations.                            | Nie powinniśmy wzbudzać nieuzasadnionych oczekiwań.               | Kollokation – Erwartungen wecken       |
+| 927 | Die Reform ist in der Bevölkerung auf breite Zustimmung gestoßen.       | The reform has met with widespread public approval.                    | Reforma spotkała się z szeroką aprobatą społeczeństwa.            | Kollokation – auf Zustimmung stoßen    |
+| 928 | Diese Entwicklung gibt durchaus Anlass zur Sorge.                       | This development certainly gives cause for concern.                    | Ten rozwój sytuacji rzeczywiście daje powody do niepokoju.        | Kollokation – Anlass zur Sorge geben   |
+| 929 | Die Beteiligten konnten ihre Differenzen schließlich beilegen.          | The parties involved were eventually able to settle their differences. | Zainteresowanym stronom udało się ostatecznie rozstrzygnąć spory. | Kollokation – Differenzen beilegen     |
+| 930 | Langfristig gilt es, das Vertrauen der Öffentlichkeit zurückzugewinnen. | In the long term, the aim is to regain public trust.                   | W dłuższej perspektywie należy odzyskać zaufanie społeczeństwa.   | es gilt + Infinitiv mit zu             |
+
+***
+
+***
+
 ## 16 - Design Google Drive.
 
 **1. Core Functionality.**
@@ -1738,6 +2383,25 @@ Notification Service, Offline Backup Queue.
 * Delta Sync: Only transfer modified blocks.
 * Compression: Reduce data size.
 * Encryption: Secure data in transit and at rest.
+
+***
+
+## TOP 0941–0950 – Dyplomatyczne wypowiedzi i wyrażanie zastrzeżeń
+
+| Nr  | Niemiecki                                                                                     | Angielski                                                                           | Polski                                                                                | Gramatyka                                  |
+|-----|-----------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|--------------------------------------------|
+| 941 | Ich erlaube mir, diesbezüglich einige Bedenken zu äußern.                                     | Allow me to express some concerns in this regard.                                   | Pozwolę sobie wyrazić pewne zastrzeżenia w tej kwestii.                               | sich erlauben + Infinitiv mit zu           |
+| 942 | Ohne Ihnen zu nahe treten zu wollen, halte ich diesen Ansatz für problematisch.               | Without wishing to offend you, I consider this approach problematic.                | Nie chcąc Pana/Pani urazić, uważam to podejście za problematyczne.                    | ohne ... zu + Modalverb                    |
+| 943 | Ich möchte zu bedenken geben, dass die Situation komplexer sein könnte.                       | I would like to point out that the situation might be more complex.                 | Chciałbym zwrócić uwagę, że sytuacja może być bardziej złożona.                       | zu bedenken geben + dass-Satz              |
+| 944 | Bei allem Verständnis für Ihre Position kann ich dem Vorschlag nicht zustimmen.               | While I understand your position, I cannot agree to the proposal.                   | Przy całym zrozumieniu dla Pana/Pani stanowiska nie mogę zaakceptować tej propozycji. | Konzessive Präpositionalgruppe             |
+| 945 | Es wäre sicherlich hilfreich, diesen Aspekt näher zu beleuchten.                              | It would certainly be helpful to examine this aspect more closely.                  | Z pewnością pomocne byłoby dokładniejsze przeanalizowanie tego aspektu.               | Konjunktiv II + Infinitiv mit zu           |
+| 946 | Ich möchte keineswegs den Eindruck erwecken, dass ich Ihre Bemühungen nicht zu schätzen weiß. | I by no means wish to give the impression that I do not appreciate your efforts.    | W żadnym razie nie chciałbym sprawiać wrażenia, że nie doceniam Pana/Pani starań.     | keineswegs + Eindruck erwecken + dass-Satz |
+| 947 | Vielleicht wäre es angebracht, die Angelegenheit noch einmal zu überdenken.                   | Perhaps it would be appropriate to reconsider the matter.                           | Być może należałoby jeszcze raz przemyśleć tę sprawę.                                 | Konjunktiv II – wäre angebracht            |
+| 948 | Ich sehe durchaus die Vorteile, habe jedoch Vorbehalte hinsichtlich der Umsetzung.            | I certainly recognise the advantages, but I have reservations about implementation. | Dostrzegam zalety, mam jednak zastrzeżenia dotyczące realizacji.                      | hinsichtlich + Genitiv                     |
+| 949 | Dürfte ich Sie bitten, diesen Punkt noch etwas ausführlicher darzulegen?                      | May I ask you to explain this point in greater detail?                              | Czy mógłbym prosić o bardziej szczegółowe przedstawienie tej kwestii?                 | Höflicher Konjunktiv II + Infinitiv mit zu |
+| 950 | Es liegt mir fern, Ihre Entscheidung grundsätzlich infrage zu stellen.                        | It is far from my intention to question your decision fundamentally.                | Daleki jestem od kwestionowania Pana/Pani decyzji co do zasady.                       | jemandem fernliegen + Infinitiv mit zu     |
+
+***
 
 **11. Block Server - File Handling.**
 * Process: Split file into blocks, compress, encrypt, upload to cloud storage.
@@ -1786,6 +2450,25 @@ Notification Service, Offline Backup Queue.
 **20. Alternative Design Considerations.**
 * Direct Upload to Cloud Storage: Faster uploads, but complex client-side implementation and security concerns.
 * Presence Service: Separate online/offline logic for other services to use.
+
+***
+
+## TOP 0951–0960 – Język naukowy i akademicki
+
+| Nr  | Niemiecki                                                                                    | Angielski                                                                                  | Polski                                                                              | Gramatyka                                       |
+|-----|----------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|-------------------------------------------------|
+| 951 | Die vorliegende Studie befasst sich mit den Auswirkungen des technologischen Wandels.        | The present study examines the effects of technological change.                            | Niniejsze badanie dotyczy skutków przemian technologicznych.                        | sich befassen mit + Dativ                       |
+| 952 | Ziel der Untersuchung ist es, bestehende Forschungslücken zu identifizieren.                 | The aim of the study is to identify existing research gaps.                                | Celem badania jest zidentyfikowanie istniejących luk badawczych.                    | Genitivattribut + Infinitiv mit zu              |
+| 953 | Der Analyse liegt ein interdisziplinärer Forschungsansatz zugrunde.                          | The analysis is based on an interdisciplinary research approach.                           | Analiza opiera się na interdyscyplinarnym podejściu badawczym.                      | zugrunde liegen + Dativ                         |
+| 954 | Die erhobenen Daten wurden einer systematischen Auswertung unterzogen.                       | The collected data was subjected to systematic analysis.                                   | Zebrane dane poddano systematycznej analizie.                                       | jemanden/etwas einer Sache unterziehen + Passiv |
+| 955 | Die Hypothese konnte anhand der empirischen Befunde nicht eindeutig bestätigt werden.        | The hypothesis could not be conclusively confirmed on the basis of the empirical findings. | Hipotezy nie udało się jednoznacznie potwierdzić na podstawie wyników empirycznych. | anhand + Genitiv + Modalpassiv                  |
+| 956 | Bei der Interpretation der Ergebnisse sind methodische Einschränkungen zu berücksichtigen.   | Methodological limitations must be considered when interpreting the results.               | Podczas interpretacji wyników należy uwzględnić ograniczenia metodologiczne.        | sein + zu + Infinitiv                           |
+| 957 | Die Befunde weisen auf einen bislang wenig erforschten Zusammenhang hin.                     | The findings point to a relationship that has received little research attention so far.   | Wyniki wskazują na dotychczas słabo zbadany związek.                                | hinweisen auf + Akkusativ                       |
+| 958 | Die Übertragbarkeit der Ergebnisse auf andere Kontexte ist nur bedingt gegeben.              | The findings can be generalised to other contexts only to a limited extent.                | Możliwość odniesienia wyników do innych kontekstów jest ograniczona.                | Nominalisierung + Genitivattribut               |
+| 959 | Aus wissenschaftlicher Sicht bedarf diese Fragestellung einer differenzierteren Betrachtung. | From a scientific perspective, this question requires a more nuanced examination.          | Z naukowego punktu widzenia zagadnienie to wymaga bardziej zróżnicowanej analizy.   | bedürfen + Genitiv                              |
+| 960 | Weiterführende Untersuchungen könnten dazu beitragen, die offenen Fragen zu klären.          | Further research could help clarify the outstanding questions.                             | Dalsze badania mogłyby przyczynić się do wyjaśnienia otwartych kwestii.             | dazu beitragen + Infinitiv mit zu               |
+
+***
 
 **21. Amazon S3.**
 * Object storage service for storing files (documents, photos, videos, etc.).
@@ -1844,6 +2527,25 @@ Notification Service, Offline Backup Queue.
 
 ***
 
+## TOP 0961–0970 – Język formalny, urzędowy i administracyjny
+
+| Nr  | Niemiecki                                                                                 | Angielski                                                                          | Polski                                                                                                           | Gramatyka                                   |
+|-----|-------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|---------------------------------------------|
+| 961 | Hiermit bestätige ich den ordnungsgemäßen Erhalt Ihrer Unterlagen.                        | I hereby confirm due receipt of your documents.                                    | Niniejszym potwierdzam otrzymanie Pana/Pani dokumentów.                                                          | Pronominaladverb – hiermit                  |
+| 962 | Der Antrag ist unter Beifügung sämtlicher erforderlicher Nachweise einzureichen.          | The application must be submitted together with all required supporting documents. | Wniosek należy złożyć wraz ze wszystkimi wymaganymi dokumentami potwierdzającymi.                                | sein + zu + Infinitiv + Nominalstil         |
+| 963 | Die Bearbeitung erfolgt vorbehaltlich der Vollständigkeit der eingereichten Unterlagen.   | Processing is subject to the completeness of the submitted documents.              | Rozpatrzenie nastąpi pod warunkiem kompletności złożonych dokumentów.                                            | vorbehaltlich + Genitiv                     |
+| 964 | Gemäß den geltenden Bestimmungen ist eine vorherige Genehmigung erforderlich.             | In accordance with the applicable regulations, prior approval is required.         | Zgodnie z obowiązującymi przepisami wymagana jest uprzednia zgoda.                                               | gemäß + Dativ                               |
+| 965 | Etwaige Änderungen sind der zuständigen Stelle unverzüglich mitzuteilen.                  | Any changes must be reported to the relevant authority without delay.              | Wszelkie ewentualne zmiany należy niezwłocznie zgłaszać właściwemu organowi.                                     | sein + zu + Infinitiv + Dativ               |
+| 966 | Die Genehmigung wird unter der Voraussetzung erteilt, dass alle Auflagen erfüllt werden.  | Approval is granted on condition that all requirements are met.                    | Zgoda zostaje udzielona pod warunkiem spełnienia wszystkich wymogów.                                             | unter der Voraussetzung, dass + Passiv      |
+| 967 | Gegen diesen Bescheid kann innerhalb der angegebenen Frist Widerspruch eingelegt werden.  | An objection may be lodged against this decision within the specified period.      | Od tej decyzji można wnieść sprzeciw w wyznaczonym terminie.                                                     | Widerspruch einlegen gegen + Akkusativ      |
+| 968 | Die hierfür anfallenden Gebühren sind vom Antragsteller zu entrichten.                    | The applicable fees must be paid by the applicant.                                 | Związane z tym opłaty muszą zostać uiszczone przez wnioskodawcę.                                                 | hierfür + sein + zu + Infinitiv             |
+| 969 | Von der Verpflichtung zur Vorlage weiterer Nachweise kann im Einzelfall abgesehen werden. | The requirement to submit further evidence may be waived in individual cases.      | W indywidualnych przypadkach można odstąpić od obowiązku przedstawienia dodatkowych dokumentów potwierdzających. | absehen von + Dativ + unpersönliches Passiv |
+| 970 | Soweit nicht ausdrücklich anders geregelt, gelten die allgemeinen Bestimmungen.           | Unless expressly provided otherwise, the general provisions apply.                 | O ile wyraźnie nie postanowiono inaczej, obowiązują przepisy ogólne.                                             | Verkürzter Restriktivsatz                   |
+
+***
+
+***
+
 ## 17 - Proximity Service.
 
 **1. Problem Definition - Proximity Service Goal.**
@@ -1888,6 +2590,25 @@ Notification Service, Offline Backup Queue.
 **10. Business Service Characteristics - Business Service Details.**
 * Handles both read (view details) and write (add/edit/delete) requests.
 
+***
+
+## TOP 0971–0980 – Zaawansowane konstrukcje bezokolicznikowe
+
+| Nr  | Niemiecki                                                                       | Angielski                                                                    | Polski                                                                        | Gramatyka                              |
+|-----|---------------------------------------------------------------------------------|------------------------------------------------------------------------------|-------------------------------------------------------------------------------|----------------------------------------|
+| 971 | Er scheint die Tragweite seiner Entscheidung unterschätzt zu haben.             | He seems to have underestimated the implications of his decision.            | Wydaje się, że nie docenił znaczenia swojej decyzji.                          | scheinen + Infinitiv Perfekt mit zu    |
+| 972 | Die Situation droht außer Kontrolle zu geraten.                                 | The situation threatens to get out of control.                               | Sytuacja grozi wymknięciem się spod kontroli.                                 | drohen + Infinitiv mit zu              |
+| 973 | Die neue Methode verspricht, den Arbeitsaufwand erheblich zu reduzieren.        | The new method promises to reduce the workload considerably.                 | Nowa metoda daje nadzieję na znaczne zmniejszenie nakładu pracy.              | versprechen + Infinitiv mit zu         |
+| 974 | Sie behauptet, über sämtliche Risiken informiert worden zu sein.                | She claims to have been informed about all the risks.                        | Twierdzi, że została poinformowana o wszystkich zagrożeniach.                 | Infinitiv Perfekt Passiv mit zu        |
+| 975 | Er bedauert, die Gelegenheit nicht wahrgenommen zu haben.                       | He regrets not having taken the opportunity.                                 | Żałuje, że nie skorzystał z okazji.                                           | bedauern + Infinitiv Perfekt mit zu    |
+| 976 | Die Verantwortlichen gedenken, das Vorhaben trotz der Widerstände fortzusetzen. | Those responsible intend to continue the undertaking despite the opposition. | Osoby odpowiedzialne zamierzają kontynuować przedsięwzięcie pomimo sprzeciwu. | gedenken + Infinitiv mit zu            |
+| 977 | Das Problem ist nicht ohne Weiteres zu lösen.                                   | The problem cannot be solved easily.                                         | Problemu nie da się tak łatwo rozwiązać.                                      | sein + zu + Infinitiv – Möglichkeit    |
+| 978 | Wir haben dafür Sorge zu tragen, dass die Vorschriften eingehalten werden.      | We must ensure that the regulations are complied with.                       | Musimy zadbać o przestrzeganie przepisów.                                     | haben + zu + Infinitiv – Notwendigkeit |
+| 979 | Er pflegt seine Entscheidungen gründlich abzuwägen.                             | He usually weighs his decisions carefully.                                   | Ma w zwyczaju dokładnie rozważać swoje decyzje.                               | pflegen + Infinitiv mit zu             |
+| 980 | Es gilt zu verhindern, dass sich die bestehenden Probleme weiter verschärfen.   | It is essential to prevent the existing problems from worsening.             | Należy zapobiec dalszemu pogłębianiu się istniejących problemów.              | es gilt + Infinitiv mit zu + dass-Satz |
+
+***
+
 **11. Database Cluster Setup - DB Architecture.**
 * Primary-secondary setup. Primary handles writes, replicas handle reads. Replication delay is acceptable.
 
@@ -1923,6 +2644,25 @@ Notification Service, Offline Backup Queue.
 
 **20. Deployment - Deployment Strategy.**
 * Multiple regions and availability zones for low latency, high availability, and data privacy compliance.
+
+***
+
+## TOP 0981–0990 – Emfaza, szyk zdania i niuanse stylistyczne
+
+| Nr  | Niemiecki                                                                        | Angielski                                                                    | Polski                                                                                   | Gramatyka                                      |
+|-----|----------------------------------------------------------------------------------|------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|------------------------------------------------|
+| 981 | Erst im Nachhinein wurde mir bewusst, welche Folgen meine Entscheidung hatte.    | Only afterwards did I realise what consequences my decision had.             | Dopiero później uświadomiłem sobie, jakie konsekwencje miała moja decyzja.               | Hervorhebung im Vorfeld + indirekter Fragesatz |
+| 982 | Gerade darin besteht die eigentliche Herausforderung.                            | That is precisely where the real challenge lies.                             | Właśnie na tym polega prawdziwe wyzwanie.                                                | Fokuspartikel – gerade                         |
+| 983 | Was mich besonders überrascht hat, war seine gelassene Reaktion.                 | What particularly surprised me was his calm reaction.                        | Tym, co mnie szczególnie zaskoczyło, była jego spokojna reakcja.                         | Pseudospaltsatz                                |
+| 984 | Nicht die Umstände waren entscheidend, sondern der Umgang mit ihnen.             | It was not the circumstances that mattered, but how they were dealt with.    | Decydujące były nie okoliczności, lecz sposób radzenia sobie z nimi.                     | Kontrastfokus – nicht ... sondern              |
+| 985 | Kaum hatten wir eine Lösung gefunden, trat bereits ein neues Problem auf.        | Hardly had we found a solution when a new problem arose.                     | Ledwie znaleźliśmy rozwiązanie, pojawił się już nowy problem.                            | Temporale Konstruktion – kaum + Verb-Erst-Satz |
+| 986 | Umso bemerkenswerter ist es, dass sie ihr Ziel dennoch erreicht hat.             | It is all the more remarkable that she achieved her goal despite everything. | Tym bardziej godne uwagi jest to, że mimo wszystko osiągnęła swój cel.                   | umso + Komparativ                              |
+| 987 | Wie sehr sich die Situation verändert hatte, wurde uns erst später klar.         | Only later did we realise how much the situation had changed.                | Dopiero później zdaliśmy sobie sprawę, jak bardzo zmieniła się sytuacja.                 | Indirekter Fragesatz im Vorfeld                |
+| 988 | Nicht einmal die erfahrensten Fachleute hatten mit dieser Entwicklung gerechnet. | Not even the most experienced specialists had anticipated this development.  | Nawet najbardziej doświadczeni specjaliści nie spodziewali się takiego rozwoju sytuacji. | Fokuspartikel – nicht einmal + Superlativ      |
+| 989 | Mag der Aufwand noch so groß sein, das Ergebnis rechtfertigt ihn.                | However great the effort may be, the result justifies it.                    | Choćby nakład pracy był ogromny, wynik go uzasadnia.                                     | Konzessivsatz – mag ... noch so                |
+| 990 | Hätte man die Warnzeichen früher erkannt, wäre vieles vermeidbar gewesen.        | Had the warning signs been recognised earlier, much could have been avoided. | Gdyby wcześniej rozpoznano sygnały ostrzegawcze, wielu rzeczy można byłoby uniknąć.      | Irrealer Konditionalsatz ohne wenn             |
+
+***
 
 **21. What is Geohash?**
 * A geospatial indexing technique that reduces 2D latitude/longitude coordinates into a 1D string.
@@ -2006,6 +2746,25 @@ Notification Service, Offline Backup Queue.
 **10. User Database.**
 * Stores user profiles and friend relationships.
 
+***
+
+## TOP 0991–1000 – Złożone wypowiedzi podsumowujące poziom C1
+
+| Nr   | Niemiecki                                                                                                                                                                                 | Angielski                                                                                                                                                                               | Polski                                                                                                                                                                       | Gramatyka                                                |
+|------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------|
+| 991  | So sehr ich Ihren Standpunkt nachvollziehen kann, halte ich eine differenziertere Betrachtung für notwendig.                                                                              | Much as I understand your point of view, I consider a more nuanced examination necessary.                                                                                               | Choć doskonale rozumiem Pana/Pani stanowisko, uważam bardziej zróżnicowaną analizę za konieczną.                                                                             | Konzessivsatz mit so sehr                                |
+| 992  | Unabhängig davon, wie sich die Rahmenbedingungen entwickeln, müssen wir handlungsfähig bleiben.                                                                                           | Regardless of how the surrounding conditions develop, we must remain capable of taking action.                                                                                          | Niezależnie od tego, jak rozwiną się warunki zewnętrzne, musimy zachować zdolność do działania.                                                                              | unabhängig davon + indirekter Fragesatz                  |
+| 993  | Je eingehender man sich mit der Materie befasst, desto deutlicher treten die Zusammenhänge zutage.                                                                                        | The more thoroughly one examines the subject, the clearer the connections become.                                                                                                       | Im dokładniej zgłębiamy zagadnienie, tym wyraźniej ujawniają się zależności.                                                                                                 | Proportionalsatz + zutage treten                         |
+| 994  | Was zunächst als unüberwindbares Hindernis erschien, erwies sich letztlich als wertvolle Gelegenheit.                                                                                     | What initially seemed to be an insurmountable obstacle ultimately proved to be a valuable opportunity.                                                                                  | To, co początkowo wydawało się przeszkodą nie do pokonania, ostatecznie okazało się cenną okazją.                                                                            | Freier Relativsatz + sich erweisen als                   |
+| 995  | Es wäre vermessen, angesichts der begrenzten Datenlage endgültige Aussagen treffen zu wollen.                                                                                             | It would be presumptuous to attempt to make definitive statements given the limited data available.                                                                                     | Byłoby zarozumiałością próbować formułować ostateczne twierdzenia przy ograniczonej ilości dostępnych danych.                                                                | Konjunktiv II + angesichts + Infinitivgruppe             |
+| 996  | Die Fähigkeit, komplexe Sachverhalte verständlich darzustellen, ist von unschätzbarem Wert.                                                                                               | The ability to explain complex matters clearly is invaluable.                                                                                                                           | Umiejętność przedstawiania złożonych zagadnień w zrozumiały sposób jest nieoceniona.                                                                                         | Infinitivgruppe als Attribut + von + Dativ               |
+| 997  | Anstatt sich ausschließlich auf kurzfristige Erfolge zu konzentrieren, sollte man die langfristigen Auswirkungen im Blick behalten.                                                       | Instead of focusing exclusively on short-term successes, one should keep the long-term effects in mind.                                                                                 | Zamiast koncentrować się wyłącznie na krótkoterminowych sukcesach, należy mieć na uwadze długoterminowe skutki.                                                              | anstatt ... zu + Konjunktiv II                           |
+| 998  | Ob eine Strategie langfristig tragfähig ist, hängt nicht zuletzt davon ab, inwieweit sie sich an veränderte Gegebenheiten anpassen lässt.                                                 | Whether a strategy is viable in the long term depends not least on the extent to which it can be adapted to changing circumstances.                                                     | To, czy strategia sprawdzi się w dłuższej perspektywie, zależy między innymi od tego, w jakim stopniu można ją dostosować do zmieniających się okoliczności.                 | Subjektsatz + indirekter Fragesatz + Passiversatz        |
+| 999  | Wer bereit ist, die eigenen Überzeugungen kritisch zu hinterfragen, schafft die Grundlage für eine kontinuierliche Weiterentwicklung.                                                     | Those who are willing to critically question their own beliefs lay the foundation for continuous development.                                                                           | Kto jest gotów krytycznie analizować własne przekonania, tworzy podstawę do ciągłego rozwoju.                                                                                | Freier Relativsatz + Infinitiv mit zu                    |
+| 1000 | Eine Sprache wirklich zu beherrschen bedeutet nicht nur, sich grammatikalisch korrekt auszudrücken, sondern auch, sprachliche Nuancen zu erfassen und situationsgerecht zu kommunizieren. | Truly mastering a language means not only expressing oneself grammatically correctly but also understanding linguistic nuances and communicating appropriately in different situations. | Prawdziwe opanowanie języka oznacza nie tylko poprawne gramatycznie wypowiadanie się, lecz także rozumienie niuansów językowych i komunikowanie się odpowiednio do sytuacji. | Infinitivgruppe als Subjekt + nicht nur ... sondern auch |
+
+***
+
 **11. Location History Database.** 
 * Stores historical location data (e.g., Cassandra).
 
@@ -2035,6 +2794,53 @@ Notification Service, Offline Backup Queue.
 
 **20. Erlang/BEAM/OTP (Alternative).** 
 * Highly concurrent environment for managing user connections and location updates.
+
+***
+
+# German Grammar Patterns – TOP 001–010 (A1)
+
+## 001 – Aussagesatz – Podstawowe zdanie oznajmujące
+
+### Schemat
+
+Subjekt + Verb + Ergänzung
+
+Podmiot + czasownik + dopełnienie / uzupełnienie
+
+### Zasada
+
+W niemieckim zdaniu głównym oznajmującym odmieniony
+czasownik zajmuje drugą pozycję składniową (V2).
+
+Najprostszym wariantem jest rozpoczęcie zdania od podmiotu.
+
+### Przykłady
+
+| Nr     | Niemiecki                    | Angielski                    | Polski                         |
+|--------|------------------------------|------------------------------|--------------------------------|
+| 001.01 | Ich lerne Deutsch.           | I am learning German.        | Uczę się niemieckiego.         |
+| 001.02 | Du brauchst eine Pause.      | You need a break.            | Potrzebujesz przerwy.          |
+| 001.03 | Er arbeitet im Krankenhaus.  | He works at a hospital.      | On pracuje w szpitalu.         |
+| 001.04 | Wir besuchen unsere Freunde. | We are visiting our friends. | Odwiedzamy naszych przyjaciół. |
+| 001.05 | Sie kaufen ein neues Auto.   | They are buying a new car.   | Oni kupują nowy samochód.      |
+
+### Najczęstsze błędy
+
+- ❌ Ich Deutsch lerne.
+- ✅ Ich lerne Deutsch.
+
+- ❌ Er im Krankenhaus arbeitet.
+- ✅ Er arbeitet im Krankenhaus.
+
+### Ćwiczenie
+
+Ułóż poprawne zdanie:
+
+wir / lernen / zusammen / Deutsch
+
+Odpowiedź: Wir lernen zusammen Deutsch.
+
+***
 
 **21. WebSocket.**
 * Purpose: Real-time, bidirectional communication between clients (mobile apps) and the server.
@@ -2144,6 +2950,54 @@ Notification Service, Offline Backup Queue.
 * Multiple levels of detail (local roads, arterial roads, highways).
 * Enables efficient routing at different scales.
 
+***
+
+## 002 – Verb-Zweit-Stellung – Czasownik na drugiej pozycji
+
+### Schemat
+
+Zeit / Ort / anderes Satzglied + Verb + Subjekt + Ergänzung
+
+Czas / miejsce / inna część zdania + czasownik + podmiot + uzupełnienie
+
+### Zasada
+
+Jeżeli zdanie oznajmujące rozpoczyna się od określenia
+czasu, miejsca lub innej części zdania, odmieniony czasownik
+nadal zajmuje drugą pozycję składniową.
+
+Podmiot występuje wówczas zazwyczaj po czasowniku.
+
+Pierwsza pozycja może zawierać więcej niż jedno słowo.
+
+### Przykłady
+
+| Nr     | Niemiecki                                | Angielski                              | Polski                             |
+|--------|------------------------------------------|----------------------------------------|------------------------------------|
+| 002.01 | Heute arbeite ich länger.                | Today I am working longer.             | Dzisiaj pracuję dłużej.            |
+| 002.02 | Morgen besuchen wir unsere Eltern.       | Tomorrow we are visiting our parents.  | Jutro odwiedzamy naszych rodziców. |
+| 002.03 | Am Wochenende spiele ich Tennis.         | I play tennis at the weekend.          | W weekend gram w tenisa.           |
+| 002.04 | In Berlin lebt meine Tante.              | My aunt lives in Berlin.               | W Berlinie mieszka moja ciocia.    |
+| 002.05 | Nach dem Frühstück lese ich die Zeitung. | After breakfast, I read the newspaper. | Po śniadaniu czytam gazetę.        |
+
+### Najczęstsze błędy
+
+- ❌ Heute ich arbeite länger.
+- ✅ Heute arbeite ich länger.
+
+- ❌ Am Wochenende ich spiele Tennis.
+- ✅ Am Wochenende spiele ich Tennis.
+
+### Ćwiczenie
+
+Rozpocznij zdanie od określenia czasu:
+
+Ich gehe morgen einkaufen.
+
+Odpowiedź: Morgen gehe ich einkaufen.
+
+***
+
 **11. Storage Estimation.**
 * Map Tiles: ~100 PB (Petabytes) for all zoom levels.
 * Road Data: TBs (Terabytes).
@@ -2182,6 +3036,56 @@ Notification Service, Offline Backup Queue.
 **20. Adaptive ETA and Rerouting.**
 * Continuously updating ETAs based on traffic.
 * Server pushes updates to clients (WebSockets).
+
+***
+
+## 003 – Entscheidungsfrage – Pytanie zamknięte
+
+### Schemat
+
+Verb + Subjekt + Ergänzung + ?
+
+Czasownik + podmiot + uzupełnienie + ?
+
+### Zasada
+
+W pytaniach, na które można odpowiedzieć „ja” lub „nein”,
+odmieniony czasownik zajmuje pierwszą pozycję.
+
+Nie stosujemy dodatkowego czasownika pomocniczego,
+takiego jak angielskie „do” lub „does”.
+
+### Przykłady
+
+| Nr     | Niemiecki                   | Angielski                    | Polski                            |
+|--------|-----------------------------|------------------------------|-----------------------------------|
+| 003.01 | Wohnst du allein?           | Do you live alone?           | Czy mieszkasz sam?                |
+| 003.02 | Trinkst du gerne Tee?       | Do you like drinking tea?    | Czy lubisz pić herbatę?           |
+| 003.03 | Brauchen Sie eine Quittung? | Do you need a receipt?       | Czy potrzebuje Pan/Pani paragonu? |
+| 003.04 | Versteht ihr diese Regel?   | Do you understand this rule? | Czy rozumiecie tę zasadę?         |
+| 003.05 | Kommt deine Schwester mit?  | Is your sister coming along? | Czy twoja siostra idzie z nami?   |
+
+### Najczęstsze błędy
+
+- ❌ Machst du Deutsch sprechen?
+- ✅ Sprichst du Deutsch?
+
+- ❌ Du brauchst eine Quittung?
+- ✅ Brauchst du eine Quittung?
+
+Uwaga: szyk oznajmujący z intonacją pytającą jest możliwy
+w języku mówionym, szczególnie przy upewnianiu się.
+Standardowe pytanie zamknięte rozpoczyna się od czasownika.
+
+### Ćwiczenie
+
+Zamień zdanie oznajmujące na pytanie:
+
+Du kennst diesen Mann.
+
+Odpowiedź: Kennst du diesen Mann?
+
+***
 
 **21. What is Geohashing? How is it used in Google Maps?**
 * Geohashing is a spatial indexing technique that divides the Earth into a grid and assigns a short string (geohash) 
@@ -2263,6 +3167,75 @@ to each grid cell.
 **10. Data Storage Choice.**
 * Write-Ahead Log (WAL) is preferred for sequential access.
 
+***
+
+## 004 – Ergänzungsfrage – Pytanie otwarte
+
+### Schemat
+
+Fragewort + Verb + Subjekt + Ergänzung + ?
+
+Zaimek lub przysłówek pytający + czasownik + podmiot + uzupełnienie
+
+### Zasada
+
+Pytania otwarte rozpoczynają się od słowa pytającego,
+np. wo, wann, warum, wie, was, wer.
+
+Odmieniony czasownik występuje na drugiej pozycji.
+
+Jeżeli słowo pytające samo pełni funkcję podmiotu,
+nie dodajemy kolejnego podmiotu.
+
+### Przykłady
+
+| Nr     | Niemiecki                        | Angielski                      | Polski                        |
+|--------|----------------------------------|--------------------------------|-------------------------------|
+| 004.01 | Wo kaufst du deine Kleidung?     | Where do you buy your clothes? | Gdzie kupujesz ubrania?       |
+| 004.02 | Wann endet die Besprechung?      | When does the meeting end?     | Kiedy kończy się spotkanie?   |
+| 004.03 | Warum lachst du?                 | Why are you laughing?          | Dlaczego się śmiejesz?        |
+| 004.04 | Wie funktioniert diese Maschine? | How does this machine work?    | Jak działa ta maszyna?        |
+| 004.05 | Wer kennt die richtige Antwort?  | Who knows the correct answer?  | Kto zna prawidłową odpowiedź? |
+
+### Najważniejsze słowa pytające
+
+| Niemiecki                  | Angielski  | Polski                |
+|----------------------------|------------|-----------------------|
+| wer                        | who        | kto                   |
+| wen                        | whom       | kogo                  |
+| wem                        | to whom    | komu                  |
+| wessen                     | whose      | czyj                  |
+| was                        | what       | co                    |
+| wo                         | where      | gdzie                 |
+| wohin                      | where to   | dokąd                 |
+| woher                      | where from | skąd                  |
+| wann                       | when       | kiedy                 |
+| warum                      | why        | dlaczego              |
+| wie                        | how        | jak                   |
+| wie lange                  | how long   | jak długo             |
+| wie oft                    | how often  | jak często            |
+| wie viel                   | how much   | ile                   |
+| wie viele                  | how many   | ile                   |
+| welcher / welche / welches | which      | który / która / które |
+
+### Najczęstsze błędy
+
+- ❌ Warum du lachst?
+- ✅ Warum lachst du?
+
+- ❌ Wer er kennt die Antwort?
+- ✅ Wer kennt die Antwort?
+
+### Ćwiczenie
+
+Utwórz pytanie o miejsce zamieszkania:
+
+Er wohnt in Hamburg.
+
+Odpowiedź: Wo wohnt er?
+
+***
+
 **11. WAL Segments.**
 * Divide WAL into segments. Active segment for writes, inactive for reads.
 
@@ -2292,6 +3265,76 @@ to each grid cell.
 
 **20. State Storage.**
 * Stores partition-to-consumer mappings and last consumed offsets.
+
+***
+
+## 005 – Präsens – Czas teraźniejszy czasowników regularnych
+
+### Schemat
+
+Subjekt + Verbstamm + Personalendung
+
+Podmiot + temat czasownika + końcówka osobowa
+
+### Zasada
+
+Czasowniki regularne odmieniają się przez osoby.
+W typowym przypadku od bezokolicznika odejmujemy
+końcówkę -en i dodajemy odpowiednią końcówkę osobową.
+
+### Odmiana czasownika machen
+
+| Osoba     | Końcówka | Odmiana  | Polski                |
+|-----------|----------|----------|-----------------------|
+| ich       | -e       | mache    | robię                 |
+| du        | -st      | machst   | robisz                |
+| er/sie/es | -t       | macht    | robi                  |
+| wir       | -en      | machen   | robimy                |
+| ihr       | -t       | macht    | robicie               |
+| sie/Sie   | -en      | machen   | robią / robi Pan/Pani |
+
+### Przykłady
+
+| Nr     | Niemiecki                       | Angielski                     | Polski                          |
+|--------|---------------------------------|-------------------------------|---------------------------------|
+| 005.01 | Ich koche jeden Sonntag.        | I cook every Sunday.          | Gotuję w każdą niedzielę.       |
+| 005.02 | Du lernst sehr schnell.         | You learn very quickly.       | Uczysz się bardzo szybko.       |
+| 005.03 | Er spielt Gitarre.              | He plays the guitar.          | On gra na gitarze.              |
+| 005.04 | Wir wohnen in derselben Straße. | We live on the same street.   | Mieszkamy przy tej samej ulicy. |
+| 005.05 | Ihr macht gute Fortschritte.    | You are making good progress. | Robicie duże postępy.           |
+
+### Szczególne przypadki
+
+Niektóre czasowniki wymagają dodatkowego -e-
+lub zmodyfikowanej końcówki ze względów fonetycznych.
+
+| Infinitiv  | du         | er/sie/es  | ihr       |
+|------------|------------|------------|-----------|
+| arbeiten   | arbeitest  | arbeitet   | arbeitet  |
+| warten     | wartest    | wartet     | wartet    |
+| antworten  | antwortest | antwortet  | antwortet |
+| öffnen     | öffnest    | öffnet     | öffnet    |
+| rechnen    | rechnest   | rechnet    | rechnet   |
+| tanzen     | tanzt      | tanzt      | tanzt     |
+| reisen     | reist      | reist      | reist     |
+
+### Najczęstsze błędy
+
+- ❌ Du lernen Deutsch.
+- ✅ Du lernst Deutsch.
+
+- ❌ Er arbeit heute.
+- ✅ Er arbeitet heute.
+
+### Ćwiczenie
+
+Uzupełnij odpowiednią formę czasownika:
+
+Du ___ jeden Tag. (arbeiten)
+
+Odpowiedź: Du arbeitest jeden Tag.
+
+***
 
 **21. Metadata Storage.**
 * Stores topic configurations, partition counts, replica distributions.
@@ -2328,6 +3371,83 @@ to each grid cell.
 **30. What is RocketMQ?**
 * A distributed messaging and streaming platform originally developed by Alibaba. 
 * Known for its financial-grade reliability and strong consistency.
+
+***
+
+## 006 – Präsens mit Stammvokalwechsel – Zmiana samogłoski w temacie
+
+### Schemat
+
+du / er / sie / es + veränderter Verbstamm + Personalendung
+
+### Zasada
+
+W niektórych czasownikach nieregularnych w czasie Präsens
+dochodzi do zmiany samogłoski w temacie czasownika.
+
+Zmiana występuje zazwyczaj w drugiej i trzeciej osobie
+liczby pojedynczej.
+
+Najczęstsze zmiany:
+
+- a → ä
+- au → äu
+- e → i
+- e → ie
+
+Nie każdy czasownik zawierający te samogłoski
+podlega takiej zmianie.
+
+### Najważniejsze czasowniki
+
+| Infinitiv  | ich      | du         | er/sie/es  |
+|------------|----------|------------|------------|
+| fahren     | fahre    | fährst     | fährt      |
+| schlafen   | schlafe  | schläfst   | schläft    |
+| tragen     | trage    | trägst     | trägt      |
+| laufen     | laufe    | läufst     | läuft      |
+| sprechen   | spreche  | sprichst   | spricht    |
+| essen      | esse     | isst       | isst       |
+| geben      | gebe     | gibst      | gibt       |
+| helfen     | helfe    | hilfst     | hilft      |
+| nehmen     | nehme    | nimmst     | nimmt      |
+| treffen    | treffe   | triffst    | trifft     |
+| lesen      | lese     | liest      | liest      |
+| sehen      | sehe     | siehst     | sieht      |
+| empfehlen  | empfehle | empfiehlst | empfiehlt  |
+| vergessen  | vergesse | vergisst   | vergisst   |
+| waschen    | wasche   | wäschst    | wäscht     |
+
+### Przykłady
+
+| Nr     | Niemiecki                                | Angielski                            | Polski                                   |
+|--------|------------------------------------------|--------------------------------------|------------------------------------------|
+| 006.01 | Du fährst zu schnell.                    | You are driving too fast.            | Jedziesz za szybko.                      |
+| 006.02 | Sie liest jeden Abend ein paar Seiten.   | She reads a few pages every evening. | Ona czyta każdego wieczoru kilka stron.  |
+| 006.03 | Er spricht drei Fremdsprachen.           | He speaks three foreign languages.   | On mówi w trzech językach obcych.        |
+| 006.04 | Das Kind schläft noch.                   | The child is still sleeping.         | Dziecko jeszcze śpi.                     |
+| 006.05 | Meine Kollegin hilft neuen Mitarbeitern. | My colleague helps new employees.    | Moja koleżanka pomaga nowym pracownikom. |
+
+### Najczęstsze błędy
+
+- ❌ Du fahrst zu schnell.
+- ✅ Du fährst zu schnell.
+
+- ❌ Er sprecht Deutsch.
+- ✅ Er spricht Deutsch.
+
+- ❌ Wir fährt nach Hause.
+- ✅ Wir fahren nach Hause.
+
+### Ćwiczenie
+
+Uzupełnij odpowiednią formę czasownika:
+
+Meine Schwester ___ gerne Krimis. (lesen)
+
+Odpowiedź: Meine Schwester liest gerne Krimis.
+
+***
 
 **31. What is Apache ZooKeeper used for in a message queue?**
 * A centralized service for maintaining configuration information, naming, providing distributed synchronization, 
@@ -2378,6 +3498,75 @@ and group services.
 **10. What role does service discovery play in a pull-based system?**
 * It allows metrics collectors to dynamically discover and track available service endpoints. Examples: etcd, Zookeeper
 
+***
+
+## 007 – Sein – Czasownik być
+
+### Schemat
+
+Subjekt + sein + Adjektiv / Nomen / Ortsangabe
+
+Podmiot + być + przymiotnik / rzeczownik / określenie miejsca
+
+### Zasada
+
+Czasownik sein jest jednym z najważniejszych czasowników
+nieregularnych w języku niemieckim.
+
+Służy między innymi do opisywania:
+
+- tożsamości,
+- zawodu,
+- stanu,
+- cech,
+- wieku,
+- lokalizacji.
+
+Przymiotnik występujący po sein w funkcji orzecznika
+nie otrzymuje końcówki deklinacyjnej.
+
+### Odmiana
+
+| Osoba     | Niemiecki  | Angielski  | Polski             |
+|-----------|------------|------------|--------------------|
+| ich       | bin        | am         | jestem             |
+| du        | bist       | are        | jesteś             |
+| er/sie/es | ist        | is         | jest               |
+| wir       | sind       | are        | jesteśmy           |
+| ihr       | seid       | are        | jesteście          |
+| sie/Sie   | sind       | are        | są / jest Pan/Pani |
+
+### Przykłady
+
+| Nr     | Niemiecki                          | Angielski                          | Polski                                  |
+|--------|------------------------------------|------------------------------------|-----------------------------------------|
+| 007.01 | Ich bin heute besonders motiviert. | I am particularly motivated today. | Jestem dzisiaj szczególnie zmotywowany. |
+| 007.02 | Du bist sehr geduldig.             | You are very patient.              | Jesteś bardzo cierpliwy.                |
+| 007.03 | Mein Bruder ist Ingenieur.         | My brother is an engineer.         | Mój brat jest inżynierem.               |
+| 007.04 | Wir sind gerade im Büro.           | We are in the office right now.    | Jesteśmy teraz w biurze.                |
+| 007.05 | Die Kinder sind schon wach.        | The children are already awake.    | Dzieci już nie śpią.                    |
+
+### Najczęstsze błędy
+
+- ❌ Ich ist müde.
+- ✅ Ich bin müde.
+
+- ❌ Wir seid bereit.
+- ✅ Wir sind bereit.
+
+- ❌ Das Haus ist großes.
+- ✅ Das Haus ist groß.
+
+### Ćwiczenie
+
+Uzupełnij odpowiednią formę sein:
+
+Ihr ___ sehr freundlich.
+
+Odpowiedź: Ihr seid sehr freundlich.
+
+***
+
 **11. Why is consistent hashing important when using multiple collectors?**
 * To distribute the load and ensure each metrics source is handled by only one collector, avoiding duplicate data.
 
@@ -2407,6 +3596,83 @@ and group services.
 
 **20. What are the key responsibilities of the alerting system?**
 * Filter, merge, and dedupe alerts; access control; retry failed notifications; and manage alert states.
+
+***
+
+## 008 – Haben – Czasownik mieć
+
+### Schemat
+
+Subjekt + haben + Akkusativobjekt
+
+Podmiot + mieć + dopełnienie w bierniku
+
+### Zasada
+
+Czasownik haben służy do wyrażania posiadania,
+potrzeb, stanów oraz wielu utrwalonych wyrażeń.
+
+Dopełnienie czasownika haben występuje zazwyczaj
+w Akkusativ.
+
+### Odmiana
+
+| Osoba     | Niemiecki  | Angielski  | Polski             |
+|-----------|------------|------------|--------------------|
+| ich       | habe       | have       | mam                |
+| du        | hast       | have       | masz               |
+| er/sie/es | hat        | has        | ma                 |
+| wir       | haben      | have       | mamy               |
+| ihr       | habt       | have       | macie              |
+| sie/Sie   | haben      | have       | mają / ma Pan/Pani |
+
+### Przykłady
+
+| Nr     | Niemiecki                        | Angielski                         | Polski                           |
+|--------|----------------------------------|-----------------------------------|----------------------------------|
+| 008.01 | Ich habe einen wichtigen Termin. | I have an important appointment.  | Mam ważne spotkanie.             |
+| 008.02 | Du hast eine gute Idee.          | You have a good idea.             | Masz dobry pomysł.               |
+| 008.03 | Er hat heute Kopfschmerzen.      | He has a headache today.          | Dzisiaj boli go głowa.           |
+| 008.04 | Wir haben genug Platz.           | We have enough space.             | Mamy wystarczająco dużo miejsca. |
+| 008.05 | Die Schüler haben viele Fragen.  | The students have many questions. | Uczniowie mają wiele pytań.      |
+
+### Przydatne konstrukcje
+
+| Niemiecki      | Angielski                    | Polski              |
+|----------------|------------------------------|---------------------|
+| Hunger haben   | to be hungry                 | być głodnym         |
+| Durst haben    | to be thirsty                | odczuwać pragnienie |
+| Angst haben    | to be afraid                 | bać się             |
+| Zeit haben     | to have time                 | mieć czas           |
+| Lust haben     | to feel like doing something | mieć ochotę         |
+| Recht haben    | to be right                  | mieć rację          |
+| Glück haben    | to be lucky                  | mieć szczęście      |
+| Pech haben     | to be unlucky                | mieć pecha          |
+| Geduld haben   | to have patience             | mieć cierpliwość    |
+| Zweifel haben  | to have doubts               | mieć wątpliwości    |
+| Heimweh haben  | to be homesick               | tęsknić za domem    |
+| es eilig haben | to be in a hurry             | spieszyć się        |
+
+### Najczęstsze błędy
+
+- ❌ Ich bin Hunger.
+- ✅ Ich habe Hunger.
+
+- ❌ Du habst Zeit.
+- ✅ Du hast Zeit.
+
+- ❌ Er hat ein Hund.
+- ✅ Er hat einen Hund.
+
+### Ćwiczenie
+
+Przetłumacz na język niemiecki:
+
+Mamy dzisiaj dużo czasu.
+
+Odpowiedź: Wir haben heute viel Zeit.
+
+***
 
 **21. What are the considerations when deciding whether to build or buy an alerting or visualization system?**
 * Off-the-shelf systems often offer tight integration with time-series databases and notification channels. 
@@ -2470,6 +3736,77 @@ and group services.
 
 ***
 
+## 009 – Trennbare Verben – Czasowniki rozdzielnie złożone
+
+### Schemat
+
+Subjekt + konjugiertes Verb + Ergänzung + Verbpartikel
+
+Podmiot + odmieniony czasownik + uzupełnienie + przedrostek
+
+### Zasada
+
+W zdaniu głównym z czasownikiem rozdzielnie złożonym
+w czasie Präsens odmieniona część czasownika zajmuje
+drugą pozycję, a oddzielony przedrostek zamyka klamrę zdaniową.
+
+Konstrukcja ta nazywa się Satzklammer.
+
+### Najważniejsze czasowniki
+
+| Infinitiv    | Angielski                | Polski            |
+|--------------|--------------------------|-------------------|
+| aufstehen    | to get up                | wstawać           |
+| anrufen      | to call                  | dzwonić           |
+| anfangen     | to begin                 | zaczynać          |
+| aufhören     | to stop                  | przestawać        |
+| einkaufen    | to shop                  | robić zakupy      |
+| mitkommen    | to come along            | iść razem         |
+| zurückkommen | to come back             | wracać            |
+| einschlafen  | to fall asleep           | zasypiać          |
+| aufwachen    | to wake up               | budzić się        |
+| einsteigen   | to get in / on           | wsiadać           |
+| aussteigen   | to get out / off         | wysiadać          |
+| umsteigen    | to change trains / buses | przesiadać się    |
+| vorbereiten  | to prepare               | przygotowywać     |
+| aufräumen    | to tidy up               | sprzątać          |
+| einschalten  | to switch on             | włączać           |
+| ausschalten  | to switch off            | wyłączać          |
+| mitbringen   | to bring along           | przynosić ze sobą |
+| teilnehmen   | to participate           | uczestniczyć      |
+| vorstellen   | to introduce / present   | przedstawiać      |
+| abholen      | to pick up               | odbierać          |
+
+### Przykłady
+
+| Nr     | Niemiecki                          | Angielski                              | Polski                              |
+|--------|------------------------------------|----------------------------------------|-------------------------------------|
+| 009.01 | Der Unterricht fängt gleich an.    | The lesson is about to begin.          | Lekcja zaraz się zacznie.           |
+| 009.02 | Ich schalte abends mein Handy aus. | I switch off my phone in the evening.  | Wieczorem wyłączam telefon.         |
+| 009.03 | Wir bringen etwas zu essen mit.    | We are bringing something to eat.      | Przynosimy ze sobą coś do jedzenia. |
+| 009.04 | Sie bereitet das Abendessen vor.   | She is preparing dinner.               | Ona przygotowuje kolację.           |
+| 009.05 | Du steigst am Hauptbahnhof um.     | You change trains at the main station. | Przesiadasz się na dworcu głównym.  |
+
+### Najczęstsze błędy
+
+- ❌ Ich anrufe meinen Freund.
+- ✅ Ich rufe meinen Freund an.
+
+- ❌ Der Unterricht anfangen um acht Uhr.
+- ✅ Der Unterricht fängt um acht Uhr an.
+
+### Ćwiczenie
+
+Ułóż poprawne zdanie:
+
+ich / morgen / meine Eltern / anrufen
+
+Odpowiedź: Ich rufe morgen meine Eltern an.
+
+***
+
+***
+
 ## 22 - Ad Click Event Aggregation.
 
 **1. What is Real-Time Bidding (RTB)? Why is it important for online advertising?**
@@ -2502,6 +3839,93 @@ and group services.
 **10. What are the pros and cons of storing only raw data?**
 * Pros: Full dataset, supports filtering/recalculation. 
 * Cons: Huge storage, slow queries.
+
+***
+
+## 010 – Untrennbare Verben – Czasowniki nierozdzielnie złożone
+
+### Schemat
+
+Subjekt + konjugiertes Präfixverb + Ergänzung
+
+Podmiot + odmieniony czasownik z przedrostkiem + uzupełnienie
+
+### Zasada
+
+Czasowniki z nierozdzielnymi przedrostkami pozostają
+w zdaniu w jednej części.
+
+Najważniejsze nierozdzielne przedrostki:
+
+- be-
+- emp-
+- ent-
+- er-
+- ge-
+- miss-
+- ver-
+- zer-
+
+Przedrostki te są zazwyczaj nieakcentowane.
+
+Czasowniki z nierozdzielnymi przedrostkami tworzą
+Partizip II bez dodatkowego przedrostka ge-.
+
+### Najważniejsze czasowniki
+
+| Infinitiv     | Partizip II    | Angielski        | Polski           |
+|---------------|----------------|------------------|------------------|
+| bezahlen      | bezahlt        | to pay           | płacić           |
+| besuchen      | besucht        | to visit         | odwiedzać        |
+| bestellen     | bestellt       | to order         | zamawiać         |
+| bekommen      | bekommen       | to receive       | otrzymywać       |
+| empfehlen     | empfohlen      | to recommend     | polecać          |
+| empfangen     | empfangen      | to receive       | przyjmować       |
+| entscheiden   | entschieden    | to decide        | decydować        |
+| entdecken     | entdeckt       | to discover      | odkrywać         |
+| erklären      | erklärt        | to explain       | wyjaśniać        |
+| erreichen     | erreicht       | to reach         | osiągać          |
+| erkennen      | erkannt        | to recognise     | rozpoznawać      |
+| gehören       | gehört         | to belong        | należeć          |
+| gefallen      | gefallen       | to please        | podobać się      |
+| missverstehen | missverstanden | to misunderstand | źle rozumieć     |
+| verstehen     | verstanden     | to understand    | rozumieć         |
+| vergessen     | vergessen      | to forget        | zapominać        |
+| verlieren     | verloren       | to lose          | tracić           |
+| verkaufen     | verkauft       | to sell          | sprzedawać       |
+| zerstören     | zerstört       | to destroy       | niszczyć         |
+| zerbrechen    | zerbrochen     | to break         | rozbijać / pękać |
+
+### Przykłady
+
+| Nr     | Niemiecki                               | Angielski                               | Polski                            |
+|--------|-----------------------------------------|-----------------------------------------|-----------------------------------|
+| 010.01 | Ich bezahle die Rechnung morgen.        | I will pay the bill tomorrow.           | Zapłacę rachunek jutro.           |
+| 010.02 | Der Lehrer erklärt die Grammatik.       | The teacher explains the grammar.       | Nauczyciel wyjaśnia gramatykę.    |
+| 010.03 | Sie empfiehlt uns ein gutes Restaurant. | She recommends a good restaurant to us. | Ona poleca nam dobrą restaurację. |
+| 010.04 | Wir verstehen deine Situation.          | We understand your situation.           | Rozumiemy twoją sytuację.         |
+| 010.05 | Er vergisst häufig seinen Regenschirm.  | He often forgets his umbrella.          | On często zapomina parasola.      |
+
+### Najczęstsze błędy
+
+- ❌ Ich zahle die Rechnung be.
+- ✅ Ich bezahle die Rechnung.
+
+- ❌ Er steht die Frage ver.
+- ✅ Er versteht die Frage.
+
+- ❌ Ich habe die Rechnung gebezahlt.
+- ✅ Ich habe die Rechnung bezahlt.
+
+### Ćwiczenie
+
+Uzupełnij odpowiednią formę czasownika:
+
+Der Verkäufer ___ das Produkt. (empfehlen)
+
+Odpowiedź: Der Verkäufer empfiehlt das Produkt.
+
+***
 
 **11. What type of database is suitable for storing raw ad click data, and why?**
 * NoSQL databases (e.g., Cassandra, InfluxDB) are often preferred due to their write optimization and time-series capabilities.
