@@ -1843,21 +1843,206 @@ data and monitoring generation distributions.
 ***
 
 
+## 10 Personalized Headshot Generation.
 
-From my jub I got following email:
+**1. Gen AI Foundations.**
 
-====
-How assesment works:
-1. What is assessed: AI-native capability for three roles: AI Engineer, AI Architect and Engineering Manager.
-2. Six dimensions: Gen AI foundations, prompt fluency, data tooling and automation, model patterns (RAG, agents, evaluation), AI platforms and low-code, and risk and governance.
-3. Format: An AI-led, proctored voice interview 45 to 60 minutes, with scenario questions, verbal judgment and concepts. It tests AI skills only. Your core technology skills are not tested.
-4. Scoring: Each person is scored against a role baseline built from job description and calibrated by subject-matter experts.
-5. The bar: The passing score is 90 out of 100.
-6. Feedback: Everyone receives an individual score, a gap verdict on each dimension and a personalized learning plan. If you don't clear the bar the first time, you get a clear path to reassesment after about three months of structured learning.
-====
+**Q: How do tuning-based and tuning-free approaches differ for personalized image generation, and why choose DreamBooth 
+over LoRA or Textual Inversion for headshots?**
 
-Based on this chapter can you please prepare a question and answer list which covers all of these requirements, to make it the most optimal possible.
+* Tuning-free: Uses an external visual encoder to extract features from a reference image and injects them without updating 
+base weights (single-image, fast, but captures fewer multi-angle details).
+* Tuning-based: Updates weights or embeddings per subject.
+  * Textual Inversion: Learns only a single token embedding; lowest quality and storage.
+  * LoRA: Injects low-rank matrices (`Delta W = AB`); moderate compute and storage.
+  * DreamBooth: Finetunes all diffusion U-Net parameters.
+* Trade-off: We pick DreamBooth because headshots demand high identity fidelity. Its ~15-minute training fits within the 
+1-hour SLA, and because headshot models can be discarded after generation, DreamBooth’s multi-gigabyte storage cost is irrelevant.
 
+
+**2. Prompt Fluency.**
+
+**Q: How are text prompts structured in this pipeline, and why is an arbitrary random string not used as the subject identifier?**
+
+* Users do not write prompts; we use hand-engineered prompts (e.g., "A professional headshot of [V] smiling in front of a plain white background").
+* DreamBooth avoids common English words because the model struggles to overwrite existing semantic meaning.
+* It avoids random character strings (e.g., "xxy5syt00") because sub-word tokenizers split them into fragmented sub-tokens 
+with unintended prior associations.
+* Solution: We select rare tokens from the existing vocabulary that tokenizers treat as a single unit without strong priors.
+
+
+**3. Data Tooling & Automation.**
+
+**Q: How do you handle sparse, uncurated user uploads (10–20 photos)?**
+
+* Data Pipeline: Automated quality assessors run face detection, expression/angle diversity checks, and blur detection; 
+unsuitable photos trigger a re-upload request.
+* Augmentation: Use mirroring, slight rotations, and scaling to expand the small dataset.
+* Resizing: Standardize images to match the diffusion model's fixed resolution (e.g., 1024×1024).
+
+
+**4. Model Patterns (RAG, Agents, Evaluation).**
+
+**Q: How do you evaluate identity preservation and prevent mode collapse during training and inference?**
+
+* Loss Formulation:
+`{Overall Loss} = alpha * Reconstruction Loss + beta * Class-Specific Prior Preservation Loss`
+Prior preservation loss compares generated generic faces against base-model outputs ("a photo of a person") to stop 
+catastrophic forgetting and maintain class diversity.
+* Offline Alignment Metrics:
+  * CLIP: Good for text-image alignment, weak for fine visual identity.
+  * DINO / DINOv2: Captures structural visual similarity via self-supervised features.
+  * Face Recognition Model: Measures facial identity cosine similarity directly.
+* Inference Guardrail: A quality assessment service checks generated headshots against user inputs with a face recognition 
+model; failing images are rejected and regenerated with a new noise seed.
+
+
+**5. AI Platforms & Low-Code.**
+
+**Q: Walk through the end-to-end architecture and inference pipeline.**
+
+* Pipeline: Data Ingestion `->` Model Trainer (DreamBooth on GPU) `->` Image Generator `->` Quality Assessment Service `->` Cloud Uploader.
+* Operational Efficiency: Because the SLA is asynchronous (<1 hour via email notification), jobs run in batched background 
+workers without requiring real-time sub-second GPU inference.
+
+
+**6. Risk, Governance & Privacy.**
+
+**Q: What safety and privacy controls must be established for personalized biometric generation?**
+
+* PII / Data Privacy: User facial photos are sensitive biometrics. Raw photos and personalized weights must be retained 
+only for generation and delivery, then wiped.
+* Misuse & Deepfakes: Restrict prompts to curated professional templates to prevent generating non-consensual or malicious 
+imagery. Apply provenance watermarking to generated outputs.
+
+***
+
+## TOP 0491–0500 – Fragewörter: worauf, worüber, womit, wovon
+
+| Nr  | Niemiecki                              | Angielski                                | Polski                             | Gramatyka                      |
+|-----|----------------------------------------|------------------------------------------|------------------------------------|--------------------------------|
+| 491 | Worauf wartest du eigentlich?          | What exactly are you waiting for?        | Na co właściwie czekasz?           | worauf – warten auf            |
+| 492 | Worüber habt ihr gestern gesprochen?   | What did you talk about yesterday?       | O czym wczoraj rozmawialiście?     | worüber – sprechen über        |
+| 493 | Womit beschäftigst du dich zurzeit?    | What are you working on at the moment?   | Czym się obecnie zajmujesz?        | womit – sich beschäftigen mit  |
+| 494 | Wovon hängt diese Entscheidung ab?     | What does this decision depend on?       | Od czego zależy ta decyzja?        | wovon – abhängen von           |
+| 495 | Woran denkst du gerade?                | What are you thinking about right now?   | O czym teraz myślisz?              | woran – denken an              |
+| 496 | Wofür interessierst du dich besonders? | What are you particularly interested in? | Czym szczególnie się interesujesz? | wofür – sich interessieren für |
+| 497 | Worum geht es in diesem Gespräch?      | What is this conversation about?         | O co chodzi w tej rozmowie?        | worum – es geht um             |
+| 498 | Wonach suchst du genau?                | What exactly are you looking for?        | Czego dokładnie szukasz?           | wonach – suchen nach           |
+| 499 | Wovor hast du am meisten Angst?        | What are you most afraid of?             | Czego najbardziej się boisz?       | wovor – Angst haben vor        |
+| 500 | Wozu dient diese Funktion?             | What is this function used for?          | Do czego służy ta funkcja?         | wozu – dienen zu               |
+
+***
+
+
+## 11 Text-to-Video Generation.
+
+**1. Gen AI Foundations.**
+
+**Q: Why do leading text-to-video systems operate in a latent space rather than directly in pixel space?**
+
+Processing raw video in pixel space is computationally prohibitive. A 5-second 720p video at 24 FPS contains 120 frames 
+(`1280 * 720 * 120 ~ 110` values). An LDM uses a pretrained compression network (VAE) that 
+compresses both spatial and temporal dimensions (e.g., by a factor of 8 each). This reduces data volume by 
+`8 * 8 * 8 = 512` down to `15 frames * 160 * 90`, dramatically lowering GPU compute and memory 
+demands during diffusion training and inference.
+
+
+**2. Prompt Fluency & Conditioning.**
+
+**Q: Raw video captions scraped from the web are often noisy or missing. How do we ensure effective text-conditioning for the model?**
+
+We use automated re-captioning. Pretrained multimodal models (such as LLaVA or LLaMA-3-Video) generate detailed, 
+descriptive captions for missing, short, or non-English text. High-quality, descriptive captions are essential for 
+strong visual-text alignment. During data prep, we pass these refined captions through a text encoder and precompute 
+the caption embeddings to eliminate redundant encoding during training.
+
+
+**3. Data Tooling & Automation.**
+
+**Q: How do you design an efficient, large-scale video data ingestion pipeline?**
+
+The data pipeline applies three critical stages before training:
+* Filtering & Deduplication: Harm-detection models filter explicit content; deduplication algorithms eliminate duplicate samples; 
+quality filters drop distorted, artifact-heavy, or slow-motion clips.
+* Standardization: Long videos are split into uniform durations (e.g., 5-second clips), normalized to 24 FPS, and resized 
+to target dimensions (e.g., 720p).
+* Precomputing Latents: Rather than running the VAE visual encoder on the fly, we precompute and cache latents in storage. 
+For 100M videos, a `512 *` reduction keeps storage to ~200 TB while preventing GPU starvation.
+
+
+**4. Model Patterns & Evaluation.**
+
+**Q: How do you evaluate video generation quality, and what are the trade-offs between frame metrics and video metrics?**
+
+Evaluation covers three primary areas:
+* Frame Quality: Measured using FID, Inception Score (IS), or LPIPS. Weakness: They assess frames independently and miss temporal artifacts.
+* Temporal Consistency: Measured using Fréchet Video Distance (FVD), which uses a 3D CNN (pretrained I3D action-recognition model) 
+to compare generated vs. real feature distributions across time.
+* Text Alignment: Measured using per-frame cosine similarity against text embeddings via CLIP, then aggregated across the clip.
+
+
+**5. AI Platforms & Architecture Patterns.**
+
+**Q: Compare U-Net and DiT (Diffusion Transformer) backbones for video generation. What architectural additions are needed for video?**
+
+* U-Net: Uses 2D spatial convolutions/attention; to process video, it requires interleaving temporal attention and 3D temporal 
+convolutions in up/downsampling blocks.
+* DiT: Replaces convolutions with Transformers. It uses 3D Patchify to slice video into spatiotemporal cubes, applies 
+positional embeddings (e.g., 3D RoPE), and uses standard Transformer blocks.
+
+Trade-off: While U-Net is battle-tested, DiT scales significantly better with compute and dataset size, making it the 
+preferred choice for state-of-the-art architectures (e.g., Sora, Movie Gen).
+
+
+**6. Risk, Governance & System Safety.**
+
+**Q: How do you enforce safety in an end-to-end production video generation inference pipeline?**
+
+Implement defense-in-depth across multiple stages:
+* Pre-generation: Run input prompts through an upstream Prompt Safety Service to block harmful, unsafe, or copyrighted requests before triggering generation.
+* Post-generation (Visual): Run the decoded video frames through an automated Harm Detector before streaming to the client. 
+If unsafe content is detected, reject the request.
+* Training Governance: Pre-screen raw dataset ingestion using classification filters to prevent training on toxic, private, or explicit material.
+
+***
+
+## TOP 0501–0510 – Konjunktiv II: wäre, hätte
+
+| Nr  | Niemiecki                                           | Angielski                                                   | Polski                                                   | Gramatyka                        |
+|-----|-----------------------------------------------------|-------------------------------------------------------------|----------------------------------------------------------|----------------------------------|
+| 501 | Ich wäre jetzt lieber zu Hause.                     | I would rather be at home now.                              | Wolałbym być teraz w domu.                               | Konjunktiv II – wäre             |
+| 502 | Das wäre eine gute Gelegenheit.                     | That would be a good opportunity.                           | To byłaby dobra okazja.                                  | Konjunktiv II – sein             |
+| 503 | Ohne deine Hilfe wäre alles viel schwieriger.       | Without your help, everything would be much more difficult. | Bez twojej pomocy wszystko byłoby znacznie trudniejsze.  | ohne + Akkusativ + Konjunktiv II |
+| 504 | Ich hätte gerne mehr Freizeit.                      | I would like to have more free time.                        | Chciałbym mieć więcej wolnego czasu.                     | Konjunktiv II – hätte            |
+| 505 | Wir hätten dann genug Geld für die Reise.           | We would then have enough money for the trip.               | Mielibyśmy wtedy wystarczająco dużo pieniędzy na podróż. | Konjunktiv II – haben            |
+| 506 | Wäre das für dich ein Problem?                      | Would that be a problem for you?                            | Czy byłby to dla ciebie problem?                         | Ja-Nein-Frage mit wäre           |
+| 507 | Das wäre mir persönlich zu riskant.                 | That would be too risky for me personally.                  | Dla mnie osobiście byłoby to zbyt ryzykowne.             | wäre + Dativ                     |
+| 508 | Ich wäre mit beiden Möglichkeiten zufrieden.        | I would be satisfied with either option.                    | Byłbym zadowolony z obu możliwości.                      | wäre + zufrieden mit             |
+| 509 | Hättest du morgen etwas mehr Zeit?                  | Would you have a little more time tomorrow?                 | Czy miałbyś jutro trochę więcej czasu?                   | Frage mit hätte                  |
+| 510 | Es wäre besser, jetzt eine Pause zu machen.         | It would be better to take a break now.                     | Lepiej byłoby teraz zrobić sobie przerwę.                | wäre + Infinitiv mit zu          |
+| 511 | Ich würde gerne länger im Ausland leben.            | I would like to live abroad for longer.                     | Chciałbym dłużej mieszkać za granicą.                    | würde + Infinitiv                |
+| 512 | An deiner Stelle würde ich das Angebot annehmen.    | If I were you, I would accept the offer.                    | Na twoim miejscu przyjąłbym tę ofertę.                   | An deiner Stelle + Konjunktiv II |
+| 513 | Wir würden gerne mehr darüber erfahren.             | We would like to learn more about it.                       | Chcielibyśmy dowiedzieć się o tym więcej.                | würde + gerne                    |
+| 514 | Ich würde diese Entscheidung nicht bereuen.         | I would not regret this decision.                           | Nie żałowałbym tej decyzji.                              | würde + Negation                 |
+| 515 | Was würdest du in dieser Situation tun?             | What would you do in this situation?                        | Co zrobiłbyś w tej sytuacji?                             | W-Frage mit würde                |
+| 516 | Ich würde mich zunächst gründlich informieren.      | I would first gather detailed information.                  | Najpierw dokładnie bym się poinformował.                 | würde + Reflexivverb             |
+| 517 | Meine Eltern würden uns bestimmt unterstützen.      | My parents would certainly support us.                      | Moi rodzice z pewnością by nas wsparli.                  | würde + Vermutung                |
+| 518 | Ich würde lieber eine andere Lösung ausprobieren.   | I would rather try a different solution.                    | Wolałbym wypróbować inne rozwiązanie.                    | würde + lieber                   |
+| 519 | Ohne einen konkreten Plan würde ich nicht anfangen. | I would not start without a specific plan.                  | Nie zaczynałbym bez konkretnego planu.                   | würde + trennbares Verb          |
+| 520 | Unter diesen Umständen würde ich anders reagieren.  | Under these circumstances, I would react differently.       | W tych okolicznościach zareagowałbym inaczej.            | würde + hypothetische Situation  |
+| 521 | Wir könnten gemeinsam eine Lösung finden.           | We could find a solution together.                          | Moglibyśmy wspólnie znaleźć rozwiązanie.                 | Konjunktiv II – könnte           |
+| 522 | Ich könnte dir bei der Übersetzung helfen.          | I could help you with the translation.                      | Mógłbym pomóc ci w tłumaczeniu.                          | könnte + Infinitiv               |
+| 523 | Dafür müsste ich meine Pläne ändern.                | I would have to change my plans for that.                   | W tym celu musiałbym zmienić swoje plany.                | Konjunktiv II – müsste           |
+| 524 | Wir müssten die Kosten genauer berechnen.           | We would have to calculate the costs more precisely.        | Musielibyśmy dokładniej obliczyć koszty.                 | müsste + Infinitiv               |
+| 525 | Das dürfte kein großes Problem sein.                | That should not be a major problem.                         | To raczej nie powinno stanowić dużego problemu.          | dürfte – Vermutung               |
+| 526 | Die Reparatur dürfte ungefähr zwei Stunden dauern.  | The repair will probably take about two hours.              | Naprawa prawdopodobnie potrwa około dwóch godzin.        | dürfte – Wahrscheinlichkeit      |
+| 527 | Du solltest deine Möglichkeiten besser nutzen.      | You should make better use of your opportunities.           | Powinieneś lepiej wykorzystywać swoje możliwości.        | Konjunktiv II – sollte           |
+| 528 | Wir sollten uns nicht unter Druck setzen lassen.    | We should not let ourselves be put under pressure.          | Nie powinniśmy pozwalać, aby wywierano na nas presję.    | sollte + lassen                  |
+| 529 | Könnte das mit dem Wetter zusammenhängen?           | Could that be related to the weather?                       | Czy mogłoby to mieć związek z pogodą?                    | könnte – Möglichkeit             |
+| 530 | Müsstest du dafür einen Kredit aufnehmen?           | Would you have to take out a loan for that?                 | Czy musiałbyś w tym celu zaciągnąć kredyt?               | Frage mit müsste                 |
+
+***
 
 
 
