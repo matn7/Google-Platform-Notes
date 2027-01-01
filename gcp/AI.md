@@ -947,3 +947,919 @@ Resources:
 Use synthetic or public data for practice unless your employer authorizes internal data use.
 
 **Final reminder:** Demonstrate how to build, integrate, troubleshoot, evaluate, secure, optimize and operate AI systems—not merely define terminology.
+
+***
+
+## 01 Requirements & Framing.
+
+**Q: What is the fundamental difference between discriminative and generative models, both mathematically and in terms of application?**
+
+Answer:
+
+Discriminative models learn the conditional probability `P(Y|X)` to predict a label or target `Y` given features `X`. 
+They excel at classification and regression (e.g., fraud detection, sentiment analysis).
+
+Generative models learn the underlying data distribution—modeling `P(X)` or the joint distribution `P(X, Y)`. 
+This enables them to sample and generate brand-new data instances (e.g., text, images, video).
+
+Interview tip: When framing an ML problem, use the desired output modality to quickly justify whether the task needs a 
+discriminative or generative approach (see Figure 9).
+
+
+## 2. Scaling & Efficiency.
+
+**Q: How do parameters, FLOPs, and compute differ when discussing model capacity and training cost?**
+
+Answer:
+
+Parameters: The count of learnable weights, representing a model's capacity to store learned knowledge.
+
+FLOPs (Floating Point Operations): The number of arithmetic operations required for a single forward pass, 
+measuring computational complexity. Two models with identical parameter counts can have vastly different FLOP counts 
+depending on architecture (e.g., dense vs. sparse layers).
+
+Compute: The total operations across the entire training run (measured in FLOPs) or hardware throughput (FLOP/S).
+
+Interview tip: State the scaling law findings (OpenAI, DeepMind): scaling compute, dataset size, and parameter count 
+yields predictable, power-law improvements in loss—and data must scale roughly linearly with parameters for optimal compute efficiency.
+
+
+## 3. Data Preparation.
+
+**Q: How does data preparation for Generative AI differ from traditional ML, and what are the trade-offs of using synthetic data?**
+
+Answer:
+
+Traditional ML focuses heavily on manual feature engineering, handling schemas, and tabular storage.
+
+GenAI relies on self-supervised learning on massive unstructured datasets (text, images). The focus shifts to large-scale 
+web scraping, safety filtering (NSFW, toxicity, deduplication), and storage/retrieval efficiency (sharding, Parquet, indexing).
+
+Synthetic Data Trade-offs:
+* Pros: Greatly increases data diversity and scalability when real data is scarce.
+* Cons: Risk of compounding original model errors/biases and missing real-world tail distributions.
+
+
+## 4. Distributed Training.
+
+**Q: How do you choose between Data Parallelism, Pipeline Parallelism, and Tensor Parallelism when scaling model training?**
+
+Answer:
+
+Data Parallelism (DP): Full model fits on a single GPU, but the dataset is massive. Each GPU gets a shard of data and 
+aggregates gradients (sync or async).
+
+Pipeline Parallelism (PP): Inter-layer parallelism used when a deep model exceeds single-GPU memory. 
+Layers are split sequentially across devices.
+
+Tensor Parallelism (TP): Intra-layer parallelism used when individual layers or matrix operations are too large for one 
+device's memory. Splitting happens across rows or columns.
+
+Interview tip: In production, state-of-the-art architectures use Hybrid Parallelism or sharded approaches like FSDP 
+(Fully Sharded Data Parallel) and ZeRO to eliminate memory redundancy across all three axes.
+
+
+## 5. Evaluation.
+
+**Q: Why is offline evaluation harder for generative models than discriminative models, and what metrics are used?**
+
+Answer:
+
+Discriminative models evaluate against ground-truth labels using deterministic metrics (Precision, Recall, F1, RMSE). 
+Generative models produce open-ended, subjective outputs where multiple distinct answers can all be correct.
+
+* Common GenAI Metrics:
+  * Text: Perplexity, BLEU, ROUGE.
+  * Images: FID (Fréchet Inception Distance), IS, KID, LPIPS.
+  * Video: FVD, CLIPScore. 
+
+Interview tip: Highlight that automated metrics must always be complemented with human-in-the-loop evaluations 
+(rubrics, A/B testing) to gauge true alignment and quality.
+
+
+## 6. Overall System Design.
+
+**Q: Why is an ML model alone insufficient to deploy a production GenAI system?**
+
+Answer:
+
+A real-world GenAI architecture requires surrounding components:
+* Input/Output Safety Pipelines: Content moderation models to detect prompt injection, NSFW content, and toxic generation.
+* Latency & Quality Enhancers: Pre-processing caches and post-processing modules (e.g., upscalers/super-resolution for image/video).
+* Feedback Loops: User feedback collection (e.g., ratings, accept/reject) used for continuous finetuning or alignment.
+* Online Monitoring: Tracking both operational metrics (latency/throughput) and business metrics (CTR, retention, task completion rate).
+
+***
+
+## TOP 0401–0410 – Czasowniki wymagające Dativu
+
+| Nr  | Niemiecki                                       | Angielski                                  | Polski                                      | Gramatyka                     |
+|-----|-------------------------------------------------|--------------------------------------------|---------------------------------------------|-------------------------------|
+| 401 | Ich danke Ihnen für Ihre Geduld.                | Thank you for your patience.               | Dziękuję Panu/Pani za cierpliwość.          | danken + Dativ                |
+| 402 | Ich vertraue meinem besten Freund.              | I trust my best friend.                    | Ufam mojemu najlepszemu przyjacielowi.      | vertrauen + Dativ             |
+| 403 | Diese Entscheidung gefällt mir überhaupt nicht. | I do not like this decision at all.        | Ta decyzja w ogóle mi się nie podoba.       | gefallen + Dativ              |
+| 404 | Das Fahrrad gehört meinem Nachbarn.             | The bicycle belongs to my neighbour.       | Rower należy do mojego sąsiada.             | gehören + Dativ               |
+| 405 | Ich stimme deiner Meinung vollkommen zu.        | I completely agree with your opinion.      | Całkowicie zgadzam się z twoją opinią.      | zustimmen + Dativ             |
+| 406 | In diesem Punkt muss ich dir widersprechen.     | I have to disagree with you on this point. | W tej kwestii muszę się z tobą nie zgodzić. | widersprechen + Dativ         |
+| 407 | Meine Familie fehlt mir sehr.                   | I miss my family very much.                | Bardzo tęsknię za moją rodziną.             | fehlen + Dativ                |
+| 408 | Ich gratuliere dir zur bestandenen Prüfung.     | Congratulations on passing your exam.      | Gratuluję ci zdania egzaminu.               | gratulieren + Dativ           |
+| 409 | Folgen Sie bitte den Anweisungen.               | Please follow the instructions.            | Proszę postępować zgodnie z instrukcjami.   | folgen + Dativ                |
+| 410 | Ich kann ihm diesen Fehler verzeihen.           | I can forgive him for this mistake.        | Mogę mu wybaczyć ten błąd.                  | verzeihen + Dativ + Akkusativ |
+
+***
+
+## 02 Gmail Smart Compose.
+
+**1. Which Transformer architecture variation would you choose for Smart Compose, and why?**
+
+Answer:
+
+Use a decoder-only Transformer (like GPT or LLaMA).
+
+* Encoder-only (e.g., BERT) processes bidirectional context and is designed for comprehension tasks like classification, 
+not autoregressive generation.
+* Encoder-decoder (e.g., T5) is designed for sequence-to-sequence translation where the input and output are different 
+representations.
+* Decoder-only models are natively autoregressive: they process a sequence of preceding tokens via causal self-attention 
+and predict the continuation token-by-token.
+
+Interview Tip: State the causal generation nature explicitly. A common mistake is proposing an encoder-decoder model; 
+while feasible, it adds unnecessary architectural complexity when you can simply append the prompt context directly to a decoder-only model.
+
+
+**2. Why use subword tokenization (e.g., BPE) over character-level or word-level tokenization?**
+
+Answer:
+
+Subword tokenization balances vocabulary size and semantic representation:
+* Word-level: Requires an enormous vocabulary (~300,000+ tokens), which inflates embedding layer memory and makes training 
+computationally expensive. It also cannot handle out-of-vocabulary (OOV) words.
+* Character-level: Has a tiny vocabulary (~100 tokens), but input sequences become extremely long (increasing self-attention complexity `O(n^2)`),
+and individual characters carry very little semantic meaning.
+* Subword-level: Keeps frequent words intact while splitting rare words into meaningful subwords (e.g., "unhappily" --> "unhappy" + "ly"). 
+This caps vocabulary at a practical size (~50k–150k) and handles unfamiliar words gracefully.
+
+
+**3. How do you handle decoding: Greedy search, Beam search, or Stochastic sampling (temperature/top-p)?**
+
+Answer:
+
+Smart Compose requires Beam search (deterministic decoding with a small beam width, e.g., `k=3` to `5`):
+* Why not Stochastic (Top-p/Top-k/Temperature)? Email suggestions require predictability, consistency, and standard phrasing. 
+Stochastic sampling introduces randomness and increases the risk of generating hallucinations or inappropriate content.
+* Why not Greedy Search? Greedy search only selects the single highest-probability token at each step, often leading to 
+repetitive text or suboptimal completions.
+* Why Beam Search? It explores multiple high-probability trajectories and picks the highest cumulative probability sequence, 
+making it ideal for the short, predictable phrases Smart Compose generates.
+
+
+**4. What is the end-to-end serving pipeline, and how do you meet the ~100 ms latency budget?**
+
+Answer:
+
+Do not query the model on every single keystroke. The end-to-end design uses three services (see Figure 43):
+
+* Triggering Service: Monitors keystrokes and acts as a gatekeeper. It only calls the model when sufficient context exists 
+(e.g., after specific keywords or minimum characters typed).
+* Phrase Generator: Runs beam search on the decoder-only model to get top-`k` candidates. It applies two filtering passes:
+  * Prune long suggestions: Shorter completions are easier to read while typing and less likely to miss the user's intent.
+  * Prune low-confidence suggestions: Discard completions below a strict probability threshold to avoid showing incorrect suggestions.
+* Post-Processing Service: A rule-based guardrail that applies NSFW filtering, replaces sensitive terms, and ensures gender 
+neutrality (e.g., replacing "he/she" with "they" or "policeman" with "police officer").
+
+* Interview Trade-off to Voice: Precision over recall. In Smart Compose, showing no suggestion is vastly better than 
+showing a wrong, distracting, or biased suggestion.
+
+
+**5. How would you evaluate the Smart Compose system both offline and online?**
+
+Answer:
+
+* Offline Metrics:
+  * Perplexity: Evaluates how well the model predicts the test email token distribution (lower is better).
+  * ExactMatch@N: Measures the percentage of generated phrases of length `N` that exactly match the first `N` words of the ground truth.
+* Online Metrics:
+  * Acceptance Rate: Percentage of shown suggestions accepted (e.g., via the Tab key).
+  * Usage Rate: Percentage of total composed emails that used the feature.
+  * Average Completion Time: Measures if the feature actually speeds up email drafting.
+  * System Response Latency: Time to display suggestions (must stay strictly < 100 ms).
+
+***
+
+## TOP 0411–0420 – Czasowniki wymagające Akkusativu
+
+| Nr  | Niemiecki                                    | Angielski                                   | Polski                                       | Gramatyka                   |
+|-----|----------------------------------------------|---------------------------------------------|----------------------------------------------|-----------------------------|
+| 411 | Ich benötige einen gültigen Personalausweis. | I need a valid identity card.               | Potrzebuję ważnego dowodu osobistego.        | benötigen + Akkusativ       |
+| 412 | Wir erwarten eine schnelle Antwort.          | We expect a quick response.                 | Oczekujemy szybkiej odpowiedzi.              | erwarten + Akkusativ        |
+| 413 | Ich vermisse meine alten Kollegen.           | I miss my former colleagues.                | Tęsknię za moimi dawnymi kolegami z pracy.   | vermissen + Akkusativ       |
+| 414 | Sie vermeidet unnötige Konflikte.            | She avoids unnecessary conflicts.           | Unika niepotrzebnych konfliktów.             | vermeiden + Akkusativ       |
+| 415 | Wir unterstützen dieses Projekt finanziell.  | We support this project financially.        | Wspieramy ten projekt finansowo.             | unterstützen + Akkusativ    |
+| 416 | Ich bewundere seine Entschlossenheit.        | I admire his determination.                 | Podziwiam jego determinację.                 | bewundern + Akkusativ       |
+| 417 | Der Kunde akzeptiert unseren Vorschlag.      | The customer accepts our proposal.          | Klient akceptuje naszą propozycję.           | akzeptieren + Akkusativ     |
+| 418 | Ich habe den Fehler sofort erkannt.          | I recognised the mistake immediately.       | Natychmiast zauważyłem błąd.                 | erkennen + Akkusativ        |
+| 419 | Wir berücksichtigen alle wichtigen Faktoren. | We take all important factors into account. | Uwzględniamy wszystkie ważne czynniki.       | berücksichtigen + Akkusativ |
+| 420 | Diese Erfahrung hat mich stark beeinflusst.  | This experience influenced me greatly.      | To doświadczenie wywarło na mnie duży wpływ. | beeinflussen + Akkusativ    |
+
+***
+
+## 03 Google Translate.
+
+**Question 1: Model Patterns & Gen AI Foundations**
+
+Question: "Why choose an encoder-decoder Transformer over a decoder-only model for machine translation, and how do their attention mechanisms differ?"
+
+Direct Answer:
+
+Encoder-decoder architectures (like T5 or BART) are preferred for sequence-to-sequence translation because they separate 
+source language comprehension from target generation, handle variable-length sequences naturally, and use cross-attention to condition output on input.
+
+* Key Mechanics to State:
+  * Encoder Self-Attention: Fully bidirectional. Each source token attends to all tokens in the sequence to build 
+  complete contextual embeddings.
+  * Decoder Self-Attention: Causal (masked). Future tokens are masked so generation depends only on previous tokens.
+  * Cross-Attention: Sits inside the decoder, allowing decoder tokens to attend across the entire encoder output 
+  representation (see Figure 15).
+
+Trade-off: Decoder-only models can translate via in-context learning or prompting, but dedicated encoder-decoders remain 
+more parameter-efficient and structurally suited for translation.
+
+
+**Question 2: Data Tooling & Tokenization**
+
+Question: "How would you handle tokenization across multiple diverse languages, and why avoid traditional word-level tokenizers?"
+
+Direct Answer: 
+
+Use subword tokenization, specifically Byte-Pair Encoding (BPE), rather than word-level tokenization.
+
+Key Mechanics to State:
+* The Problem: Word-level tokenization causes an unmanageable vocabulary size across multiple languages and fails 
+on Out-Of-Vocabulary (OOV) words.
+* BPE Algorithm: Starts with base characters and an end-of-word token `(</w>)`. It iteratively merges the most frequent 
+adjacent character/token pairs until reaching a target vocabulary size.
+* Advantage: Unseen or rare words are broken into known subwords, preserving semantic meaning without blowing up the embedding matrix.
+
+Modern NLP Shift: Skip traditional steps like lowercasing, stop word removal, and lemmatization, as Transformers require
+casing and  function words to capture syntax and nuance.
+
+
+**Question 3: Training Strategy & Gen AI Foundations.**
+
+Question: "How would you train the translation system, and why is standard next-token prediction problematic for 
+unsupervised pretraining of an encoder-decoder?"
+
+Direct Answer: 
+
+Use a two-stage approach: Unsupervised Pretraining followed by Supervised Finetuning.
+
+Key Mechanics to State:
+* Pretraining Objective: Use Masked Language Modeling (MLM). If you use next-token prediction with an unsupervised 
+encoder-decoder, passing the entire sentence to the encoder allows the model to "cheat" via cross-attention. 
+MLM masks random tokens (`[MASK]`) in the encoder and forces the decoder to reconstruct them, training both components effectively (see Figure 18).
+* Finetuning Objective: Standard next-token prediction with cross-entropy loss over parallel sentence pairs.
+
+Architecture Trade-off (Bilingual vs. Multilingual):
+* Bilingual: Higher specialized accuracy and easier isolated debugging, but linear operational and deployment cost.
+* Multilingual: Lower infrastructure overhead and resource sharing across languages, but potential trade-offs in specialized nuance.
+
+
+**Question 4: Model Patterns (Evaluation & Decoding).**
+
+Question: "How would you evaluate translation quality offline, and what sampling strategy would you choose for production inference?"
+
+Direct Answer: 
+
+For generation, use Beam Search; for offline evaluation, combine BLEU, ROUGE, and METEOR.
+
+Key Mechanics to State:
+* Inference Strategy: Beam search is deterministic, ensuring consistent, high-probability translations without the 
+hallucinations or randomness introduced by stochastic methods (top-k/top-p).
+* Metrics Breakdown:
+  * BLEU: Precision-oriented n-gram overlap with a brevity penalty (BP). Weakness: Penalizes valid synonyms.
+  * ROUGE: Recall-oriented n-gram overlap.
+  * METEOR: Harmonic mean of precision and recall that uses resources like WordNet to account for synonyms and stemming, 
+  correlating better with human judgment.
+
+Online Loop: Supplement with user feedback ratings and interaction frequency to monitor production drift.
+
+***
+
+## TOP 0421–0430 – Czasowniki z Dativem i Akkusativem
+
+| Nr  | Niemiecki                                          | Angielski                                       | Polski                                            | Gramatyka                           |
+|-----|----------------------------------------------------|-------------------------------------------------|---------------------------------------------------|-------------------------------------|
+| 421 | Ich schenke meiner Mutter einen Blumenstrauß.      | I am giving my mother a bouquet of flowers.     | Daję mojej mamie bukiet kwiatów.                  | schenken + Dativ + Akkusativ        |
+| 422 | Kannst du mir deine Entscheidung erklären?         | Can you explain your decision to me?            | Czy możesz mi wyjaśnić swoją decyzję?             | erklären + Dativ + Akkusativ        |
+| 423 | Der Verkäufer zeigt uns verschiedene Modelle.      | The salesperson shows us different models.      | Sprzedawca pokazuje nam różne modele.             | zeigen + Dativ + Akkusativ          |
+| 424 | Ich empfehle dir dieses Buch.                      | I recommend this book to you.                   | Polecam ci tę książkę.                            | empfehlen + Dativ + Akkusativ       |
+| 425 | Sie hat ihrem Sohn eine Geschichte erzählt.        | She told her son a story.                       | Opowiedziała swojemu synowi historię.             | erzählen + Dativ + Akkusativ        |
+| 426 | Wir bieten unseren Kunden flexible Lösungen an.    | We offer our customers flexible solutions.      | Oferujemy naszym klientom elastyczne rozwiązania. | anbieten + Dativ + Akkusativ        |
+| 427 | Ich verspreche dir meine volle Unterstützung.      | I promise you my full support.                  | Obiecuję ci moje pełne wsparcie.                  | versprechen + Dativ + Akkusativ     |
+| 428 | Der Arzt verschreibt dem Patienten ein Medikament. | The doctor prescribes the patient a medication. | Lekarz przepisuje pacjentowi lek.                 | verschreiben + Dativ + Akkusativ    |
+| 429 | Ich leihe meinem Bruder mein Auto.                 | I am lending my brother my car.                 | Pożyczam mojemu bratu samochód.                   | leihen + Dativ + Akkusativ          |
+| 430 | Ich habe es ihm gestern geschickt.                 | I sent it to him yesterday.                     | Wysłałem mu to wczoraj.                           | Akkusativpronomen vor Dativpronomen |
+
+***
+
+## 04 ChatGPT Personal Assistant Chatbot.
+
+**Dimension 1: Gen AI Foundations**
+
+**Q1: What are the three stages of training a modern conversational LLM, and what is the primary role of each stage?**
+
+Answer:
+
+* Pretraining: Trains a decoder-only Transformer on vast web text (trillions of tokens) using next-token prediction 
+and cross-entropy loss to learn language syntax and world knowledge, producing a base model.
+* Supervised Finetuning (SFT): Finetunes the base model on 10,000–100,000 curated (prompt, response) demonstration pairs. 
+This shifts the model from simply continuing text to answering instructions.
+* RLHF (Reinforcement Learning from Human Feedback): Aligns the model to human preferences. It uses a trained reward 
+model and RL algorithms (like PPO) to optimize the SFT model for helpfulness, safety, and relevance (see Figure 6).
+
+
+**Q2: Why is Rotary Positional Embedding (RoPE) preferred over traditional absolute or relative positional encodings in modern LLMs?**
+
+Answer:
+
+* Absolute encodings fail to capture relative distances well and struggle to generalize past their fixed training context window.
+* Standard relative encodings prevent the attention mechanism from reducing to a simple dot product, preventing the use 
+of optimizations like linear attention.
+* RoPE applies a rotation matrix to token embeddings in the complex plane. It achieves translational invariance, 
+directly encodes geometric relative distances, and generalizes effectively to longer contexts (e.g., 4096+ tokens) 
+while preserving standard dot-product attention mechanics.
+
+
+**Dimension 2: Prompt Fluency & Decoding Strategy**
+
+**Q3: How do temperature, top-k, and top-p sampling interact, and how would you configure them for a conversational 
+chatbot versus code generation?**
+
+Answer:
+
+* Temperature (`T`): Scales logits before softmax (`x_i / T`). `T < 1` sharpens probabilities (more deterministic); 
+`T > 1` flattens them (more diverse).
+* Top-k: Statically restricts selection to the `k$`most probable tokens. Its failure mode is rigidity: on flat 
+distributions it cuts off valid options; on sharp distributions it includes nonsensical low-probability tokens.
+* Top-p (Nucleus): Dynamically samples from the smallest token set whose cumulative probability exceeds `p`.
+* Configurations:
+  * Chatbot: Balance engagement and coherence with `T ~ 0.5`, Top-p `~ 0.5`.
+  * Code Generation: Enforce syntactic correctness with low randomness: `T ~ 0.2`, Top-p `~ 0.1`.
+
+
+**Dimension 3: Data Tooling & Automation.**
+
+**Q4: What data preparation pipeline is required to clean raw web-crawled data before pretraining?**
+
+Answer:
+
+* Extraction & Parsing: Strip HTML boilerplate, ads, and navigation tags using DOM analysis tools.
+* Domain & URL Filtering: Exclude spam farms and low-quality domains via blocklists or heuristics.
+* Language Identification: Filter documents to target languages using tools like fastText or `langid.py`.
+* Quality Filtering & Deduplication: Apply readability metrics and remove exact/near duplicates to prevent over-representing 
+repetitive internet data.
+* Safety & Privacy: Run ML classifiers to strip NSFW/toxic content and redact Personally Identifiable Information (PII).
+* Tokenization: Apply subword tokenization such as Byte-Pair Encoding (BPE).
+
+
+**Dimension 4: Model Patterns (Evaluation & Multi-turn Systems)**
+
+**Q5: Why is perplexity insufficient for evaluating production chatbots, and what offline benchmarks should you use instead?**
+
+Answer: 
+
+Perplexity only measures next-token probability prediction on raw text; it does not measure instruction adherence, 
+factual accuracy, or domain capability. Comprehensive offline evaluation requires:
+* World Knowledge & Reasoning: MMLU (multitask knowledge), GSM8K / MATH (math reasoning), HumanEval (code).
+* Truthfulness: TruthfulQA (evaluating hallucinations and false beliefs).
+* Composite / Human Evaluation: Human pairwise rankings (e.g., Chatbot Arena) to capture conversational nuance.
+
+
+**Q6: How do you architect conversation state across multi-turn sessions in the inference pipeline?**
+
+Answer: 
+
+Maintain a dedicated Session Management service. In multi-turn chat, the system pulls the conversation history for that 
+session ID, pairs it with the enhanced prompt, and feeds the full context into the response generator within the context 
+window (e.g., up to 4096 tokens) so the LLM retains memory of previous constraints and details.
+
+
+**Dimension 5: AI Platforms & System Architecture**
+
+**Q7: Walk through the end-to-end inference pipeline of a production chatbot.**
+
+Answer: (See Figure 42)
+
+* Safety Filter: Screens incoming user prompts for violations/jailbreaks. If unsafe, route to the Rejection Response Generator.
+* Prompt Enhancer: Fixes typos, expands acronyms, or enriches prompt clarity.
+* Response Generator: Feeds the enhanced prompt and chat history from Session Management into the LLM using nucleus (top-p) sampling.
+* Response Safety Evaluator: Inspects generated output for policy violations, toxicity, or leaks before returning it to the user. 
+If unsafe, replaces it with a polite rejection response.
+
+
+**Dimension 6: Risk & Governance.**
+
+**Q8: How is the reward model trained in RLHF, and why are comparison pairs used instead of absolute numerical scoring?**
+
+Answer:
+
+* Pairwise Data Collection: Contractors are given a prompt with multiple SFT-generated responses. Instead of assigning 
+subjective absolute scores (e.g., 1–10), annotators rank responses (e.g., `R_1 > R_2 > R_3`). Ranking significantly 
+reduces inter-annotator disagreement and bias.
+* Objective: Data is structured as (prompt, winning_response, losing_response). The model optimizes a margin ranking loss:
+$$\mathcal{L} = \max(0, m - (S_{\text{win}} - S_{\text{lose}}))$$
+penalizing predictions where the score margin between the good and bad response is smaller than margin `m`.
+
+
+**Q9: What safeguards must be deployed against toxicity, bias, and data leakage?**
+
+Answer:
+
+* Toxicity: Benchmark using RealToxicityPrompts and ToxiGen; enforce dual safety filtering (prompt ingress and response egress).
+* Fairness: Benchmark demographic disparities using BBQ and CrowS-Pairs.
+* Privacy/Leakage: Run strict PII scrubbing during data preparation and benchmark prompt extraction risks using PrivacyQA.
+
+***
+
+## TOP 0431–0440 – Rekcja czasowników: auf + Akkusativ
+
+| Nr  | Niemiecki                                              | Angielski                                      | Polski                                              | Gramatyka                          |
+|-----|--------------------------------------------------------|------------------------------------------------|-----------------------------------------------------|------------------------------------|
+| 431 | Wir warten noch auf eine Bestätigung.                  | We are still waiting for confirmation.         | Nadal czekamy na potwierdzenie.                     | warten auf + Akkusativ             |
+| 432 | Ich hoffe auf eine positive Entscheidung.              | I hope for a positive decision.                | Mam nadzieję na pozytywną decyzję.                  | hoffen auf + Akkusativ             |
+| 433 | Du kannst dich jederzeit auf mich verlassen.           | You can rely on me at any time.                | Zawsze możesz na mnie polegać.                      | sich verlassen auf + Akkusativ     |
+| 434 | Ich konzentriere mich auf meine wichtigsten Aufgaben.  | I focus on my most important tasks.            | Koncentruję się na moich najważniejszych zadaniach. | sich konzentrieren auf + Akkusativ |
+| 435 | Wir müssen auf mögliche Risiken achten.                | We have to pay attention to potential risks.   | Musimy zwracać uwagę na możliwe zagrożenia.         | achten auf + Akkusativ             |
+| 436 | Ich verzichte bewusst auf Alkohol.                     | I deliberately abstain from alcohol.           | Świadomie rezygnuję z alkoholu.                     | verzichten auf + Akkusativ         |
+| 437 | Das Unternehmen reagiert schnell auf Veränderungen.    | The company responds quickly to changes.       | Przedsiębiorstwo szybko reaguje na zmiany.          | reagieren auf + Akkusativ          |
+| 438 | Der Kunde besteht auf einer schriftlichen Bestätigung. | The customer insists on written confirmation.  | Klient nalega na pisemne potwierdzenie.             | bestehen auf + Dativ               |
+| 439 | Ich beziehe mich auf unser letztes Gespräch.           | I am referring to our last conversation.       | Odnoszę się do naszej ostatniej rozmowy.            | sich beziehen auf + Akkusativ      |
+| 440 | Wir freuen uns auf die weitere Zusammenarbeit.         | We look forward to continuing our cooperation. | Cieszymy się na dalszą współpracę.                  | sich freuen auf + Akkusativ        |
+
+***
+
+## 05 Image Captioning.
+
+**Dimension 1: Gen AI Foundations (Architecture & Training).**
+
+**Q: How do you architect a multi-modal image captioning system, and why choose a Transformer-based encoder over a CNN?**
+
+We use an encoder-decoder framework. The image encoder processes the image into visual representations, and a decoder-only 
+Transformer (e.g., GPT-2 or Llama) generates the caption token-by-token using next-token prediction with cross-entropy loss. 
+We choose a Transformer-based encoder (like ViT) over a CNN because CNNs capture local patterns well but struggle with 
+long-range dependencies. Transformers leverage self-attention across image patches, capturing both local and global 
+spatial relationships essential for rich descriptions.
+
+
+**Dimension 2: Prompt Fluency & Model Steering.**
+
+**Q: During inference, how do you balance caption quality and determinism, and how can you steer length for asset naming?**
+
+We use beam search over stochastic sampling to guarantee deterministic consistency, coherent grammar, and high-quality 
+factual descriptions—preventing contradictory hallucinations. To ensure captions remain concise (e.g., for asset file names), 
+we steer generation upstream during training by using an LLM (such as Llama) to summarize long captions into brief, clear descriptions.
+
+
+**Dimension 3: Data Tooling & Automation.**
+
+**Q: Walk through your automated data preprocessing pipeline for 400M raw, uncurated image–caption pairs.**
+
+* Images: Filter out resolutions under `256 * 256`, score visual quality via LAION Aesthetics Predictor (removing blur/underexposure), 
+normalize pixel values to `[0, 1]`, and resize the shorter dimension followed by center-cropping to preserve aspect ratio.
+* Captions: Drop non-English pairs, deduplicate images (perceptual hashing/CLIP image embeddings) and captions 
+(exact match/CLIP text embeddings), filter out low-relevance pairs using a CLIP threshold (e.g., `<0.25`), summarize overly
+verbose captions, normalize text, and tokenize via Byte-Pair Encoding (BPE).
+
+
+**Dimension 4: Model Patterns (Evaluation & Architecture)**
+
+**Q: Why is CIDEr preferred over BLEU/ROUGE for offline evaluation, and how is it calculated?**
+
+Unlike BLEU/ROUGE, CIDEr is consensus-based and designed specifically for image captioning. It evaluates a generated 
+caption against multiple human references using:
+* TF-IDF representation: Weights words by frequency and corpus rarity, giving higher weight to informative, distinctive terms.
+* Cosine similarity: Measures similarity between the generated caption's TF-IDF vector and each reference vector.
+* Score aggregation: Averages the cosine similarities across all reference captions.
+
+* Trade-off to mention: CIDEr rewards consensus and key terms but lacks semantic understanding 
+(e.g., "cup on table" vs. "table on cup" score similarly).
+
+
+**Dimension 5: AI Platforms, Low-Code & Pretraining Strategy**
+
+**Q: Training a 400M-pair multi-modal model from scratch is prohibitively expensive. What enterprise pattern would you use?**
+
+Adopt a two-stage transfer learning strategy:
+* Unsupervised pretraining: Bypass the massive compute cost by reusing pretrained foundational checkpoints 
+(CLIP/ViT for the image encoder; GPT-2/Llama for the text decoder).
+* Supervised finetuning: Finetune both components jointly on the cleaned image–caption dataset to align visual token 
+sequences with language generation.
+
+
+**Dimension 6: Risk, Governance & Guardrails.**
+
+**Q: How do you handle safety, bias, and model hallucinations in production?**
+
+We implement multi-layered guardrails:
+* Ambiguity rejection: During generation, if the cumulative beam search probability falls below a set confidence threshold, 
+suppress name suggestions entirely rather than hallucinating.
+* Post-processing guardrails: Run generated text through a safety layer to detect offensive terms 
+(disabling the suggestion if flagged) and replace biased terms with neutral alternatives before user presentation.
+
+***
+
+## TOP 0441–0450 – Rekcja czasowników: an, in
+
+| Nr  | Niemiecki                                        | Angielski                                                   | Polski                                          | Gramatyka                     |
+|-----|--------------------------------------------------|-------------------------------------------------------------|-------------------------------------------------|-------------------------------|
+| 441 | Ich denke oft an meine Kindheit.                 | I often think about my childhood.                           | Często myślę o swoim dzieciństwie.              | denken an + Akkusativ         |
+| 442 | Wir glauben an den Erfolg dieses Projekts.       | We believe in the success of this project.                  | Wierzymy w sukces tego projektu.                | glauben an + Akkusativ        |
+| 443 | Ich erinnere mich gerne an unseren Urlaub.       | I fondly remember our holiday.                              | Chętnie wspominam nasze wakacje.                | sich erinnern an + Akkusativ  |
+| 444 | Man gewöhnt sich langsam an die neue Umgebung.   | You gradually get used to the new surroundings.             | Stopniowo przyzwyczaja się do nowego otoczenia. | sich gewöhnen an + Akkusativ  |
+| 445 | Mehrere Kollegen nehmen an der Schulung teil.    | Several colleagues are taking part in the training session. | Kilku kolegów uczestniczy w szkoleniu.          | teilnehmen an + Dativ         |
+| 446 | Wir arbeiten an einer langfristigen Lösung.      | We are working on a long-term solution.                     | Pracujemy nad długoterminowym rozwiązaniem.     | arbeiten an + Dativ           |
+| 447 | Ich zweifle an der Richtigkeit dieser Angaben.   | I doubt the accuracy of this information.                   | Wątpię w poprawność tych danych.                | zweifeln an + Dativ           |
+| 448 | Sie leidet seit Jahren an einer Allergie.        | She has suffered from an allergy for years.                 | Od lat cierpi na alergię.                       | leiden an + Dativ             |
+| 449 | Das Unternehmen investiert in neue Technologien. | The company invests in new technologies.                    | Przedsiębiorstwo inwestuje w nowe technologie.  | investieren in + Akkusativ    |
+| 450 | Er hat sich in seine Kollegin verliebt.          | He fell in love with his colleague.                         | Zakochał się w swojej koleżance z pracy.        | sich verlieben in + Akkusativ |
+
+***
+
+## 06 Retrieval-Augmented Generation.
+
+**Dimension 1: Gen AI Foundations.**
+
+**Q: When designing an enterprise knowledge assistant, how do you choose between Finetuning, Prompt Engineering, and RAG?**
+
+* Finetuning: Best for adapting model style, vocabulary, or niche tone. However, it is computationally expensive, 
+requires frequent retraining as data evolves, needs large datasets, and cannot easily provide source citations.
+* Prompt Engineering: Fast and cheap, but cannot scale to large external corpora because data exceeds the LLM’s context window.
+* RAG: Optimal for dynamic, large-scale enterprise data. It provides up-to-date responses, scales independently 
+of context windows, and offers direct source attribution for verification.
+
+
+**Dimension 2: Prompt Fluency.**
+
+**Q: How would you structure the prompt pipeline for the generation step in RAG?**
+
+Combine foundational principles and advanced techniques (see Figure 22):
+* Role-specific: Set the persona (e.g., subject-matter expert) to enforce appropriate tone and authority.
+* Few-shot prompting: Supply input-output pairs to enforce output formatting.
+* Chain-of-Thought (CoT): Direct the model to generate intermediate reasoning steps, especially for multi-hop queries 
+requiring synthesis across multiple chunks.
+* Delimiters & User Context: Use clear section separators (e.g., ###) for instructions vs. retrieved context, 
+and inject user-specific attributes (e.g., role, location) for tailored answers.
+
+
+**Dimension 3: Data Tooling & Automation**
+
+**Q: PDFs in internal wikis vary widely in layout. How do you design the document parsing and chunking pipeline?**
+
+* Parsing: Rule-based parsers fail on varying column formats. Use an AI-based parser (like Layout-Parser) combining 
+object detection for bounding boxes (identifying text, tables, headers, and images) and OCR for text extraction 
+to preserve reading order (see Figure 6).
+* Chunking: Indexing entire documents degrades vector precision and overflows context windows. Use length-based chunking 
+with overlap (e.g., 500 characters with 200-character overlap) to maintain boundary context, or structure-aware splitters 
+(Markdown/HTML/Regex) to preserve semantic sections.
+
+
+**Dimension 4: Model Patterns (RAG, Agents, Evaluation).**
+
+**Q: How do you address irrelevant documents retrieved during RAG inference?**
+
+Adopt Retrieval-Augmented Fine-Tuning (RAFT) (see Figure 11). RAFT trains the LLM using a query alongside both positive
+(golden) documents and negative (distractor) documents. The loss function penalizes reliance on distractors, training 
+the model to ignore noisy retrieval results and stay robust during imperfect retrieval.
+
+**Q: How do you comprehensively evaluate a RAG pipeline?**
+
+Use the RAG Triad framework covering four metrics (see Figure 23):
+* Context Relevance: Evaluates retrieval quality using Hit Rate, MRR, or NDCG.
+* Faithfulness: Verifies the answer is strictly grounded in retrieved context without hallucination 
+(evaluated via LLM judges or tools like Ragas/ARES).
+* Answer Relevance: Checks if the generated answer directly addresses the query without redundancy.
+* Answer Correctness: Compares the output against reference ground truth using metrics like BLEU, ROUGE, or METEOR.
+
+
+**Dimension 5: AI Platforms & Search Scale.**
+
+**Q: At a scale of 40M+ chunks, why avoid exact nearest neighbor search, and how do you design the vector retrieval layer?**
+
+* Exact nearest neighbor search scales at `O(N * D)`. For 40M items, calculating distances across all vectors introduces unacceptable latency.
+* Use Approximate Nearest Neighbor (ANN) with sublinear time complexity (e.g., `O(log N * D)`) using libraries like FAISS, ScaNN, or Elasticsearch.
+* A standard approach is clustering-based ANN (see Figure 16):
+  * Inter-cluster search: Compare query embedding to cluster centroids and filter to the most relevant clusters.
+  * Intra-cluster search: Search only within selected clusters to find the top-`k` nearest neighbors.
+
+
+**Dimension 6: Risk & Governance.**
+
+**Q: Where should safety filters and guardrails be positioned in an enterprise RAG architecture?**
+
+Implement safety filtering at two distinct checkpoints (see Figure 27):
+* Input Guardrail (Pre-retrieval): Filter user queries for harmful, biased, or adversarial inputs before embedding 
+and retrieval to save compute and protect internal indices.
+* Output Guardrail (Post-generation): Inspect the generated response before returning it to the user to detect 
+policy violations, inappropriate content, or ungrounded claims.
+
+***
+
+## TOP 0451–0460 – Rekcja czasowników: für, um, über
+
+| Nr  | Niemiecki                                                 | Angielski                                            | Polski                                                 | Gramatyka                          |
+|-----|-----------------------------------------------------------|------------------------------------------------------|--------------------------------------------------------|------------------------------------|
+| 451 | Ich interessiere mich besonders für moderne Technologien. | I am particularly interested in modern technologies. | Szczególnie interesuję się nowoczesnymi technologiami. | sich interessieren für + Akkusativ |
+| 452 | Wir haben uns für die günstigere Variante entschieden.    | We decided on the cheaper option.                    | Zdecydowaliśmy się na tańszy wariant.                  | sich entscheiden für + Akkusativ   |
+| 453 | Sie setzt sich für die Rechte der Arbeitnehmer ein.       | She advocates for workers' rights.                   | Działa na rzecz praw pracowników.                      | sich einsetzen für + Akkusativ     |
+| 454 | Ich möchte mich für die Verspätung entschuldigen.         | I would like to apologise for the delay.             | Chciałbym przeprosić za spóźnienie.                    | sich entschuldigen für + Akkusativ |
+| 455 | Er bewirbt sich um eine neue Stelle.                      | He is applying for a new job.                        | Ubiega się o nowe stanowisko.                          | sich bewerben um + Akkusativ       |
+| 456 | Ich kümmere mich um die notwendigen Unterlagen.           | I will take care of the necessary documents.         | Zajmę się niezbędnymi dokumentami.                     | sich kümmern um + Akkusativ        |
+| 457 | Wir bitten Sie um etwas Geduld.                           | We ask you for a little patience.                    | Prosimy Pana/Panią o odrobinę cierpliwości.            | bitten um + Akkusativ              |
+| 458 | Wir müssen über die möglichen Folgen nachdenken.          | We have to think about the possible consequences.    | Musimy zastanowić się nad możliwymi konsekwencjami.    | nachdenken über + Akkusativ        |
+| 459 | Der Kunde beschwert sich über die schlechte Qualität.     | The customer complains about the poor quality.       | Klient skarży się na niską jakość.                     | sich beschweren über + Akkusativ   |
+| 460 | Ich habe mich sehr über deine Nachricht gefreut.          | I was very happy to receive your message.            | Bardzo ucieszyłem się z twojej wiadomości.             | sich freuen über + Akkusativ       |
+
+***
+
+## 07 Realistic Face Generation.
+
+**1. Gen AI Foundations.**
+
+**Q: How do you choose between VAEs, GANs, Autoregressive models, and Diffusion models when latency must be under 1 second?**
+
+Choose a GAN (or VAE). A GAN generates images in a single forward pass through the generator, easily meeting the sub-second requirement. 
+Diffusion models require multi-step iterative denoising, and Autoregressive models generate tokens sequentially—both 
+are too slow for real-time inference (see Table 1).
+
+
+**2. Prompt Fluency & Conditioning**
+
+**Q: A stakeholder asks why we cannot just use a complex text prompt to generate faces with our GAN system. How do you respond?**
+
+Standard GANs take a low-dimensional random noise vector (`z`) as input, not text tokens. While conditional GANs (cGANs)
+or StyleGAN can manipulate specific latent attributes (e.g., age, expression), rich free-form text conditioning requires 
+cross-attention mechanisms typical of Diffusion or Autoregressive Transformers.
+
+
+**3. Data Tooling & Automation.**
+
+**Q: How do you prepare a 70,000-image dataset to ensure production quality and prevent demographic bias?**
+
+Apply four automated pipeline steps:
+* Filtering: Run automated ML quality classifiers to discard low-resolution or blurry samples.
+* Augmentation: Apply rotation, flipping, and color adjustments to improve generalization.
+* Standardization: Resize to `1024 * 1024` and normalize pixel ranges to `[-1, 1]` (matching the generator’s final Tanh layer).
+* Diversity balancing: Use attribute classifiers (age, gender, ethnicity) to audit representation and rebalance batches before training.
+
+
+**4. Model Patterns (RAG, Agents, Evaluation).**
+
+**Q: Your offline evaluation relies on Inception Score (IS) and Fréchet Inception Distance (FID). 
+What are their limitations for face generation?**
+
+Both IS and FID rely on an Inception v3 network trained on ImageNet object classes, which can introduce artifacts 
+and poorly correlate with human perception of facial realism. In production, automated metrics must be complemented with:
+* CLIP-based feature distances (better alignment with human judgment).
+* Pairwise human evaluations (A/B testing where evaluators pick the more photorealistic image; see Figure 19).
+
+
+**5. AI Platforms & Low-Code (System Lifecycle).**
+
+**Q: Describe the end-to-end production architecture needed to serve and maintain a generative model.**
+
+* Face Generator Service: Modular inference service running single-pass generation on GPU.
+* Evaluation Service: Runs automated checks (FID, latency thresholds) on model checkpoints before release.
+* Deployment Service: Blue/green or canary deployment of validated models with zero downtime.
+* Training Service: Continuous pipeline retraining the GAN on approved data and newly curated inputs.
+
+
+**6. Risk, Governance & Reliability**
+
+**Q: During adversarial training, the generator collapses and produces identical faces (mode collapse). How do you resolve this?**
+
+Mode collapse occurs when the generator discovers one sample that consistently fools the discriminator. Mitigate this by:
+* Switching from Minimax loss to Wasserstein loss (WGAN) with a critic.
+* Applying unrolled GANs to anticipate discriminator updates.
+* Adding input noise to the discriminator, using different learning rates (TTUR), and applying normalization 
+(BatchNorm/GroupNorm) to prevent early discriminator dominance.
+
+***
+
+## TOP 0461–0470 – Rekcja czasowników: mit, von, zu
+
+| Nr  | Niemiecki                                                 | Angielski                                        | Polski                                                    | Gramatyka                     |
+|-----|-----------------------------------------------------------|--------------------------------------------------|-----------------------------------------------------------|-------------------------------|
+| 461 | Ich beschäftige mich beruflich mit Datenanalyse.          | I work with data analysis professionally.        | Zawodowo zajmuję się analizą danych.                      | sich beschäftigen mit + Dativ |
+| 462 | Wir rechnen mit zusätzlichen Kosten.                      | We expect additional costs.                      | Liczymy się z dodatkowymi kosztami.                       | rechnen mit + Dativ           |
+| 463 | Ich möchte mich mit diesem Thema genauer befassen.        | I would like to examine this topic more closely. | Chciałbym dokładniej zająć się tym tematem.               | sich befassen mit + Dativ     |
+| 464 | Wir haben uns mit dem Lieferanten geeinigt.               | We reached an agreement with the supplier.       | Doszliśmy do porozumienia z dostawcą.                     | sich einigen mit + Dativ      |
+| 465 | Der Erfolg hängt von mehreren Faktoren ab.                | Success depends on several factors.              | Sukces zależy od kilku czynników.                         | abhängen von + Dativ          |
+| 466 | Alle Mitarbeiter profitieren von dieser Veränderung.      | All employees benefit from this change.          | Wszyscy pracownicy korzystają na tej zmianie.             | profitieren von + Dativ       |
+| 467 | Ich träume von einem unabhängigen Leben.                  | I dream of an independent life.                  | Marzę o niezależnym życiu.                                | träumen von + Dativ           |
+| 468 | Diese Maßnahme trägt zur Verbesserung der Qualität bei.   | This measure contributes to improving quality.   | To działanie przyczynia się do poprawy jakości.           | beitragen zu + Dativ          |
+| 469 | Zu viel Stress kann zu gesundheitlichen Problemen führen. | Too much stress can lead to health problems.     | Zbyt dużo stresu może prowadzić do problemów zdrowotnych. | führen zu + Dativ             |
+| 470 | Ich rate dir zu einer gründlichen Vorbereitung.           | I advise you to prepare thoroughly.              | Radzę ci dokładnie się przygotować.                       | raten zu + Dativ              |
+
+***
+
+## 08 High-Resolution Image Synthesis.
+
+**1. Gen AI Foundations**
+
+**Q: Why avoid standard VAEs or pixel-level autoregressive models for generating high-resolution (e.g., `1024 * 1024`) images?**
+
+* Standard VAEs suffer from posterior collapse at high resolutions. To capture fine details, the decoder requires high capacity, 
+eventually ignoring the latent space and severely reducing sample diversity.
+* Pixel-level autoregressive models scale quadratically with resolution (`O(N^2)`), requiring over 1 million sequential 
+steps for a `1024 * 1024` image, making parallelization and real-time generation impractical.
+* The fix: A two-stage architecture (VQ-VAE / VQGAN). It quantizes images into discrete visual tokens (e.g., `64 * 64` chunks), 
+reducing sequence length to just 256 tokens and enabling fast, seconds-level generation via a Transformer.
+
+
+**2. Prompt Fluency & Conditioning.**
+   
+**Q: How can this unconditional autoregressive image generation system be extended to handle textual prompts?**
+
+By leveraging the flexibility of the decoder-only Transformer (see Figure 5):
+* Prepend tokenized text prompt embeddings to the visual token sequence as prefix tokens.
+* The Transformer uses cross-attention or causal masked self-attention to generate visual tokens conditioned on the preceding text tokens.
+(Note: Full text-to-image mechanisms like Muse and VQGAN-CLIP are introduced here and covered deeper in later chapters).
+
+
+**3. Data Tooling & Automation.**
+
+**Q: How do you structure the data preparation pipeline for training the image tokenizer versus the image generator?**
+
+It is a decoupled two-step pipeline (see Figure 7):
+* Tokenizer stage: Clean raw data (filter noise/low-resolution), normalize pixels to `[0, 1]`, and resize uniformly to 
+`1024 * 1024`. The tokenizer trains self-supervised on these images plus public datasets like LAION-400M.
+* Generator stage (Automation & Caching): Run the frozen tokenizer encoder and quantizer over the entire cleaned image 
+dataset offline. Cache the resulting discrete token ID sequences in a table (ID to Token sequence) so the Transformer 
+trains directly on integer sequences without running image convolutions repeatedly.
+
+
+**4. Model Patterns & Evaluation.**
+
+**Q: What training losses and evaluation metrics do you use for high-resolution VQGAN synthesis?**
+
+* Tokenizer Loss: A weighted combination of four losses:
+  * Reconstruction loss (MSE) for pixel fidelity.
+  * Quantization loss (with stop-gradient operators) to align encoder outputs with codebook vectors.
+  * Perceptual loss (VGG) to capture high-level style and semantic realism.
+  * Adversarial loss (PatchGAN discriminator) to remove blur and artifacts.
+* Generator Loss: Cross-entropy loss for next-token prediction.
+* Offline Evaluation: Inception Score (IS) and Fréchet Inception Distance (FID) for quality/distributional realism; 
+human evaluation for photorealism.
+* System Metrics: Latency (e.g., `<5\text{s}` per image) and generation infrastructure cost.
+
+
+**5. AI Platforms & System Architecture.**
+
+**Q: How would you architect the production inference serving infrastructure for this system?**
+
+Decouple the pipeline into three independent, horizontally scalable microservices (see Figure 16):
+* Generation Service: Hosts the decoder-only Transformer to sequentially sample token sequences (e.g., via top-`p` sampling).
+* Decoding Service: Hosts only the lightweight CNN decoder (discarding the encoder at inference) to upsample token IDs 
+back to a `1024 * 1024` image.
+* Super-Resolution Service: Applies a `2 *` upscaler (e.g., ESRGAN) to serve `2048 * 2048` requests on demand.
+Architectural trade-off: Separating Generation (memory/autoregressive bound) and Decoding (compute/convolution bound) 
+allows independent GPU allocation and auto-scaling.
+
+
+**6. Risk, Governance & Online Operations.**
+
+**Q: What operational metrics and risks should you monitor after deploying this model?**
+
+* Online Operations: Monitor business and quality signals including direct user feedback, satisfaction surveys, 
+service subscription rates, and churn rates.
+* Risk & Governance: Filter out toxic, low-quality, or harmful images from the training corpus during preprocessing 
+to prevent generating inappropriate content. Monitor for codebook index collapse or drift in generation diversity.
+
+***
+
+## TOP 0471–0480 – Rekcja czasowników: nach, bei, vor, unter
+
+| Nr  | Niemiecki                                                     | Angielski                                         | Polski                                                    | Gramatyka                    |
+|-----|---------------------------------------------------------------|---------------------------------------------------|-----------------------------------------------------------|------------------------------|
+| 471 | Wir suchen nach einer geeigneten Lösung.                      | We are looking for a suitable solution.           | Szukamy odpowiedniego rozwiązania.                        | suchen nach + Dativ          |
+| 472 | Ich möchte mich nach dem aktuellen Stand erkundigen.          | I would like to inquire about the current status. | Chciałbym dowiedzieć się, jaki jest aktualny stan sprawy. | sich erkundigen nach + Dativ |
+| 473 | Sie sehnt sich nach Ruhe und Freiheit.                        | She longs for peace and freedom.                  | Tęskni za spokojem i wolnością.                           | sich sehnen nach + Dativ     |
+| 474 | Ich habe mich bei einem internationalen Unternehmen beworben. | I applied to an international company.            | Złożyłem aplikację do międzynarodowego przedsiębiorstwa.  | sich bewerben bei + Dativ    |
+| 475 | Wir bedanken uns bei Ihnen für die Unterstützung.             | We thank you for your support.                    | Dziękujemy Panu/Pani za wsparcie.                         | sich bedanken bei + Dativ    |
+| 476 | Ich helfe dir gerne bei der Vorbereitung.                     | I am happy to help you with the preparation.      | Chętnie pomogę ci w przygotowaniach.                      | helfen bei + Dativ           |
+| 477 | Die Experten warnen vor möglichen Gefahren.                   | The experts warn of potential dangers.            | Eksperci ostrzegają przed możliwymi zagrożeniami.         | warnen vor + Dativ           |
+| 478 | Diese Kleidung schützt vor Kälte und Wind.                    | This clothing protects against cold and wind.     | Ta odzież chroni przed zimnem i wiatrem.                  | schützen vor + Dativ         |
+| 479 | Viele Menschen leiden unter ständigem Zeitdruck.              | Many people suffer from constant time pressure.   | Wiele osób cierpi z powodu ciągłej presji czasu.          | leiden unter + Dativ         |
+| 480 | Ich fürchte mich vor unvorhersehbaren Veränderungen.          | I am afraid of unpredictable changes.             | Obawiam się nieprzewidywalnych zmian.                     | sich fürchten vor + Dativ    |
+
+***
+
+## 09 Text-to-Image Generation.
+
+**1. Gen AI Foundations.**
+
+**Q: How do diffusion models differ fundamentally from autoregressive models for text-to-image generation?**
+
+Autoregressive models (e.g., DALL-E 1, Muse) treat image generation as sequence modeling via a decoder-only Transformer 
+predicting visual tokens. Diffusion models (e.g., Stable Diffusion, Imagen) frame it as iterative denoising—gradually 
+converting Gaussian noise into an image guided by text embeddings. Diffusion models provide superior visual quality 
+and sampling flexibility (trading steps for speed), but are less statistically efficient during training because different 
+noise levels must be sampled across iterations.
+
+
+**2. Prompt Fluency.**
+
+**Q: Why is prompt enhancement necessary in a production text-to-image inference pipeline, and what role does it play?**
+
+Users often write short, ambiguous prompts (e.g., "A dog sitting"). A prompt enhancement module refines these into detailed, 
+coherent descriptions (e.g., adding breed, lighting, background; see Figure 22). This strongly improves generation 
+quality and text alignment because the text encoder (like T5 or CLIP) produces richer semantic embeddings to guide 
+the cross-attention layers.
+
+
+**3. Data Tooling & Automation.**
+
+**Q: What automated preprocessing steps are essential when preparing 500 million raw web image–caption pairs for training?**
+
+* Image Filtering & Standardization: Discard low-resolution images (<64×64), deduplicate perceptual duplicates, remove 
+low-aesthetic or harmful content, resize/center-crop to target dimensions, and normalize pixel values to `[-1, 1]` or `[0, 1]`.
+* Caption Quality: Use captioning models (e.g., BLIP-3) to populate missing captions. Compute image–text CLIP similarity scores: 
+re-caption low-scoring pairs and drop persistent outliers.
+* Embedding Caching: Pre-compute and store text embeddings using an encoder (e.g., T5) in the data pipeline to avoid 
+redundant forward passes during training.
+
+
+**4. Model Patterns (RAG, Agents, Evaluation).**
+
+**Q: How do you evaluate image–text alignment offline, and what are the limitations compared to human evaluation?**
+
+Offline evaluation uses CLIPScore, which computes the cosine similarity between the CLIP text embedding and image embedding 
+in a shared multimodal space (see Figure 17). Benchmark suites like DrawBench provide challenging prompts across composition 
+and context. However, automated metrics can miss subtle compositional logic; thus, human raters are needed to score alignment
+via structured scales (e.g., 0 / 50 / 100 on prompt adherence) and visual photorealism.
+
+
+**5. AI Platforms & Low-Code (System Architecture & Optimization).**
+
+**Q: Generating a 1024×1024 image directly via diffusion is computationally prohibitive. How do you design an inference 
+architecture to meet near–real-time latency (e.g., ~10s)?**
+
+* Cascaded Super-Resolution: Train the base diffusion model at a low resolution (e.g., 64×64), then pass the output 
+through cascaded super-resolution models to upscale to 256×256 and finally 1024×1024 (see Figure 23).
+* Accelerated Sampling: Use algorithms like DDIM to cut sampling steps from 1,000 down to 20–50.
+* Model Optimization: Apply quantization (e.g., INT8/FP8), model distillation, or move to latent space to minimize 
+GPU memory and step latency.
+
+
+**6. Risk & Governance.**
+
+**Q: What defense-in-depth safety checks must be built into a commercial text-to-image system?**
+
+Implement safety at both ends of the inference pipeline (see Figure 20):
+* Input Guardrail (Prompt Safety Service): A text classification model screens incoming prompts to reject policy violations 
+(violence, hate speech, NSFW) before compute is spent.
+* Output Guardrail (Harm Detection Service): A computer vision safety model evaluates the final generated image before 
+rendering to catch inappropriate outputs that bypassed the text filter.
+* Fairness & Bias Governance: Address demographic representation (age, gender, ethnicity) by curating balanced training 
+data and monitoring generation distributions.
+
+***
+
+## TOP 0481–0490 – Pronominaladverbien: darauf, darüber, damit, davon
+
+| Nr  | Niemiecki                                                | Angielski                                      | Polski                                                   | Gramatyka                     |
+|-----|----------------------------------------------------------|------------------------------------------------|----------------------------------------------------------|-------------------------------|
+| 481 | Ich warte schon seit Tagen darauf.                       | I have been waiting for it for days.           | Czekam na to już od kilku dni.                           | darauf – warten auf           |
+| 482 | Wir sollten noch einmal darüber nachdenken.              | We should think about it again.                | Powinniśmy jeszcze raz się nad tym zastanowić.           | darüber – nachdenken über     |
+| 483 | Ich bin damit vollkommen zufrieden.                      | I am completely satisfied with it.             | Jestem z tego całkowicie zadowolony.                     | damit – zufrieden mit         |
+| 484 | Der Erfolg hängt davon ab, wie gut wir vorbereitet sind. | Success depends on how well prepared we are.   | Sukces zależy od tego, jak dobrze jesteśmy przygotowani. | davon – abhängen von          |
+| 485 | Ich kann mich nicht mehr daran erinnern.                 | I can no longer remember it.                   | Nie mogę już sobie tego przypomnieć.                     | daran – sich erinnern an      |
+| 486 | Wir haben uns bewusst dafür entschieden.                 | We deliberately decided in favour of it.       | Świadomie się na to zdecydowaliśmy.                      | dafür – sich entscheiden für  |
+| 487 | Ich kümmere mich morgen darum.                           | I will take care of it tomorrow.               | Zajmę się tym jutro.                                     | darum – sich kümmern um       |
+| 488 | Damit habe ich überhaupt nicht gerechnet.                | I did not expect that at all.                  | W ogóle się tego nie spodziewałem.                       | damit – rechnen mit           |
+| 489 | Ich möchte mich nicht länger damit beschäftigen.         | I do not want to deal with it any longer.      | Nie chcę się tym dłużej zajmować.                        | damit – sich beschäftigen mit |
+| 490 | Wir müssen darauf achten, keine Fehler zu machen.        | We have to make sure not to make any mistakes. | Musimy uważać, aby nie popełniać błędów.                 | darauf + Infinitiv mit zu     |
+
+***
+
+
+
+From my jub I got following email:
+
+====
+How assesment works:
+1. What is assessed: AI-native capability for three roles: AI Engineer, AI Architect and Engineering Manager.
+2. Six dimensions: Gen AI foundations, prompt fluency, data tooling and automation, model patterns (RAG, agents, evaluation), AI platforms and low-code, and risk and governance.
+3. Format: An AI-led, proctored voice interview 45 to 60 minutes, with scenario questions, verbal judgment and concepts. It tests AI skills only. Your core technology skills are not tested.
+4. Scoring: Each person is scored against a role baseline built from job description and calibrated by subject-matter experts.
+5. The bar: The passing score is 90 out of 100.
+6. Feedback: Everyone receives an individual score, a gap verdict on each dimension and a personalized learning plan. If you don't clear the bar the first time, you get a clear path to reassesment after about three months of structured learning.
+====
+
+Based on this chapter can you please prepare a question and answer list which covers all of these requirements, to make it the most optimal possible.
+
+
+
+
+
+
